@@ -2,6 +2,8 @@
 
 > 依据:公开的 WebDriverAgent / XCTest 机制,以及 AScript 安装页(logo 标注为 "AScriptWDA")。
 > 具体实现细节(端口、签名方式、私有扩展)需在自有测试设备上抓包和逆向核实,下文中标注"推测"的部分尤其如此。
+>
+> **更新**:已对 build 4011 做了静态分析,见 `04-static-analysis-v4011.md`。实际情况是:主 App 内置 Python,支持三种触摸注入方式(WebDriverAgent、ESP32 蓝牙 HID、机械臂);截图走 ReplayKit;签名用的是被滥用的第三方企业证书。本文 2.1 和 2.3 节以那份文档为准。
 
 ## 1. 总体链路
 
