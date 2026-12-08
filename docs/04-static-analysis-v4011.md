@@ -45,6 +45,8 @@ Python 层的 `ascript` 包是**明文 `.py` 源码**,路径在 `app/ascript/ios
 
 ### 2.2 WDA 是怎么在设备上拉起来的(推测,需要动态验证)
 
+> 补充:Python 层是通过 `FBInProcessDispatcher` 和 `PythonBridge.wdaDispatch` 在进程内调用 WDA 的,WebDriverAgentLib 很可能直接编进了主程序。详见 `third_party/ascript-ios-4011/DEPENDENCIES.md`。
+
 原生二进制里有 `+[PythonBridge wdaDDIMounted]`、`wdaBootstrapFinished`、`wdaRetryBootstrap`、`wdaDiagnosticReport`,
 再加上内置的 WireGuard。我们推测它用的是"配对文件 + 本机回环 VPN + 挂载开发者磁盘镜像(DDI)+ 启动 XCTest"这套免电脑方案,和 SideStore/StosVPN 的思路类似。
 这样 WebDriverAgent 就能在手机本地监听 8100 端口,不用插电脑。

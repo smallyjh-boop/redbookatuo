@@ -22,6 +22,7 @@
 | `python/ascript/ios/` | 内置 Python 运行时的明文源码(脚本 API 层) | `action/__init__.py`(点击/滑动/输入)、`system/__init__.py`(WDA/HID 模式切换)、`wdapy/`(WebDriverAgent 客户端)、`esp32hid/ble_device.py`(蓝牙 HID)、`nextap.py`(机械臂)、`node.py`(控件查找)、`screen/`(找图找色、OCR、YOLO)、`developer/`(网页 IDE 后端和 WebSocket) |
 | `web/` | 手机端网页 IDE 的前端(编辑器、控件树、找色找图工具) | `editor.html`、`vtree.html`、`js/` |
 | `meta/` | 主 App 和扩展的 Info.plist、描述文件(JSON)、OCR 配置,以及 Frameworks、`app_packages`、`python-stdlib` 的文件清单 | `embedded.mobileprovision.json`、`AScriptServer.Info.json` |
+| `DEPENDENCIES.md` / `requirements-bundled.txt` | 依赖分析,以及包内附带的第三方库版本清单 |
 | `native/` | 4 个原生二进制(主程序 + 3 个扩展)的链接库、Objective-C 类名和方法名、URL 和接口路径 | `AScriptServer.objc_methods.txt`、`AScriptServer.urls_and_api_paths.txt` |
 
 ## 没有提取的内容

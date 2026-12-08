@@ -1,0 +1,38 @@
+# AScript iOS 4011 安装包内 app_packages 附带的第三方库(版本取自 *.dist-info)
+# 包内运行时为 CPython 3.12(iOS arm64 嵌入版)。
+# 注意:rubicon-objc / toga-iOS / std_nslog 依赖 iOS 的 Objective-C 运行时和 AScript 原生类,
+#       在 Linux/Windows 上无法工作,在 macOS 上可以导入但找不到 AScript 自己的原生类。
+# 未经安装验证;numpy 1.26 / pandas 1.5.3 等旧版本在 Python 3.13 上没有预编译包,请用 Python 3.12。
+certifi==2024.7.4
+cffi==1.15.1
+charset-normalizer==3.3.2
+cryptography==3.4.8
+decorator==5.1.1
+et-xmlfile==2.0.0
+fonttools==4.53.1
+idna==3.7
+jedi==0.19.1
+numpy==1.26.0
+opencc-python-reimplemented==0.1.7
+openpyxl==3.1.5
+pandas==1.5.3
+parso==0.8.4
+Pillow==9.4.0
+py==1.11.0
+pycparser==2.22
+PyMySQL==1.1.1
+python-dateutil==2.9.0.post0
+pytz==2024.2
+requests==2.32.3
+retry==0.9.2
+SimpleWebSocketServer==0.1.2
+six==1.16.0
+urllib3==2.2.2
+# 以下以 Framework 形式随 App 打包(非 dist-info),PC 上对应的包:
+opencv-python  # cv2.framework,版本未知
+# 仅 iOS:
+# rubicon-objc==0.4.9
+# toga-core==0.4.5
+# toga-iOS==0.4.5
+# travertino==0.3.0
+# std_nslog==1.0.3
