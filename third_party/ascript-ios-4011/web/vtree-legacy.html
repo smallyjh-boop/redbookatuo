@@ -1,0 +1,873 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>节点树 | AScript-IOS</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="description" content="">
+  <meta name="author" content="Webpixels">
+  <style>
+    .attr-title {
+      min-width: 100px;
+    }
+
+    @keyframes hidePreloader {
+      0% {
+        width: 100%;
+        height: 100%;
+      }
+
+      100% {
+        width: 0;
+        height: 0;
+      }
+    }
+
+    body>div.preloader {
+      position: fixed;
+      background: white;
+      width: 100%;
+      height: 100%;
+      z-index: 1071;
+      opacity: 0;
+      transition: opacity .5s ease;
+      overflow: hidden;
+      pointer-events: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    body:not(.loaded)>div.preloader {
+      opacity: 1;
+    }
+
+    body:not(.loaded) {
+      overflow: hidden;
+    }
+
+    body.loaded>div.preloader {
+      animation: hidePreloader .5s linear .5s forwards;
+    }
+  </style>
+  <script>
+    window.addEventListener("load", function () {
+      setTimeout(function () {
+        document.querySelector('body').classList.add('loaded');
+      }, 300);
+    });
+  </script>
+  <!-- Favicon -->
+  <link rel="icon" href="./static/img/ico/favicon.png" type="image/png"><!-- Font Awesome -->
+  <!-- <link rel="stylesheet" href="./static/libs/quickwebsite/quick-website.css"> -->
+  <!-- Docs CSS - used only for demo -->
+  <!-- <link rel="stylesheet" href="../docs/assets/css/docs.css"> -->
+  <!-- TreeView -->
+  <link rel="icon" href="static/img/ico/favicon.png" type="image/png"><!-- Font Awesome -->
+
+  <!-- Bootstrap 的 CSS 文件 -->
+  <link rel="stylesheet" href="static/libs/bootstrap/css/bootstrap.min.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="static/css/screen/screen.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="static/libs/bootstrap-icons/font/bootstrap-icons.css">
+
+  <link href="./static/libs/treeview/css/jquery.treeview.css" rel="stylesheet" type="text/css" />
+  <link href="./static/libs/jquery-menu/jquery.contextMenu.min.css" rel="stylesheet" type="text/css">
+
+  <link rel="stylesheet" href="./static/libs/jquery-zTree/css/zTreeStyle.css" type="text/css">
+  <link rel="stylesheet" href="./static/css/viewtree/viewtree.css" type="text/css">
+
+  <!-- <script src="/web/popper.min.js" ></script>
+  <script src="/web/bootstrap.min.js" ></script> -->
+
+</head>
+
+<body style="width: 100%; height: 100vh; overflow: auto;">
+
+  <div id="sel_attr_fixer" class="sel_attr_fixer shadow-info" style="width: 50%;">
+    <div class="toast-header">
+      <strong id="sel_attr_fixer_title" class="mr-auto">inputType</strong>
+
+      <button id="sel_attr_fixer_del" type="button" class="btn btn-sm btn-danger mr-2" data-dismiss="toast">
+        删除该属性
+      </button>
+      <button id="sel_attr_fixer_close" type="button" class="ml-2 mb-1 close" data-dismiss="toast" aria-label="Close">
+        <span aria-hidden="true">&times;</span>
+      </button>
+    </div>
+    <div class="toast-body">
+      <div class="input-group input-group-sm  mb-1">
+        <input id="sel_attr_fixer_value" type="text" class="form-control" placeholder=""
+          aria-label=" with two button addons" aria-describedby="button-addon4">
+        <div class="input-group-append">
+          <button id="sel_attr_fixer_submit" class="btn btn-info" type="button"> <i data-feather="check"></i> 修改
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- <section class="p-0 m-0"> -->
+  <div style="width: 100%; height: 100%;display: flex; flex-direction: row;">
+    <div style="flex: 1; height: 100vh; overflow: auto;  padding: 0; display: flex; flex-direction: column;">
+
+      
+      <div class="row" style="background-color:whitesmoke;">
+        <div class="col-2 clearfix">
+          <nav id="" class="navbar" id="navbar-main">
+            <a class="navbar-brand " href="./vtree.html">
+              <img src="./static/img/ico/favicon.png" class="avatar rounded-circle" style="width: 30px; height: 30px;">
+              节点树工具-IOS 
+              
+            </a>
+            
+          </nav>
+
+        </div>
+        <div class="col-10">
+
+          <div class="container mt-2 mb-2">
+            
+
+            <div class="row">
+
+              <div class="form-inline" id="navbarNav">
+                <div class="input-group input-group-sm text-secondary font-weight-light" data-toggle="tooltip" data-placement="bottom" title="取消不必要的属性能加快检索速度">
+                  <span class="badge badge-pill badge-secondary">Dump属性:</span>
+                  
+                </div>
+      
+                <div class="input-group input-group-sm ml-2">
+
+                  <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="checkbox" id="cb_all" value="option1">
+                    <label class="form-check-label" for="inlineCheckbox1">全选</label>
+                  </div>
+
+                  <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="checkbox" id="cb_1" value="option1">
+                    <label class="form-check-label" for="inlineCheckbox1">type</label>
+                  </div>
+                  <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="checkbox" id="cb_2" value="option2">
+                    <label class="form-check-label" for="inlineCheckbox2">value</label>
+                  </div>
+                  <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="checkbox" id="cb_3" value="option3">
+                    <label class="form-check-label" for="inlineCheckbox3">name</label>
+                  </div>
+                  <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="checkbox" id="cb_4" value="option3">
+                    <label class="form-check-label" for="inlineCheckbox3">label</label>
+                  </div>
+                  <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="checkbox" id="cb_5" value="option3">
+                    <label class="form-check-label" for="inlineCheckbox3">enable</label>
+                  </div>
+                  <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="checkbox" id="cb_6" value="option3">
+                    <label class="form-check-label" for="inlineCheckbox3">visible</label>
+                  </div>
+                  <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="checkbox" id="cb_7" value="option3">
+                    <label class="form-check-label" for="inlineCheckbox3">accessible</label>
+                  </div>
+                  <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="checkbox" id="cb_8" value="option3">
+                    <label class="form-check-label" for="inlineCheckbox3">rect</label>
+                  </div>
+
+                  <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="checkbox" id="cb_9" value="option3">
+                    <label class="form-check-label" for="inlineCheckbox3">index</label>
+                  </div>
+
+                  <div class="form-check form-check-inline" data-toggle="tooltip" data-placement="bottom" title="取消掉类型为Other的控件属性,会加快检索速度">
+                    <input class="form-check-input" type="checkbox" id="cb_other" value="option3">
+                    <label class="form-check-label" for="inlineCheckbox3">other</label>
+                  </div>
+                  
+                </div>
+              </div>
+
+              
+             
+            </div>
+
+            <div class="row mt-1">
+              <div class="form-inline" id="navbarNav">
+                <div class="input-group input-group-sm text-secondary font-weight-light">
+                  <span class="badge badge-pill badge-secondary">Dump深度:</span>
+                  
+                </div>
+      
+                <div class="input-group input-group-sm ml-2">
+
+                  <div class="form-check form-check-inline">
+                    <input id="v_f_depth" type="text" class="form-control form-control-sm" style="width: 100px;" placeholder="不限制" aria-label="Sizing example input">
+                  </div>
+                  
+                </div>
+
+
+                <div class="input-group input-group-sm text-secondary font-weight-light">
+                  <span class="badge badge-pill badge-secondary">超时时间:</span>
+                  
+                </div>
+      
+                <div class="input-group input-group-sm ml-2">
+
+                  <div class="form-check form-check-inline">
+                    <input id="v_f_timeout" type="text" class="form-control form-control-sm" value="60" style="width: 100px;" placeholder="不限制" aria-label="Sizing example input">
+                  </div>
+                  
+                </div>
+
+                <div class="form-check form-check-inline">
+                  <input class="form-check-input" type="checkbox" id="v_f_visible" value="option3">
+                  <label class="form-check-label" for="inlineCheckbox3">过滤隐藏</label>
+                </div>
+
+                <button id="get_v_tree" type="button" class="btn btn-sm btn-success">获取
+                  <a class="inline" href="./vtree.html">
+                    <span class="node_loading spinner-border spinner-border-sm text-light hide" role="status"
+                      aria-hidden="true"></span>
+                  </a>
+                </button>
+
+                <a href="#" id="dump_times" class="badge badge-light text-success ml-2"></a>
+
+                
+              </div>
+            </div>
+
+            
+            
+            
+          </div>
+
+          
+        </div>
+      </div>
+      
+
+      <div class="container">
+        
+      </div>
+
+
+      <div id="sel_result" style="display: none;">
+        <div class="alert bg-primary" style="display: flex; flex-direction: row; " role="alert">
+
+          <button id="del_selector_res" type="button" class="btn btn-danger" data-toggle="tooltip"
+            data-placement="bottom" title="关闭">
+            <i data-feather="x"></i>
+          </button>
+
+          <button id="del_selector_copy" type="button" class="btn btn-success ml-2" data-toggle="tooltip"
+            data-placement="bottom" title="复制Selector">
+            <i data-feather="copy"></i>
+          </button>
+
+
+
+          <div class="ml-3" style="display: flex; flex-direction: column;">
+            <span id="current_sel" class="text-light"></span>
+            <span id="current_sel_result_count" class="text-white">共找到3个符合条件的结果</span>
+            
+            
+          </div>
+        </div>
+      </div>
+
+      <!-- Navbar nav -->
+      <div style="display: flex;flex-direction: row;  overflow: scroll; flex:1">
+        <div id="image_container" style="position: relative; width: 30%; height: 100%; background-color:beige;">
+          <div id="phoneimgView" class="img-view">
+            <img id="cellphoneScreen" class="cellphone-screen" style="width: 100%; height: 100%;">
+
+          </div>
+          <div class="right_bar" style="">
+            <span><i class="bottom_bar_change" data-feather="move"></i></span>
+          </div>
+        </div>
+
+        <div id="viewtree_contain" style="flex:1;overflow: auto; padding: 10px; padding-bottom: 20px;">
+          <ul id="treeDemo" class="ztree"></ul>
+        </div>
+      </div>
+    </div>
+    <div id="phoneimgview_board" class="phoneimgview_board shadow-lg" style="width: 0%; height: 0%; display: none;">
+      <!-- <div style="height: 25px;" >x</div> -->
+      <div class="bottom_bar">
+        <span id="bottom_bar_change"><i class="bottom_bar_change" data-feather="maximize"></i></span>
+      </div>
+
+    </div>
+
+    <div id="attrView" class="attrView shadow-lg bg-light">
+      <div class="attr_body p-2 bg-gradient-white">
+        <div class="input-group input-group-sm mb-1">
+          <textarea id="p_i_xml" type="text" class="p_attr_input form-control text-primary"
+            style="min-height: 10vh; font-size: small;"></textarea>
+        </div>
+
+        <h5>
+          <span class="badge badge-secondary">属性检索
+            <a class="inline" href="./vtree.html">
+              <span class="node_attr_loading spinner-border spinner-border-sm text-light hide" role="status"
+                aria-hidden="true"></span>
+            </a>
+          </span>
+          
+        </h5>
+
+        <div class="input-group input-group-sm  mb-1">
+          <div class="input-group-prepend">
+            <span class="attr-title input-group-text text-muted">package</span>
+          </div>
+          <input id="p_i_package" type="text" class="p_attr_input form-control form-control-sm text-primary">
+
+          <select id="p_m_package" class="form-control text-primary" style="min-width: 20%">
+            <option value="0">相同</option>
+            <option value="1">仅包含</option>
+          </select>
+          <div class="input-group-append">
+            <button id="p_add_package" class="btn btn-sm btn-primary" type="button"> <i data-feather="plus"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="input-group input-group-sm  mb-1">
+          <div class="input-group-prepend">
+            <span class="attr-title input-group-text text-muted">name</span>
+          </div>
+          <input id="p_i_name" type="text" class="p_attr_input form-control form-control-sm text-primary">
+
+          <select id="p_m_name" class="form-control text-primary" style="min-width: 20%">
+            <option value="0">相同</option>
+            <option value="1">仅包含</option>
+          </select>
+          <div class="input-group-append">
+            <button id="p_add_name" class="btn btn-sm btn-primary" type="button"> <i data-feather="plus"></i>
+            </button>
+          </div>
+        </div>
+        <div class="input-group  input-group-sm  mb-1">
+          <div class="input-group-prepend">
+            <span class="attr-title input-group-text text-muted">label</span>
+          </div>
+          <input id="p_i_label" type="text" class="p_attr_input form-control text-primary">
+
+          <select id="p_m_label" class="form-control text-primary" style="min-width: 20%">
+            <option value="0">相同</option>
+            <option value="1">仅包含</option>
+          </select>
+          <div class="input-group-append">
+            <button id="p_add_label" class="btn btn-sm btn-primary" type="button"> <i data-feather="plus"></i>
+            </button>
+          </div>
+        </div>
+        <div class="input-group  input-group-sm  mb-1">
+          <div class="input-group-prepend">
+            <span class="attr-title input-group-text text-muted " id="basic-addon1">value</span>
+          </div>
+          <input id="p_i_value" type="text" class="p_attr_input form-control text-primary">
+          <select id="p_m_value" class="form-control text-primary" style="min-width: 20%">
+            <option value="0">相同</option>
+            <option value="1">仅包含</option>
+          </select>
+          <div class="input-group-append">
+            <button id="p_add_value" class="btn btn-sm btn-primary" type="button"> <i data-feather="plus"></i>
+            </button>
+          </div>
+
+        </div>
+        <div class="input-group input-group-sm mb-1">
+          <div class="input-group-prepend">
+            <span class="attr-title input-group-text text-muted">type</span>
+          </div>
+          <input id="p_i_type" type="text" class="p_attr_input form-control text-primary">
+          <select id="p_m_type" class="form-control text-primary" style="min-width: 20%">
+            <option value="0">相同</option>
+            <option value="1">仅包含</option>
+          </select>
+          <div class="input-group-append">
+            <button id="p_add_type" class="btn btn-sm btn-primary" type="button"> <i data-feather="plus"></i>
+            </button>
+          </div>
+
+        </div>
+        <div class="input-group input-group-sm mb-1" data-toggle="tooltip">
+          <div class="input-group-prepend">
+            <span class="attr-title input-group-text text-muted">enabled</span>
+          </div>
+          <input id="p_i_enabled" type="text" class="p_attr_input form-control text-primary" placeholder=""
+            aria-label=" with two button addons" aria-describedby="button-addon4">
+
+          <div class="input-group-append">
+            <button id="p_add_enabled" class="btn btn-sm btn-primary" type="button"> <i data-feather="plus"></i>
+            </button>
+          </div>
+
+        </div>
+
+        <div class="input-group input-group-sm mb-1">
+          <div class="input-group-prepend">
+            <span class="attr-title input-group-text text-muted">visible</span>
+          </div>
+          <input id="p_i_visible" type="text" class="p_attr_input form-control text-primary" placeholder=""
+            aria-label=" with two button addons" aria-describedby="button-addon4">
+
+          <div class="input-group-append">
+            <button id="p_add_visible" class="btn btn-sm btn-primary" type="button"> <i data-feather="plus"></i>
+            </button>
+          </div>
+
+        </div>
+
+
+
+        <div class="input-group  input-group-sm mb-1 ">
+          <div class="input-group-prepend">
+            <span class="attr-title input-group-text text-muted">accessible</span>
+          </div>
+          <input id="p_i_accessible" type="text" class="p_attr_input form-control text-primary"
+            aria-describedby="button-addon4">
+
+          <div class="input-group-append">
+            <button id="p_add_accessible" class="btn btn-sm btn-primary" type="button"> <i data-feather="plus"></i>
+            </button>
+          </div>
+        </div>
+
+
+        <div class="input-group input-group-sm mb-1">
+          <div class="input-group-prepend">
+            <span class="attr-title input-group-text text-muted">index</span>
+          </div>
+          <input id="p_i_index" type="text" class="p_attr_input form-control text-primary" placeholder=""
+            aria-label=" with two button addons" aria-describedby="button-addon4">
+
+          <select id="p_m_x" class="form-control text-primary" style="min-width: 20%">
+            <option value="0">相同</option>
+            <option value="3">大于</option>
+            <option value="4">小于</option>
+          </select>
+
+          <div class="input-group-append">
+            <button id="p_add_index" class="btn btn-sm btn-primary" type="button"> <i data-feather="plus"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="input-group input-group-sm mb-1">
+          <div class="input-group-prepend">
+            <span class="attr-title input-group-text text-muted">x</span>
+          </div>
+          <input id="p_i_x" type="text" class="p_attr_input form-control text-primary" placeholder=""
+            aria-label=" with two button addons" aria-describedby="button-addon4">
+
+          <select id="p_m_x" class="form-control text-primary" style="min-width: 20%">
+            <option value="0">相同</option>
+            <option value="3">大于</option>
+            <option value="4">小于</option>
+          </select>
+
+          <div class="input-group-append">
+            <button id="p_add_x" class="btn btn-sm btn-primary" type="button"> <i data-feather="plus"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="input-group input-group-sm mb-1">
+          <div class="input-group-prepend">
+            <span class="attr-title input-group-text text-muted">y</span>
+          </div>
+          <input id="p_i_y" type="text" class="p_attr_input form-control text-primary" placeholder=""
+            aria-label=" with two button addons" aria-describedby="button-addon4">
+
+          <select id="p_m_y" class="form-control text-primary" style="min-width: 20%">
+            <option value="0">相同</option>
+            <option value="3">大于</option>
+            <option value="4">小于</option>
+          </select>
+
+          <div class="input-group-append">
+            <button id="p_add_y" class="btn btn-sm btn-primary" type="button"> <i data-feather="plus"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="input-group input-group-sm mb-1">
+          <div class="input-group-prepend">
+            <span class="attr-title input-group-text text-muted">width</span>
+          </div>
+          <input id="p_i_width" type="text" class="p_attr_input form-control text-primary" placeholder=""
+            aria-label=" with two button addons" aria-describedby="button-addon4">
+
+          <select id="p_m_width" class="form-control text-primary" style="min-width: 20%">
+            <option value="0">相同</option>
+            <option value="3">大于</option>
+            <option value="4">小于</option>
+          </select>
+
+          <div class="input-group-append">
+            <button id="p_add_width" class="btn btn-sm btn-primary" type="button"> <i data-feather="plus"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="input-group input-group-sm mb-1">
+          <div class="input-group-prepend">
+            <span class="attr-title input-group-text text-muted">height</span>
+          </div>
+          <input id="p_i_height" type="text" class="p_attr_input form-control text-primary" placeholder=""
+            aria-label=" with two button addons" aria-describedby="button-addon4">
+
+          <select id="p_m_height" class="form-control text-primary" style="min-width: 20%">
+            <option value="0">相同</option>
+            <option value="3">大于</option>
+            <option value="4">小于</option>
+          </select>
+
+          <div class="input-group-append">
+            <button id="p_add_height" class="btn btn-sm btn-primary" type="button"> <i data-feather="plus"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="input-group input-group-sm mb-1" style="margin-top:5px">
+          <div class="input-group-prepend">
+            <span class="attr-title input-group-text text-muted">bounds</span>
+          </div>
+          <input id="p_i_bounds" type="text" class="p_attr_input form-control text-primary" placeholder=""
+            aria-label=" with two button addons" aria-describedby="button-addon4">
+        </div>
+
+        <span class="badge badge-info mb-2">
+          bounds是系统缩放后的范围,在程序中用rect可以获取真实控件范围
+        </span>
+
+
+        
+
+        <h5>
+          <span class="badge badge-secondary">关系检索</span>
+        </h5>
+
+        <div class="input-group input-group-sm mb-1">
+          <div class="input-group-prepend">
+            <span class="attr-title input-group-text text-muted">parent</span>
+          </div>
+          <input id="p_i_parent" value="1" type="text" class="p_attr_input form-control text-primary"
+            placeholder="默认0:获取所有父辈元素,1:获取爸爸元素,2:获取爷爷元素" aria-label=" with two button addons"
+            aria-describedby="button-addon4">
+
+          <div class="input-group-append">
+            <button id="p_add_parent" class="btn btn-sm btn-primary" type="button"> <i data-feather="plus"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="input-group input-group-sm mb-1">
+          <div class="input-group-prepend">
+            <span class="attr-title input-group-text text-muted">child</span>
+          </div>
+          <input id="p_i_child" type="text" class="p_attr_input form-control text-primary"
+            placeholder="默认0:获取所有子元素,1:获取第一个子元素,-1:倒数第一个元素" aria-label=" with two button addons"
+            aria-describedby="button-addon4">
+
+          <div class="input-group-append">
+            <button id="p_add_child" class="btn btn-sm btn-primary" type="button"> <i data-feather="plus"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="input-group input-group-sm mb-1">
+          <div class="input-group-prepend">
+            <span class="attr-title input-group-text text-muted">brother</span>
+          </div>
+          <input id="p_i_brother" type="text" class="p_attr_input form-control text-primary"
+            placeholder="默认0:获取所有兄弟,1:大哥:-1小弟,0.1:最近的哥,-0.1:最近的弟" aria-label=" with two button addons"
+            aria-describedby="button-addon4">
+
+          <div class="input-group-append">
+            <button id="p_add_brother" class="btn btn-sm btn-primary" type="button"> <i data-feather="plus"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- <h6 class="mt-2">· Xpath 检索</h6> -->
+
+        <!-- <div class="input-group input-group-sm mb-1">
+          <div class="input-group-prepend">
+            <span class="attr-title input-group-text">xpath</span>
+          </div>
+          <textarea id="p_i_xpath" type="text" class="p_attr_input form-control text-primary" style="min-height: 20vh; font-size: small;" ></textarea>
+
+          <div class="input-group-append">
+            <span class="input-group-text"> <input  id="p_add_xpath" class="btn btn-sm btn-facebook" type="checkbox"></span>
+          </div>
+
+        </div> -->
+
+
+
+
+
+
+
+
+
+        <h6 class="mt-2">· 追加动作</h6>
+
+        <div class="input-group input-group-sm mb-1 mr-1">
+          <div class="input-group-prepend">
+            <span class="input-group-text">点击</span>
+          </div>
+          <select id="p_i_click" class="form-control p_m_click" style="min-width: 20%">
+            <option value="0">无障碍点击</option>
+            <option value="1">坐标点击</option>
+          </select>
+          <div class="input-group-append">
+            <button id="p_add_click" class="btn btn-sm btn-primary" type="button"> <i data-feather="plus"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="input-group input-group-sm mb-1 mr-1">
+          <div class="input-group-prepend">
+            <span class="input-group-text">滑动</span>
+          </div>
+          <select id="p_i_scroll" class="form-control p_m_scroll" style="min-width: 20%">
+            <option value="visible">滑动至可显示</option>
+            <option value="left">左滑动</option>
+            <option value="right">右滑动</option>
+            <option value="up">上滑动</option>
+            <option value="down">下滑动</option>
+          </select>
+          <input id="p_m_scroll" type="text" class="form-control" value="1.0" placeholder=""
+            aria-label=" with two button addons" aria-describedby="button-addon4">
+          <div class="input-group-append">
+            <button id="p_add_scroll" class="btn btn-sm btn-primary" type="button"> <i data-feather="plus"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="input-group input-group-sm mb-1">
+          <div class="input-group-prepend">
+            <span class="input-group-text">输入</span>
+          </div>
+
+          <input id="p_i_input" type="text" class="form-control p_attr_input" placeholder=""
+            aria-label=" with two button addons" aria-describedby="button-addon4">
+          <div class="input-group-append">
+            <button id="p_add_input" class="btn btn-sm btn-primary" type="button"> <i data-feather="plus"></i>
+            </button>
+          </div>
+        </div>
+
+
+
+        <!-- 展位 -->
+        <div class="input-group" style="visibility: hidden;">
+          <div class="input-group-prepend">
+            <button class="btn btn-sm btn-danger" type="button">
+              <i data-feather="x-octagon"></i> 关闭</button>
+          </div>
+          <textarea style="font-size:medium;" placeholder="勾选属性后,这里将自动生成代码" class="form-control text-primary"
+            aria-label="With textarea"></textarea>
+
+          <div class="input-group-append">
+            <div class="btn-group-vertical" role="group">
+              <button class="btn btn-sm btn-primary" type="button" data-toggle="dropdown" aria-haspopup="true"
+                aria-expanded="false">
+                <span>查找一个</span><i data-feather="chevron-down"></i> </button>
+              <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
+                <a class="dropdown-item" href="#">查找一个</a>
+                <a class="dropdown-item" href="#">查找全部</a>
+              </div>
+
+              <button class="btn btn-sm btn-danger" type="button">
+                <span class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></span>
+                <i data-feather="search"></i>测试</button>
+
+              <button class="btn btn-sm btn-success" type="button"> <i data-feather="copy"></i>
+                复制</button>
+
+            </div>
+
+
+          </div>
+
+        </div>
+
+
+
+      </div>
+      <div class="attr_footer shadow-lg  bg-white">
+
+        <div class="input-group">
+          <div class="input-group-append">
+            <button id="p_b_clear" class="btn btn-sm btn-danger" style="border-radius: 0px;" type="button">
+              重置 <i data-feather="x"></i> </button>
+          </div>
+
+          <div id="code_container" class="form-control" style="border: none;">
+
+          </div>
+
+          <div class="input-group-append">
+            <div class="btn-group-vertical">
+              <button id="p_b_findtype" class="btn btn-sm btn-warning" style="border-radius: 0px;" type="button"
+                data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                <span id="p_b_findtype_des">查找一个</span><i data-feather="chevron-down"></i>
+              </button>
+              <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
+                <a id="p_find_one" class="dropdown-item" href="#">查找一个</a>
+                <a id="p_find_all" class="dropdown-item" href="#">查找全部</a>
+              </div>
+
+              <button id="p_b_try" class="btn btn-sm btn-primary" type="button">
+                <span class="node_loading spinner-border spinner-border-sm hide" role="status"
+                  aria-hidden="true"></span>
+                <i data-feather="search"></i> 测试</button>
+
+              <button id="p_b_copy" class="btn btn-sm btn-success" style="margin-left: 0.1px; border-radius: 0px;"
+                type="button">
+                <i data-feather="copy"></i> 复制</button>
+
+            </div>
+
+
+          </div>
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+      </div>
+
+
+
+
+
+    </div>
+
+
+
+  </div>
+
+
+
+  <div id="con_tools_bar" class="con_tools_bar" style="position: absolute; bottom: 0; width: 100%;">
+
+    <span class="viewtree_toolsbar_item" data-toggle="tooltip" data-placement="bottom" title="控件总数">
+      <i data-feather="pie-chart"></i> <span class="ml-1" id="header_total_number"></span>
+    </span>
+
+    <span id="package_con" class="viewtree_toolsbar_item" data-toggle="tooltip" data-placement="bottom" title="当前程序包名">
+      <i class="bi bi-apple"></i><span class="ml-1" id="node_package"></span>
+    </span>
+
+
+    <span class="viewtree_toolsbar_item" data-toggle="tooltip" data-placement="bottom" title="当前控件中心坐标">
+      <i data-feather="mouse-pointer"></i><span class="ml-1" id="header_viewcenter"></span>
+    </span>
+
+    
+
+    <span class="viewtree_toolsbar_item text-black-50" data-toggle="tooltip" data-placement="bottom" title="">
+      鼠标悬浮停留1秒,快速定位控件.
+    </span>
+
+    <span id="attr_close_tip" style="display: none; color: red;" class="badge badge-secondary viewtree_toolsbar_item"
+      data-toggle="tooltip" data-placement="bottom" title="">
+      Esc关闭属性面板
+    </span>
+
+  </div>
+
+  <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="exampleModalLabel">检索属性设置</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          ...
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-dismiss="modal">取消</button>
+          <button type="button" class="btn btn-primary">设置</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+  <!-- toast -->
+  <!-- <div class="alert alert-success position-fixed bottom-0 end-0 p-3 right-3 shadow-lg" style="z-index: 10000;">
+      <span class="badge badge-white">
+          New
+      </span>
+        <span class="alert-content">E-commerce module, new app pages and features</span>
+        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div> -->
+
+  <!-- <div id="alert" class="alert alert-warning alert-dismissible fade hide  position-fixed bottom-0 end-0 p-3 right-3 shadow-lg" style="z-index: 10000;" role="alert">
+        <strong>Holy guacamole!</strong> You should check in on some of those fields below.
+        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div> -->
+
+  <!-- Modal -->
+
+
+  <!-- </section> -->
+
+  <script src="./static/js/base/baseurl.js"></script>
+  <script src="./static/js/utils/map.js"></script>
+  <script src="./static/libs/jquery/jquery.min.js"></script>
+  <script src="./static/libs/jquery-menu/jquery.contextMenu.js"></script>
+  <script src="./static/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="./static/libs/feather-icons/dist/feather.min.js"></script>
+
+  <!--  <script src="./static/libs/websocket/reconnecting-websocket.js"></script>-->
+  <!--  <script src="../assets/libs/websocket/reconnecting-websocket.min.js"></script>-->
+
+  <!-- Quick JS -->
+  <script src="./static/libs/quickwebsite/quick-website.js"></script>
+  <script type="text/javascript" src="./static/libs/jquery-zTree/js/jquery.ztree.all.min.js"></script>
+
+
+  <!--为了方便开发我引入了bootstrap和jQuery 但它们和本项目没有任何必须依赖关系。
+  你可以自己布局 也可以使用原生JavaScript操作-->
+
+  <script src="./static/js/viewtree/vtree.js"></script>
+  <script>
+    feather.replace({
+      'width': '1em',
+      'height': '1em'
+    })
+  </script>
+</body>
+
+</html>

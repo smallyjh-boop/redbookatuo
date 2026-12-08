@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="Webpixels">
+   
+    <title>AScript-编辑器</title>
+    <!-- 防闪烁：立即设置主题 -->
+    <script>
+        (function() {
+            var s = localStorage.getItem('screen_theme');
+            var t = (s === 'light' || s === 'dark') ? s : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+            document.documentElement.setAttribute('data-theme', t);
+            if (t === 'dark') document.write('<style>body{background:#1e1e1e !important;}</style>');
+            // 防闪烁：立即恢复拖拽布局
+            var sx = localStorage.getItem('editor_split_x');
+            var sy1 = localStorage.getItem('editor_split_y_editor');
+            var sy2 = localStorage.getItem('editor_split_y_console');
+            var css = '';
+            if (sx) css += '.filelist_board{width:' + sx + 'px !important;}';
+            if (sy1 && sy2) css += '.editor_board{height:' + sy1 + 'px !important;}.exec_board{height:' + sy2 + 'px !important;}';
+            if (css) document.write('<style id="split-restore">' + css + '</style>');
+            // 防闪烁：立即恢复字体大小
+            var fs = localStorage.getItem('editor_fontsize');
+            if (fs) document.write('<style>#logcontains{font-size:' + fs + 'px !important;}</style>');
+        })();
+    </script>
+    <!-- Preloader -->
+    <style>
+        @keyframes hidePreloader {
+            0% {
+                width: 100%;
+                height: 100%;
+            }
+
+            100% {
+                width: 0;
+                height: 0;
+            }
+        }
+
+        body>div.preloader {
+            position: fixed;
+            background: var(--background-color, #1e1e1e);
+            width: 100%;
+            height: 100%;
+            z-index: 1071;
+            opacity: 0;
+            transition: opacity .5s ease;
+            overflow: hidden;
+            pointer-events: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        body:not(.loaded)>div.preloader {
+            opacity: 1;
+        }
+
+        body:not(.loaded) {
+            overflow: hidden;
+        }
+
+        body.loaded>div.preloader {
+            animation: hidePreloader .5s linear .5s forwards;
+        }
+    </style>
+    <script>
+        window.addEventListener("load", function () {
+            setTimeout(function () {
+                document.querySelector('body').classList.add('loaded');
+            }, 300);
+        });
+    </script>
+    <!-- Favicon -->
+    <link rel="icon" href="/static/img/ico/favicon.png" type="image/png"><!-- Font Awesome -->
+    <!-- <link rel="stylesheet" href="../assets/libs/@fortawesome/fontawesome-free/css/all.min.css"> -->
+    <!-- Quick CSS -->
+    <link rel="stylesheet" href="/static/libs/quickwebsite/quick-website.css">
+    <!-- Docs CSS - used only for demo -->
+    <!-- <link rel="stylesheet" href="../docs/assets/css/docs.css"> -->
+    <!-- TreeView -->
+    <link href="/static/libs/treeview/css/jquery.treeview.css" rel="stylesheet" type="text/css" />
+    <link href="/static/css/editor/editor.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="/static/libs/bootstrap-icons/font/bootstrap-icons.css">
+    <link href="/static/libs/jquery-menu/jquery.contextMenu.min.css" rel="stylesheet" type="text/css">
+
+
+</head>
+
+<!-- modules_item -->
+
+<body style="height: 100vh; width: 100vw; display: flex; flex-flow: row nowrap; overflow: hidden;">
+
+    <div id="as_toast" class="position-fixed bottom-5 right-0 p-3" style="z-index: 5; right: 0;">
+        <div id="liveToast" class="toast hide" style="min-width: 20vw; " role="alert" aria-live="assertive"
+            aria-atomic="true" data-delay="2000">
+            <div class="toast-header" >
+                <img src="/static/img/ico/favicon.png" style="width: 20px;" class="rounded mr-2" alt="...">
+                <strong class="mr-auto">消息提示</strong>
+                <small></small>
+                <button type="button" class="ml-2 mb-1 close"  data-dismiss="toast" aria-label="Close">
+                    <span aria-hidden="true" style="color: var(--normal-text-color);" >&times;</span>
+                </button>
+            </div>
+            <div id="as_toast_msg" class="toast-body text-success" style="background-color: var(--background-color);">
+
+            </div>
+        </div>
+    </div>
+
+
+    <div id="codehepler" class="modal fade" id="exampleModal" tabindex="-1" role="dialog" aria-labelledby="codehelper"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title h6" id="modal_title_6">技术支持</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+
+                    <div class="py-3 text-center">
+                        <img class="align-center"
+                            src="https://airscript.oss-cn-hangzhou.aliyuncs.com/res/img/q_group.jpg"
+                            style="width:300px;height:auto">
+                        <p>
+                            产品技术可行性、Bug解决、技术难题、代码逻辑点帮写
+                        </p>
+                    </div>
+                    <!-- <div class="pb-4 pr-4 pl-4 text-center">
+                        <img src="assets/img/air/we_chart.png" style="width:300px">
+                        <h2 class="heading mt-4">AirScript 人工服务</h2>
+                        <p>
+                             如果您有任何关于 AirScript 软件 的使用问题可以添加我们的工作人员. 我们会在每天 9:00 -18:00 为您解决相应问题.
+                        </p>
+                        <p>
+                            <em class="text-muted">用微信 ‘扫一扫’添加</em>
+                        </p>
+                    </div> -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal_theme" tabindex="-1" role="dialog" aria-labelledby="codehelper" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title h6" id="modal_title_6">编辑器设置</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+
+                    <div class="input-group input-group-sm mt-1">
+
+
+                        <div class="input-group-prepend">
+                            <span class="input-group-text">字号</span>
+                            <!-- <span id="choose_colors_item_color_1" class="input-group-text" style="background-color: aqua;"></span> -->
+                        </div>
+                        <select id="editor_font_size" class="custom-select custom-select-sm ">
+                            <option>10px</option>
+                            <option>11px</option>
+                            <option>12px</option>
+                            <option>13px</option>
+                            <option>14px</option>
+                            <option>15px</option>
+                            <option>16px</option>
+                            <option>17px</option>
+                            <option>18px</option>
+                            <option>19px</option>
+                            <option>20px</option>
+                            <option>21px</option>
+                            <option>22px</option>
+                            <option>23px</option>
+                            <option>24px</option>
+                            <option>25px</option>
+                            <option>26px</option>
+                            <option>27px</option>
+                            <option>28px</option>
+                            <option>29px</option>
+                            <option>30px</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group input-group-sm mt-1">
+                        <div class="input-group-prepend">
+                            <span class="input-group-text">智能提示</span>
+                            <!-- <span id="choose_colors_item_color_1" class="input-group-text" style="background-color: aqua;"></span> -->
+                        </div>
+                        <select id="editor_auto_code" class="custom-select custom-select-sm ">
+                            <option>开启</option>
+                            <option>关闭</option>
+                        </select>
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div style="display:none">
+        <!-- 工程模版 -->
+        <div class="col mb-n4 pl-4 pr-4" id="model_item">
+            <div class="card hover-shadow-xl shadow-light-lg w-100 border-0" style="cursor: pointer;">
+                <div class="p-3 d-flex">
+                    <div>
+                        <span id="model_item_name"  class="h6">Test</span>
+                        <span id="model_item_length" class="badge text-wrap font-italic small">123</span>
+                        <p class="text-sm text-muted mb-0">
+                            <span id="model_item_time" class="text-black-50 small">2022</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- pip 模版 -->
+        <div id="pip_item" class="shadow-none m-2 hover-shadow-2xl pointer-event">
+            <div class="d-flex p-2 pl-3">
+                <span class="pip_itemname" style="font-size: 15px;"> 300+</span>
+            </div>
+        </div>
+
+        <!-- 文件头模版 -->
+        <span id="filepannel_item" class="con_file_title_board_item">
+            <span id="filepannel_item_icon" class="seti-icon" style="font-family:'seti'; font-size:20px; margin-right:4px;"></span>
+            <spn id="filepannel_item_nosave" style="display: none; color:#e8ab6a;">*</spn>
+            <span id="filepannel_item_name">123.py</span>
+            <i class="bi bi-x con_file_title_board_item_i" style="margin-left:6px;"></i>
+        </span>
+
+        <!-- 文件file条目 模版 -->
+        <li id="file_list_item_model" class='file'><span id="file_list_item_model_type" class=''><a
+                    id="file_list_item_model_name" href='javascript:void(0)' style='font-size:small'>123</a></span></li>
+
+        <!-- 文件上传 -->
+        <input type="file" id="fileupload" accept-charset="utf-8" name="avatar" hidden>
+
+        <!-- 工程模版 -->
+        <a href="#" class="list-group-item list-group-item-action" id="model_item_n">
+
+            <div class="d-flex align-items-center" style="padding:4px 0;">
+                <div>
+                    <img alt="" style="height:20px; width:20px;" src="/static/img/ico/favicon.png" class="rounded-circle model_logo">
+                </div>
+                <div class="flex-fill ml-2">
+                    <div style="font-size:12px; margin-bottom:0;"><span class="model_name" style="color: var(--normal-text-color);"></span> <small
+                            class="float-right text-muted model_item_time">2 hrs ago</small></div>
+                    <p style="font-size:11px; margin-bottom:0; opacity:0.5;" class="model_length">
+                    </p>
+                </div>
+            </div>
+
+        </a>
+
+    </div>
+
+
+    <!-- 创建dialog -->
+    <div class="modal fade" id="create_model_dialog" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="model_input_title">创建新工程</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div class="form-group">
+                        <input id="input_model_name" type="text" class="form-control is-valid" placeholder="工程名称">
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">取消</button>
+                    <button type="button" id="btn_create_model_mksure" class="btn btn-primary">确定</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal_ui_templete" class="modal fade docs-example-modal-xl" tabindex="-1" role="dialog"
+        aria-labelledby="myExtraLargeModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-xl">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title h6" id="myExtraLargeModalLabel">UI 模版</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body p-0 m-0 pl-3 pr-3" style="height: 70vh; width: 100%; overflow: scroll;">
+
+                    <div class="row row-cols-6">
+                        <div class="row-cols-md-1  text-center pt-3 ui-template hover-shadow-lg">
+                            <img src="https://airscript.oss-cn-hangzhou.aliyuncs.com/res/img/doc/doc_module_search.jpg"
+                                style="height: 40vh; width: auto;">
+                            <div class="">单页配置模版</div>
+                        </div>
+                        <div class="row-cols-md-1  text-center pt-3 ui-template hover-shadow-lg">
+                            <img src="https://airscript.oss-cn-hangzhou.aliyuncs.com/res/img/doc/doc_module_search.jpg"
+                                style="height: 40vh; width: auto;">
+                            <div class="">多标签页配置模版</div>
+                        </div>
+
+                        <div class="row-cols-md-1  text-center pt-3 ui-template hover-shadow-lg">
+                            <img src="https://airscript.oss-cn-hangzhou.aliyuncs.com/res/img/doc/doc_module_search.jpg"
+                                style="height: 40vh; width: auto;">
+                            <div class="">悬浮窗模版</div>
+                        </div>
+
+                        <div class="row-cols-md-1  text-center pt-3 ui-template hover-shadow-lg">
+                            <img src="https://airscript.oss-cn-hangzhou.aliyuncs.com/res/img/doc/doc_module_search.jpg"
+                                style="height: 40vh; width: auto;">
+                            <div class="">悬浮按钮模版</div>
+                        </div>
+
+
+
+
+                    </div>
+
+
+                </div>
+                <div class="modal-footer">
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 警告弹框 -->
+    <div class="modal modal-danger fade" id="model_warning" tabindex="-1" role="dialog" aria-labelledby="modal_5"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title h6" id="modal_title_waring">This is way to dangerous</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div class="py-3 text-center">
+                        <i class="fas fa-exclamation-circle fa-4x"></i>
+                        <h5 class="heading h4 mt-4" id="modal_content_waring">Should we stop now?</h5>
+                        <p id="modal_des_waring">
+                            You can easy create stackable modal boxes. For example, your inline content or Ajax response
+                            can contain a gallery:
+                        </p>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" id="modal_sure_waring" class="btn btn-sm btn-white"
+                        data-dismiss="modal">Probably not</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 创建dialog -->
+    <div class="modal fade" id="modal_quick_key" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title h6" id="modal_title_waring">快捷按键</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <table class="table">
+                    <thead>
+                        <tr>
+                            <th scope="col">#</th>
+                            <th scope="col">功能</th>
+                            <th scope="col">Windows</th>
+                            <th scope="col">Mac</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">1</th>
+                            <td>保存</td>
+                            <td>ctrl+s</td>
+                            <td>command+s</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">2</th>
+                            <td>注释</td>
+                            <td>ctrl+/</td>
+                            <td>command+/</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">3</th>
+                            <td>运行</td>
+                            <td>ctrl+1</td>
+                            <td>command+f</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">4</th>
+                            <td>停止</td>
+                            <td>ctrl+2</td>
+                            <td>command+f</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">5</th>
+                            <td>格式化</td>
+                            <td>ctrl+3</td>
+                            <td>command+f</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- 左侧活动栏（全高） -->
+    <div class="left_menu" id="activity_bar">
+        <div>
+            <div style="width:48px; height:40px; display:flex; align-items:center; justify-content:center; margin-bottom:4px;">
+                <img src="/static/img/ico/favicon.png" style="height:22px; opacity:0.7;">
+            </div>
+            <div id="btn_board_files" class="file_nav_hover" title="文件编辑">
+                <i class="bi bi-file-earmark-code" style="font-size:20px;"></i>
+            </div>
+            <div id="btn_board_modules" class="file_nav" title="包管理 (Pip)">
+                <i class="bi bi-box-seam" style="font-size:20px;"></i>
+            </div>
+        </div>
+        <div style="margin-bottom:8px;">
+            <div id="btn_board_theme" class="file_nav_quickbtn" title="编辑器设置">
+                <i class="bi bi-gear" style="font-size:18px;"></i>
+            </div>
+            <div id="btn_board_quick" class="file_nav_quickbtn" title="快捷键">
+                <i class="bi bi-keyboard" style="font-size:18px;"></i>
+            </div>
+            <div id="theme_change" class="file_nav_quickbtn" title="主题切换">
+                <i id="theme_change_ico" class="bi bi-circle-half" style="font-size:18px;"></i>
+            </div>
+            <div id="btn_reset_layout" class="file_nav_quickbtn" title="重置布局">
+                <i class="bi bi-layout-split" style="font-size:18px;"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- 右侧主内容区 -->
+    <div style="flex:1; display:flex; flex-direction:column; min-width:0; overflow:hidden;">
+
+    <nav style="height: 36px; flex-shrink:0; display:flex; align-items:center; padding:0 12px; gap:8px;
+        background-color:var(--editor-titlebar-bg-color); border-bottom:1px solid var(--divider-color);" id="navbar-main">
+
+        <!-- 左侧：工程管理 -->
+        <a class="nav-link" href="/modules.html" style="font-size:12px; padding:4px 8px; white-space:nowrap;">
+            <i class="bi bi-arrow-left" style="font-size:14px; margin-right:2px;"></i> 工程管理
+        </a>
+
+        <span style="flex:1;"></span>
+
+        <!-- 中间：工程选择下拉 -->
+        <div style="position:relative;">
+            <button type="button" class="btn btn-sm d-flex align-items-center" style="width:20vw; background:transparent; border:1px solid var(--divider-color); padding:4px 16px; line-height:1; border-radius:4px; justify-content:center;" data-toggle="dropdown">
+                <img alt="" style="height:16px; width:16px; margin-right:6px;" class="rounded-circle model_c_logo">
+                <span id="model_c_name" style="font-size:12px;">-</span>
+                <i class="bi bi-chevron-down" style="font-size:10px; margin-left:8px; opacity:0.5;"></i>
+            </button>
+            <div class="dropdown-menu py-0" style="background-color:var(--background-color); width:100%;">
+                <div class="py-2 text-center" style="border-bottom: 1px solid var(--divider-color); padding:8px;">
+                    <input type="text" class="form-control form-control-sm model_search_input" placeholder="搜索工程" style="font-size:12px;">
+                </div>
+                <div class="list-group list-group-flush">
+                    <div id="models_con" class="list-group" style="max-height: 50vh; width: 100%; overflow-y: auto;"></div>
+                </div>
+            </div>
+        </div>
+
+        <span style="flex:1;"></span>
+
+        <!-- 右侧：功能按钮 -->
+        <button id="nav_website" type="button" class="nav_btn_circle" title="官网">
+            <i data-feather="home" style="color:var(--normal-text-color); width:14px; height:14px;"></i>
+        </button>
+        <button id="api_book" type="button" class="nav_btn_circle" title="开发文档">
+            <i data-feather="book-open" style="color:var(--normal-text-color); width:14px; height:14px;"></i>
+        </button>
+        <button id="nav_blog" type="button" class="nav_btn_circle" title="开发者论坛">
+            <i data-feather="bold" style="color:var(--normal-text-color); width:14px; height:14px;"></i>
+        </button>
+        <button id="btn_codehelper" type="button" class="nav_btn_circle" title="技术咨询">
+            <i data-feather="headphones" style="color:var(--normal-text-color); width:14px; height:14px;"></i>
+        </button>
+        <button id="dev_service_site" type="button" class="btn btn-sm" style="padding:3px 10px; font-size:11px; background:var(--background-color-highlight-hover); color:var(--normal-text-color); border:1px solid var(--divider-color); border-radius:3px;">
+            <i data-feather="user" style="width:12px; height:12px;"></i> 开发后台
+        </button>
+
+    </nav>
+
+    <div style="flex:1; display:flex; flex-direction:row; min-height:0; overflow:hidden;">
+            <div class="filelist_board">
+                <div class="pannel_list">
+                    <div id="con_moudule_files" style="height:100%; display:flex; flex-direction:column;">
+                        <div class="module_files_title">
+                            
+                            <div class="module_files_title_board" style="justify-content:space-between; align-items:center; width:100%;">
+                                <div class="module_files_title_board_filecount">
+                                    <span id="module_name_display">工程</span> <span id="module_loading_spinner" class="module-loading-spinner"></span>(<span id="module_file_counts">-</span>)
+                                </div>
+                                <div style="display:flex; align-items:center; gap:2px;">
+                                    <i id="btn_inline_newfile" class="bi bi-file-earmark-plus module_files_title_board_i" title="新建文件"></i>
+                                    <i id="btn_inline_newfolder" class="bi bi-folder-plus module_files_title_board_i" title="新建文件夹"></i>
+                                    <i class="bi bi-arrow-clockwise file_refresh module_files_title_board_i" title="刷新"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="filetree-scroll-area">
+                            <ul id="module_files" class="filetree"></ul>
+                            <div id="upload_progress" class="editor-upload-progress" style="display:none;"></div>
+                        <div class="filetree-drop-hint">拖拽文件/文件夹到目录即可上传</div>
+                        </div>
+
+                    </div>
+
+                    <div style="height: 100%; width: 100%; display:none; " id="models">
+                        <div class="module_pip_title">
+
+                            <div class="module_pip_add_contain">
+                                <button id="add_newlib" type="button"
+                                    class="btn btn-sm btn-slack btn-icon-label mt-2 mb-2">
+                                    <span class="btn-inner--icon">
+                                        <i data-feather="plus"></i>
+                                    </span>
+                                    <span class="btn-inner--text">添加库</span>
+                                </button>
+                            </div>
+
+                            <div class="module_files_title_board">
+                                <div class="module_files_title_board_filecount">
+                                    <span>已安装</span>
+                                </div>
+                                <div>
+                                    <span id="pip_package_count" style="font-size: 10px;margin-left: 10px;"
+                                        class="badge badge-secondary badge-pill">-</span>
+                                </div>
+                            </div>
+
+
+
+                        </div>
+
+                        <div style="padding-left: 10px; padding-right: 10px;" class="mt-1">
+                            <div class="line"></div>
+                        </div>
+
+                        <div style="height: 100%; width: 100%; overflow: scroll; padding-bottom: 67px;">
+                            <div id="pip_packages">
+
+                            </div>
+
+                        </div>
+
+                        <!-- <div class="card">123</div>
+                        <div class="card">123</div> -->
+                    </div>
+                </div>
+            </div>
+
+            <div id="editor_drag_con" style="flex:1; height:100%; display:flex; min-width:0;">
+                <div id="drag_editor_x" style="width: 4px; flex-shrink: 0; cursor: col-resize;"></div>
+                <div style="flex-grow: 1;display: flex; flex-direction: column; height: 100%;">
+                    <div class="con_tools_bar">
+
+                        <div id="toolbar_save" class="toolbar-btn toolbar-btn-save" data-toggle="tooltip" data-placement="top" title="保存">
+                            <i class="bi bi-floppy"></i>
+                        </div>
+
+                        <div id="toolbar_run" class="toolbar-btn toolbar-btn-run" data-toggle="tooltip" data-placement="top" title="运行 ctrl+1">
+                            <i class="bi bi-play"></i>
+                        </div>
+
+                        <div id="toolbar_stop" class="toolbar-btn toolbar-btn-stop" data-toggle="tooltip" data-placement="top" title="停止 ctrl+2">
+                            <i class="bi bi-stop"></i>
+                        </div>
+
+                        <div id="toolbar_format" class="toolbar-btn" data-toggle="tooltip" data-placement="top" title="格式化 ctrl+3">
+                            <i class="bi bi-text-indent-left"></i>
+                        </div>
+
+                        <span class="line_v"></span>
+
+                        <div class="font-size-bar">
+                            <div id="font_size_dec" class="font-size-btn" data-toggle="tooltip" data-placement="top" title="缩小字体 Ctrl+-">A-</div>
+                            <span id="font_size_label" class="font-size-label">14</span>
+                            <div id="font_size_inc" class="font-size-btn" data-toggle="tooltip" data-placement="top" title="放大字体 Ctrl+=">A+</div>
+                        </div>
+
+                        <span class="line_v"></span>
+
+                        <div id="toolbar_viewtree">
+                            <i class="con_tools_bar_i toolbar-tip" data-feather="git-merge" data-tip="控件检索"></i>
+                        </div>
+
+                        <div id="toolbar_screen" data-toggle="tooltip" data-placement="top" title="图色检索">
+                            <i class="con_tools_bar_i" data-feather="image"></i>
+                        </div>
+
+                        <div class="dropdown">
+                            <i class="con_tools_bar_i dropdown-toggle toolbar-tip" data-feather="slack" data-toggle="dropdown"
+                                aria-haspopup="true" aria-expanded="false" data-tip="yolo目标检测"></i>
+                            <div class="dropdown-menu">
+                                <a class="dropdown-item" href="/label.html" target="_blank"><i
+                                        data-feather="edit-2"></i>标注训练</a>
+                                <div class="dropdown-divider"></div>
+                                <a class="dropdown-item" href="http://card.nspirit.cn/mlist.html" target="_blank"><i
+                                        data-feather="archive"></i>模型库</a>
+                            </div>
+                        </div>
+
+                        <span class="line_v"></span>
+
+                        <div id="toolbar_ui_gen" data-toggle="tooltip" data-placement="top" title="UI生成器">
+                            <i class="con_tools_bar_i" data-feather="trello"></i>
+                        </div>
+
+                        <div id="toolbar_plug_center" data-toggle="tooltip" data-placement="top" title="插件中心">
+                            <i class="con_tools_bar_i" data-feather="cpu"></i>
+                        </div>
+
+                        <span class="line_v"></span>
+
+                        <div class="dropdown">
+                            <i class="con_tools_bar_i dropdown-toggle toolbar-tip" data-feather="cloud" data-toggle="dropdown"
+                                aria-haspopup="true" aria-expanded="false" data-tip="云服务"></i>
+                            <div class="dropdown-menu">
+                                <a class="dropdown-item" href="http://control.ascript.cn:8088" target="_blank"><i
+                                        data-feather="link-2"></i>云群控 (VIP)</a>
+                                <div class="dropdown-divider"></div>
+                                <a class="dropdown-item" href="http://mysql.nspirit.cn" target="_blank"><i
+                                        data-feather="database"></i>云数据库 (免费)</a>
+                            </div>
+                        </div>
+
+                        <span class="line_v"></span>
+
+                        <div class="dropdown">
+                            <i class="con_tools_bar_i dropdown-toggle toolbar-tip" data-feather="package" data-toggle="dropdown"
+                                aria-haspopup="true" aria-expanded="false" data-tip="导包上传"></i>
+                            <div class="dropdown-menu">
+                                <a id="toolbar_export" class="dropdown-item" href="#" target="_blank"><i
+                                        data-feather="package"></i>导包为小程序</a>
+                                <a class="dropdown-item" href="http://py.airscript.cn/admin/apply/list/create"
+                                    target="load"><i data-feather="cloud"></i>上传小程序</a>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div id="con_file_title_board" class="con_file_title_board shadow-2xl">
+                        <!-- <span class="con_file_title_board_item">
+                            <img src="/static/libs/treeview/img/py.png"> <span>123.py</span> <i
+                                class="con_file_title_board_item_i" data-feather="x"></i>
+                        </span>
+                        <span class="con_file_title_board_item_n">
+                            <img src="/static/libs/treeview/img/py.png"> <span>123.py</span> <i
+                                class="con_file_title_board_item_i" data-feather="x"></i>
+                        </span> -->
+                    </div>
+                    <div class="editor_con">
+                        <div class="editor_board" id="container">
+                        </div>
+                        <div id="drag_editor_y" class="drag-bar-h"></div>
+                        <div id="exec_board" class="exec_board">
+                            <div id="exec_board_title" class="exec_board_title_con">
+                                <!-- 左侧：标签 + 清空 -->
+                                <div class="exec_title_left">
+                                    <span id="exec_board_title_menu_out" class="exec_board_title_menu_item">输出</span>
+                                    <div id="exec_board_clearlog" class="exec_title_btn" data-toggle="tooltip" data-placement="bottom" title="清空输出">
+                                        <i data-feather="trash"></i>
+                                    </div>
+                                </div>
+                                <!-- 右侧：筛选 + 选项 + 关闭 -->
+                                <div class="exec_title_right">
+                                    <label class="exec_title_checkbox" data-toggle="tooltip" data-placement="bottom" title="运行前清空输出">
+                                        <input type="checkbox" id="run_clear">
+                                        <span>自动清空</span>
+                                    </label>
+                                    <div class="log-filter-bar">
+                                        <i class="bi bi-search log-filter-icon"></i>
+                                        <input id="input_log_filter" type="text" class="log-filter-input" placeholder="筛选日志...">
+                                        <span id="log_filter_count" class="log-filter-count"></span>
+                                        <div id="log_filter_regex" class="log-filter-toggle" data-toggle="tooltip" data-placement="bottom" title="正则表达式">.*</div>
+                                        <span class="log-filter-sep"></span>
+                                        <select id="log_filter_type" class="log-filter-select">
+                                            <option value="all">全部</option>
+                                            <option value="i">Info</option>
+                                            <option value="e">Error</option>
+                                        </select>
+                                        <div id="log_filter_clear" class="log-filter-clear" data-toggle="tooltip" data-placement="bottom" title="清除筛选">
+                                            <i class="bi bi-x"></i>
+                                        </div>
+                                    </div>
+                                    <div id="exec_board_closelog" class="exec_title_btn" data-toggle="tooltip" data-placement="bottom" title="关闭">
+                                        <i data-feather="x"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div style="flex:1; min-height:0; position:relative;">
+                                <div id="logcontains" contentEditable="true"
+                                    style="width: 100%;height: 100%; z-index: 99; min-width: 10px;">
+                                </div>
+                                <!-- 断线遮罩 -->
+                                <div id="ws_disconnect_overlay" class="ws-disconnect-overlay" style="display:none;">
+                                    <div class="ws-disconnect-content">
+                                        <i class="bi bi-wifi-off" style="font-size:28px; opacity:0.5;"></i>
+                                        <span style="margin-top:8px; font-size:13px; opacity:0.7;">连接已断开</span>
+                                        <button id="ws_reconnect_btn" class="ws-reconnect-btn">重新连接</button>
+                                        <span id="ws_reconnect_status" class="ws-reconnect-status"></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+    </div>
+
+    <div id="btn_toggle_output" class="btn-toggle-output" style="display:none;" data-toggle="tooltip" data-placement="left" title="打开输出">
+        <i class="bi bi-terminal"></i>
+    </div>
+
+    </div><!-- 关闭右侧主内容区 -->
+
+    <div id="model_imgshower" class="modal fade docs-example-modal-lg" tabindex="-1" role="dialog"
+        aria-labelledby="myLargeModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content" style="background-color: var(--background-color)">
+
+                <div class="modal-header" style="border: none;">
+                    <div class="modal-title h6" id="myLargeModalLabel" style="display: flex; flex-direction: row;">
+                        <span style="color: var(--normal-text-color);" >图片预览</span>
+                        <div id="model_imgshowerimage_loading" class="ml-2" data-toggle="tooltip" unselectable="on"
+                            onselectstart="return false;" data-placement="right" title="图像加载中">
+                            <div class="spinner-border text-info" style="width: 15px; height: 15px;" role="status">
+                                <span class="sr-only">Loading...</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true" style="color: var(--normal-text-color);" >&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body" style="display: flex;justify-content: center; align-items: center;">
+                    <img id="model_imgshower_img" src="/static/img/ico/favicon.png"
+                        style="width: auto; height: 100%;">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <!-- Scripts -->
+    <!-- Core JS  -->
+    
+    <script src="/static/js/base/baseurl.js"></script>
+    <script src="/static/js/utils/night_tip.js"></script>
+    <script src="/static/libs/jquery/jquery.min.js"></script>
+    <script src="/static/libs/jquery-menu/jquery.contextMenu.js"></script>
+    <script src="/static/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="/static/libs/feather-icons/dist/feather.min.js"></script>
+    <script src="/static/js/editor/editor_theme.js"></script>
+
+    <script src="/static/libs/websocket/reconnecting-websocket.js"></script>
+    <script src="/static/libs/websocket/reconnecting-websocket.min.js"></script>
+
+    <!-- Quick JS -->
+    <script src="/static/libs/quickwebsite/quick-website.js"></script>
+    <!-- Treeview -->
+    <script src="/static/libs/treeview/js/jquery.treeview.js"></script>
+    <script src="/static/libs/treeview/js/jquery.treeview.edit.js"></script>
+
+    <script src="/static/js/utils/upload.js"></script>
+    <script src="/static/js/editor/editor_importtip.js"></script>
+    <script src="/static/js/editor/editor_log.js"></script>
+    <script src="/static/js/editor/editor_frame.js"></script>
+    <script src="/static/js/editor/editor_editor.js"></script>
+
+    <script src="/static/libs/monaco/min/vs/loader.js"></script>
+    <script src="/static/js/editor/dialog.js"></script>
+    <script src="/static/js/editor/editor_tip.js"></script>
+    
+    <script src="/static/js/editor/editor_drag_upload.js"></script>
+
+
+
+
+    <!-- Feather Icons -->
+    <script>
+        feather.replace({
+            'width': '1em',
+            'height': '1em',
+            'stroke-width': 1.5
+        });
+        // feather 替换后 svg 继承了 data-tip，为其初始化 Bootstrap tooltip
+        $('.toolbar-tip').each(function () {
+            var tip = $(this).attr('data-tip');
+            if (tip) {
+                $(this).attr('title', tip).tooltip({ placement: 'top', trigger: 'hover' });
+            }
+        });
+    </script>
+    <script>
+        $(document).ready(function () {
+            initeditorcore(getUrlParam("module"));
+            initeditor(getUrlParam("module"));//初始化网页编辑器core
+
+            // 下拉菜单展开时隐藏同元素上的 tooltip
+            $(document).on('show.bs.dropdown', function (e) {
+                $(e.target).tooltip('hide');
+            });
+        });
+    </script>
+
+</body>
+
+</html>

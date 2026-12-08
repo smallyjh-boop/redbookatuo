@@ -1,0 +1,50 @@
+{
+  "binaries": [
+    {
+      "binary": "AScriptServer",
+      "objc_classes": 755,
+      "objc_methods": 12884,
+      "sha256": "48fa6616393f5d7cd8df6536fc40a83055dcd821d0f4103ac7fe88996f81499b",
+      "size": 60875376,
+      "urls": 76
+    },
+    {
+      "binary": "ASKeyboardViewController",
+      "objc_classes": 3,
+      "objc_methods": 49,
+      "sha256": "090d520c51c9397198b09be9b80a9553bedf73164dbb20d295d57b01bcd6b74b",
+      "size": 206384,
+      "urls": 8
+    },
+    {
+      "binary": "AScriptBroadcast",
+      "objc_classes": 1,
+      "objc_methods": 39,
+      "sha256": "4cf5377a5eca1195d1e7dd1cc8e5486747dc2ce68d3704985e174d3d17619bcf",
+      "size": 203280,
+      "urls": 12
+    },
+    {
+      "binary": "AScriptBroadcastSetupUI",
+      "objc_classes": 1,
+      "objc_methods": 2,
+      "sha256": "8432b813b114169c3c2f944663eb74c66d6a1c81d9519c1a9e252f50c3266641",
+      "size": 171376,
+      "urls": 8
+    }
+  ],
+  "extracted_files": 192,
+  "ipa": "AScript-4011.ipa",
+  "ipa_sha256": "eda751fd801488a8cad9aac8dda89902f3be31ecbbcb953d9b6e3943226d86e0",
+  "ipa_size": 84750129,
+  "signing": {
+    "AppIDName": "NongHyup Agribusiness Group Inc InHouse MDM",
+    "CreationDate": "2026-07-01T05:18:07",
+    "ExpirationDate": "2027-07-01T05:18:07",
+    "ProvisionsAllDevices": true,
+    "TeamIdentifier": [
+      "WJ34MKGGVD"
+    ],
+    "TeamName": "NongHyup Agribusiness Group Inc."
+  }
+}

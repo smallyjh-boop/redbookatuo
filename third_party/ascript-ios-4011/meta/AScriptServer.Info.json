@@ -1,0 +1,111 @@
+{
+  "AS_Tartget_ID": 0,
+  "BuildMachineOSBuild": "25G83",
+  "CFBundleDevelopmentRegion": "zh_CN",
+  "CFBundleDisplayName": "AScript",
+  "CFBundleExecutable": "AScriptServer",
+  "CFBundleIcons": {
+    "CFBundlePrimaryIcon": {
+      "CFBundleIconFiles": [
+        "AppIcon60x60"
+      ],
+      "CFBundleIconName": "AppIcon"
+    }
+  },
+  "CFBundleIcons~ipad": {
+    "CFBundlePrimaryIcon": {
+      "CFBundleIconFiles": [
+        "AppIcon60x60",
+        "AppIcon76x76"
+      ],
+      "CFBundleIconName": "AppIcon"
+    }
+  },
+  "CFBundleIdentifier": "com.aojoy.ascript.ios",
+  "CFBundleInfoDictionaryVersion": "6.0",
+  "CFBundleName": "AScriptServer",
+  "CFBundlePackageType": "APPL",
+  "CFBundleShortVersionString": "1.26",
+  "CFBundleSupportedPlatforms": [
+    "iPhoneOS"
+  ],
+  "CFBundleURLTypes": [
+    {
+      "CFBundleTypeRole": "Editor",
+      "CFBundleURLName": "ascript",
+      "CFBundleURLSchemes": [
+        "ascript"
+      ]
+    }
+  ],
+  "CFBundleVersion": "4011",
+  "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+  "DTPlatformBuild": "23F81a",
+  "DTPlatformName": "iphoneos",
+  "DTPlatformVersion": "26.5",
+  "DTSDKBuild": "23F81a",
+  "DTSDKName": "iphoneos26.5",
+  "DTXcode": "2660",
+  "DTXcodeBuild": "17F113",
+  "LSApplicationQueriesSchemes": [
+    "ascript"
+  ],
+  "LSRequiresIPhoneOS": true,
+  "LSSupportsOpeningDocumentsInPlace": true,
+  "MainModule": "AScriptServer",
+  "MinimumOSVersion": "12.2",
+  "NSAppTransportSecurity": {
+    "NSAllowsArbitraryLoads": true
+  },
+  "NSBluetoothAlwaysUsageDescription": "需要蓝牙连接 HID 外设和 NexTap 龙门机械臂",
+  "NSBluetoothPeripheralUsageDescription": "用于连接和识别附近的蓝牙外设。",
+  "NSCameraUsageDescription": "App需要你的同意，才能访问相机",
+  "NSLocalNetworkUsageDescription": "需要网络请求数据",
+  "NSLocationAlwaysAndWhenInUseUsageDescription": "需要定位权限",
+  "NSLocationAlwaysUsageDescription": "需要定位权限",
+  "NSLocationUsageDescription": "需要定位权限",
+  "NSLocationWhenInUseUsageDescription": "需要定位权限",
+  "NSMicrophoneUsageDescription": "访问麦克风",
+  "NSPhotoLibraryAddUsageDescription": "访问相册",
+  "NSPhotoLibraryUsageDescription": "访问相册",
+  "NSSupportsLiveActivities": true,
+  "NSSupportsLiveActivitiesFrequentUpdates": true,
+  "Privacy - Badge Usage Description": "接收重要通知",
+  "Privacy - Notifications Usage Description": "接收重要通知",
+  "Privacy - Sound Usage Description": "接收重要通知",
+  "UIApplicationSceneManifest": {
+    "UIApplicationSupportsMultipleScenes": false,
+    "UISceneConfigurations": {}
+  },
+  "UIBackgroundModes": [
+    "audio",
+    "bluetooth-central",
+    "bluetooth-peripheral",
+    "fetch",
+    "location",
+    "nearby-interaction",
+    "remote-notification",
+    "voip"
+  ],
+  "UIDeviceFamily": [
+    1,
+    2
+  ],
+  "UIFileSharingEnabled": true,
+  "UILaunchStoryboardName": "LaunchScreen",
+  "UIMainStoryboardFile": "Main",
+  "UIRequiredDeviceCapabilities": [
+    "arm64"
+  ],
+  "UIStatusBarHidden": true,
+  "UIStatusBarStyle": "UIStatusBarStyleDarkContent",
+  "UISupportedInterfaceOrientations": [
+    "UIInterfaceOrientationPortrait",
+    "UIInterfaceOrientationPortraitUpsideDown",
+    "UIInterfaceOrientationLandscapeLeft",
+    "UIInterfaceOrientationLandscapeRight"
+  ],
+  "UIUserInterfaceStyle": "Automatic",
+  "UIViewControllerBasedStatusBarAppearance": true,
+  "com.wireguard.ios.app_group_id": "group.com.aojoy.ascript.ios"
+}

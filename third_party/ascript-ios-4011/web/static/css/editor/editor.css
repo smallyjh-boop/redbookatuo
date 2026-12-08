@@ -1,0 +1,1074 @@
+/* editor.css — VS Code 风格 */
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-color);
+    color: var(--normal-text-color);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 13px;
+}
+
+/* ==================== 导航栏 (Title Bar) ==================== */
+
+.navbar {
+    background-color: var(--editor-titlebar-bg-color) !important;
+    color: var(--normal-text-color);
+    border-bottom: 1px solid var(--divider-color);
+    padding: 0 10px !important;
+    min-height: 36px !important;
+    height: 36px !important;
+}
+
+.navbar .btn, .navbar .nav-link {
+    color: var(--normal-text-color) !important;
+    font-size: 12px;
+    padding: 4px 8px;
+}
+
+.navbar .btn:hover, .navbar .nav-link:hover {
+    color: var(--hilight-text-color) !important;
+    background-color: var(--background-color-highlight-hover) !important;
+}
+
+.navbar-brand {
+    padding: 0;
+    margin-right: 8px;
+}
+
+.nav_btn_circle {
+    border: none !important;
+    background: transparent !important;
+    border-radius: 4px !important;
+    padding: 4px 6px !important;
+}
+
+.nav_btn_circle:hover {
+    background-color: var(--background-color-highlight-hover) !important;
+}
+
+.theme_change_con {
+    border: none !important;
+    background: transparent !important;
+    border-radius: 4px !important;
+}
+
+.theme_change_con:hover {
+    background-color: var(--background-color-highlight-hover) !important;
+}
+
+/* Dropdown menus */
+.dropdown-menu {
+    background-color: var(--background-color-highlight) !important;
+    border: 1px solid var(--divider-color) !important;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.3);
+}
+
+.dropdown-item {
+    color: var(--normal-text-color) !important;
+    font-size: 12px;
+    padding: 6px 16px;
+}
+
+.dropdown-item:hover, .dropdown-item:focus {
+    background-color: var(--background-color-highlight-hover) !important;
+    color: var(--hilight-text-color) !important;
+}
+
+.dropdown-divider {
+    border-color: var(--divider-color) !important;
+}
+
+/* ==================== 分隔线 ==================== */
+
+.line {
+    width: 100%;
+    height: 1px;
+    background-color: var(--divider-color);
+}
+
+.line_v {
+    height: 60%;
+    width: 1px;
+    background-color: var(--divider-color);
+    margin: 0 4px;
+}
+
+/* ==================== 左侧活动栏 ==================== */
+
+/* 左侧活动栏 — 和 screen.html 完全一致 */
+.left_menu {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--vsc-activity-bar-bg);
+    width: 48px !important;
+    padding-top: 4px;
+}
+
+.file_nav, .file_nav_hover {
+    width: 48px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+    font-size: 20px;
+    color: var(--vsc-activity-bar-fg);
+    border-left: 2px solid transparent;
+    cursor: pointer;
+    transition: color 0.1s;
+}
+
+.file_nav:hover {
+    color: var(--vsc-activity-bar-fg-active);
+}
+
+.file_nav_hover {
+    color: var(--vsc-activity-bar-fg-active);
+    border-left: 2px solid var(--vsc-accent, #007acc);
+}
+
+.file_nav_quickbtn {
+    width: 48px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+    font-size: 18px;
+    color: var(--vsc-activity-bar-fg);
+    cursor: pointer;
+    transition: color 0.1s;
+    opacity: 0.5;
+}
+
+.file_nav_quickbtn:hover {
+    opacity: 1;
+    color: var(--vsc-activity-bar-fg-active);
+}
+
+/* ==================== 文件面板 ==================== */
+
+.filelist_board {
+    min-width: 160px;
+    width: 20%;
+    height: 100%;
+    background-color: var(--vsc-sidebar-bg);
+    display: flex;
+    flex-shrink: 0;
+    border-right: 1px solid var(--divider-color);
+}
+
+.pannel_list {
+    width: 100%;
+    height: 100%;
+    background-color: var(--vsc-sidebar-bg);
+}
+
+.module_files_title {
+    display: flex;
+    flex-flow: column nowrap;
+    height: 32px;
+    width: 100%;
+    padding: 4px 10px;
+}
+
+.module_files_title_board {
+    display: flex;
+    position: relative;
+    align-items: center;
+}
+
+.module_files_title_board_i {
+    font-size: 18px;
+    color: var(--normal-text-color);
+    cursor: pointer;
+    opacity: 0.7;
+    width: 28px;
+    height: 28px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+}
+
+.module_files_title_board_i:hover {
+    color: var(--hilight-text-color);
+    opacity: 1;
+    background-color: var(--background-color-highlight-hover);
+}
+
+/* 隐藏 dropdown 小箭头 */
+.module_files_title_board_i.dropdown-toggle::after {
+    display: none;
+}
+
+.module_files_title_board_filecount {
+    font-size: 11px;
+    color: var(--normal-text-color);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* 工程加载转圈 */
+.module-loading-spinner {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border: 2px solid var(--divider-color);
+    border-top-color: var(--hilight-text-color);
+    border-radius: 50%;
+    animation: spin-loading 0.8s linear infinite;
+}
+
+.module-loading-spinner.hidden {
+    display: none;
+}
+
+@keyframes spin-loading {
+    to { transform: rotate(360deg); }
+}
+
+/* 文件列表滚动区 */
+.filetree-scroll-area {
+    flex: 1;
+    overflow-y: auto;
+    overflow-x: hidden;
+    min-height: 0;
+    position: relative;
+}
+
+/* 文件列表底部拖拽提示 — 绝对定位贴底，不占布局空间 */
+.filetree-drop-hint {
+    position: absolute;
+    bottom: 6px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    font-size: 11px;
+    color: var(--normal-text-color);
+    opacity: 0.25;
+    user-select: none;
+    pointer-events: none;
+}
+
+.module_files_title_namecon {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.module_files_title_namecon_i {
+    width: 15px;
+    height: 15px;
+    margin-right: 4px;
+}
+
+/* File tree — 样式定义在 treeview.css 中 */
+
+/* ==================== 工具栏 ==================== */
+
+.con_tools_bar {
+    background-color: var(--editor-titlebar-bg-color);
+    min-height: 36px;
+    border-bottom: 1px solid var(--divider-color);
+    padding: 0 8px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 2px;
+}
+
+.con_tools_bar span {
+    margin: 0 3px;
+}
+
+.con_tools_bar_i {
+    width: 28px;
+    height: 28px;
+    padding: 5px;
+    color: var(--normal-text-color);
+    cursor: pointer;
+    border-radius: 4px;
+    opacity: 0.7;
+}
+
+.con_tools_bar_i:hover {
+    opacity: 1;
+    color: var(--normal-text-color);
+    background-color: var(--background-color-highlight-hover);
+}
+
+/* 字体大小控件 */
+.font-size-bar {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    height: 28px;
+}
+
+.font-size-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 22px;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 3px;
+    color: var(--normal-text-color);
+    opacity: 0.6;
+    user-select: none;
+}
+
+.font-size-btn:hover {
+    opacity: 1;
+    background-color: var(--background-color-highlight-hover);
+}
+
+.font-size-label {
+    font-size: 11px;
+    color: var(--normal-text-color);
+    opacity: 0.6;
+    min-width: 20px;
+    text-align: center;
+    user-select: none;
+}
+
+/* 工具栏按钮 — Bootstrap Icons 版（保存/运行/停止/格式化） */
+.toolbar-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    cursor: pointer;
+    border-radius: 4px;
+    color: var(--normal-text-color);
+    opacity: 0.75;
+    font-size: 18px;
+    position: relative;
+    transition: opacity 0.1s, background-color 0.1s;
+}
+
+.toolbar-btn:hover {
+    opacity: 1;
+    background-color: var(--background-color-highlight-hover);
+}
+
+/* 语义色 — 保存 */
+.toolbar-btn-save { color: #75beff; }
+.toolbar-btn-save:hover { color: #75beff; }
+
+/* 语义色 — 运行 */
+.toolbar-btn-run { color: #89d185; }
+.toolbar-btn-run:hover { color: #89d185; }
+
+/* 语义色 — 停止 */
+.toolbar-btn-stop { color: #f48771; }
+.toolbar-btn-stop:hover { color: #f48771; }
+
+/* 浅色主题下语义色加深 */
+[data-theme="light"] .toolbar-btn-save { color: #0078d4; }
+[data-theme="light"] .toolbar-btn-run { color: #388a34; }
+[data-theme="light"] .toolbar-btn-stop { color: #c72e24; }
+
+/* ==================== 文件 Tab 栏 ==================== */
+
+.con_file_title_board {
+    background-color: var(--vsc-tab-bg-inactive);
+    height: 32px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    border-bottom: 1px solid var(--divider-color);
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+.con_file_title_board::-webkit-scrollbar {
+    height: 3px;
+}
+
+.con_file_title_board::-webkit-scrollbar-thumb {
+    background: var(--divider-color);
+}
+
+.con_file_title_board_item {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--vsc-tab-bg);
+    height: 100%;
+    padding: 0 12px;
+    cursor: pointer;
+    border-right: 1px solid var(--divider-color);
+    color: var(--normal-text-color);
+    font-size: 12px;
+    white-space: nowrap;
+    max-width: 160px;
+}
+
+.con_file_title_board_item_n {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background-color: transparent;
+    height: 100%;
+    padding: 0 12px;
+    cursor: pointer;
+    border-right: 1px solid var(--divider-color);
+    color: var(--normal-text-color);
+    opacity: 0.6;
+    font-size: 12px;
+    white-space: nowrap;
+    max-width: 160px;
+}
+
+.con_file_title_board_item_n:hover {
+    opacity: 0.85;
+}
+
+.con_file_title_board_item span,
+.con_file_title_board_item_n span {
+    font-size: 12px;
+    margin: 0 4px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.con_file_title_board_item img,
+.con_file_title_board_item_n img {
+    width: 14px;
+    height: 14px;
+}
+
+.con_file_title_board_item_i {
+    color: var(--normal-text-color);
+    padding: 1px;
+    opacity: 0.4;
+    cursor: pointer;
+}
+
+.con_file_title_board_item_i:hover {
+    opacity: 1;
+    color: #f25767;
+}
+
+/* ==================== 编辑器区域 ==================== */
+
+.editor_con {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.editor_board {
+    width: 100%;
+    height: 75%;
+    flex-shrink: 0;
+    min-height: 0;
+    overflow: hidden;
+}
+
+/* ==================== 日志/输出面板 ==================== */
+
+.exec_board {
+    width: 100%;
+    height: 25%;
+    flex-shrink: 0;
+    background-color: var(--editor-log-bg-color);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.exec_board_title_con {
+    background-color: var(--editor-titlebar-bg-color);
+    height: 32px;
+    flex-shrink: 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--divider-color);
+    padding: 0 4px 0 0;
+}
+
+.exec_title_left {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    gap: 2px;
+}
+
+.exec_title_right {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.exec_board_title_menu_item {
+    font-size: 12px;
+    padding: 0 12px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    color: var(--normal-text-color);
+    border-bottom: 2px solid var(--vsc-accent, #007acc);
+    box-sizing: border-box;
+}
+
+.exec_board_title_menu_item_connect {
+    font-size: 12px;
+    padding: 0 12px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    color: var(--normal-text-color);
+    border-bottom: 2px solid #5cc9a7;
+    box-sizing: border-box;
+}
+
+.exec_title_btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    cursor: pointer;
+    border-radius: 4px;
+    color: var(--normal-text-color);
+    opacity: 0.7;
+}
+
+.exec_title_btn svg {
+    width: 14px;
+    height: 14px;
+}
+
+.exec_title_btn:hover {
+    opacity: 1;
+    background-color: var(--background-color-highlight-hover);
+}
+
+.exec_title_checkbox {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 11px;
+    color: var(--normal-text-color);
+    opacity: 0.7;
+    cursor: pointer;
+    margin: 0;
+    padding: 0 6px;
+    white-space: nowrap;
+}
+
+.exec_title_checkbox:hover {
+    opacity: 1;
+}
+
+.exec_title_checkbox input {
+    margin: 0;
+    cursor: pointer;
+}
+
+/* 日志筛选栏 */
+.log-filter-bar {
+    display: flex;
+    align-items: center;
+    height: 24px;
+    border: 1px solid var(--divider-color);
+    border-radius: 3px;
+    background: var(--input-bg-color);
+    padding: 0 4px;
+    gap: 2px;
+}
+
+.log-filter-bar:focus-within {
+    border-color: var(--vsc-accent, #007acc);
+}
+
+.log-filter-icon {
+    font-size: 12px;
+    opacity: 0.4;
+    flex-shrink: 0;
+}
+
+.log-filter-input {
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--normal-text-color);
+    font-size: 12px;
+    width: 120px;
+    height: 100%;
+    padding: 0 2px;
+}
+
+.log-filter-input::placeholder {
+    opacity: 0.4;
+}
+
+.log-filter-count {
+    font-size: 10px;
+    color: var(--normal-text-color);
+    opacity: 0.5;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.log-filter-toggle {
+    font-size: 11px;
+    padding: 1px 4px;
+    border-radius: 3px;
+    cursor: pointer;
+    opacity: 0.4;
+    color: var(--normal-text-color);
+    font-family: Consolas, monospace;
+    user-select: none;
+    flex-shrink: 0;
+}
+
+.log-filter-toggle.active {
+    opacity: 1;
+    background-color: var(--vsc-accent, #007acc);
+    color: #fff;
+}
+
+.log-filter-sep {
+    width: 1px;
+    height: 14px;
+    background: var(--divider-color);
+    flex-shrink: 0;
+}
+
+.log-filter-select {
+    height: 18px;
+    font-size: 11px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--normal-text-color);
+    cursor: pointer;
+    opacity: 0.7;
+    flex-shrink: 0;
+}
+
+.log-filter-select:hover, .log-filter-select:focus {
+    opacity: 1;
+}
+
+.log-filter-select option {
+    background: var(--background-color-highlight);
+    color: var(--normal-text-color);
+}
+
+.log-filter-clear {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    border-radius: 3px;
+    opacity: 0.4;
+    font-size: 14px;
+    flex-shrink: 0;
+}
+
+.log-filter-clear:hover {
+    opacity: 1;
+    background-color: var(--background-color-highlight-hover);
+}
+
+/* 日志行 */
+.log-line {
+    line-height: 1.6;
+}
+
+.log-time {
+    color: #90959d;
+    flex-shrink: 0;
+}
+
+.log-line-hidden {
+    display: none !important;
+}
+
+.log-filter-highlight {
+    background-color: rgba(255, 200, 0, 0.3);
+    border-radius: 1px;
+}
+
+#logcontains {
+    border: none !important;
+    outline: none !important;
+    font-size: 12px;
+    font-family: Consolas, "Courier New", monospace;
+    padding: 8px 12px;
+    background-color: var(--editor-log-bg-color);
+    color: var(--normal-text-color);
+    overflow: auto;
+    line-height: 1.6;
+}
+
+.log_item_i {
+    color: #4ec9b0;
+}
+
+/* WebSocket 断线遮罩 */
+.ws-disconnect-overlay {
+    position: absolute;
+    inset: 0;
+    background-color: var(--editor-log-bg-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+}
+
+.ws-disconnect-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--normal-text-color);
+}
+
+.ws-reconnect-btn {
+    margin-top: 12px;
+    padding: 6px 20px;
+    font-size: 13px;
+    color: #fff;
+    background-color: var(--vsc-accent, #007acc);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: opacity 0.15s;
+}
+
+.ws-reconnect-btn:hover {
+    opacity: 0.85;
+}
+
+.ws-reconnect-btn:disabled {
+    opacity: 0.5;
+    cursor: default;
+}
+
+.ws-reconnect-status {
+    margin-top: 8px;
+    font-size: 12px;
+    opacity: 0.6;
+    min-height: 18px;
+}
+
+.log_item_e {
+    color: #f25767;
+}
+
+.log_item_s {
+    color: #dcdcaa;
+    font-style: italic;
+}
+
+/* 亮色主题下日志颜色加深，避免白底看不清 */
+[data-theme="light"] .log_item_i {
+    color: #0e7e6b;
+}
+[data-theme="light"] .log_item_e {
+    color: #c0392b;
+}
+[data-theme="light"] .log_item_s {
+    color: #8a7b2d;
+}
+
+/* (log_filter 已迁移到 exec_title_* 系列) */
+
+/* ==================== 悬浮打开输出按钮 ==================== */
+
+.btn-toggle-output {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    background-color: var(--vsc-accent, #007acc);
+    color: #fff;
+    font-size: 18px;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    opacity: 0.75;
+    transition: opacity 0.15s;
+    z-index: 100;
+}
+
+.btn-toggle-output:hover {
+    opacity: 1;
+}
+
+/* ==================== Pip 面板 ==================== */
+
+.module_pip_title {
+    margin: 0 10px;
+}
+
+.module_pip_add_contain .btn {
+    font-size: 12px;
+}
+
+.pip_itemname {
+    width: 100% !important;
+    float: left !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    white-space: normal !important;
+}
+
+#pip_item:hover {
+    background-color: var(--background-color-highlight-hover);
+}
+
+/* ==================== 拖拽分隔条 ==================== */
+
+#drag_editor_x {
+    background-color: var(--background-color-highlight);
+    border-right: 1px solid var(--divider-color);
+    position: relative;
+}
+
+#drag_editor_x::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 2px;
+    height: 24px;
+    border-radius: 1px;
+    border: 1px solid var(--divider-color);
+    background: transparent;
+}
+
+#drag_editor_x:hover {
+    background-color: var(--vsc-accent, #007acc);
+    opacity: 0.6;
+}
+
+#drag_editor_x:hover::after {
+    border-color: #fff;
+}
+
+.drag-bar-h {
+    height: 6px;
+    flex-shrink: 0;
+    cursor: row-resize;
+    background-color: var(--background-color-highlight);
+    border-top: 1px solid var(--divider-color);
+    position: relative;
+    overflow: visible;
+}
+
+.drag-bar-h::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 28px;
+    height: 2px;
+    border: 1px solid var(--divider-color);
+    border-radius: 1px;
+    background: transparent;
+    z-index: 1;
+}
+
+.drag-bar-h:hover {
+    background-color: var(--vsc-accent, #007acc);
+    opacity: 0.6;
+}
+
+.drag-bar-h:hover::after {
+    border-color: #fff;
+}
+
+/* ==================== 拖拽上传 ==================== */
+
+.drag-over {
+    background-color: rgba(0, 122, 204, 0.06);
+    outline: 2px dashed var(--vsc-accent);
+    outline-offset: -2px;
+    transition: background-color 0.15s ease;
+}
+
+/* 上传进度条 */
+.editor-upload-progress {
+    flex-shrink: 0;
+    padding: 4px 10px;
+    font-size: 11px;
+    color: #007acc;
+    background: rgba(0, 122, 204, 0.06);
+    border-top: 1px solid var(--divider-color);
+    text-align: center;
+}
+
+/* 拖拽目标高亮 */
+#module_files li.drag-target-hover,
+#module_files li.drag-target-hover > span.folder {
+    background-color: rgba(0, 122, 204, 0.15) !important;
+    outline: 1px dashed rgba(0, 122, 204, 0.5);
+    outline-offset: -1px;
+}
+
+/* ==================== 模态框 ==================== */
+
+.modal-content {
+    background-color: var(--background-color-highlight) !important;
+    border: 1px solid var(--divider-color) !important;
+    color: var(--normal-text-color);
+}
+
+.modal-header {
+    border-bottom: 1px solid var(--divider-color) !important;
+}
+
+.modal-header .close {
+    color: var(--normal-text-color) !important;
+}
+
+.modal-footer {
+    border-top: 1px solid var(--divider-color) !important;
+}
+
+.modal-title {
+    color: var(--normal-text-color) !important;
+    font-size: 14px;
+}
+
+.form-control, .custom-select {
+    background-color: var(--input-bg-color) !important;
+    border-color: var(--divider-color) !important;
+    color: var(--normal-text-color) !important;
+    font-size: 12px;
+}
+
+.input-group-text {
+    background-color: var(--background-color-highlight) !important;
+    border-color: var(--divider-color) !important;
+    color: var(--normal-text-color) !important;
+    font-size: 12px;
+}
+
+/* ==================== 工程选择器 ==================== */
+
+#model_item_n {
+    border-bottom: 1px solid var(--divider-color);
+    background: transparent !important;
+}
+
+#model_item_n:hover {
+    background-color: var(--background-color-highlight-hover) !important;
+}
+
+.list-group-item {
+    background-color: transparent !important;
+    border-color: var(--divider-color) !important;
+    color: var(--normal-text-color) !important;
+}
+
+/* ==================== Toast (兼容旧版) ==================== */
+
+.toast-header {
+    background-color: var(--background-color-highlight);
+    border-bottom: 1px solid var(--divider-color);
+    color: var(--normal-text-color);
+}
+
+/* ==================== 杂项 ==================== */
+
+.btn-group-sm {
+    color: var(--normal-text-color);
+}
+
+.module_s {
+    display: none;
+}
+
+.svg_keyboard {
+    width: 20px;
+    height: 20px;
+    background-image: url(/static/img/ico/favicon.png);
+}
+
+/* jQuery contextMenu 主题适配 */
+.context-menu-list {
+    background-color: var(--background-color-highlight) !important;
+    border: 1px solid var(--divider-color) !important;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.35) !important;
+    border-radius: 4px !important;
+    padding: 4px 0 !important;
+}
+
+.context-menu-item {
+    background-color: transparent !important;
+    color: var(--normal-text-color) !important;
+    font-size: 13px !important;
+    padding: 4px 20px !important;
+}
+
+.context-menu-item:hover,
+.context-menu-item.context-menu-hover {
+    background-color: rgba(0, 122, 204, 0.15) !important;
+    color: var(--normal-text-color) !important;
+}
+
+.context-menu-separator {
+    border-bottom: 1px solid var(--divider-color) !important;
+    padding: 0 !important;
+}
+
+.context-menu-item span {
+    color: var(--normal-text-color) !important;
+}
+
+/* 快捷键表格 */
+.table {
+    color: var(--normal-text-color) !important;
+}
+
+.table th, .table td {
+    border-color: var(--divider-color) !important;
+}
+
+/* 滚动条 */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--divider-color);
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}

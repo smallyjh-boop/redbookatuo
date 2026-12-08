@@ -1,0 +1,8 @@
+http://127.0.0.1:9096/api/inputcontent
+http://certs.apple.com/wwdrg3.der01
+http://crl.apple.com/root.crl0
+http://ocsp.apple.com/ocsp03-applerootca0.
+http://ocsp.apple.com/ocsp03-wwdrg3010
+http://www.apple.com/DTDs/PropertyList-1.0.dtd
+https://www.apple.com/appleca/0
+https://www.apple.com/certificateauthority/0

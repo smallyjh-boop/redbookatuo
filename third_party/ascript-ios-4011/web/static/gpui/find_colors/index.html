@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>多点找色</title>
+    <script>
+        // Inherit theme from parent screen.html
+        (function () {
+            try {
+                var parentTheme = window.parent.document.documentElement.getAttribute('data-theme');
+                if (parentTheme) document.documentElement.setAttribute('data-theme', parentTheme);
+            } catch (e) { }
+        })();
+    </script>
+    <link rel="stylesheet" href="/static/libs/bootstrap/css/bootstrap.min.css" crossorigin="anonymous">
+    <link rel="stylesheet" href="/static/libs/bootstrap-icons/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="/static/libs/quickwebsite/quick-website.css" crossorigin="anonymous">
+    <link href="/static/libs/jquery-menu/jquery.contextMenu.min.css" rel="stylesheet" type="text/css">
+
+    <script src="/static/libs/jquery/jquery.min.js"></script>
+    <script src="/static/libs/jquery-menu/jquery.contextMenu.js"></script>
+    <script src="/static/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+    <style>
+        ::-webkit-scrollbar { width: 4px; height: 4px; }
+        ::-webkit-scrollbar-thumb { background: var(--divider-color); border-radius: 2px; }
+
+        body, html {
+            height: 100vh;
+            margin: 0;
+            font-size: 13px;
+            overflow: hidden;
+            background: var(--background-color);
+            color: var(--normal-text-color);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+
+        .main-layout {
+            display: flex;
+            height: 100vh;
+            width: 100%;
+        }
+
+        .interaction-panel {
+            width: 50%;
+            display: flex;
+            flex-direction: column;
+            border-right: 1px solid var(--divider-color);
+            background: var(--background-color-highlight);
+        }
+
+        .code-panel {
+            width: 50%;
+            display: flex;
+            flex-direction: column;
+            background: var(--background-color);
+        }
+
+        .module-header {
+            height: 28px;
+            padding: 0 10px;
+            background: var(--background-color-highlight);
+            color: var(--normal-text-color);
+            font-size: 11px;
+            font-weight: bold;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--divider-color);
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+            flex-shrink: 0;
+        }
+
+        .color-list {
+            flex: 0 0 auto;
+            max-height: 40%;
+            overflow-y: auto;
+            padding: 4px;
+            background: var(--background-color);
+        }
+
+        .config-area {
+            flex: 0 0 auto;
+            padding: 8px 10px;
+            background: var(--background-color-highlight);
+            border-bottom: 1px solid var(--divider-color);
+        }
+
+        .results-panel {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            min-height: 0;
+        }
+
+        .results-list {
+            flex: 1;
+            overflow-y: auto;
+            background: var(--background-color);
+        }
+
+        /* Color slot rows */
+        .color-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 4px 10px;
+            background: var(--background-color-highlight);
+            border: 1px solid var(--divider-color);
+            margin-bottom: 2px;
+            border-radius: 3px;
+            height: 28px;
+        }
+
+        .color-row.active {
+            border-left: 3px solid #007acc;
+            background: var(--background-color-highlight-hover);
+        }
+
+        .c-index {
+            width: 12px;
+            font-size: 11px;
+            color: #007acc;
+            font-weight: bold;
+        }
+
+        .c-preview {
+            width: 14px;
+            height: 14px;
+            border-radius: 3px;
+            flex-shrink: 0;
+            border: 1px solid var(--divider-color);
+        }
+
+        .c-hex {
+            font-family: Consolas, monospace;
+            font-size: 12px;
+            color: #ce9178;
+        }
+
+        .c-pos {
+            color: var(--normal-text-color);
+            opacity: 0.5;
+            font-size: 11px;
+        }
+
+        .c-diff {
+            font-family: Consolas, monospace;
+            font-size: 11px;
+            color: #6a9955;
+        }
+
+        .btn-del-row {
+            margin-left: auto;
+            cursor: pointer;
+            color: var(--normal-text-color);
+            opacity: 0.3;
+            font-size: 14px;
+            transition: all 0.15s;
+            display: flex;
+            align-items: center;
+        }
+
+        .btn-del-row:hover { opacity: 1; color: #f25767; }
+
+        .btn-del-mini {
+            cursor: pointer;
+            color: var(--normal-text-color);
+            opacity: 0.5;
+        }
+        .btn-del-mini:hover { opacity: 1; color: #f25767; }
+
+        /* Config items */
+        .config-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 6px;
+            gap: 8px;
+        }
+
+        .config-label {
+            flex: 0 0 72px;
+            color: var(--normal-text-color);
+            font-size: 12px;
+            white-space: nowrap;
+        }
+
+        .config-control-wrap {
+            flex: 1;
+            display: flex;
+            align-items: center;
+        }
+
+        .form-control-vs {
+            flex: 1;
+            background: var(--input-bg-color);
+            border: 1px solid var(--divider-color);
+            color: var(--normal-text-color);
+            font-size: 12px;
+            padding: 3px 8px;
+            border-radius: 3px;
+            height: 26px;
+            outline: none;
+        }
+
+        .form-control-vs:focus {
+            border-color: #007acc;
+        }
+
+        select.form-control-vs {
+            appearance: auto;
+        }
+
+        /* Results */
+        .res-item {
+            padding: 6px 10px;
+            border-bottom: 1px solid var(--divider-color);
+            font-family: Consolas, monospace;
+            font-size: 12px;
+            color: var(--normal-text-color);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+        }
+
+        .res-item:hover {
+            background: var(--background-color-highlight-hover);
+            border-left: 3px solid #007acc;
+            padding-left: 7px;
+        }
+
+        .res-item .label-tag {
+            background: rgba(0, 122, 204, 0.15);
+            color: #007acc;
+            padding: 1px 6px;
+            border-radius: 3px;
+            font-size: 11px;
+            font-weight: bold;
+            min-width: 30px;
+            text-align: center;
+            margin-right: 8px;
+        }
+
+        /* Code display */
+        .code-display {
+            flex: 1;
+            padding: 12px;
+            font-family: Consolas, monospace;
+            color: var(--normal-text-color);
+            font-size: 13px;
+            line-height: 1.6;
+            overflow-y: auto;
+            white-space: pre-wrap;
+            word-break: break-all;
+            background: var(--background-color);
+        }
+
+        /* Buttons */
+        .btn-vsc {
+            background: #007acc;
+            color: #ffffff;
+            border: none;
+            font-size: 12px;
+            padding: 4px 12px;
+            border-radius: 3px;
+            cursor: pointer;
+            height: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .btn-vsc:hover { background: #005a9e; color: #ffffff; }
+
+        .btn-vsc-outline {
+            background: transparent;
+            color: var(--normal-text-color);
+            border: 1px solid var(--divider-color);
+            font-size: 11px;
+            padding: 2px 8px;
+            border-radius: 3px;
+            cursor: pointer;
+        }
+
+        .btn-vsc-outline:hover { border-color: #007acc; color: #007acc; }
+
+        .empty-hint {
+            text-align: center;
+            opacity: 0.3;
+            margin-top: 20px;
+            font-size: 12px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main-layout">
+        <!-- Left: interaction panel -->
+        <div class="interaction-panel">
+            <div class="module-header">
+                <span>取色槽位 (1-9)</span>
+                <i class="bi bi-trash btn-del-mini" id="btn_reset_all_colors" title="清空全部"></i>
+            </div>
+            <div class="color-list" id="colors_list"></div>
+
+            <div class="module-header">配置参数</div>
+            <div class="config-area">
+                <div class="config-item">
+                    <span class="config-label">搜索范围</span>
+                    <div class="config-control-wrap">
+                        <input type="text" id="find_color_rect" class="form-control-vs" readonly placeholder="全屏模式"
+                            style="border-radius: 3px 0 0 3px;">
+                        <button class="btn-vsc-outline" style="border-radius: 0 3px 3px 0; height: 26px; border-left: none;"
+                            onclick="$('#find_color_rect').val(''); mk_code();">
+                            <i class="bi bi-x"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="config-item">
+                    <span class="config-label">颜色相似度</span>
+                    <div class="config-control-wrap">
+                        <input type="text" id="find_color_diff" class="form-control-vs" value="0.98" placeholder="0-1之间">
+                    </div>
+                </div>
+
+                <div class="config-item">
+                    <span class="config-label">找色方向</span>
+                    <div class="config-control-wrap">
+                        <select id="ori_select" class="form-control-vs">
+                            <option value="1">左上→右下 (纵向)</option>
+                            <option value="2" selected>左上→右下 (横向)</option>
+                            <option value="3">右上→左下 (横向)</option>
+                            <option value="4">右上→左下 (纵向)</option>
+                            <option value="5">右下→左上 (纵向)</option>
+                            <option value="6">右下→左上 (横向)</option>
+                            <option value="7">左下→右上 (横向)</option>
+                            <option value="8">左下→右上 (纵向)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="config-item">
+                    <span class="config-label">结果间隔</span>
+                    <div class="config-control-wrap">
+                        <input type="text" id="find_color_space" class="form-control-vs" value="5" placeholder="最小间隔">
+                    </div>
+                </div>
+
+                <div class="config-item">
+                    <span class="config-label">比色算法</span>
+                    <div class="config-control-wrap">
+                        <select id="findcolor_algo" class="form-control-vs">
+                            <option value="0" selected>RGB — 逐通道对比，速度最快</option>
+                            <option value="1">归一化RGB — 抗亮度/饱和度变化</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="config-item">
+                    <span class="config-label">查找模式</span>
+                    <div class="config-control-wrap">
+                        <select id="findcolor_mode" class="form-control-vs">
+                            <option value="1" selected>查找一个</option>
+                            <option value="0">查找全部</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div style="display: flex; gap: 6px; margin-top: 4px;">
+                    <button class="btn-vsc" style="flex: 1;" id="find_colors_test">
+                        <span id="find_colors_test_content"><i class="bi bi-play-fill" style="margin-right: 4px;"></i>测试</span>
+                    </button>
+                    <button class="btn-vsc-outline" style="display:none; flex: 1; height: 28px;" id="find_colors_submit">
+                        <i class="bi bi-plus" style="margin-right: 2px;"></i>添加至GP
+                    </button>
+                </div>
+            </div>
+
+            <div class="results-panel">
+                <div class="module-header">
+                    <div>找色结果 <span style="opacity: 0.5; margin-left: 4px;" id="res_no">0</span></div>
+                    <i class="bi bi-trash btn-del-mini close_res" title="清空结果"></i>
+                </div>
+                <div class="results-list">
+                    <ul class="find_res" style="list-style: none; padding: 0; margin: 0;">
+                        <li class="empty-hint">点击测试，结果在这里展示</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right: code panel -->
+        <div class="code-panel">
+            <div class="module-header">
+                <span>代码预览</span>
+                <button class="btn-vsc-outline" id="copy_code_btn" style="font-size: 10px; padding: 1px 6px;">
+                    <i class="bi bi-clipboard" style="margin-right: 3px;"></i>COPY
+                </button>
+            </div>
+            <div class="code-display" id="findcolor_code"></div>
+        </div>
+    </div>
+
+    <!-- Hidden templates -->
+    <div style="display: none;">
+        <li id="find_res_item" class="res-item">
+            <span class="label-tag find_res_item_no">1</span>
+            <span class="find_res_item_point"></span>
+        </li>
+    </div>
+
+    <!-- Color diff modal -->
+    <div id="diff_modal" class="modal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content" style="background: var(--background-color-highlight); border: 1px solid var(--divider-color); color: var(--normal-text-color);">
+                <div class="modal-header" style="border-color: var(--divider-color); padding: 8px 12px;">
+                    <h6 class="modal-title" style="font-size: 13px;">计算偏色值</h6>
+                    <button type="button" class="close" data-dismiss="modal" style="color: var(--normal-text-color); opacity: 0.5;">
+                        <span>&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body" style="padding: 10px 12px;">
+                    <div id="color_item_diff1" class="config-item">
+                        <span class="config-label">颜色1</span>
+                        <div class="config-control-wrap" style="gap: 6px;">
+                            <span class="color_item_color" style="width:16px; height:16px; border-radius:3px; border:1px solid var(--divider-color); flex-shrink:0;"></span>
+                            <input type="text" class="form-control-vs color_item_xy_color_calc" placeholder="键盘快捷键 1">
+                        </div>
+                    </div>
+                    <div id="color_item_diff2" class="config-item">
+                        <span class="config-label">颜色2</span>
+                        <div class="config-control-wrap" style="gap: 6px;">
+                            <span class="color_item_color" style="width:16px; height:16px; border-radius:3px; border:1px solid var(--divider-color); flex-shrink:0;"></span>
+                            <input type="text" class="form-control-vs color_item_xy_color_calc" placeholder="键盘快捷键 2">
+                        </div>
+                    </div>
+                    <div id="color_item_diff_res" class="config-item" style="margin-top: 8px;">
+                        <span class="config-label">偏色结果</span>
+                        <div class="config-control-wrap">
+                            <input id="color_item_xy_color_calc_res" type="text" class="form-control-vs color_item_xy_color_calc_res" readonly>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer" style="border-color: var(--divider-color); padding: 6px 12px;">
+                    <button type="button" class="btn-vsc-outline" data-dismiss="modal">关闭</button>
+                    <button id="submit_diff" type="button" class="btn-vsc">回填</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="./gpapi.js"></script>
+    <script>
+        // Theme sync: watch parent for changes
+        (function () {
+            try {
+                var observer = new MutationObserver(function () {
+                    var t = window.parent.document.documentElement.getAttribute('data-theme');
+                    if (t) document.documentElement.setAttribute('data-theme', t);
+                });
+                observer.observe(window.parent.document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+            } catch (e) { }
+        })();
+
+        // Copy code button
+        $("#copy_code_btn").click(function () {
+            var code = $("#findcolor_code").text();
+            copy(code);
+            var btn = $(this);
+            btn.html('<i class="bi bi-check" style="margin-right:3px; color:#5cc9a7;"></i>Copied');
+            setTimeout(function () { btn.html('<i class="bi bi-clipboard" style="margin-right:3px;"></i>COPY'); }, 1500);
+            if (api && api.gpapi) api.gpapi.sys.alert("已复制: " + code);
+        });
+
+        // Forward number keys to parent for color picking
+        $(document).on('keydown', function (e) {
+            var target = e.target;
+            if (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA') return;
+            if (e.key >= '0' && e.key <= '9') {
+                if (window.parent && typeof window.parent.dispatchEvent === 'function') {
+                    window.parent.dispatchEvent(new KeyboardEvent('keydown', {
+                        key: e.key, code: e.code,
+                        ctrlKey: e.ctrlKey, shiftKey: e.shiftKey, altKey: e.altKey,
+                        bubbles: true
+                    }));
+                }
+            }
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,36 @@
+{
+  "AppIDName": "NongHyup Agribusiness Group Inc InHouse MDM",
+  "ApplicationIdentifierPrefix": [
+    "WJ34MKGGVD"
+  ],
+  "CreationDate": "2026-07-01T05:18:07",
+  "DeveloperCertificates_sha256": [
+    "ab509a6e905cd9cc210982974dd5b3b307051e470edfef15f93b3c73fc09af1d"
+  ],
+  "Entitlements": {
+    "application-identifier": "WJ34MKGGVD.com.nonghyup.nheconomy.mdm",
+    "aps-environment": "production",
+    "com.apple.developer.team-identifier": "WJ34MKGGVD",
+    "get-task-allow": false,
+    "keychain-access-groups": [
+      "WJ34MKGGVD.*",
+      "com.apple.token"
+    ]
+  },
+  "ExpirationDate": "2027-07-01T05:18:07",
+  "IsXcodeManaged": false,
+  "Name": "NongHyup Agribusiness Group Inc InHouse MDM",
+  "Platform": [
+    "iOS",
+    "xrOS",
+    "visionOS"
+  ],
+  "ProvisionsAllDevices": true,
+  "TeamIdentifier": [
+    "WJ34MKGGVD"
+  ],
+  "TeamName": "NongHyup Agribusiness Group Inc.",
+  "TimeToLive": 365,
+  "UUID": "3c921232-9b0d-4c30-b129-4dbfd2da08b4",
+  "Version": 1
+}

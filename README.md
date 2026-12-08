@@ -21,6 +21,8 @@
 | `detection/features.py` | 从触摸事件轨迹中提取自动化特征 |
 | `detection/scorer.py` | 基于特征的自动化风险评分 |
 | `detection/simulate.py` | 生成"人类"与"脚本"两类触摸轨迹,用于验证检测效果 |
+| `tools/extract_ascript_ipa.py` | 安装包静态拆解脚本 |
+| `third_party/ascript-ios-4011/` | 从 AScript 安装包提取的源码和元数据(第三方代码,仅供内部分析) |
 | `tests/` | 单元测试 |
 
 ## 快速开始

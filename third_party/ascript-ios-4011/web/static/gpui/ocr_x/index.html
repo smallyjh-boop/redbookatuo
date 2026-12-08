@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>点阵识字</title>
+    <script>
+        (function () {
+            try {
+                var t = window.parent.document.documentElement.getAttribute('data-theme');
+                if (t) document.documentElement.setAttribute('data-theme', t);
+            } catch (e) { }
+        })();
+    </script>
+    <link rel="stylesheet" href="/static/libs/bootstrap/css/bootstrap.min.css" crossorigin="anonymous">
+    <link rel="stylesheet" href="/static/libs/bootstrap-icons/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="/static/libs/quickwebsite/quick-website.css" crossorigin="anonymous">
+    <link href="/static/libs/jquery-menu/jquery.contextMenu.min.css" rel="stylesheet" type="text/css">
+
+    <script src="/static/libs/jquery/jquery.min.js"></script>
+    <script src="/static/libs/jquery-menu/jquery.contextMenu.js"></script>
+    <script src="/static/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+    <style>
+        ::-webkit-scrollbar { width: 4px; height: 4px; }
+        ::-webkit-scrollbar-thumb { background: var(--divider-color); border-radius: 2px; }
+        body, html { height: 100vh; margin: 0; font-size: 13px; overflow: hidden; background: var(--background-color); color: var(--normal-text-color); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+        .main-layout { display: flex; height: 100vh; width: 100%; }
+        .interaction-panel { width: 55%; display: flex; flex-direction: column; border-right: 1px solid var(--divider-color); background: var(--background-color-highlight); overflow: hidden; }
+        .code-panel { width: 45%; display: flex; flex-direction: column; background: var(--background-color); }
+        .module-header { height: 28px; padding: 0 10px; background: var(--background-color-highlight); color: var(--normal-text-color); font-size: 11px; font-weight: bold; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--divider-color); text-transform: uppercase; letter-spacing: 0.3px; flex-shrink: 0; }
+        .config-area { flex: 0 0 auto; padding: 8px 10px; background: var(--background-color-highlight); border-bottom: 1px solid var(--divider-color); }
+        .config-item { display: flex; align-items: center; margin-bottom: 6px; gap: 8px; }
+        .config-label { flex: 0 0 60px; color: var(--normal-text-color); font-size: 12px; white-space: nowrap; }
+        .config-control-wrap { flex: 1; display: flex; align-items: center; gap: 4px; }
+        .form-control-vs { flex: 1; background: var(--input-bg-color); border: 1px solid var(--divider-color); color: var(--normal-text-color); font-size: 12px; padding: 3px 8px; border-radius: 3px; height: 26px; outline: none; }
+        .form-control-vs:focus { border-color: #007acc; }
+        select.form-control-vs { appearance: auto; }
+        .btn-vsc { background: #007acc; color: #fff; border: none; font-size: 12px; padding: 4px 12px; border-radius: 3px; cursor: pointer; height: 28px; display: flex; align-items: center; justify-content: center; }
+        .btn-vsc:hover { background: #005a9e; color: #fff; }
+        .btn-vsc-outline { background: transparent; color: var(--normal-text-color); border: 1px solid var(--divider-color); font-size: 11px; padding: 2px 8px; border-radius: 3px; cursor: pointer; }
+        .btn-vsc-outline:hover { border-color: #007acc; color: #007acc; }
+        .btn-del-mini { cursor: pointer; color: var(--normal-text-color); opacity: 0.5; }
+        .btn-del-mini:hover { opacity: 1; color: #f25767; }
+
+        .result-panel { flex: 1; display: flex; flex-direction: column; min-height: 0; }
+        .results-list { flex: 1; overflow-y: auto; background: var(--background-color); }
+
+        .seg-preview { overflow: auto; flex-wrap: wrap; }
+        .char-grid { display: flex; flex-wrap: wrap; gap: 4px; padding: 8px; }
+        .char-cell { width: 44px; height: 52px; box-sizing: border-box; flex-shrink: 0; border: 1px solid var(--divider-color); border-radius: 3px; display: flex; flex-direction: column; align-items: center; justify-content: center; cursor: pointer; position: relative; background: var(--background-color); }
+        .char-cell:hover { border-color: #007acc; background: var(--background-color-highlight); }
+        .char-cell .char-label { font-size: 14px; font-weight: bold; text-align: center; line-height: 1.15; padding: 0 3px; max-width: 100%; box-sizing: border-box; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; word-break: break-all; }
+        .char-cell .char-count { font-size: 9px; opacity: 0.4; }
+        .char-cell.new-char { border-color: #5cc9a7; background: rgba(92,201,167,0.1); }
+        .char-cell.dup-char { border-color: #f0ad4e; background: rgba(240,173,78,0.1); }
+        .char-cell .char-badge { position: absolute; top: -4px; right: -4px; background: #f0ad4e; color: #fff; font-size: 8px; width: 14px; height: 14px; border-radius: 7px; display: flex; align-items: center; justify-content: center; }
+        /* 长字符名按字数自动跨格, 最多两行显示 */
+        .char-cell.span-2 { width: 92px; }
+        .char-cell.span-3 { width: 140px; }
+        .char-cell.span-4 { width: 188px; }
+        .char-cell.span-2 .char-label,
+        .char-cell.span-3 .char-label,
+        .char-cell.span-4 .char-label { font-size: 12px; }
+
+        .seg-preview { display: flex; flex-wrap: wrap; gap: 6px; padding: 8px; }
+        .seg-item { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 4px; border: 1px solid var(--divider-color); border-radius: 3px; background: var(--background-color); min-width: 36px; }
+        .seg-item .seg-char { font-size: 13px; font-weight: bold; color: #007acc; }
+        .seg-item .seg-size { font-size: 9px; opacity: 0.4; }
+        .seg-item.is-dup { border-color: #f0ad4e; }
+        .seg-item.is-dup .seg-char { color: #f0ad4e; }
+        .seg-merge-btn { display: flex; align-items: center; cursor: pointer; opacity: 0.25; font-size: 14px; padding: 0 2px; align-self: center; }
+        .seg-merge-btn:hover { opacity: 1; color: #007acc; }
+        .seg-input { width: 100%; background: var(--input-bg-color); border: 1px solid var(--divider-color); color: var(--normal-text-color); font-size: 12px; text-align: center; border-radius: 2px; padding: 1px 2px; outline: none; height: 20px; }
+        .seg-input:focus { border-color: #007acc; }
+        .seg-actions { display: flex; gap: 2px; justify-content: center; }
+        .seg-btn { cursor: pointer; font-size: 10px; opacity: 0.4; padding: 0 2px; }
+        .seg-btn:hover { opacity: 1; }
+        .seg-btn-save:hover { color: #5cc9a7; }
+        .seg-btn-del:hover { color: #f25767; }
+        .seg-item.deleted { opacity: 0.2; pointer-events: none; }
+        .seg-item.saved { border-color: #5cc9a7; background: rgba(92,201,167,0.08); }
+
+        .color-swatch { width: 20px; height: 20px; border-radius: 3px; border: 1px solid var(--divider-color); cursor: pointer; flex-shrink: 0; }
+
+        .code-display { flex: 1; padding: 12px; font-family: Consolas, monospace; color: var(--normal-text-color); font-size: 13px; line-height: 1.6; overflow-y: auto; white-space: pre-wrap; word-break: break-all; background: var(--background-color); }
+        .empty-hint { text-align: center; opacity: 0.3; margin-top: 20px; font-size: 12px; }
+        .hint-text { font-size: 10px; opacity: 0.4; }
+
+        .dup-dialog { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; z-index: 100; }
+        .dup-dialog-content { background: var(--background-color-highlight); border: 1px solid var(--divider-color); border-radius: 6px; padding: 16px; min-width: 260px; }
+        .dup-dialog-title { font-size: 13px; font-weight: bold; margin-bottom: 10px; }
+        .dup-dialog-btns { display: flex; gap: 6px; margin-top: 12px; }
+        .dup-dialog-btns button { flex: 1; }
+    </style>
+</head>
+
+<body>
+    <div class="main-layout">
+        <div class="interaction-panel">
+            <div class="module-header">字库制作</div>
+            <div class="config-area">
+                <div class="config-item">
+                    <span class="config-label">前景色</span>
+                    <div class="config-control-wrap">
+                        <span id="color_swatch" class="color-swatch" style="background:#FFFFFF;" title="键盘1取色"></span>
+                        <input type="text" id="cfg_color" class="form-control-vs" placeholder="键盘1取色 #RRGGBB" style="flex:1;">
+                        <span class="config-label" style="flex:0 0 30px;">偏色</span>
+                        <input type="number" id="cfg_tolerance" class="form-control-vs" value="30" min="0" max="255" style="flex:0 0 50px;">
+                    </div>
+                </div>
+                <div class="config-item">
+                    <span class="config-label">范围</span>
+                    <div class="config-control-wrap">
+                        <input type="text" id="cfg_rect" class="form-control-vs" placeholder="圈选文字区域" style="flex:1;"
+                            onchange="applyRectInput(this)" onkeydown="if(event.key==='Enter'){applyRectInput(this);this.blur();}">
+                        <button class="btn-vsc-outline" style="height:26px;" onclick="$('#cfg_rect').val(''); genCode();"><i class="bi bi-x"></i></button>
+                    </div>
+                </div>
+                <div style="margin-top: 4px;">
+                    <button class="btn-vsc" style="width:100%; height:30px;" id="btn_analyze">
+                        <span id="btn_analyze_content"><i class="bi bi-grid-3x3-gap" style="margin-right:4px;"></i>分析分割</span>
+                    </button>
+                </div>
+                <div class="config-item" id="row_text" style="display:none;">
+                    <span class="config-label">快速填充</span>
+                    <div class="config-control-wrap">
+                        <input type="text" id="cfg_text" class="form-control-vs" placeholder="可选：输入文字自动填充到各片段">
+                        <button class="btn-vsc-outline" style="height:26px; flex:0 0 auto;" id="btn_fill_text" title="填充到片段">填充</button>
+                    </div>
+                </div>
+                <div class="config-item">
+                    <span class="config-label">字库路径</span>
+                    <div class="config-control-wrap">
+                        <select id="cfg_module" class="form-control-vs" style="flex:0 0 auto; width:auto; max-width:100px;"></select>
+                        <span style="opacity:0.3; flex:0 0 auto;">/res/</span>
+                        <select id="cfg_fontlib" class="form-control-vs" style="flex:1;">
+                            <option value="font.t">font.t</option>
+                        </select>
+                        <button class="btn-vsc-outline" style="height:26px; flex:0 0 auto;" id="btn_new_fontlib" title="新建字库"><i class="bi bi-plus"></i></button>
+                    </div>
+                </div>
+                <div class="config-item">
+                    <span class="config-label">返回坐标</span>
+                    <div class="config-control-wrap">
+                        <label style="font-size:11px; opacity:0.7; display:flex; align-items:center; gap:6px; cursor:pointer;">
+                            <input type="checkbox" id="cfg_with_coord" style="margin:0;">
+                            <span>生成 matrix_detail (返回字符坐标, 文字多时稍慢)</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Segmentation preview -->
+            <div id="seg_panel" style="display:none; border-bottom: 1px solid var(--divider-color); flex-shrink:0; max-height:40%; flex-direction:column;">
+                <div class="module-header" style="flex-shrink:0;">
+                    <div>分割预览 <span style="opacity:0.5; margin-left:4px;" id="seg_count">0</span></div>
+                    <div style="display:flex; gap:6px; align-items:center;">
+                        <span style="font-size:10px; opacity:0.4;" id="seg_hint">点击 <i class="bi bi-link-45deg"></i> 合并</span>
+                        <button class="btn-vsc-outline" id="btn_save_all" style="font-size:10px; padding:1px 8px;">
+                            <i class="bi bi-save" style="margin-right:2px;"></i>全部保存
+                        </button>
+                        <i class="bi bi-x btn-del-mini" id="btn_clear_seg" title="关闭"></i>
+                    </div>
+                </div>
+                <div class="seg-preview" id="seg_list" style="overflow-y:auto; flex:1; min-height:0;"></div>
+            </div>
+
+            <div class="result-panel">
+                <div class="module-header">
+                    <div style="display:flex; align-items:center; gap:6px; flex:1; min-width:0;">
+                        <span style="white-space:nowrap; flex-shrink:0;">字库内容</span>
+                        <span style="opacity:0.5; white-space:nowrap; flex-shrink:0;" id="lib_count">0</span>
+                        <input type="text" id="lib_search" placeholder="搜索..."
+                               style="flex:1 1 auto; min-width:50px; max-width:180px; height:22px; font-size:11px; padding:0 6px; margin-left:4px;
+                                      background: var(--input-bg-color); border:1px solid var(--divider-color); color: var(--normal-text-color);
+                                      border-radius:2px; outline:none;">
+                        <i class="bi bi-x-circle btn-del-mini" id="btn_clear_search" title="清空搜索"
+                           style="display:none; font-size:12px; margin-left:-22px; z-index:2;"></i>
+                    </div>
+                    <div style="display:flex; gap:6px; align-items:center;">
+                        <button class="btn-vsc" id="btn_test" style="height:22px; font-size:11px; padding:0 10px;">
+                            <i class="bi bi-play-fill" style="margin-right:3px;"></i>测试识别
+                        </button>
+                        <i class="bi bi-trash btn-del-mini" id="btn_clear_lib" title="清空字库"></i>
+                    </div>
+                </div>
+                <div class="results-list" id="lib_grid">
+                    <div class="empty-hint">取色 → 圈选 → 分析分割</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-panel">
+            <div class="module-header">
+                <span>代码预览</span>
+                <button class="btn-vsc-outline" id="btn_copy" style="font-size:10px; padding:1px 6px;">
+                    <i class="bi bi-clipboard" style="margin-right:3px;"></i>COPY
+                </button>
+            </div>
+            <div class="code-display" id="code_display"></div>
+        </div>
+    </div>
+
+    <!-- Test result dialog -->
+    <div id="test_dialog" style="display:none; position:absolute; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.5); z-index:150; align-items:center; justify-content:center;">
+        <div style="background:var(--background-color-highlight); border:1px solid var(--divider-color); border-radius:8px; padding:16px 20px; min-width:300px; max-width:85%; max-height:80%; display:flex; flex-direction:column; overflow:hidden;">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; flex-shrink:0;">
+                <span style="font-size:12px; opacity:0.5;">识别结果</span>
+                <span id="test_dialog_close" style="cursor:pointer; opacity:0.4; font-size:16px; padding:0 4px;">&times;</span>
+            </div>
+            <div id="test_result_text" style="font-size:24px; font-weight:bold; color:#5cc9a7; letter-spacing:4px; padding:8px 0; word-break:break-all; text-align:center; flex-shrink:0; border-bottom:1px solid var(--divider-color); margin-bottom:8px;"></div>
+            <div id="test_result_chars" style="overflow-y:auto; flex:1; min-height:0;"></div>
+        </div>
+    </div>
+
+    <!-- Pixel editor dialog (fullscreen) -->
+    <div id="pixel_editor" style="display:none; position:absolute; top:0; left:0; right:0; bottom:0; background:var(--background-color); z-index:200; flex-direction:column;">
+        <div style="height:32px; padding:0 10px; display:flex; align-items:center; gap:10px; border-bottom:1px solid var(--divider-color); flex-shrink:0; background:var(--background-color-highlight);">
+            <span style="font-weight:bold; font-size:13px;">编辑点阵</span>
+            <span id="pe_info" style="font-size:11px; opacity:0.5;"></span>
+            <span style="font-size:10px; opacity:0.3;">点击/拖拽切换像素</span>
+            <span style="flex:1;"></span>
+            <button class="btn-vsc-outline" id="pe_reset" style="height:22px; font-size:10px; padding:0 8px;">恢复原始</button>
+            <button class="btn-vsc" id="pe_confirm" style="height:22px; font-size:10px; padding:0 10px;">确认</button>
+            <span id="pe_close" style="cursor:pointer; font-size:18px; padding:0 4px; opacity:0.6;" title="关闭"><i class="bi bi-x-lg"></i></span>
+        </div>
+        <div id="pe_canvas_wrap" style="flex:1; overflow:auto; background:#1e1e1e; cursor:crosshair; display:flex; align-items:center; justify-content:center;"></div>
+    </div>
+
+    <!-- Duplicate dialog -->
+    <div id="dup_dialog" class="dup-dialog" style="display:none;">
+        <div class="dup-dialog-content">
+            <div class="dup-dialog-title">字符 "<span id="dup_char"></span>" 已存在 <span id="dup_existing_count"></span> 个特征</div>
+            <div style="font-size:11px; opacity:0.6;">该字符在字库中已有特征，如何处理？</div>
+            <div class="dup-dialog-btns">
+                <button class="btn-vsc" id="dup_append" title="保留旧特征，追加新特征（提高容错）">追加</button>
+                <button class="btn-vsc-outline" id="dup_replace" style="height:28px;" title="删除旧特征，用新特征替换">替换</button>
+                <button class="btn-vsc-outline" id="dup_skip" style="height:28px;" title="保留旧特征，跳过">跳过</button>
+            </div>
+            <div style="margin-top:8px;">
+                <label style="font-size:11px; cursor:pointer;">
+                    <input type="checkbox" id="dup_apply_all"> 对所有重复字符执行相同操作
+                </label>
+            </div>
+        </div>
+    </div>
+
+    <script src="./gpapi.js"></script>
+    <script>
+        (function () {
+            try {
+                new MutationObserver(function () {
+                    var t = window.parent.document.documentElement.getAttribute('data-theme');
+                    if (t) document.documentElement.setAttribute('data-theme', t);
+                }).observe(window.parent.document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+            } catch (e) { }
+        })();
+    </script>
+</body>
+
+</html>

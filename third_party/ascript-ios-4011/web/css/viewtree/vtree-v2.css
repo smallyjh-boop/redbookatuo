@@ -1,0 +1,1089 @@
+/* ============================================================================
+ * vtree-v2.css — 节点树工具 自包含样式
+ * 不依赖 quick-website.css / bootstrap-icons / feather-icons
+ * 目标: 30KB 内, 三栏 Grid 布局, 虚拟滚动树, 全主题
+ * ============================================================================ */
+
+/* ---------- 主题变量 ---------- */
+:root {
+  --bg: #ffffff;
+  --bg-2: #f3f3f3;
+  --bg-3: #e8e8e8;
+  --fg: #1f1f1f;
+  --fg-2: #4d4d4d;
+  --fg-3: #8a8a8a;
+  --divider: #d4d4d4;
+  --accent: #007acc;
+  --accent-fg: #ffffff;
+  --warn: #d97706;
+  --danger: #dc2626;
+  --success: #16a34a;
+  --chip-bg: #e7f1ff;
+  --chip-fg: #007acc;
+  --chip-on-bg: #007acc;
+  --chip-on-fg: #ffffff;
+  --shadow: 0 4px 16px rgba(0,0,0,0.08);
+}
+
+[data-theme="dark"] {
+  --bg: #1e1e1e;
+  --bg-2: #252526;
+  --bg-3: #2d2e30;
+  --fg: #d4d4d4;
+  --fg-2: #b0b0b0;
+  --fg-3: #808080;
+  --divider: #3c3c3c;
+  --accent: #4ea6f0;
+  --accent-fg: #ffffff;
+  --warn: #f59e0b;
+  --danger: #ef4444;
+  --success: #22c55e;
+  --chip-bg: #1f3a5c;
+  --chip-fg: #9ecaf0;
+  --chip-on-bg: #4ea6f0;
+  --chip-on-fg: #ffffff;
+  --shadow: 0 4px 16px rgba(0,0,0,0.4);
+}
+
+/* ---------- 基础 reset ---------- */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0;
+  font-family: -apple-system, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+  font-size: 13px;
+  color: var(--fg);
+  background: var(--bg);
+  height: 100%;
+  overflow: hidden;
+}
+
+button { font-family: inherit; }
+
+/* ---------- 通用 spinner: 双层 (淡色 track + 双色 arc) ----------
+ * .vt-spinner 单独元素时, --spinner-size / --spinner-width / color 可定制大小颜色。
+ * .vt-loading 修饰按钮时, 用按钮 currentColor 自动适配文字色。 */
+@keyframes vt-spin { to { transform: rotate(360deg); } }
+
+.vt-spinner {
+  display: inline-block;
+  position: relative;
+  width: var(--spinner-size, 26px);
+  height: var(--spinner-size, 26px);
+  flex-shrink: 0;
+}
+.vt-spinner::before,
+.vt-spinner::after {
+  content: '';
+  position: absolute; inset: 0;
+  border-radius: 50%;
+  box-sizing: border-box;
+}
+.vt-spinner::before {
+  border: var(--spinner-width, 3px) solid currentColor;
+  opacity: 0.18;
+}
+.vt-spinner::after {
+  border: var(--spinner-width, 3px) solid transparent;
+  border-top-color: currentColor;
+  border-right-color: currentColor;
+  animation: vt-spin .8s cubic-bezier(.5, .1, .5, .9) infinite;
+}
+
+/* ---------- 按钮 loading 状态 ----------
+ * 任何 .vt-tab / .vt-icon-btn / .vt-btn / .vt-filter 加 .vt-loading 都:
+ * 隐藏原内容 + 双层 spinner 居中 + 禁点。 */
+.vt-loading {
+  position: relative;
+  pointer-events: none;
+}
+.vt-loading > * { visibility: hidden; }
+.vt-loading::before,
+.vt-loading::after {
+  content: '';
+  position: absolute;
+  top: 50%; left: 50%;
+  width: 14px; height: 14px;
+  margin: -7px 0 0 -7px;
+  border-radius: 50%;
+  box-sizing: border-box;
+}
+.vt-loading::before {
+  border: 2px solid currentColor;
+  opacity: 0.22;
+}
+.vt-loading::after {
+  border: 2px solid transparent;
+  border-top-color: currentColor;
+  border-right-color: currentColor;
+  animation: vt-spin .8s cubic-bezier(.5, .1, .5, .9) infinite;
+}
+
+/* ---------- Preloader (app 首次加载遮罩) ---------- */
+.vt-preloader {
+  position: fixed; inset: 0; z-index: 10000;
+  background: var(--bg);
+  display: flex; align-items: center; justify-content: center;
+  transition: opacity .25s ease;
+}
+.vt-preloader.hide { opacity: 0; pointer-events: none; }
+.vt-preloader .vt-spinner {
+  --spinner-size: 36px;
+  --spinner-width: 3px;
+  color: var(--accent);
+}
+
+/* ---------- 主网格 ---------- */
+.vt-grid {
+  --phone-w: 320px;
+  --attr-w: 0px;
+  --rsz2-w: 0px;
+  display: grid;
+  grid-template-rows: 44px 1fr 26px;
+  grid-template-columns: var(--phone-w) 6px 1fr var(--rsz2-w) var(--attr-w);
+  grid-template-areas:
+    "nav  nav  nav  nav  nav"
+    "phn  rsz1 tree rsz2 attr"
+    "stat stat stat stat stat";
+  height: 100vh;
+  width: 100vw;
+}
+.vt-grid.attr-open {
+  --attr-w: 480px;
+  --rsz2-w: 6px;
+}
+
+/* ---------- 顶部 nav ---------- */
+.vt-nav {
+  grid-area: nav;
+  display: flex; align-items: center;
+  padding: 0 12px;
+  background: var(--bg-2);
+  border-bottom: 1px solid var(--divider);
+  gap: 8px;
+}
+.vt-nav .brand {
+  display: flex; align-items: center;
+  font-weight: 600; color: var(--fg);
+  text-decoration: none;
+  font-size: 13px;
+  gap: 6px;
+  padding-right: 12px;
+  border-right: 1px solid var(--divider);
+  margin-right: 6px;
+}
+.vt-nav .brand-icon {
+  width: 18px; height: 18px;
+}
+.vt-tabs {
+  display: flex; gap: 2px;
+}
+.vt-tab {
+  display: flex; align-items: center; gap: 4px;
+  background: transparent; border: none;
+  color: var(--fg-2);
+  padding: 6px 10px;
+  font-size: 12px;
+  cursor: pointer;
+  border-radius: 4px;
+  border: 1px solid transparent;
+}
+.vt-tab:hover { background: var(--bg-3); color: var(--fg); }
+.vt-tab.active {
+  background: var(--accent);
+  color: var(--accent-fg);
+  border-color: var(--accent);
+}
+/* 禁用态 tab: 不能去 pointer-events: none, 否则 hover 都不 fire,
+ * 用户不知道怎么启用。改成 cursor + JS 在 click 里挡, 浮动 tip 由 JS 渲染。 */
+.vt-tab.disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* 浮动提示: position: fixed + body 级别 z-index, 不受 grid stacking 影响。
+ * 禁用 tab 悬停时由 JS 显示在 tab 下方。 */
+.vt-floating-tip {
+  position: fixed;
+  background: var(--bg);
+  color: var(--fg);
+  border: 1px solid var(--warn);
+  border-left: 3px solid var(--warn);
+  border-radius: 4px;
+  padding: 8px 12px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.5;
+  max-width: 380px;
+  white-space: normal;
+  z-index: 9999;
+  box-shadow: var(--shadow);
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(-4px);
+  transition: opacity .12s, transform .12s;
+}
+.vt-floating-tip.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+.vt-tab svg { width: 14px; height: 14px; }
+
+.vt-filter {
+  display: flex; align-items: center; gap: 6px;
+  margin-left: 12px;
+  color: var(--fg-2); font-size: 12px;
+  cursor: pointer;
+  user-select: none;
+}
+.vt-filter input { cursor: pointer; }
+
+.vt-nav-spacer { flex: 1; }
+
+/* 点模式:树区提示语(未选点时显示) */
+.vt-point-hint {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: var(--fg-2);
+  font-size: 14px;
+  text-align: center;
+  padding: 24px;
+  pointer-events: none;
+}
+.vt-point-hint svg { width: 40px; height: 40px; opacity: 0.6; }
+
+/* 可见模式:网格探测步长输入。默认 inline style display:none,JS 切到可见模式才显示。 */
+.vt-step-box {
+  display: inline-flex; align-items: center; gap: 4px;
+  color: var(--fg-2); font-size: 12px;
+  user-select: none;
+  margin-right: 4px;
+}
+.vt-step-box .vt-step-label { white-space: nowrap; }
+.vt-step-box .vt-step-unit { color: var(--fg-3, var(--fg-2)); }
+.vt-step-box input {
+  width: 52px;
+  background: var(--bg);
+  color: var(--fg);
+  border: 1px solid var(--divider);
+  border-radius: 4px;
+  padding: 4px 6px;
+  font-size: 12px;
+  text-align: center;
+}
+.vt-step-box input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+/* 简单/复杂模式:整树快照高级参数(数组/深度/子项)。默认 inline style display:none。 */
+.vt-adv-box {
+  display: inline-flex; align-items: center; gap: 8px;
+  color: var(--fg-2); font-size: 12px;
+  user-select: none;
+  margin-right: 4px;
+}
+.vt-adv-box label {
+  display: inline-flex; align-items: center; gap: 4px;
+  cursor: pointer;
+}
+.vt-adv-box input {
+  width: 46px;
+  background: var(--bg);
+  color: var(--fg);
+  border: 1px solid var(--divider);
+  border-radius: 4px;
+  padding: 4px 6px;
+  font-size: 12px;
+  text-align: center;
+}
+.vt-adv-box input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.vt-icon-btn {
+  background: transparent; border: 1px solid transparent;
+  color: var(--fg-2);
+  width: 30px; height: 30px;
+  border-radius: 4px;
+  cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.vt-icon-btn:hover { background: var(--bg-3); color: var(--fg); }
+.vt-icon-btn svg { width: 16px; height: 16px; }
+
+/* ---------- 左侧: 手机预览 ---------- */
+.vt-phone {
+  grid-area: phn;
+  background: var(--bg);
+  overflow: hidden;
+  position: relative;
+  display: flex; align-items: flex-start; justify-content: center;
+  padding: 10px;
+}
+.vt-phone-stage {
+  position: relative;
+  background: var(--bg-2);
+  border: 1px solid var(--divider);
+}
+.vt-phone-screen {
+  display: block;
+  /* width/height 完全由 JS fitScreen 算 (保比例缩放), CSS 不要 max-width: 100%
+   * 否则容器窄于 JS 设的 width 时会强压宽度但高度不变, 比例失真。
+   * 容器有 overflow: hidden 兜底超出部分被裁, 不影响视觉。 */
+}
+.vt-box {
+  position: absolute;
+  box-sizing: border-box;
+  border: 1px dashed rgba(120, 120, 120, 0.45);
+  pointer-events: auto;
+  cursor: crosshair;
+}
+/* hover/selected 视觉: 不动 z-index (JS 按面积排, 小 box 必须在上才能被命中),
+ * 醒目度全靠 3px 描边 + 半透明填充 + 外发光。 */
+.vt-box.hover {
+  border: 3px solid var(--warn);
+  background: rgba(245, 158, 11, 0.22);
+  box-shadow:
+    0 0 0 1px var(--bg),                   /* 跟相邻 box 隔出 1px bg 空气 */
+    0 0 10px 2px rgba(245, 158, 11, 0.55); /* 外发光让 hover 在密集 box 堆里一眼看到 */
+}
+.vt-box.selected {
+  border: 3px solid var(--accent);
+  background: rgba(0, 122, 204, 0.18);
+  box-shadow: 0 0 0 1px var(--bg);
+}
+[data-theme="dark"] .vt-box {
+  border-color: rgba(180, 180, 180, 0.35);
+}
+
+/* ---------- 拖拽分隔条 ---------- */
+.vt-resizer {
+  background: transparent;
+  cursor: col-resize;
+  position: relative;
+  transition: background .15s;
+}
+.vt-resizer:hover, .vt-resizer.dragging {
+  background: var(--accent);
+}
+.vt-resizer-1 { grid-area: rsz1; }
+.vt-resizer-2 { grid-area: rsz2; }
+
+/* ---------- 中间: 树 ---------- */
+.vt-tree-pane {
+  grid-area: tree;
+  display: flex; flex-direction: column;
+  background: var(--bg);
+  overflow: hidden;
+  border-left: 1px solid var(--divider);
+}
+.vt-tree-toolbar {
+  display: flex; align-items: center; gap: 8px;
+  padding: 6px 10px;
+  background: var(--bg-2);
+  border-bottom: 1px solid var(--divider);
+  flex-shrink: 0;
+}
+.vt-tree-search {
+  flex: 1;
+  background: var(--bg);
+  border: 1px solid var(--divider);
+  color: var(--fg);
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  outline: none;
+}
+.vt-tree-search:focus { border-color: var(--accent); }
+.vt-tree-stats {
+  color: var(--fg-3);
+  font-size: 11px;
+  white-space: nowrap;
+}
+.vt-tree-viewport {
+  flex: 1;
+  overflow: auto;   /* 横纵都允许滚动, 长 label / 深嵌套行触发横滚 */
+  position: relative;
+}
+.vt-tree-sizer {
+  position: relative;
+  width: 100%;
+  /* minWidth 由 JS 根据最大行宽设置, 让横向滚动条出现 */
+}
+.vt-tree-rows {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;   /* sizer.minWidth 由 JS 撑到最长行宽; rows 跟着 sizer 100%, 行的 hover bg 自动撑满横向滚动区 */
+  /* translateY set by JS for virtual offset */
+}
+/* 树节点行: 用 CSS var --depth 控制缩进, ::before 画每层垂直引导线,
+ * ::after 画到父节点的水平短线 (类似 zTree/uiautomatorviewer 的层级线)。 */
+.vt-row {
+  --depth: 0;
+  --indent: 16px;
+  position: relative;
+  height: 26px;
+  line-height: 26px;
+  display: flex; align-items: center;
+  white-space: nowrap;
+  cursor: pointer;
+  padding-left: calc(var(--depth) * var(--indent) + 4px);
+  padding-right: 8px;
+  font-size: 12px;
+  color: var(--fg-2);
+  border-left: 2px solid transparent;
+  box-sizing: border-box;
+}
+/* 垂直引导线: 用 background+mask 做出与横向 border-dashed 一致的虚线。
+ *   background = 横向条纹 (3px 实/3px 空) 在 Y 方向重复 → 提供虚线节奏
+ *   mask = 纵向窗口 (x=7..8 实, 其他透明) 在 X 方向每 indent 重复 → 限定线只出现在每深度列
+ *   合成 = 每深度列上一条竖向 3-on/3-off 虚线 */
+.vt-row::before {
+  content: '';
+  position: absolute;
+  left: 4px;
+  top: 0; bottom: 0;
+  width: calc(var(--depth) * var(--indent));
+  background: repeating-linear-gradient(
+    to bottom,
+    var(--divider) 0, var(--divider) 3px,
+    transparent 3px, transparent 6px
+  );
+  -webkit-mask: repeating-linear-gradient(
+    to right,
+    transparent 0, transparent 7px,
+    #000 7px, #000 8px,
+    transparent 8px, transparent var(--indent)
+  );
+          mask: repeating-linear-gradient(
+    to right,
+    transparent 0, transparent 7px,
+    #000 7px, #000 8px,
+    transparent 8px, transparent var(--indent)
+  );
+  pointer-events: none;
+  opacity: 0.85;
+}
+/* 父连接横线: 从父深度的垂直线 → 本行 tick, 仅非根节点 */
+.vt-row.has-parent::after {
+  content: '';
+  position: absolute;
+  left: calc((var(--depth) - 1) * var(--indent) + 12px);
+  top: 13px;
+  width: calc(var(--indent) - 8px);
+  border-top: 1px dashed var(--divider);
+  pointer-events: none;
+  opacity: 0.7;
+}
+.vt-row:hover {
+  background: var(--bg-2);
+  color: var(--fg);
+}
+.vt-row.hover-from-box {
+  background: var(--bg-3);
+  color: var(--fg);
+  border-left-color: var(--warn);
+}
+.vt-row.selected {
+  background: var(--chip-bg);
+  color: var(--fg);
+  border-left-color: var(--accent);
+}
+.vt-row.match {
+  background: rgba(245, 158, 11, 0.12);
+}
+.vt-tick {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px; height: 16px;
+  color: var(--fg-2);
+  margin-right: 4px;
+  flex-shrink: 0;
+  border-radius: 3px;
+  position: relative;
+  z-index: 1;  /* 盖住 ::before 的引导线, 让三角更清晰 */
+  background: var(--bg);
+  transition: background .12s, color .12s;
+}
+.vt-tick svg {
+  width: 13px;
+  height: 13px;
+}
+.vt-tick.clickable { cursor: pointer; }
+.vt-tick.clickable:hover {
+  background: var(--accent);
+  color: var(--accent-fg);
+}
+.vt-tick.leaf {
+  /* 叶子节点占位不显字, 让 .vt-type-icon 接管视觉 */
+  background: transparent;
+  pointer-events: none;
+}
+
+/* 控件类型占位图标: 跟 tick 同 14×14, 让文字纵向对齐 */
+.vt-type-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px; height: 14px;
+  margin-right: 6px;
+  flex-shrink: 0;
+  color: var(--fg-2);
+  position: relative;
+  z-index: 1;
+  background: var(--bg);
+}
+.vt-type-icon svg {
+  width: 13px; height: 13px;
+}
+.vt-type-icon.placeholder {
+  font-size: 13px;
+  line-height: 1;
+  color: var(--fg-3);
+  opacity: 0.6;
+}
+/* 容器节点: 文件夹图标 (用 warn 色跟普通 type 图标区分开) */
+.vt-type-icon.folder {
+  color: var(--warn);
+}
+/* hover/选中时图标也跟着 row 上色 */
+.vt-row:hover .vt-type-icon,
+.vt-row.selected .vt-type-icon {
+  background: transparent;
+}
+.vt-type {
+  color: var(--fg);
+  font-weight: 500;
+  flex-shrink: 0;
+}
+.vt-type.clickable {
+  background: var(--success);
+  color: #fff;
+  padding: 0 6px;
+  border-radius: 3px;
+  font-size: 11px;
+  line-height: 18px;
+  display: inline-block;
+  font-weight: normal;
+}
+.vt-label {
+  display: inline-block;
+  margin-left: 8px;
+  color: var(--fg-3);
+  flex-shrink: 0;
+  /* 不再截断: 完整 text/desc 显示, 长 label 让树横向滚动 (sizer.minWidth 由 JS 撑开) */
+}
+.vt-row .vt-label mark {
+  background: var(--warn);
+  color: #fff;
+  border-radius: 2px;
+  padding: 0 1px;
+}
+
+/* ---------- 右侧: 属性面板 ---------- */
+.vt-attr {
+  grid-area: attr;
+  background: var(--bg);
+  border-left: 1px solid var(--divider);
+  overflow: hidden;
+  display: flex; flex-direction: column;
+  transition: width .15s;
+}
+.vt-grid:not(.attr-open) .vt-attr {
+  display: none;
+}
+.vt-attr-header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 8px 12px;
+  background: var(--bg-2);
+  border-bottom: 1px solid var(--divider);
+  font-weight: 600;
+  flex-shrink: 0;
+}
+.vt-attr-header .vt-attr-title { font-size: 13px; }
+.vt-attr-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 8px 10px 12px;
+}
+.vt-attr-footer {
+  flex-shrink: 0;
+  padding: 10px 12px;
+  background: var(--bg-2);
+  border-top: 1px solid var(--divider);
+  display: flex; flex-direction: column;
+  gap: 10px;
+}
+.vt-section-title {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--fg-3);
+  margin: 14px 0 4px;
+  font-weight: 600;
+  padding: 0 2px;
+}
+.vt-section-title:first-child { margin-top: 4px; }
+/* 扁平列表: 每行只有底部 1px 分隔线, 无外边框/背景/嵌套盒子。
+ * key / input / 加号 通过列宽 + 颜色区分, 不靠盒子框 */
+.vt-attr-row {
+  display: flex;
+  align-items: center;
+  height: 32px;
+  border-bottom: 1px solid var(--divider);
+}
+.vt-attr-row:last-child { border-bottom: none; }
+.vt-attr-row .vt-attr-key {
+  color: var(--fg-3);
+  padding: 0 10px 0 0;
+  font-size: 11px;
+  white-space: nowrap;
+  /* 加宽: 容纳 中文 + 英文方法名 (最长 longClickable / maxTextLength 13 字符 monospace) */
+  width: 140px;
+  text-align: right;
+  flex-shrink: 0;
+  user-select: none;
+}
+.vt-attr-row .vt-attr-key-en {
+  margin-left: 6px;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 10px;
+  opacity: 0.7;
+}
+.vt-attr-row input.vt-attr-input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  color: var(--fg);
+  padding: 0 6px;
+  font-size: 12px;
+  outline: none;
+  min-width: 0;
+  height: 100%;
+}
+.vt-attr-row input.vt-attr-input:focus {
+  background: var(--bg-2);
+}
+.vt-attr-row .vt-attr-add {
+  background: transparent;
+  border: none;
+  color: var(--fg-3);
+  cursor: pointer;
+  padding: 0 12px;
+  font-size: 16px;
+  line-height: 1;
+  height: 100%;
+  font-weight: 600;
+}
+.vt-attr-row .vt-attr-add:hover { color: var(--accent); background: var(--bg-2); }
+
+/* 匹配模式切换(= 精确 / ~ 包含 / .* 正则),在 + 左侧。点击循环。 */
+.vt-attr-row .vt-attr-mode {
+  background: var(--bg-3);
+  border: 1px solid var(--divider);
+  color: var(--fg-2);
+  cursor: pointer;
+  min-width: 28px;
+  padding: 2px 6px;
+  margin-right: 2px;
+  font-size: 12px;
+  line-height: 1.4;
+  font-weight: 600;
+  border-radius: 4px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+.vt-attr-row .vt-attr-mode:hover { color: var(--accent); border-color: var(--accent); }
+/* 点击瞬间 flash 一下作反馈, 220ms 后恢复 (因为 + 不再保留 toggle 状态) */
+.vt-attr-row .vt-attr-add.flash {
+  background: var(--accent);
+  color: var(--accent-fg);
+  transition: background .12s ease-out, color .12s ease-out;
+}
+
+
+/* Footer code preview + actions */
+.vt-code {
+  background: var(--bg);
+  border: 1px solid var(--divider);
+  border-radius: 4px;
+  padding: 8px 12px;
+  font-family: "SF Mono", "Monaco", "Consolas", monospace;
+  font-size: 12px;
+  line-height: 2;                 /* 给换行 chip 留充足纵向空气, 避免上下行绿底粘连 */
+  color: var(--fg);
+  word-break: break-all;
+  min-height: 72px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+.vt-code a {
+  color: var(--fg);
+  text-decoration: none;
+}
+.vt-code a.attr-chip {
+  background: var(--success);
+  color: #fff;
+  padding: 2px 7px;
+  border-radius: 4px;
+  margin: 2px 2px;                /* 纵向也留 2px, 跟上下行 chip 之间至少 4px 空隙 */
+  cursor: pointer;
+  display: inline-block;
+  font-size: 11px;
+  line-height: 1.3;               /* chip 自身行高紧凑, 跟容器行高解耦 */
+  vertical-align: middle;
+}
+.vt-code a.attr-chip:hover { opacity: 0.85; }
+
+.vt-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.vt-actions-right {
+  display: flex;
+  gap: 6px;
+}
+
+/* 查找模式 segmented control: 比单按钮 toggle 视觉更明确 */
+.vt-segmented {
+  display: inline-flex;
+  border: 1px solid var(--divider);
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--bg);
+}
+.vt-segmented button {
+  background: transparent;
+  border: none;
+  border-right: 1px solid var(--divider);
+  color: var(--fg-2);
+  padding: 6px 12px;
+  font-size: 12px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background .1s, color .1s;
+}
+.vt-segmented button:last-child { border-right: none; }
+.vt-segmented button:hover:not(.active) {
+  background: var(--bg-2);
+  color: var(--fg);
+}
+.vt-segmented button.active {
+  background: var(--accent);
+  color: var(--accent-fg);
+  font-weight: 600;
+}
+
+.vt-btn {
+  background: var(--bg);
+  border: 1px solid var(--divider);
+  color: var(--fg);
+  padding: 6px 14px;
+  font-size: 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center;
+  gap: 4px;
+  transition: background .1s;
+}
+.vt-btn:hover { background: var(--bg-3); }
+.vt-btn-primary { background: var(--accent); color: var(--accent-fg); border-color: var(--accent); }
+.vt-btn-primary:hover { background: var(--accent); opacity: 0.85; }
+.vt-btn-success { background: var(--success); color: #fff; border-color: var(--success); }
+.vt-btn-danger { background: transparent; color: var(--danger); border-color: var(--danger); }
+.vt-btn-danger:hover { background: var(--danger); color: #fff; }
+.vt-btn-warn { background: var(--warn); color: #fff; border-color: var(--warn); }
+.vt-btn svg { width: 12px; height: 12px; }
+.vt-btn.disabled { opacity: 0.5; cursor: not-allowed; pointer-events: none; }
+
+/* ---------- 底部状态栏 ---------- */
+.vt-status {
+  grid-area: stat;
+  display: flex; align-items: center; gap: 14px;
+  padding: 0 12px;
+  background: var(--accent);
+  color: var(--accent-fg);
+  font-size: 11px;
+  overflow: hidden;
+}
+.vt-status-item {
+  display: inline-flex; align-items: center; gap: 4px;
+  white-space: nowrap;
+}
+.vt-status-item svg { width: 12px; height: 12px; opacity: 0.85; }
+.vt-status-spacer { flex: 1; }
+.vt-status .esc-hint {
+  color: rgba(255,255,255,0.75);
+  font-style: italic;
+}
+
+/* ---------- 筛选态 toolbar (替换搜索栏) ---------- */
+.vt-filter-bar {
+  display: none;   /* 默认隐藏, JS 加 .vt-tree-toolbar.filtering 时切换 */
+  flex: 1;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.vt-tree-toolbar.filtering > .vt-tree-search,
+.vt-tree-toolbar.filtering > #vt_tree_expand_all,
+.vt-tree-toolbar.filtering > #vt_tree_collapse_all {
+  display: none;
+}
+.vt-tree-toolbar.filtering > .vt-filter-bar {
+  display: flex;
+}
+.vt-filter-code {
+  flex: 1;
+  min-width: 0;
+  color: var(--warn);
+  font-family: "SF Mono", "Consolas", monospace;
+  font-size: 11px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.vt-filter-count {
+  color: var(--accent);
+  font-size: 11px;
+  white-space: nowrap;
+  padding: 0 6px;
+  background: var(--chip-bg);
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+.vt-icon-btn-danger { color: var(--danger); }
+.vt-icon-btn-danger:hover { background: var(--danger); color: #fff; }
+
+/* ---------- 弹窗: XML 辅助 ---------- */
+.vt-xml-popup {
+  position: fixed;
+  /* right 由 JS 根据 attr panel 是否开/宽度动态算, 不再硬贴右边盖住属性面板 */
+  right: 8px;
+  bottom: 34px;
+  width: 460px;
+  max-width: 90vw;
+  height: 62vh;
+  max-height: 720px;
+  background: var(--bg);
+  border: 1px solid var(--divider);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  z-index: 95;
+  display: flex; flex-direction: column;
+  overflow: hidden;
+}
+.vt-xml-popup-header {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 10px 14px;
+  background: var(--bg-2);
+  border-bottom: 1px solid var(--divider);
+  flex-shrink: 0;
+}
+.vt-xml-popup-header .title {
+  font-weight: 600; font-size: 13px;
+  color: var(--fg);
+}
+.vt-xml-popup-header .node-type {
+  color: var(--accent);
+  font-family: "SF Mono", "Consolas", monospace;
+  margin-left: 6px;
+  font-size: 12px;
+}
+.vt-xml-popup-header .hint {
+  font-size: 11px;
+  color: var(--fg-3);
+  margin-left: 10px;
+}
+.vt-xml-body {
+  flex: 1;
+  overflow: auto;
+  padding: 6px 6px;
+  font-family: "SF Mono", "Consolas", monospace;
+  font-size: 12px;
+  line-height: 1.6;
+}
+/* 每个属性独占一行, 整行可悬停可点, 即使值为空也列出来供复制 */
+.vt-xml-line {
+  display: flex;
+  align-items: baseline;
+  padding: 4px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background .12s;
+  white-space: nowrap;
+}
+.vt-xml-line:hover {
+  background: var(--bg-2);
+}
+.vt-xml-line .copy-hint {
+  margin-left: auto;
+  padding-left: 12px;
+  font-size: 10px;
+  color: var(--fg-3);
+  opacity: 0;
+  transition: opacity .12s;
+  font-family: -apple-system, "PingFang SC", sans-serif;
+}
+.vt-xml-line:hover .copy-hint { opacity: 1; }
+.vt-xml-line .indent { color: var(--fg-3); margin-right: 4px; }
+.vt-xml-attr {
+  color: var(--warn);
+  font-weight: 500;
+}
+.vt-xml-eq {
+  color: var(--fg-3);
+  margin: 0 1px;
+}
+.vt-xml-val {
+  color: var(--success);
+}
+.vt-xml-line.empty .vt-xml-val {
+  opacity: 0.45;
+  font-style: italic;
+}
+.vt-xml-tag-line {
+  padding: 4px 10px;
+  color: var(--accent);
+  cursor: pointer;
+  border-radius: 4px;
+  display: flex;
+  align-items: baseline;
+  font-weight: 600;
+}
+.vt-xml-tag-line:hover { background: var(--bg-2); }
+.vt-xml-tag-line .copy-hint {
+  margin-left: auto;
+  font-size: 10px;
+  color: var(--fg-3);
+  opacity: 0;
+  transition: opacity .12s;
+  font-family: -apple-system, "PingFang SC", sans-serif;
+  font-weight: 400;
+}
+.vt-xml-tag-line:hover .copy-hint { opacity: 1; }
+.vt-xml-close-line {
+  padding: 4px 10px;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* ---------- 弹窗: 属性编辑 ---------- */
+.vt-editor {
+  position: fixed;
+  background: var(--bg);
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  box-shadow: var(--shadow);
+  padding: 8px;
+  z-index: 100;
+  min-width: 260px;
+}
+.vt-editor-header {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: 6px;
+  font-size: 12px;
+}
+.vt-editor-header .title { font-weight: 600; color: var(--fg); }
+.vt-editor-row {
+  display: flex; gap: 4px;
+}
+.vt-editor-row input {
+  flex: 1;
+  background: var(--bg-2);
+  border: 1px solid var(--divider);
+  color: var(--fg);
+  padding: 4px 8px;
+  font-size: 12px;
+  border-radius: 4px;
+  outline: none;
+}
+.vt-editor-row input:focus { border-color: var(--accent); }
+
+/* ---------- Toast ---------- */
+.vt-toast {
+  position: fixed;
+  right: 16px; bottom: 40px;
+  background: var(--bg);
+  border: 1px solid var(--divider);
+  border-left: 3px solid var(--success);
+  border-radius: 4px;
+  padding: 8px 14px;
+  font-size: 12px;
+  color: var(--fg);
+  box-shadow: var(--shadow);
+  z-index: 110;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity .2s, transform .2s;
+  pointer-events: none;   /* 永远不挡按钮: 显示/隐藏/淡出过程中都不接收点击事件 */
+}
+.vt-toast.show { opacity: 1; transform: translateY(0); }
+.vt-toast.error { border-left-color: var(--danger); }
+
+/* ---------- 滚动条 ---------- */
+::-webkit-scrollbar {
+  width: 8px; height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--divider);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--fg-3);
+}
+
+/* ---------- 加载遮罩在 tree-viewport 上 ---------- */
+.vt-loading-overlay {
+  position: absolute; inset: 0;
+  background: rgba(255, 255, 255, 0.55);
+  -webkit-backdrop-filter: blur(2px);
+          backdrop-filter: blur(2px);
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  gap: 14px;
+  z-index: 5;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity .18s;
+}
+[data-theme="dark"] .vt-loading-overlay {
+  background: rgba(20, 20, 20, 0.55);
+}
+.vt-loading-overlay.show { opacity: 1; pointer-events: auto; }
+.vt-loading-overlay .vt-spinner {
+  --spinner-size: 44px;
+  --spinner-width: 4px;
+  color: var(--accent);
+}
+.vt-loading-overlay .label {
+  font-size: 12px;
+  color: var(--fg);
+  background: var(--bg);
+  padding: 5px 14px;
+  border-radius: 14px;
+  border: 1px solid var(--divider);
+  font-weight: 500;
+  box-shadow: var(--shadow);
+}
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 1100px) {
+  .vt-grid {
+    --phone-w: 260px;
+  }
+  .vt-grid.attr-open {
+    --attr-w: 380px;
+  }
+}

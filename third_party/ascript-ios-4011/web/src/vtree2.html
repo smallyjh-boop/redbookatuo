@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>节点树 | AScript</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  <!-- 防闪屏: 主题在 CSS 加载前就生效 -->
+  <script>
+    (function () {
+      var s = localStorage.getItem('screen_theme');
+      var t = (s === 'light' || s === 'dark') ? s
+            : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+
+  <link rel="icon" href="../assets/img/brand/favicon.png" type="image/png">
+  <link rel="stylesheet" href="../css/viewtree/vtree-v2.css">
+</head>
+
+<body>
+
+  <!-- 预加载遮罩 -->
+  <div id="vt_preloader" class="vt-preloader">
+    <div class="vt-spinner"></div>
+  </div>
+
+  <!-- 主网格 -->
+  <div class="vt-grid">
+
+    <!-- ============ 顶部 nav ============ -->
+    <nav class="vt-nav">
+      <a class="brand" href="./vtree.html" title="刷新页面">
+        <img src="../assets/img/brand/favicon.png" class="brand-icon" alt="">
+        <span>节点树工具</span>
+      </a>
+
+      <!-- iOS:排除系统不适用,隐藏(JS 仍读 .checked,避免 null) -->
+      <label class="vt-filter" id="vt_filter_wrap" style="display:none;">
+        <input type="checkbox" id="vt_filter_system">
+      </label>
+
+      <div class="vt-tabs">
+        <button class="vt-tab active" data-mode="0"
+                title="简单 — deviceElement 焦点窗口,自动跨进程,日常推荐(快 ~0.3s)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><line x1="3" y1="12" x2="9" y2="12"/><line x1="15" y1="12" x2="21" y2="12"/></svg>
+          <span>简单模式</span>
+        </button>
+        <button class="vt-tab" data-mode="2"
+                title="复杂 — 网格多窗口合并,浮层+跨进程全要(较慢 ~0.5-1s)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="18" r="3"/><path d="M18 9v3a3 3 0 0 1-3 3H9M9 18H6"/></svg>
+          <span>复杂模式</span>
+        </button>
+        <button class="vt-tab" data-mode="3"
+                title="可见 — 屏幕网格打点只取可见控件,大列表(微信)秒回(扁平、无关系、漏小控件)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z"/><circle cx="12" cy="12" r="3"/></svg>
+          <span>可见模式</span>
+        </button>
+        <button class="vt-tab" data-mode="1"
+                title="点选模式 — 在左侧截图上点一下,直接取该点的控件(零 dump)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><line x1="12" y1="2" x2="12" y2="6"/><line x1="12" y1="18" x2="12" y2="22"/><line x1="2" y1="12" x2="6" y2="12"/><line x1="18" y1="12" x2="22" y2="12"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg>
+          <span>点选模式</span>
+        </button>
+      </div>
+
+      <div class="vt-nav-spacer"></div>
+
+      <!-- 可见模式:网格探测步长(px)。JS 仅在可见模式显示;回车 / 失焦应用并重新探测。 -->
+      <label class="vt-step-box" id="vt_step_box" style="display:none;"
+             title="可见模式网格探测步长(px):越小越全越慢(密集会自动放宽时间预算)。回车应用">
+        <span class="vt-step-label">步长</span>
+        <input type="number" id="vt_step_input" min="8" max="200" step="2" value="40">
+        <span class="vt-step-unit">px</span>
+      </label>
+
+      <!-- 简单/复杂模式:整树快照高级参数。JS 仅在简单/复杂模式显示;空=不限(∞)。回车 / 失焦应用。 -->
+      <!-- 注:maxArrayCount(数组)实测无效已移除;深度/子项有效(子项=20 微信 2s 回)。后端 maxArrayCount 管线保留。 -->
+      <div class="vt-adv-box" id="vt_adv_box" style="display:none;">
+        <label title="maxDepth:树最大深度。空=不限(∞)">
+          <span>最大深度</span><input type="number" id="vt_adv_depth" min="0" step="1" placeholder="∞">
+        </label>
+        <label title="maxChildren:每个节点子节点上限。默认 30(大列表提速);清空=不限(∞)">
+          <span>最大子项</span><input type="number" id="vt_adv_children" min="0" step="10" placeholder="∞" value="30">
+        </label>
+      </div>
+
+      <button class="vt-icon-btn" id="vt_btn_refresh" title="刷新 (Cmd/Ctrl+R 也行)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+      </button>
+      <button class="vt-icon-btn" id="vt_btn_theme" title="切换主题 (auto / light / dark)">
+        <svg id="vt_theme_icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="9"/><path d="M12 3v18"/>
+        </svg>
+      </button>
+    </nav>
+
+    <!-- ============ 左侧手机预览 ============ -->
+    <section class="vt-phone" id="vt_phone">
+      <div class="vt-phone-stage" id="vt_phone_stage">
+        <img id="vt_screen" class="vt-phone-screen" alt="screen">
+      </div>
+    </section>
+
+    <!-- ============ 分隔条 ============ -->
+    <div class="vt-resizer vt-resizer-1" title="拖动调整宽度"></div>
+
+    <!-- ============ 中间树 ============ -->
+    <section class="vt-tree-pane">
+      <div id="vt_tree_toolbar" class="vt-tree-toolbar">
+        <!-- 默认搜索栏 -->
+        <input id="vt_tree_search" class="vt-tree-search" placeholder="搜索 text / id / desc / type (Esc 清空)" type="text">
+        <button class="vt-icon-btn" id="vt_tree_expand_all" title="全部展开">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="7 13 12 18 17 13"/><polyline points="7 6 12 11 17 6"/></svg>
+        </button>
+        <button class="vt-icon-btn" id="vt_tree_collapse_all" title="全部折叠">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="17 11 12 6 7 11"/><polyline points="17 18 12 13 7 18"/></svg>
+        </button>
+
+        <!-- 筛选态: 测试后替换搜索栏, 显示选择器+命中数 -->
+        <div id="vt_filter_bar" class="vt-filter-bar">
+          <button class="vt-icon-btn vt-icon-btn-danger" id="vt_filter_clear" title="清除筛选, 恢复完整树">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+          <span class="vt-filter-code" id="vt_filter_code"></span>
+          <span class="vt-filter-count" id="vt_filter_count"></span>
+          <button class="vt-icon-btn" id="vt_filter_copy" title="复制选择器">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          </button>
+        </div>
+
+        <!-- 点模式:清除按钮(JS 仅点模式且有结果时显示) -->
+        <button class="vt-icon-btn vt-icon-btn-danger" id="vt_point_clear" title="清除,重新点选" style="display:none;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+
+        <span id="vt_tree_stats" class="vt-tree-stats">0 节点</span>
+      </div>
+      <div id="vt_tree_viewport" class="vt-tree-viewport">
+        <div id="vt_tree_sizer" class="vt-tree-sizer">
+          <div id="vt_tree_rows" class="vt-tree-rows"></div>
+        </div>
+        <div id="vt_loading" class="vt-loading-overlay">
+          <div class="vt-spinner"></div>
+          <span class="label">加载控件树...</span>
+        </div>
+        <!-- 点模式:提示语(JS 仅点模式未选点时显示) -->
+        <div id="vt_point_hint" class="vt-point-hint" style="display:none;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><line x1="12" y1="2" x2="12" y2="6"/><line x1="12" y1="18" x2="12" y2="22"/><line x1="2" y1="12" x2="6" y2="12"/><line x1="18" y1="12" x2="22" y2="12"/></svg>
+          <span>点击左侧截图上的位置,获取该点的控件</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 第二个分隔条 (tree ↔ attr) ============ -->
+    <div class="vt-resizer vt-resizer-2" title="拖动调整属性面板宽度"></div>
+
+    <!-- ============ 右侧属性面板 ============ -->
+    <aside id="vt_attr" class="vt-attr" hidden>
+      <div class="vt-attr-header">
+        <span class="vt-attr-title">属性 & 选择器</span>
+        <button class="vt-icon-btn" id="vt_attr_close" title="关闭 (Esc)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <div class="vt-attr-body">
+        <!-- iOS:XPath 全局搜索已取消,隐藏(保留元素避免 JS null) -->
+        <div class="vt-attr-row" style="display:none;">
+          <input id="p_i_xpath" class="vt-attr-input" type="text">
+          <button id="p_add_xpath" class="vt-attr-add">+</button>
+        </div>
+
+        <div class="vt-section-title">基础属性</div>
+        <div id="vt_basic_grid"></div>
+
+        <div class="vt-section-title">事件属性</div>
+        <div id="vt_event_grid"></div>
+
+        <div class="vt-section-title">关系</div>
+        <div id="vt_relation_grid"></div>
+
+        <div class="vt-section-title">动作</div>
+        <div id="vt_action_grid"></div>
+
+        <div class="vt-section-title">查找方式</div>
+        <div id="vt_find_grid">
+          <!-- 等待查找:生成 .find(ms) 尾巴。默认 3000ms。空/0 = 不等待 .find() -->
+          <div class="vt-attr-row" title="等待控件出现的最长毫秒数 → 生成 .find(ms);空/0 = .find() 不等待">
+            <span class="vt-attr-key">等待查找<span class="vt-attr-key-en">timeout ms</span></span>
+            <input id="p_i_findwait" class="vt-attr-input" type="number" min="0" step="500" value="0">
+          </div>
+        </div>
+      </div>
+
+      <div class="vt-attr-footer">
+        <div class="vt-code" id="vt_code"></div>
+        <div class="vt-actions">
+          <div class="vt-segmented" role="group" aria-label="查找模式">
+            <button id="vt_find_one" class="active" title="找到第一个匹配后停止">查找一个</button>
+            <button id="vt_find_all" title="返回所有匹配">查找全部</button>
+          </div>
+          <div class="vt-actions-right">
+            <button class="vt-btn vt-btn-danger" id="vt_btn_reset" title="清空选择器">重置</button>
+            <button class="vt-btn vt-btn-success" id="vt_btn_copy" title="复制选择器代码">复制</button>
+            <button class="vt-btn vt-btn-primary" id="vt_btn_try" title="按当前选择器筛选树">测试</button>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ============ 底部状态栏 ============ -->
+    <div class="vt-status">
+      <span class="vt-status-item" title="控件总数">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="6" x2="12" y2="12"/><line x1="12" y1="12" x2="16" y2="14"/></svg>
+        总数 <strong id="vt_total">0</strong>
+      </span>
+      <span class="vt-status-item" title="本次 dump/检索耗时">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 7 12 12 15 14"/></svg>
+        耗时 <strong id="vt_cost">-</strong>
+      </span>
+      <span class="vt-status-item" title="当前应用">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+        <span id="vt_app_name">-</span>
+      </span>
+      <span class="vt-status-item" title="当前 Activity">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="2" width="18" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+        <span id="vt_view">-</span>
+      </span>
+      <span class="vt-status-item" title="分辨率">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 14 10 14 10 20"/><polyline points="20 10 14 10 14 4"/><line x1="14" y1="10" x2="21" y2="3"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+        <span id="vt_pixels">-</span>
+      </span>
+      <span class="vt-status-item" title="当前控件中心坐标">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="2"/></svg>
+        <span id="vt_viewcenter">-</span>
+      </span>
+      <div class="vt-status-spacer"></div>
+      <span class="esc-hint" id="vt_esc_hint" style="display:none;">Esc 关闭属性面板 · Ctrl+F 搜索 · 1/2/3/4 切模式</span>
+    </div>
+
+  </div><!-- /.vt-grid -->
+
+  <!-- ============ XPath 节点属性辅助弹窗 ============ -->
+  <div id="vt_xml_popup" class="vt-xml-popup" style="display:none;">
+    <div class="vt-xml-popup-header">
+      <span>
+        <span class="title">XPath 属性辅助</span>
+        <span class="node-type" id="vt_xml_node_type">-</span>
+        <span class="hint">点击任意属性复制 XPath 片段 (@key='value')</span>
+      </span>
+      <button class="vt-icon-btn" id="vt_xml_close" title="关闭 (Esc)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div id="vt_xml_body" class="vt-xml-body"></div>
+  </div>
+
+  <!-- ============ 属性 chip 编辑器 ============ -->
+  <div id="vt_editor" class="vt-editor" style="display:none;">
+    <div class="vt-editor-header">
+      <span class="title" id="vt_editor_title"></span>
+      <span>
+        <button class="vt-btn vt-btn-danger" id="vt_editor_del" style="padding:2px 8px;font-size:11px;">删除</button>
+        <button class="vt-icon-btn" id="vt_editor_close" title="关闭">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </span>
+    </div>
+    <div class="vt-editor-row">
+      <input id="vt_editor_input" type="text">
+      <button class="vt-btn vt-btn-primary" id="vt_editor_submit" style="padding:4px 10px;">✓</button>
+    </div>
+  </div>
+
+  <!-- ============ Toast ============ -->
+  <div id="vt_toast" class="vt-toast"></div>
+
+  <!-- ============ 禁用 tab 悬停浮动提示 (告诉用户怎么启用) ============ -->
+  <div id="vt_floating_tip" class="vt-floating-tip"></div>
+
+  <!-- ============ 依赖 ============ -->
+  <script src="../js/utils/baseurl.js"></script>
+  <!-- 快速迭代:?api=http://设备IP:9096 → 从 Mac 本地服务打开页面,API 仍打设备(设备 CORS=*) -->
+  <script>(function(){var u=new URLSearchParams(location.search).get('api');if(u){baseUrl=u;}})();</script>
+  <script src="../static/libs/jquery/jquery.min.js"></script>
+  <script src="../js/editor/editor_theme.js"></script>
+  <script src="../js/viewtree/vtree-v2.js"></script>
+</body>
+</html>

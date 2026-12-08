@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+
+<head>
+  <!-- 必须的 meta 标签 -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+  <meta name="renderer" content="webkit">
+  <meta name="description" content="">
+  <meta name="author" content="Webpixels">
+
+  <!-- Bootstrap 的 CSS 文件 -->
+  <link rel="stylesheet" href="/static/libs/bootstrap/css/bootstrap.min.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="/static/libs/bootstrap-icons/font/bootstrap-icons.css">
+  <title>Hello, world!</title>
+
+  <script src="/static/libs/jquery/jquery.min.js"></script>
+  <script src="/static/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+  <style>
+    .color_item_xy_color::placeholder {
+      font-size: small;
+      color: gainsboro;
+    }
+  </style>
+
+</head>
+
+<body class="container-fluid" style="padding: 0px; margin: 0px;">
+  <div class="plug-list-con-header row col-12"
+    >
+    <span id="title" class="col-auto text-primary" style=" font-size: small; padding: 5px;">二值化</span>
+    <span class="col-auto  mr-auto" style="font-size:smaller;">又称阈值处理,先灰度图,将超过阈值图像区域填黑,其余填白(可反转)</span>
+  </div>
+  <div class="row col-12" style="width: 100%; height: 100%; padding: 0px; margin: 0px;">
+    <img id="img_des" src="/static/img/ico/favicon.png" class=""
+      style="width: 100%;height: 40vh;object-fit:contain;" />
+
+      <div class="input-group m-1">
+        <div class="input-group-prepend">
+          <span class="input-group-text">阀值:</span>
+        </div>
+        <div class="form-control" style="padding: 0px; margin: 0px;">
+          <span class="input-group-text" style="border: none; background-color: white;" ><input type="range" class="custom-range " id="threshold_num" max="255" min="0"></span>
+        </div>
+
+        <div class="input-group-append">
+          <span class="input-group-text" style="min-width: 100px;">
+             <span id="threshold_no"></span><span id="loading" class="spinner-border spinner-border-sm ml-3" role="status" aria-hidden="true"></span>
+          </span>
+          
+        </div>
+        <!-- <input type="text" class="form-control" placeholder="" aria-label="Example text with button addon" aria-describedby="button-addon1"> -->
+      </div>
+
+      <div class="input-group m-1">
+        <div class="input-group-prepend">
+          <span class="input-group-text">黑白反转:</span>
+        </div>
+        <div class="input-group-append">
+          <div class="input-group-text">
+            <input id="threshold_inv" type="checkbox" aria-label="Checkbox for following text input">
+          </div>
+        </div>
+
+        <button id="threshold_submit" type="button" class="btn btn-success">添加</button>
+      </div>
+
+  </div>
+
+  <div style="display: none;">
+
+  </div>
+  <!-- Bootstrap 的 JS 文件 -->
+  <script src="/static/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="./gpapi.js"></script>
+  <script src="/static/js/editor/editor_theme.js"></script>
+
+</body>

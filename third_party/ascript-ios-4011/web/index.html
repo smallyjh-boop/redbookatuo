@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="AScript - iOS 脚本工具">
+    <title>AScript - Welcome</title>
+    <script>
+        (function() {
+            var s = localStorage.getItem('screen_theme');
+            var t = (s === 'light' || s === 'dark') ? s : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+            document.documentElement.setAttribute('data-theme', t);
+        })();
+    </script>
+    <link rel="icon" href="/static/img/ico/favicon.png" type="image/png">
+    <link rel="stylesheet" href="/static/libs/quickwebsite/quick-website.css" id="stylesheet">
+    <link rel="stylesheet" href="/static/libs/bootstrap-icons/font/bootstrap-icons.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background: #08080e;
+            color: #e0e0e0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        [data-theme="light"] body {
+            background: #f0f2f5;
+            color: #1a1a2e;
+        }
+
+        #starfield {
+            position: fixed; inset: 0; z-index: 0;
+        }
+
+        [data-theme="light"] #starfield { opacity: 0.12; }
+
+        .page {
+            position: relative; z-index: 1;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .hero {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            padding: 0 6vw;
+            gap: 5vw;
+        }
+
+        .hero-left {
+            flex: 1;
+            max-width: 48%;
+        }
+
+        .hero-logo {
+            display: flex;
+            align-items: center;
+            gap: 1.2vw;
+            margin-bottom: 1.5vh;
+        }
+
+        .hero-logo img {
+            width: clamp(36px, 4vw, 60px);
+            border-radius: 18%;
+        }
+
+        .hero-logo-text {
+            font-size: clamp(28px, 3.5vw, 56px);
+            font-weight: 700;
+            letter-spacing: -1px;
+        }
+
+        .hero-greeting {
+            font-size: clamp(14px, 1.2vw, 20px);
+            opacity: 0.35;
+            margin-bottom: 4vh;
+        }
+
+        .hero-tagline {
+            font-size: clamp(16px, 1.8vw, 28px);
+            color: #007acc;
+            font-weight: 600;
+            margin-bottom: 2vh;
+        }
+
+        .hero-sub {
+            font-size: clamp(13px, 1.05vw, 16px);
+            opacity: 0.45;
+            line-height: 1.8;
+            margin-bottom: 3vh;
+            max-width: 36vw;
+        }
+
+        .hero-features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.2vh 2vw;
+            margin-bottom: 4vh;
+        }
+
+        .hero-feat {
+            display: flex;
+            align-items: center;
+            gap: 0.6vw;
+            font-size: clamp(12px, 0.95vw, 14px);
+            opacity: 0.5;
+        }
+
+        .hero-feat i {
+            font-size: clamp(13px, 1.1vw, 16px);
+            color: #007acc;
+            flex-shrink: 0;
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: 1vw;
+            flex-wrap: wrap;
+        }
+
+        .btn-start {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5vw;
+            padding: 1.4vh 2.4vw;
+            background: #007acc;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            font-size: clamp(13px, 1.1vw, 16px);
+            font-weight: 500;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+
+        .btn-start:hover { background: #0587dd; color: #fff; text-decoration: none; transform: translateY(-1px); }
+
+        .btn-doc {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5vw;
+            padding: 1.4vh 2.4vw;
+            background: transparent;
+            color: var(--normal-text-color, #ccc);
+            border: 1px solid rgba(255,255,255,0.12);
+            border-radius: 6px;
+            font-size: clamp(13px, 1.1vw, 16px);
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+
+        [data-theme="light"] .btn-doc { border-color: rgba(0,0,0,0.12); }
+        .btn-doc:hover { border-color: #007acc; color: var(--normal-text-color); text-decoration: none; transform: translateY(-1px); }
+
+        .hero-right {
+            flex: 1;
+            max-width: 52%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .code-window {
+            width: 100%;
+            max-width: 42vw;
+            background: rgba(22,22,30,0.85);
+            border: 1px solid rgba(255,255,255,0.06);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2vw 5vw rgba(0,0,0,0.5);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+
+        [data-theme="light"] .code-window {
+            background: rgba(255,255,255,0.85);
+            border-color: rgba(0,0,0,0.08);
+            box-shadow: 0 2vw 5vw rgba(0,0,0,0.08);
+        }
+
+        .code-titlebar {
+            height: clamp(28px, 2.5vw, 36px);
+            background: rgba(255,255,255,0.04);
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+            display: flex;
+            align-items: center;
+            padding: 0 1vw;
+            gap: 0.5vw;
+        }
+
+        [data-theme="light"] .code-titlebar { background: rgba(0,0,0,0.03); border-color: rgba(0,0,0,0.06); }
+
+        .code-dot { width: clamp(8px, 0.7vw, 11px); height: clamp(8px, 0.7vw, 11px); border-radius: 50%; }
+        .code-dot-r { background: #ff5f57; }
+        .code-dot-y { background: #febc2e; }
+        .code-dot-g { background: #28c840; }
+
+        .code-titlebar-text { flex:1; text-align:center; font-size:clamp(10px,0.8vw,12px); opacity:0.35; margin-right:2vw; }
+
+        .code-body {
+            padding: 1.5vw 1.8vw;
+            font-family: Consolas, "Courier New", monospace;
+            font-size: clamp(12px, 1vw, 15px);
+            line-height: 1.8;
+        }
+
+        .code-body .c-kw { color: #c586c0; }
+        .code-body .c-fn { color: #dcdcaa; }
+        .code-body .c-str { color: #ce9178; }
+        .code-body .c-cm { color: #6a9955; }
+        .code-body .c-cls { color: #4ec9b0; }
+        .code-body .c-var { color: #9cdcfe; }
+        .code-body .c-op { color: #d4d4d4; }
+        .code-body .c-sec { display: block; margin-top: 0.6vh; }
+
+        [data-theme="light"] .code-body .c-kw { color: #af00db; }
+        [data-theme="light"] .code-body .c-fn { color: #795e26; }
+        [data-theme="light"] .code-body .c-str { color: #a31515; }
+        [data-theme="light"] .code-body .c-cm { color: #008000; }
+        [data-theme="light"] .code-body .c-cls { color: #267f99; }
+        [data-theme="light"] .code-body .c-var { color: #001080; }
+        [data-theme="light"] .code-body .c-op { color: #333; }
+
+        .terminal {
+            background: rgba(0,0,0,0.2);
+            border-top: 1px solid rgba(255,255,255,0.05);
+            padding: 0.8vw 1.8vw 1vw;
+            font-family: Consolas, monospace;
+            font-size: clamp(11px, 0.85vw, 13px);
+            color: #4ec9b0;
+        }
+
+        [data-theme="light"] .terminal { background: rgba(0,0,0,0.03); border-color: rgba(0,0,0,0.06); color: #267f99; }
+
+        .terminal-label { font-size:clamp(9px,0.65vw,11px); text-transform:uppercase; letter-spacing:1px; opacity:0.35; margin-bottom:0.3vw; }
+
+        .cursor {
+            display: inline-block; width: 2px; height: 1em;
+            background: #007acc; vertical-align: middle;
+            animation: blink 1s step-end infinite;
+        }
+
+        @keyframes blink { 0%,100%{opacity:1;} 50%{opacity:0;} }
+
+        .footer-bar {
+            padding: 1.5vh 6vw;
+            display: flex;
+            justify-content: center;
+            gap: 3vw;
+            flex-wrap: wrap;
+            opacity: 0.2;
+            font-size: clamp(11px, 0.85vw, 13px);
+            flex-shrink: 0;
+        }
+
+        .footer-item { display: flex; align-items: center; gap: 0.4vw; }
+        .footer-item i { font-size: clamp(12px, 1vw, 15px); }
+
+        @media (max-width: 768px) {
+            body { height: auto; overflow: auto; }
+            .hero { flex-direction: column; padding: 5vh 5vw 3vh; gap: 4vh; }
+            .hero-left, .hero-right { max-width: 100%; }
+            .hero-sub { max-width: 100%; }
+            .hero-features { grid-template-columns: 1fr; }
+            .code-window { max-width: 100%; }
+        }
+    </style>
+</head>
+
+<body>
+    <script>
+        if(location.pathname.endsWith('/')){
+        }else{
+            window.open(location.href+"/","_self")
+        }
+    </script>
+
+    <canvas id="starfield"></canvas>
+
+    <div class="page">
+        <div class="hero">
+            <div class="hero-left">
+                <div class="hero-logo">
+                    <img src="/static/img/ico/favicon.png" alt="AScript">
+                    <span class="hero-logo-text">AScript</span>
+                </div>
+                <div id="greeting" class="hero-greeting"></div>
+                <div class="hero-tagline">iOS 脚本工具</div>
+                <p class="hero-sub">
+                    使用 Python 构建本地脚本任务。内置图色识别、OCR 文字识别、资源管理与在线编辑器，让脚本开发和调试更轻量高效。
+                </p>
+                <div class="hero-btns">
+                    <a href="/modules.html" class="btn-start">
+                        开始构建 <i class="bi bi-arrow-right"></i>
+                    </a>
+                    <a href="http://ascript.cn/docs/ios/intro" class="btn-doc" target="_blank">
+                        <i class="bi bi-book"></i> 开发者文档
+                    </a>
+                    <a href="/website/src/tools.html" class="btn-doc" target="_blank">
+                        <i class="bi bi-grid-3x3-gap"></i> 工具集
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-right">
+                <div class="code-window">
+                    <div class="code-titlebar">
+                        <div class="code-dot code-dot-r"></div>
+                        <div class="code-dot code-dot-y"></div>
+                        <div class="code-dot code-dot-g"></div>
+                        <span class="code-titlebar-text">__init__.py</span>
+                    </div>
+                    <div class="code-body">
+<span class="c-kw">from</span> <span class="c-cls">ascript.ios</span> <span class="c-kw">import</span> <span class="c-cls">screen</span>
+<br><span class="c-kw">from</span> <span class="c-cls">ascript.ios.wdapy</span> <span class="c-kw">import</span> <span class="c-cls">Selector</span>
+<span class="c-sec"></span><span class="c-cm"># OCR 文字识别 — 找到并点击</span>
+<br><span class="c-cls">screen</span>.<span class="c-cls">Ocr</span>.<span class="c-fn">click</span>(<span class="c-str">"登录"</span>)
+<span class="c-sec"></span><span class="c-cm"># 图片模板匹配</span>
+<br><span class="c-var">pos</span> <span class="c-op">=</span> <span class="c-cls">screen</span>.<span class="c-cls">FindImages</span>.<span class="c-fn">find</span>(<span class="c-str">"btn.png"</span>)
+<span class="c-sec"></span><span class="c-cm"># 控件查找 — 通过文本定位并点击</span>
+<br><span class="c-cls">Selector</span>().<span class="c-fn">text</span>(<span class="c-str">"确认"</span>).<span class="c-fn">click</span>()
+<br>
+<br><span class="c-fn">print</span>(<span class="c-str">"done"</span>, <span class="c-var">pos</span>)<span class="cursor"></span>
+                    </div>
+                    <div class="terminal">
+                        <div class="terminal-label">output</div>
+                        done (523, 847)
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bar">
+            <div class="footer-item"><i class="bi bi-filetype-py"></i> Python</div>
+            <div class="footer-item"><i class="bi bi-apple"></i> iOS</div>
+            <div class="footer-item"><i class="bi bi-type"></i> OCR</div>
+            <div class="footer-item"><i class="bi bi-image"></i> 图色识别</div>
+            <div class="footer-item"><i class="bi bi-diagram-3"></i> 控件</div>
+            <div class="footer-item"><i class="bi bi-plug"></i> 插件</div>
+            <div class="footer-item"><i class="bi bi-cloud"></i> 云服务</div>
+        </div>
+    </div>
+
+    <script src="/static/libs/jquery/jquery.min.js"></script>
+    <script src="/static/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="/static/js/editor/editor_theme.js"></script>
+    <script src="/static/js/utils/night_tip.js"></script>
+    <script>
+        // 时间问候
+        (function() {
+            var h = new Date().getHours();
+            var g = h < 6 ? '夜深了，注意休息 🌙' : h < 12 ? '上午好，新的一天开始了 ☀️' : h < 18 ? '下午好，保持专注 💡' : '晚上好，今天辛苦了 🌟';
+            document.getElementById('greeting').textContent = g;
+        })();
+        nightTip();
+
+        // Canvas 星空
+        (function() {
+            var canvas = document.getElementById('starfield');
+            var ctx = canvas.getContext('2d');
+            var w, h, stars = [], meteors = [];
+            var STAR_COUNT = 120;
+            var bhAngle = 0;
+            var bhParticles = [];
+
+            function resize() {
+                w = canvas.width = window.innerWidth;
+                h = canvas.height = window.innerHeight;
+            }
+
+            function initStars() {
+                stars = [];
+                for (var i = 0; i < STAR_COUNT; i++) {
+                    stars.push({
+                        x: Math.random() * w, y: Math.random() * h,
+                        r: Math.random() * 1.2 + 0.3,
+                        alpha: Math.random() * 0.5 + 0.2,
+                        twinkleSpeed: Math.random() * 0.008 + 0.003,
+                        twinklePhase: Math.random() * Math.PI * 2,
+                        drift: Math.random() * 0.08 + 0.02
+                    });
+                }
+            }
+
+            function spawnMeteor() {
+                if (meteors.length >= 2) return;
+                if (Math.random() > 0.003) return;
+                meteors.push({
+                    x: Math.random() * w * 0.6 + w * 0.3,
+                    y: Math.random() * h * 0.3,
+                    len: Math.random() * 60 + 40,
+                    speed: Math.random() * 4 + 3,
+                    alpha: 1,
+                    angle: Math.PI * 0.78
+                });
+            }
+
+            function draw() {
+                ctx.clearRect(0, 0, w, h);
+                for (var i = 0; i < stars.length; i++) {
+                    var s = stars[i];
+                    s.twinklePhase += s.twinkleSpeed;
+                    s.y -= s.drift;
+                    if (s.y < -5) { s.y = h + 5; s.x = Math.random() * w; }
+                    var a = s.alpha + Math.sin(s.twinklePhase) * 0.25;
+                    if (a < 0.05) a = 0.05;
+                    var fadeX = s.x / w;
+                    var fadeY = 1 - s.y / h;
+                    var fade = Math.min(1, (fadeX * 0.7 + (1 - fadeY) * 0.3) * 1.8);
+                    a *= fade;
+                    ctx.beginPath();
+                    ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+                    ctx.fillStyle = 'rgba(180,210,255,' + a + ')';
+                    ctx.fill();
+                    if (s.r > 1) {
+                        ctx.beginPath();
+                        ctx.arc(s.x, s.y, s.r * 3, 0, Math.PI * 2);
+                        ctx.fillStyle = 'rgba(130,180,255,' + (a * 0.15) + ')';
+                        ctx.fill();
+                    }
+                }
+                drawBlackHole();
+                spawnMeteor();
+                for (var j = meteors.length - 1; j >= 0; j--) {
+                    var m = meteors[j];
+                    m.x += Math.cos(m.angle) * m.speed;
+                    m.y += Math.sin(m.angle) * m.speed;
+                    m.alpha -= 0.012;
+                    if (m.alpha <= 0 || m.x > w + 100 || m.y > h + 100) { meteors.splice(j, 1); continue; }
+                    var tailX = m.x - Math.cos(m.angle) * m.len;
+                    var tailY = m.y - Math.sin(m.angle) * m.len;
+                    var grad = ctx.createLinearGradient(m.x, m.y, tailX, tailY);
+                    grad.addColorStop(0, 'rgba(200,230,255,' + m.alpha + ')');
+                    grad.addColorStop(0.3, 'rgba(140,190,255,' + (m.alpha * 0.5) + ')');
+                    grad.addColorStop(1, 'rgba(140,190,255,0)');
+                    ctx.beginPath(); ctx.moveTo(tailX, tailY); ctx.lineTo(m.x, m.y);
+                    ctx.strokeStyle = grad; ctx.lineWidth = 1.5; ctx.stroke();
+                    ctx.beginPath(); ctx.arc(m.x, m.y, 1.5, 0, Math.PI * 2);
+                    ctx.fillStyle = 'rgba(220,240,255,' + m.alpha + ')'; ctx.fill();
+                }
+                requestAnimationFrame(draw);
+            }
+
+            function initBlackHole() {
+                bhParticles = [];
+                for (var i = 0; i < 80; i++) {
+                    var orbit = Math.random() * 0.8 + 0.4;
+                    bhParticles.push({
+                        angle: Math.random() * Math.PI * 2, orbit: orbit,
+                        speed: (0.3 / orbit) * (0.8 + Math.random() * 0.4),
+                        size: Math.random() * 1.5 + 0.5,
+                        alpha: Math.random() * 0.5 + 0.3,
+                        hue: Math.random() * 40 + 200
+                    });
+                }
+            }
+
+            function drawBlackHole() {
+                var bhX = w * 0.78, bhY = h * 0.22;
+                var bhR = Math.min(w, h) * 0.1;
+                bhAngle += 0.002;
+                ctx.save();
+                var glowR = bhR * 4;
+                var glow = ctx.createRadialGradient(bhX, bhY, bhR * 0.5, bhX, bhY, glowR);
+                glow.addColorStop(0, 'rgba(60,120,220,0.04)');
+                glow.addColorStop(0.3, 'rgba(80,60,180,0.02)');
+                glow.addColorStop(1, 'rgba(0,0,0,0)');
+                ctx.fillStyle = glow; ctx.beginPath(); ctx.arc(bhX, bhY, glowR, 0, Math.PI * 2); ctx.fill();
+                for (var i = 0; i < bhParticles.length; i++) {
+                    var p = bhParticles[i];
+                    p.angle += p.speed * 0.01;
+                    var orbitR = bhR * p.orbit;
+                    var px = bhX + Math.cos(p.angle + bhAngle) * orbitR;
+                    var py = bhY + Math.sin(p.angle + bhAngle) * orbitR * 0.35;
+                    var behind = Math.sin(p.angle + bhAngle);
+                    var depthAlpha = behind > 0 ? p.alpha * 0.3 : p.alpha;
+                    var r = Math.round(60 + (p.hue - 200) * 2);
+                    var g = Math.round(120 + (p.hue - 200));
+                    var b = Math.round(200 + (p.hue - 200) * 0.5);
+                    ctx.beginPath(); ctx.arc(px, py, p.size, 0, Math.PI * 2);
+                    ctx.fillStyle = 'rgba(' + r + ',' + g + ',' + b + ',' + depthAlpha + ')'; ctx.fill();
+                }
+                ctx.save(); ctx.translate(bhX, bhY); ctx.rotate(bhAngle * 0.5); ctx.scale(1, 0.35);
+                for (var ring = 0; ring < 3; ring++) {
+                    var ringR = bhR * (0.6 + ring * 0.25);
+                    ctx.beginPath(); ctx.arc(0, 0, ringR, 0, Math.PI * 2);
+                    ctx.strokeStyle = 'rgba(100,160,255,' + (0.06 - ring * 0.015) + ')';
+                    ctx.lineWidth = 2 - ring * 0.5; ctx.stroke();
+                }
+                ctx.restore();
+                var coreGrad = ctx.createRadialGradient(bhX, bhY, 0, bhX, bhY, bhR * 0.4);
+                coreGrad.addColorStop(0, 'rgba(0,0,0,0.95)');
+                coreGrad.addColorStop(0.7, 'rgba(0,0,0,0.6)');
+                coreGrad.addColorStop(1, 'rgba(0,0,0,0)');
+                ctx.fillStyle = coreGrad; ctx.beginPath(); ctx.arc(bhX, bhY, bhR * 0.4, 0, Math.PI * 2); ctx.fill();
+                var edgeGrad = ctx.createRadialGradient(bhX, bhY, bhR * 0.3, bhX, bhY, bhR * 0.5);
+                edgeGrad.addColorStop(0, 'rgba(0,0,0,0)');
+                edgeGrad.addColorStop(0.5, 'rgba(80,140,255,0.08)');
+                edgeGrad.addColorStop(1, 'rgba(0,0,0,0)');
+                ctx.fillStyle = edgeGrad; ctx.beginPath(); ctx.arc(bhX, bhY, bhR * 0.5, 0, Math.PI * 2); ctx.fill();
+                ctx.restore();
+                for (var k = 0; k < stars.length; k++) {
+                    var s = stars[k];
+                    var sdx = bhX - s.x, sdy = bhY - s.y;
+                    var dist = Math.sqrt(sdx * sdx + sdy * sdy);
+                    if (dist < bhR * 3 && dist > bhR * 0.5) {
+                        var pull = 0.15 / (dist / bhR);
+                        s.x += sdx * pull * 0.002; s.y += sdy * pull * 0.002;
+                    }
+                }
+            }
+
+            resize(); initStars(); initBlackHole(); draw();
+            window.addEventListener('resize', function() { resize(); initStars(); initBlackHole(); });
+        })();
+    </script>
+</body>
+
+</html>
