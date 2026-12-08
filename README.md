@@ -11,6 +11,7 @@
 
 | 路径 | 内容 |
 | --- | --- |
+| `docs/00-worklog.md` | 工作记录:时间线、结论、待验证项、决策、待办 |
 | `docs/01-architecture.md` | AScript 类工具的架构与运行流程拆解 |
 | `docs/02-detection.md` | 客户端 / 服务端检测信号与安全优化建议 |
 | `docs/03-lab-guide.md` | 实验环境使用说明 |
