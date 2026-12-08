@@ -16,6 +16,7 @@
 | `docs/02-detection.md` | 客户端 / 服务端检测信号与安全优化建议 |
 | `docs/03-lab-guide.md` | 实验环境使用说明 |
 | `docs/04-static-analysis-v4011.md` | AScript build 4011 安装包静态分析结果 |
+| `docs/05-server-protocol.md` | 服务端接口与协议(纯从客户端代码还原,未连接其服务器) |
 | `lab/wda_client.py` | 最小 WDA HTTP 客户端(复刻工具与设备的通信层) |
 | `lab/mock_wda.py` | 模拟 WDA 服务端,记录合成的触摸事件,无需真机 |
 | `lab/script_engine.py` | 仿 AScript 风格的脚本 API(click / swipe / find_text / sleep) |
