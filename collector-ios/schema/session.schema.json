@@ -1,0 +1,55 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ASCollector Session",
+  "type": "object",
+  "required": ["label", "device", "gestures", "environment"],
+  "properties": {
+    "label": {"type": "string", "enum": ["human", "agent-wda", "hid-esp32", "nextap"]},
+    "startedAt": {"type": "string"},
+    "note": {"type": ["string", "null"]},
+    "device": {
+      "type": "object",
+      "properties": {
+        "model": {"type": "string"}, "systemVersion": {"type": "string"},
+        "screenScale": {"type": "number"}, "screenW": {"type": "number"}, "screenH": {"type": "number"}
+      }
+    },
+    "gestures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["touchId", "samples"],
+        "properties": {
+          "touchId": {"type": "string"},
+          "samples": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["t", "x", "y", "phase", "type", "majorRadius", "force"],
+              "properties": {
+                "t": {"type": "number"}, "x": {"type": "number"}, "y": {"type": "number"},
+                "phase": {"type": "integer"}, "type": {"type": "integer"},
+                "majorRadius": {"type": "number"}, "majorRadiusTolerance": {"type": "number"},
+                "force": {"type": "number"}, "maximumPossibleForce": {"type": "number"},
+                "estimated": {"type": "boolean"}
+              }
+            }
+          }
+        }
+      }
+    },
+    "environment": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "t": {"type": "number"},
+          "assistiveTouchOn": {"type": "boolean"}, "isRecording": {"type": "boolean"},
+          "externalAccessoryCount": {"type": "integer"}, "vpnActive": {"type": "boolean"},
+          "port8100Open": {"type": "boolean"}, "port9096Open": {"type": "boolean"},
+          "deviceStationary": {"type": "boolean"}, "accelMagnitude": {"type": "number"}
+        }
+      }
+    }
+  }
+}
