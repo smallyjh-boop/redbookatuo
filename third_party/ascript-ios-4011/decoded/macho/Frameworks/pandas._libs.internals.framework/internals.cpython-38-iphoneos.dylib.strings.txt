@@ -1,0 +1,1553 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__const
+__TEXT
+__cstring
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__const
+__DATA
+__data
+__DATA
+__common
+__DATA
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.8/pandas/_libs/internals.cpython-38-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+T	 C)4y
+	 C)(y
+Lii8k	
+	qA9?M
+kki8J	
+Lkh8k	
++ji8J	
++ih8J	
+	qA9?M
+T*pA9?
+tA9+tA9_
+T)pA9?!
+T	 C)5y
+T	 C)7y
+T	 C)6y
+T	 C)6y
+T	 C)7y
+	 C)(y
+	 C)(y
+	 C)(y
+	 C)(y
+	 C)(y
+T) C)!y
+) C)(y
+Lii8k	
++iy8J	
+B9HD 7
+T)#C):y
+)#C)(y
+T)#C):y
+)#C)(y
+TI#C)(y
+TI#C))y
+TI#C)<y
+I#C)(y
+I#C)(y
+I#C)(y
+T	#C)7y
+	#C)(y
+T	#C)6y
+	#C)(y
+Lii8k	
+Lii8k	
+pandas/_libs/internals.pyx
+stringsource
+blklocs
+blknos
+parent
+pandas._libs.internals
+__name__
+0.14.1
+AssertionError
+BlockManager
+BlockPlacement
+Buffer view does not expose strides
+Can only create a buffer that is contiguous in memory.
+Cannot assign to read-only memoryview
+Cannot create writable memory view from read-only memoryview
+Cannot index with type '%s'
+Ellipsis
+Empty shape tuple for cython.array
+Format string allocated too short, see comment in numpy.pxd
+Format string allocated too short.
+Gaps in blk ref_locs
+ImportError
+Incompatible checksums (0x%x vs (0xb068931, 0x82a3537, 0x6ae9995) = (name))
+IndexError
+Indirect dimensions not supported
+Invalid mode, expected 'c' or 'fortran', got %s
+Invalid shape in axis %d: %d.
+MemoryError
+<MemoryView of %r at 0x%x>
+<MemoryView of %r object>
+NDArrayBackedBlock
+Non-native byte order not supported
+NotImplementedError
+Not slice-like
+NumpyBlock
+PickleError
+Requested axis not found in manager
+RuntimeError
+SharedBlock
+TypeError
+Unable to convert item to object
+ValueError
+View.MemoryView
+allocate_buffer
+__class__
+cline_in_traceback
+collections
+concatenate
+<contiguous and direct>
+<contiguous and indirect>
+cur_blkno
+defaultdict
+__dict__
+dtype_is_object
+encode
+ensure_block_shape
+ensure_index
+ensure_int64
+enumerate
+extract_array
+extract_numpy
+get_blkno_indexers.<locals>.genexpr
+_getitem_slice
+__getstate__
+got differing extents in dimension %d (got %d and %d)
+group_dict
+iadd causes length change
+__import__
+itemsize <= 0 for cython.array
+__main__
+maybe_infer_ndim
+mgr_locs
+nblocks
+ndarray is not C contiguous
+ndarray is not Fortran contiguous
+__new__
+new_block
+no default __reduce__ due to non-trivial __cinit__
+numpy.core.multiarray failed to import
+numpy.core.umath failed to import
+objlen
+pandas._libs.algos
+pandas.core.construction
+pandas.core.internals.api
+pandas.core.internals.blocks
+pandas.core.internals.managers
+pickle
+pre-0.14.1 pickles are no longer supported
+__pyx_PickleError
+__pyx_checksum
+__pyx_getbuffer
+__pyx_result
+__pyx_state
+__pyx_type
+__pyx_vtable__
+__reduce_ex__
+require
+requirements
+result
+slc must be slice
+slc should be a slice
+slice step cannot be zero
+_slice_take_blocks_ax0
+<strided and direct>
+<strided and direct or indirect>
+<strided and indirect>
+struct
+__test__
+tot_len
+unable to allocate array data.
+unable to allocate shape and strides.
+unbounded slice
+unknown dtype code in numpy.pxd (%d)
+unpack
+update
+vals must be ndarray
+verify_integrity
+weakref
+delete
+append
+__reduce_cython__
+__setstate_cython__
+indexer
+as_array
+__reduce__
+__setstate__
+placement
+getitem_block_index
+values
+_rebuild_blknos_and_blklocs
+_post_setstate
+Out of bounds on buffer access (axis %d)
+blocks
+memview
+format
+fortran
+itemsize
+get_blkno_indexers
+slices
+genexpr
+get_blkno_placements
+_unpickle_block
+__pyx_unpickle_Enum
+internals
+slice_len
+update_blklocs_and_blknos
+pandas._libs.internals.slice_len
+%.200s() keywords must be strings
+%s() got an unexpected keyword argument '%U'
+%s() got multiple values for keyword argument '%U'
+venv3.8-ios_12_0_iphoneos_arm64/build/lib/python3.8/site-packages/Cython/Includes/numpy/__init__.pxd
+pandas/_libs/internals.c
+at least
+at most
+exactly
+%.200s() takes %.8s %zd positional argument%.1s (%zd given)
+%s (%s:%d)
+Missing type object
+Argument '%.200s' has incorrect type (expected %.200s, got %.200s)
+ while calling a Python object
+NULL result without error in PyObject_Call
+raise: arg 3 must be a traceback or None
+instance exception may not have a separate value
+calling %R should have returned an instance of BaseException, not %R
+raise: exception class must be a subclass of BaseException
+pandas._libs.internals.update_blklocs_and_blknos
+an integer is required
+__int__ returned non-int (type %.200s).  The ability to return an instance of a strict subclass of int is deprecated, and may be removed in a future version of Python.
+__%.4s__ returned non-%.4s (type %.200s)
+Buffer has wrong number of dimensions (expected %d, got %d)
+Item size of buffer (%zd byte%s) does not match size of '%s' (%zd byte%s)
+buffer dtype
+Big-endian buffer not supported on little-endian compiler
+Buffer acquisition: Expected '{' after 'T'
+Buffer dtype mismatch, expected %s%s%s but got %s
+Buffer dtype mismatch, expected '%s' but got %s in '%s.%s'
+'bool'
+'char'
+'signed char'
+'unsigned char'
+'short'
+'unsigned short'
+'unsigned int'
+'long'
+'unsigned long'
+'long long'
+'unsigned long long'
+'complex float'
+'float'
+'complex double'
+'double'
+'complex long double'
+'long double'
+a struct
+Python object
+a pointer
+a string
+unparseable format string
+Expected a dimension of size %zu, got %zu
+Expected %d dimensions, got %d
+Buffer dtype mismatch; next field is at offset %zd but %zd expected
+Python does not define a standard format string size for long double ('g')..
+Unexpected format string character: '%c'
+Cannot handle repeated arrays in format string
+Expected a dimension of size %zu, got %d
+Expected a comma in format string, got '%c'
+Expected %d dimension(s), got %d
+Unexpected end of format string, expected ')'
+Does not understand character buffer dtype format string ('%c')
+intp_t
+Cannot convert %.200s to %.200s
+Buffer acquisition failed on assignment; and then reacquiring the old buffer failed too!
+loader
+__loader__
+origin
+__file__
+__package__
+submodule_search_locations
+__path__
+Interpreter change detected - this module can only be loaded into one interpreter per process.
+Module 'internals' has already been imported. Re-initialisation is not supported.
+builtins
+cython_runtime
+__builtins__
+getbuffer(obj, view, flags)
+init pandas._libs.internals
+compiletime version %s of module '%.100s' does not match runtime version %s
+generator
+generator already executing
+can't send non-None value to a just-started generator
+send(arg) -> send 'arg' into generator,
+return next yielded value or raise StopIteration.
+throw(typ[,val[,tb]]) -> raise exception in generator,
+return next yielded value or raise StopIteration.
+close() -> raise GeneratorExit inside generator.
+'%.50s' object has no attribute '%U'
+generator ignored GeneratorExit
+gi_running
+gi_yieldfrom
+object being iterated by 'yield from', or None
+gi_code
+name of the generator
+__qualname__
+qualified name of the generator
+gi_frame
+Frame of the generator
+__name__ must be set to a string object
+__qualname__ must be set to a string object
+_cython_0_29_36
+Shared Cython type %.200s is not a type object
+Shared Cython type %.200s has the wrong size, try recompiling
+name '%U' is not defined
+pandas._libs.internals.BlockPlacement.iadd
+pandas._libs.internals.slice_get_indices_ex
+pandas._libs.internals.BlockPlacement._ensure_has_slice
+Item size of buffer (%zu byte%s) does not match size of '%s' (%zu byte%s)
+View.MemoryView.memoryview_cwrapper
+Buffer is not indirectly contiguous in dimension %d.
+Buffer and memoryview are not contiguous in the same dimension.
+C-contiguous buffer is not indirect in dimension %d
+Buffer exposes suboffsets but no strides
+Buffer not compatible with direct access in dimension %d.
+Buffer is not indirectly accessible in dimension %d.
+memviewslice is already initialized!
+pandas._libs.internals.indexer_as_slice
+Acquisition count is %d (line %d)
+pandas._libs.internals.BlockPlacement.increment_above
+'%.200s' object is not subscriptable
+cannot fit '%.200s' into an index-sized integer
+pandas._libs.internals.BlockPlacement
+pandas._libs.internals.BlockPlacement.__repr__
+pandas._libs.internals.BlockPlacement.__len__
+pandas._libs.internals.BlockPlacement.__getitem__
+Expected %.16s, got %.200s
+pandas._libs.internals.slice_getitem
+pandas._libs.internals.BlockPlacement.__str__
+join() result is too long for a Python string
+pandas._libs.internals.BlockPlacement.__iter__
+increment_above
+tile_for_unstack
+pandas._libs.internals.BlockPlacement.delete
+pandas._libs.internals.BlockPlacement.append
+pandas._libs.internals.BlockPlacement.add
+pandas._libs.internals.BlockPlacement.tile_for_unstack
+pandas._libs.internals.BlockPlacement.__reduce_cython__
+pandas._libs.internals.BlockPlacement.__setstate_cython__
+as_slice
+is_slice_like
+pandas._libs.internals.BlockPlacement.as_slice.__get__
+pandas._libs.internals.BlockPlacement.indexer.__get__
+pandas._libs.internals.BlockPlacement.as_array.__get__
+pandas._libs.internals.BlockPlacement.is_slice_like.__get__
+__cinit__
+pandas._libs.internals.BlockPlacement.__cinit__
+pandas._libs.internals.slice_canonize
+Unable to initialize pickling for %s
+pandas._libs.internals.SharedBlock.__reduce__
+pandas._libs.internals.SharedBlock.__setstate__
+value too large to convert to int
+pandas._libs.internals.SharedBlock
+    Defining __init__ in a cython class significantly improves performance.
+_mgr_locs
+pandas._libs.internals.SharedBlock._mgr_locs.__set__
+pandas._libs.internals.SharedBlock.ndim.__get__
+pandas._libs.internals.SharedBlock.__cinit__
+pandas._libs.internals.NumpyBlock.getitem_block_index
+slicer
+pandas._libs.internals.NumpyBlock
+pandas._libs.internals.NumpyBlock.values.__set__
+pandas._libs.internals.NumpyBlock.__cinit__
+pandas._libs.internals.NDArrayBackedBlock.getitem_block_index
+pandas._libs.internals.NDArrayBackedBlock
+    Block backed by NDArrayBackedExtensionArray
+pandas._libs.internals.NDArrayBackedBlock.values.__set__
+pandas._libs.internals.NDArrayBackedBlock.__cinit__
+pandas._libs.internals.Block
+pandas._libs.internals.Block.__cinit__
+object of type 'NoneType' has no len()
+'NoneType' object is not subscriptable
+pandas._libs.internals.BlockManager.__reduce__
+pandas._libs.internals.BlockManager.__setstate__
+'NoneType' object is not iterable
+pandas._libs.internals.BlockManager._get_index_slice
+pandas._libs.internals.BlockManager
+get_slice
+pandas._libs.internals.BlockManager._rebuild_blknos_and_blklocs
+pandas._libs.internals.BlockManager._post_setstate
+pandas._libs.internals.BlockManager.get_slice
+too many values to unpack (expected %zd)
+need more than %zd value%.1s to unpack
+_known_consolidated
+_is_consolidated
+_blknos
+_blklocs
+pandas._libs.internals.BlockManager.blocks.__set__
+pandas._libs.internals.BlockManager.axes.__set__
+__del__
+pandas._libs.internals.BlockManager._known_consolidated.__set__
+pandas._libs.internals.BlockManager._is_consolidated.__set__
+pandas._libs.internals.BlockManager._blknos.__set__
+pandas._libs.internals.BlockManager._blklocs.__set__
+pandas._libs.internals.BlockManager.refs.__set__
+pandas._libs.internals.BlockManager.__cinit__
+pandas._libs.internals.__pyx_scope_struct__get_blkno_indexers
+pandas._libs.internals.__pyx_scope_struct_1_genexpr
+pandas._libs.internals.__pyx_scope_struct_2_get_blkno_placements
+View.MemoryView.array.get_memview
+pandas._libs.internals.array
+View.MemoryView.array.__getitem__
+Subscript deletion not supported by %.200s
+View.MemoryView.array.__setitem__
+View.MemoryView.array.__getattr__
+__getattr__
+View.MemoryView.array.__reduce_cython__
+View.MemoryView.array.__setstate_cython__
+View.MemoryView.array.memview.__get__
+View.MemoryView.array.__cinit__
+Argument '%.200s' must not be None
+expected bytes, NoneType found
+integer division or modulo by zero
+value too large to perform division
+pandas._libs.internals.Enum
+View.MemoryView.Enum.__reduce_cython__
+View.MemoryView.Enum.__setstate_cython__
+View.MemoryView.__pyx_unpickle_Enum__set_state
+hasattr(): attribute name must be string
+__init__
+View.MemoryView.Enum.__init__
+View.MemoryView.memoryview.get_item_pointer
+View.MemoryView.pybuffer_index
+View.MemoryView.memoryview.is_slice
+View.MemoryView.memoryview.setitem_slice_assignment
+View.MemoryView.get_slice_from_memview
+Dimension %d is not direct
+View.MemoryView.memoryview_copy_contents
+View.MemoryView._err_extents
+View.MemoryView._err_dim
+c-string too long to convert to Python
+View.MemoryView.copy_data_to_temp
+View.MemoryView._err
+Cannot transpose memoryview with indirect dimensions
+View.MemoryView.transpose_memslice
+View.MemoryView.memoryview.setitem_slice_assign_scalar
+View.MemoryView.assert_direct_dimensions
+View.MemoryView.memoryview.setitem_indexed
+View.MemoryView.memoryview.convert_item_to_object
+'NoneType' is not iterable
+View.MemoryView.memoryview.assign_item_from_object
+pandas._libs.internals.memoryview
+View.MemoryView.memoryview.__repr__
+View.MemoryView.memoryview.__getitem__
+View.MemoryView._unellipsify
+memviewsliceobj
+View.MemoryView.memview_slice
+Index out of bounds (axis %d)
+Step may not be zero (axis %d)
+All dimensions preceding dimension %d must be indexed and not sliced
+View.MemoryView.slice_memviewslice
+local variable '%s' referenced before assignment
+View.MemoryView.memoryview_fromslice
+View.MemoryView.memoryview.__setitem__
+View.MemoryView.memoryview.__str__
+is_c_contig
+is_f_contig
+copy_fortran
+View.MemoryView.memoryview.is_c_contig
+View.MemoryView.memoryview.is_f_contig
+View.MemoryView.memoryview.copy
+Cannot copy memoryview slice with indirect dimensions (axis %d)
+View.MemoryView.array_cwrapper
+View.MemoryView.memoryview_copy_from_slice
+View.MemoryView.memoryview.copy_fortran
+View.MemoryView.memoryview.__reduce_cython__
+View.MemoryView.memoryview.__setstate_cython__
+strides
+suboffsets
+nbytes
+View.MemoryView.memoryview.T.__get__
+View.MemoryView.memoryview_copy
+View.MemoryView.memoryview.shape.__get__
+View.MemoryView.memoryview.strides.__get__
+View.MemoryView.memoryview.suboffsets.__get__
+View.MemoryView.memoryview.ndim.__get__
+View.MemoryView.memoryview.itemsize.__get__
+View.MemoryView.memoryview.nbytes.__get__
+View.MemoryView.memoryview.size.__get__
+View.MemoryView.memoryview.__cinit__
+View.MemoryView._memoryviewslice.convert_item_to_object
+View.MemoryView._memoryviewslice.assign_item_from_object
+pandas._libs.internals._memoryviewslice
+Internal class for passing memoryview slices to Python
+View.MemoryView._memoryviewslice.__reduce_cython__
+View.MemoryView._memoryviewslice.__setstate_cython__
+flatiter
+broadcast
+ndarray
+pandas._libs.arrays
+NDArrayBacked
+%.200s.%.200s is not a type object
+%.200s.%.200s size changed, may indicate binary incompatibility. Expected %zd from C header, got %zd from PyObject
+%s.%s size changed, may indicate binary incompatibility. Expected %zd from C header, got %zd from PyObject
+invalid vtable found for imported type
+collections.abc
+Cython module failed to register with collections.abc module
+backports_abc
+if _cython_generator_type is not None:
+    try: Generator = _module.Generator
+    except AttributeError: pass
+    else: Generator.register(_cython_generator_type)
+if _cython_coroutine_type is not None:
+    try: Coroutine = _module.Coroutine
+    except AttributeError: pass
+    else: Coroutine.register(_cython_coroutine_type)
+_cython_coroutine_type
+_cython_generator_type
+_module
+Cython module failed to patch module with custom type
+cannot import name %S
+numpy.import_array
+numpy.core._multiarray_umath
+_ARRAY_API
+_ARRAY_API not found
+_ARRAY_API is not PyCapsule object
+_ARRAY_API is NULL pointer
+module compiled against ABI version 0x%x but this version of numpy is 0x%x
+module compiled against API version 0x%x but this version of numpy is 0x%x
+FATAL: module compiled as unknown endian
+FATAL: module compiled as little endian, but detected different endianness at runtime
+pandas._libs.internals.get_blkno_indexers
+int64_t
+'NoneType' object has no attribute '%.30s'
+dictionary changed size during iteration
+pandas._libs.internals.get_blkno_indexers.genexpr
+free variable '%s' referenced before assignment in enclosing scope
+pandas._libs.internals.get_blkno_placements
+pandas._libs.internals._unpickle_block
+PyObject_GetBuffer: view==NULL argument is obsolete
+View.MemoryView.array.__getbuffer__
+View.MemoryView.memoryview.__getbuffer__
+View.MemoryView.__pyx_unpickle_Enum
+    Get length of a bounded slice.
+    The slice must not have any "open" bounds that would create dependency on
+    container size, i.e.:
+    - if ``s.step is None or s.step > 0``, ``s.stop`` is not ``None``
+    - if ``s.step < 0``, ``s.start`` is not ``None``
+    Otherwise, the result is unreliable.
+    Update blklocs and blknos when a new column is inserted at 'loc'.
+        Increment any entries of 'loc' or above by one.
+        
+        Find the new mgr_locs for the un-stacked version of a Block.
+        
+        Perform __getitem__-like specialized to slicing along index.
+        Assumes self.ndim == 2
+        
+        Perform __getitem__-like specialized to slicing along index.
+        Assumes self.ndim == 2
+        
+        Update mgr._blknos / mgr._blklocs.
+        
+    Enumerate contiguous runs of integers in ndarray.
+    Iterate over elements of `blknos` yielding ``(blkno, slice(start, stop))``
+    pairs for each contiguous run found.
+    If `group` is True and there is more than one run for a certain blkno,
+    ``(blkno, array)`` with an array containing positions of all elements equal
+    to blkno.
+    Returns
+    -------
+    list[tuple[int, slice | np.ndarray]]
+    Parameters
+    ----------
+    blknos : np.ndarray[int64]
+    group : bool, default True
+    Returns
+    -------
+    iterator
+        yield (blkno, BlockPlacement)
+CRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCR0
+RCRASAp(p
+RBRASASAp p p
+RITATARAp0p
+p0RARBRBRBRASASBRFRCRCRCR0
+RBRFSBRHSARAp S0
+SARAp S0
+SASGSARASBRBRBRFSBSBSBSBSBSBSBSNUAp
+p0TARBRBRFRHUARBRFp
+p0TARBRBRBRBRBRFRCRCRCRCRCRCRCRCRHSARBRFR0
+SMRARARARASASBRBSATIp`pxp
+RBp(RBp
+p pXRDp8p
+>@_PyBaseObject_Type
+@_PyBool_Type
+@_PyBytes_Type
+@_PyCFunction_Type
+@_PyCapsule_Type
+@_PyCoro_Type
+@_PyDict_Type
+@_PyExc_AssertionError
+@_PyExc_AttributeError
+@_PyExc_BufferError
+@_PyExc_DeprecationWarning
+@_PyExc_Exception
+@_PyExc_GeneratorExit
+@_PyExc_ImportError
+@_PyExc_IndexError
+@_PyExc_KeyError
+@_PyExc_NameError
+@_PyExc_NotImplementedError
+@_PyExc_OverflowError
+@_PyExc_RuntimeError
+@_PyExc_RuntimeWarning
+@_PyExc_StopIteration
+@_PyExc_SystemError
+@_PyExc_TypeError
+@_PyExc_UnboundLocalError
+@_PyExc_ValueError
+@_PyExc_ZeroDivisionError
+@_PyFloat_Type
+@_PyFrame_Type
+@_PyFunction_Type
+@_PyGen_Type
+@_PyList_Type
+@_PyLong_Type
+@_PyMethodDescr_Type
+@_PyMethod_Type
+@_PyObject_GenericGetAttr
+@_PyObject_SelfIter
+@_PySlice_Type
+@_PyTraceBack_Type
+@_PyTuple_Type
+@_PyUnicode_Type
+@_Py_OptimizeFlag
+@__Py_CheckRecursionLimit
+@__Py_EllipsisObject
+@__Py_FalseStruct
+@__Py_NoneStruct
+@__Py_TrueStruct
+@__Py_tracemalloc_config
+@___stack_chk_guard
+@dyld_stub_binder
+>@_PyArg_UnpackTuple
+>@_PyBuffer_Release
+>@_PyBytes_FromString
+>@_PyBytes_FromStringAndSize
+>@_PyCFunction_NewEx
+>@_PyCapsule_GetPointer
+>@_PyCapsule_New
+>@_PyCode_New
+>@_PyCode_NewEmpty
+>@_PyDict_DelItem
+>@_PyDict_GetItemString
+>@_PyDict_GetItemWithError
+>@_PyDict_New
+>@_PyDict_Next
+>@_PyDict_SetItem
+>@_PyDict_SetItemString
+>@_PyDict_Size
+>@_PyErr_Clear
+>@_PyErr_ExceptionMatches
+>@_PyErr_Fetch
+>@_PyErr_Format
+>@_PyErr_GivenExceptionMatches
+>@_PyErr_NoMemory
+>@_PyErr_NormalizeException
+>@_PyErr_Occurred
+>@_PyErr_PrintEx
+>@_PyErr_Restore
+>@_PyErr_SetNone
+>@_PyErr_SetObject
+>@_PyErr_SetString
+>@_PyErr_WarnEx
+>@_PyErr_WarnFormat
+>@_PyErr_WriteUnraisable
+>@_PyEval_EvalCodeEx
+>@_PyEval_EvalFrameEx
+>@_PyException_SetTraceback
+>@_PyFloat_AsDouble
+>@_PyFloat_FromDouble
+>@_PyFrame_New
+>@_PyGILState_Ensure
+>@_PyGILState_Release
+>@_PyImport_AddModule
+>@_PyImport_GetModuleDict
+>@_PyImport_ImportModule
+>@_PyImport_ImportModuleLevelObject
+>@_PyInterpreterState_GetID
+>@_PyIter_Next
+>@_PyList_Append
+>@_PyList_AsTuple
+>@_PyList_New
+>@_PyLong_AsLong
+>@_PyLong_AsSsize_t
+>@_PyLong_FromLong
+>@_PyLong_FromSsize_t
+>@_PyMem_Free
+>@_PyMem_Malloc
+>@_PyMem_Realloc
+>@_PyModuleDef_Init
+>@_PyModule_GetDict
+>@_PyModule_NewObject
+>@_PyNumber_Add
+>@_PyNumber_InPlaceAdd
+>@_PyNumber_InPlaceMultiply
+>@_PyNumber_Index
+>@_PyNumber_Multiply
+>@_PyNumber_Remainder
+>@_PyNumber_Subtract
+>@_PyOS_snprintf
+>@_PyObject_Call
+>@_PyObject_CallFinalizerFromDealloc
+>@_PyObject_CallFunctionObjArgs
+>@_PyObject_CallObject
+>@_PyObject_ClearWeakRefs
+>@_PyObject_Format
+>@_PyObject_Free
+>@_PyObject_GC_Del
+>@_PyObject_GC_Track
+>@_PyObject_GC_UnTrack
+>@_PyObject_GenericGetAttr
+>@_PyObject_GetAttr
+>@_PyObject_GetAttrString
+>@_PyObject_GetBuffer
+>@_PyObject_GetItem
+>@_PyObject_GetIter
+>@_PyObject_Hash
+>@_PyObject_IsSubclass
+>@_PyObject_IsTrue
+>@_PyObject_Malloc
+>@_PyObject_Not
+>@_PyObject_RichCompare
+>@_PyObject_RichCompareBool
+>@_PyObject_SetAttr
+>@_PyObject_SetAttrString
+>@_PyObject_SetItem
+	>@_PyObject_Size
+	>@_PyRun_StringFlags
+	>@_PySequence_Contains
+	>@_PySequence_List
+	>@_PySequence_Tuple
+	>@_PySlice_AdjustIndices
+	>@_PySlice_New
+	>@_PySlice_Unpack
+	>@_PyThreadState_Get
+	>@_PyThread_allocate_lock
+	>@_PyThread_free_lock
+	>@_PyTraceBack_Here
+	>@_PyTuple_New
+	>@_PyTuple_Pack
+	>@_PyType_GetFlags
+	>@_PyType_IsSubtype
+>@_PyType_Modified
+>@_PyType_Ready
+>@_PyUnicode_AsUTF8
+>@_PyUnicode_Compare
+>@_PyUnicode_Decode
+>@_PyUnicode_DecodeASCII
+>@_PyUnicode_Format
+>@_PyUnicode_FromFormat
+>@_PyUnicode_FromString
+>@_PyUnicode_FromStringAndSize
+>@_PyUnicode_InternFromString
+>@_PyUnicode_New
+>@_Py_FatalError
+>@_Py_GetVersion
+>@__PyDict_GetItem_KnownHash
+>@__PyGen_Send
+>@__PyList_Extend
+>@__PyObject_CallFunction_SizeT
+>@__PyObject_GC_New
+>@__PyObject_GenericGetAttrWithDict
+>@__PyObject_GetDictPtr
+>@__PyThreadState_UncheckedGet
+>@__PyTraceMalloc_NewReference
+>@__PyType_Lookup
+>@__PyUnicode_FastCopyCharacters
+>@__PyUnicode_Ready
+>@__Py_CheckRecursiveCall
+>@__Py_Dealloc
+@___stack_chk_fail
+@_free
+@_malloc
+@_memcmp
+@_memcpy
+@_memmove
+@_memset
+@_memset_pattern16
+@_strlen
+@_vsnprintf
+PyInit_internals
+	__pyx_module_is_main_pandas___libs__internals
+char_to_string
+_PyInit_internals
+___pyx_module_is_main_pandas___libs__internals
+_char_to_string
+_PyArg_UnpackTuple
+_PyBaseObject_Type
+_PyBool_Type
+_PyBuffer_Release
+_PyBytes_FromString
+_PyBytes_FromStringAndSize
+_PyBytes_Type
+_PyCFunction_NewEx
+_PyCFunction_Type
+_PyCapsule_GetPointer
+_PyCapsule_New
+_PyCapsule_Type
+_PyCode_New
+_PyCode_NewEmpty
+_PyCoro_Type
+_PyDict_DelItem
+_PyDict_GetItemString
+_PyDict_GetItemWithError
+_PyDict_New
+_PyDict_Next
+_PyDict_SetItem
+_PyDict_SetItemString
+_PyDict_Size
+_PyDict_Type
+_PyErr_Clear
+_PyErr_ExceptionMatches
+_PyErr_Fetch
+_PyErr_Format
+_PyErr_GivenExceptionMatches
+_PyErr_NoMemory
+_PyErr_NormalizeException
+_PyErr_Occurred
+_PyErr_PrintEx
+_PyErr_Restore
+_PyErr_SetNone
+_PyErr_SetObject
+_PyErr_SetString
+_PyErr_WarnEx
+_PyErr_WarnFormat
+_PyErr_WriteUnraisable
+_PyEval_EvalCodeEx
+_PyEval_EvalFrameEx
+_PyExc_AssertionError
+_PyExc_AttributeError
+_PyExc_BufferError
+_PyExc_DeprecationWarning
+_PyExc_Exception
+_PyExc_GeneratorExit
+_PyExc_ImportError
+_PyExc_IndexError
+_PyExc_KeyError
+_PyExc_NameError
+_PyExc_NotImplementedError
+_PyExc_OverflowError
+_PyExc_RuntimeError
+_PyExc_RuntimeWarning
+_PyExc_StopIteration
+_PyExc_SystemError
+_PyExc_TypeError
+_PyExc_UnboundLocalError
+_PyExc_ValueError
+_PyExc_ZeroDivisionError
+_PyException_SetTraceback
+_PyFloat_AsDouble
+_PyFloat_FromDouble
+_PyFloat_Type
+_PyFrame_New
+_PyFrame_Type
+_PyFunction_Type
+_PyGILState_Ensure
+_PyGILState_Release
+_PyGen_Type
+_PyImport_AddModule
+_PyImport_GetModuleDict
+_PyImport_ImportModule
+_PyImport_ImportModuleLevelObject
+_PyInterpreterState_GetID
+_PyIter_Next
+_PyList_Append
+_PyList_AsTuple
+_PyList_New
+_PyList_Type
+_PyLong_AsLong
+_PyLong_AsSsize_t
+_PyLong_FromLong
+_PyLong_FromSsize_t
+_PyLong_Type
+_PyMem_Free
+_PyMem_Malloc
+_PyMem_Realloc
+_PyMethodDescr_Type
+_PyMethod_Type
+_PyModuleDef_Init
+_PyModule_GetDict
+_PyModule_NewObject
+_PyNumber_Add
+_PyNumber_InPlaceAdd
+_PyNumber_InPlaceMultiply
+_PyNumber_Index
+_PyNumber_Multiply
+_PyNumber_Remainder
+_PyNumber_Subtract
+_PyOS_snprintf
+_PyObject_Call
+_PyObject_CallFinalizerFromDealloc
+_PyObject_CallFunctionObjArgs
+_PyObject_CallObject
+_PyObject_ClearWeakRefs
+_PyObject_Format
+_PyObject_Free
+_PyObject_GC_Del
+_PyObject_GC_Track
+_PyObject_GC_UnTrack
+_PyObject_GenericGetAttr
+_PyObject_GetAttr
+_PyObject_GetAttrString
+_PyObject_GetBuffer
+_PyObject_GetItem
+_PyObject_GetIter
+_PyObject_Hash
+_PyObject_IsSubclass
+_PyObject_IsTrue
+_PyObject_Malloc
+_PyObject_Not
+_PyObject_RichCompare
+_PyObject_RichCompareBool
+_PyObject_SelfIter
+_PyObject_SetAttr
+_PyObject_SetAttrString
+_PyObject_SetItem
+_PyObject_Size
+_PyRun_StringFlags
+_PySequence_Contains
+_PySequence_List
+_PySequence_Tuple
+_PySlice_AdjustIndices
+_PySlice_New
+_PySlice_Type
+_PySlice_Unpack
+_PyThreadState_Get
+_PyThread_allocate_lock
+_PyThread_free_lock
+_PyTraceBack_Here
+_PyTraceBack_Type
+_PyTuple_New
+_PyTuple_Pack
+_PyTuple_Type
+_PyType_GetFlags
+_PyType_IsSubtype
+_PyType_Modified
+_PyType_Ready
+_PyUnicode_AsUTF8
+_PyUnicode_Compare
+_PyUnicode_Decode
+_PyUnicode_DecodeASCII
+_PyUnicode_Format
+_PyUnicode_FromFormat
+_PyUnicode_FromString
+_PyUnicode_FromStringAndSize
+_PyUnicode_InternFromString
+_PyUnicode_New
+_PyUnicode_Type
+_Py_FatalError
+_Py_GetVersion
+_Py_OptimizeFlag
+__PyDict_GetItem_KnownHash
+__PyGen_Send
+__PyList_Extend
+__PyObject_CallFunction_SizeT
+__PyObject_GC_New
+__PyObject_GenericGetAttrWithDict
+__PyObject_GetDictPtr
+__PyThreadState_UncheckedGet
+__PyTraceMalloc_NewReference
+__PyType_Lookup
+__PyUnicode_FastCopyCharacters
+__PyUnicode_Ready
+__Py_CheckRecursionLimit
+__Py_CheckRecursiveCall
+__Py_Dealloc
+__Py_EllipsisObject
+__Py_FalseStruct
+__Py_NoneStruct
+__Py_TrueStruct
+__Py_tracemalloc_config
+___stack_chk_fail
+___stack_chk_guard
+_malloc
+_memcmp
+_memcpy
+_memmove
+_memset
+_memset_pattern16
+_strlen
+_vsnprintf
+dyld_stub_binder
+___pyx_pw_6pandas_5_libs_9internals_1slice_len
+___pyx_pw_6pandas_5_libs_9internals_8update_blklocs_and_blknos
+___Pyx_ParseOptionalKeywords
+___Pyx_AddTraceback
+___Pyx__ArgTypeTest
+___Pyx_ErrRestoreInState
+___pyx_f_6pandas_5_libs_9internals_slice_len
+___Pyx_PyObject_Call
+___Pyx_Raise
+___Pyx_PyInt_As_Py_intptr_t
+___Pyx_PyNumber_IntOrLong
+___Pyx_PyNumber_IntOrLongWrongResultType
+___Pyx__GetBufferAndValidate
+___Pyx_BufFmt_CheckString
+___Pyx_BufFmt_RaiseExpected
+___Pyx_BufFmt_ProcessTypeChunk
+___Pyx_BufFmt_DescribeTypeChar
+___Pyx_TypeTest
+___pyx_pymod_create
+___pyx_pymod_exec_internals
+___Pyx_InitCachedConstants
+___Pyx_modinit_type_init_code
+___Pyx_modinit_type_import_code
+___Pyx_patch_abc
+___Pyx_Import
+___Pyx_ImportFrom
+___pyx_f_5numpy_import_array
+___pyx_array_getbuffer
+___pyx_memoryview_getbuffer
+___Pyx_Coroutine_dealloc
+___Pyx_Coroutine_traverse
+___Pyx_Generator_Next
+___Pyx_Coroutine_del
+___Pyx_Coroutine_clear
+___Pyx_Coroutine_FinishDelegation
+___Pyx_Coroutine_SendEx
+___Pyx_PyErr_GivenExceptionMatches
+___Pyx_inner_PyErr_GivenExceptionMatches2
+___Pyx_PyErr_GivenExceptionMatchesTuple
+___Pyx_Coroutine_Send
+___Pyx_Coroutine_Throw
+___Pyx_Coroutine_Close_Method
+___Pyx_PyObject_CallMethod1
+___Pyx_PyObject_GetMethod
+___Pyx_PyObject_Call2Args
+___Pyx__PyObject_CallMethod1
+___Pyx_PyFunction_FastCallDict
+___Pyx_PyCFunction_FastCall
+___Pyx_PyObject_CallOneArg
+___Pyx_PyObject_CallMethO
+___Pyx__PyObject_CallOneArg
+___Pyx__Coroutine_Throw
+___Pyx_Coroutine_CloseIter
+___Pyx_Coroutine_Close
+___Pyx_Coroutine_get_name
+___Pyx_Coroutine_set_name
+___Pyx_Coroutine_get_qualname
+___Pyx_Coroutine_set_qualname
+___Pyx_Coroutine_get_frame
+___Pyx_GetBuiltinName
+___pyx_f_6pandas_5_libs_9internals_14BlockPlacement_iadd
+___pyx_f_6pandas_5_libs_9internals_14BlockPlacement__ensure_has_slice
+___pyx_f_6pandas_5_libs_9internals_14BlockPlacement_increment_above
+___Pyx_SetVtable
+___Pyx_setup_reduce
+___pyx_f_6pandas_5_libs_9internals_11SharedBlock___reduce__
+___pyx_f_6pandas_5_libs_9internals_11SharedBlock___setstate__
+___pyx_f_6pandas_5_libs_9internals_10NumpyBlock_getitem_block_index
+___pyx_f_6pandas_5_libs_9internals_18NDArrayBackedBlock_getitem_block_index
+___pyx_f_6pandas_5_libs_9internals_12BlockManager___reduce__
+___pyx_f_6pandas_5_libs_9internals_12BlockManager___setstate__
+___pyx_f_6pandas_5_libs_9internals_12BlockManager__get_index_slice
+___pyx_array_get_memview
+___pyx_memoryview_get_item_pointer
+___pyx_memoryview_is_slice
+___pyx_memoryview_setitem_slice_assignment
+___pyx_memoryview_setitem_slice_assign_scalar
+___pyx_memoryview_setitem_indexed
+___pyx_memoryview_convert_item_to_object
+___pyx_memoryview_assign_item_from_object
+___pyx_memoryviewslice_convert_item_to_object
+___pyx_memoryviewslice_assign_item_from_object
+___pyx_f_6pandas_5_libs_9internals_slice_get_indices_ex
+___Pyx_PyObject_CallNoArg
+___Pyx_WriteUnraisable
+___Pyx_XDEC_MEMVIEW
+___Pyx_ValidateAndInit_memviewslice
+___pyx_typeinfo_cmp
+___pyx_memoryview_new
+___Pyx_init_memviewslice
+___pyx_fatalerror
+___Pyx_PyObject_GetIndex
+___Pyx_GetItemInt_Fast
+___Pyx_GetItemInt_Generic
+___pyx_tp_dealloc_6pandas_5_libs_9internals_BlockPlacement
+___pyx_pw_6pandas_5_libs_9internals_14BlockPlacement_5__repr__
+___pyx_pw_6pandas_5_libs_9internals_14BlockPlacement_3__str__
+___pyx_tp_traverse_6pandas_5_libs_9internals_BlockPlacement
+___pyx_tp_clear_6pandas_5_libs_9internals_BlockPlacement
+___pyx_pw_6pandas_5_libs_9internals_14BlockPlacement_9__iter__
+___pyx_tp_new_6pandas_5_libs_9internals_BlockPlacement
+___pyx_pw_6pandas_5_libs_9internals_14BlockPlacement_7__len__
+___pyx_sq_item_6pandas_5_libs_9internals_BlockPlacement
+___pyx_pw_6pandas_5_libs_9internals_14BlockPlacement_11__getitem__
+___pyx_pw_6pandas_5_libs_9internals_14BlockPlacement_13delete
+___pyx_pw_6pandas_5_libs_9internals_14BlockPlacement_15append
+___pyx_pw_6pandas_5_libs_9internals_14BlockPlacement_17add
+___pyx_pw_6pandas_5_libs_9internals_14BlockPlacement_19increment_above
+___pyx_pw_6pandas_5_libs_9internals_14BlockPlacement_21tile_for_unstack
+___pyx_pw_6pandas_5_libs_9internals_14BlockPlacement_23__reduce_cython__
+___pyx_pw_6pandas_5_libs_9internals_14BlockPlacement_25__setstate_cython__
+___Pyx__GetModuleGlobalName
+___pyx_getprop_6pandas_5_libs_9internals_14BlockPlacement_as_slice
+___pyx_getprop_6pandas_5_libs_9internals_14BlockPlacement_indexer
+___pyx_getprop_6pandas_5_libs_9internals_14BlockPlacement_as_array
+___pyx_getprop_6pandas_5_libs_9internals_14BlockPlacement_is_slice_like
+___Pyx_PyObject_GetAttrStr_ClearAttributeError
+___Pyx_PyErr_ExceptionMatchesInState
+___Pyx_PyErr_ExceptionMatchesTuple
+___Pyx_object_dict_version_matches
+___pyx_pw_6pandas_5_libs_9internals_11SharedBlock_3__reduce__
+___Pyx_get_object_dict_version
+___pyx_pw_6pandas_5_libs_9internals_11SharedBlock_5__setstate__
+___Pyx_PyInt_As_int
+___pyx_tp_dealloc_6pandas_5_libs_9internals_SharedBlock
+___pyx_tp_traverse_6pandas_5_libs_9internals_SharedBlock
+___pyx_tp_clear_6pandas_5_libs_9internals_SharedBlock
+___pyx_tp_new_6pandas_5_libs_9internals_SharedBlock
+___pyx_getprop_6pandas_5_libs_9internals_11SharedBlock__mgr_locs
+___pyx_setprop_6pandas_5_libs_9internals_11SharedBlock__mgr_locs
+___pyx_getprop_6pandas_5_libs_9internals_11SharedBlock_ndim
+___pyx_pw_6pandas_5_libs_9internals_10NumpyBlock_3getitem_block_index
+___pyx_tp_dealloc_6pandas_5_libs_9internals_NumpyBlock
+___pyx_tp_traverse_6pandas_5_libs_9internals_NumpyBlock
+___pyx_tp_clear_6pandas_5_libs_9internals_NumpyBlock
+___pyx_tp_new_6pandas_5_libs_9internals_NumpyBlock
+___pyx_getprop_6pandas_5_libs_9internals_10NumpyBlock_values
+___pyx_setprop_6pandas_5_libs_9internals_10NumpyBlock_values
+___pyx_pw_6pandas_5_libs_9internals_18NDArrayBackedBlock_3getitem_block_index
+___pyx_tp_dealloc_6pandas_5_libs_9internals_NDArrayBackedBlock
+___pyx_tp_traverse_6pandas_5_libs_9internals_NDArrayBackedBlock
+___pyx_tp_clear_6pandas_5_libs_9internals_NDArrayBackedBlock
+___pyx_tp_new_6pandas_5_libs_9internals_NDArrayBackedBlock
+___pyx_getprop_6pandas_5_libs_9internals_18NDArrayBackedBlock_values
+___pyx_setprop_6pandas_5_libs_9internals_18NDArrayBackedBlock_values
+___pyx_tp_dealloc_6pandas_5_libs_9internals_Block
+___pyx_tp_traverse_6pandas_5_libs_9internals_Block
+___pyx_tp_clear_6pandas_5_libs_9internals_Block
+___pyx_tp_new_6pandas_5_libs_9internals_Block
+___pyx_getprop_6pandas_5_libs_9internals_5Block_values
+___pyx_setprop_6pandas_5_libs_9internals_5Block_values
+___pyx_pw_6pandas_5_libs_9internals_12BlockManager_5__reduce__
+___pyx_pw_6pandas_5_libs_9internals_12BlockManager_7__setstate__
+___Pyx_PyDict_GetItem
+___pyx_tp_dealloc_6pandas_5_libs_9internals_BlockManager
+___pyx_tp_traverse_6pandas_5_libs_9internals_BlockManager
+___pyx_tp_clear_6pandas_5_libs_9internals_BlockManager
+___pyx_tp_new_6pandas_5_libs_9internals_BlockManager
+___pyx_pw_6pandas_5_libs_9internals_12BlockManager_3_rebuild_blknos_and_blklocs
+___pyx_pw_6pandas_5_libs_9internals_12BlockManager_9_post_setstate
+___pyx_pw_6pandas_5_libs_9internals_12BlockManager_11get_slice
+___Pyx_IternextUnpackEndCheck
+___Pyx_IterFinish
+___pyx_getprop_6pandas_5_libs_9internals_12BlockManager_blocks
+___pyx_setprop_6pandas_5_libs_9internals_12BlockManager_blocks
+___pyx_getprop_6pandas_5_libs_9internals_12BlockManager_axes
+___pyx_setprop_6pandas_5_libs_9internals_12BlockManager_axes
+___pyx_getprop_6pandas_5_libs_9internals_12BlockManager__known_consolidated
+___pyx_setprop_6pandas_5_libs_9internals_12BlockManager__known_consolidated
+___pyx_getprop_6pandas_5_libs_9internals_12BlockManager__is_consolidated
+___pyx_setprop_6pandas_5_libs_9internals_12BlockManager__is_consolidated
+___pyx_getprop_6pandas_5_libs_9internals_12BlockManager__blknos
+___pyx_setprop_6pandas_5_libs_9internals_12BlockManager__blknos
+___pyx_getprop_6pandas_5_libs_9internals_12BlockManager__blklocs
+___pyx_setprop_6pandas_5_libs_9internals_12BlockManager__blklocs
+___pyx_getprop_6pandas_5_libs_9internals_12BlockManager_refs
+___pyx_setprop_6pandas_5_libs_9internals_12BlockManager_refs
+___pyx_getprop_6pandas_5_libs_9internals_12BlockManager_parent
+___pyx_setprop_6pandas_5_libs_9internals_12BlockManager_parent
+___pyx_tp_dealloc_6pandas_5_libs_9internals___pyx_scope_struct__get_blkno_indexers
+___pyx_tp_traverse_6pandas_5_libs_9internals___pyx_scope_struct__get_blkno_indexers
+___pyx_tp_clear_6pandas_5_libs_9internals___pyx_scope_struct__get_blkno_indexers
+___pyx_tp_new_6pandas_5_libs_9internals___pyx_scope_struct__get_blkno_indexers
+___pyx_tp_dealloc_6pandas_5_libs_9internals___pyx_scope_struct_1_genexpr
+___pyx_tp_traverse_6pandas_5_libs_9internals___pyx_scope_struct_1_genexpr
+___pyx_tp_new_6pandas_5_libs_9internals___pyx_scope_struct_1_genexpr
+___pyx_tp_dealloc_6pandas_5_libs_9internals___pyx_scope_struct_2_get_blkno_placements
+___pyx_tp_traverse_6pandas_5_libs_9internals___pyx_scope_struct_2_get_blkno_placements
+___pyx_tp_new_6pandas_5_libs_9internals___pyx_scope_struct_2_get_blkno_placements
+___pyx_tp_dealloc_array
+___pyx_tp_getattro_array
+___pyx_tp_new_array
+___pyx_memoryview_refcount_objects_in_slice
+___pyx_array___len__
+___pyx_sq_item_array
+___pyx_array___getitem__
+___pyx_mp_ass_subscript_array
+___pyx_array___getattr__
+___pyx_pw___pyx_array_1__reduce_cython__
+___pyx_pw___pyx_array_3__setstate_cython__
+___pyx_getprop___pyx_array_memview
+___Pyx_PyUnicode_Equals
+___pyx_tp_dealloc_Enum
+___pyx_MemviewEnum___repr__
+___pyx_tp_traverse_Enum
+___pyx_tp_clear_Enum
+___pyx_MemviewEnum___init__
+___pyx_tp_new_Enum
+___pyx_pw___pyx_MemviewEnum_1__reduce_cython__
+___pyx_pw___pyx_MemviewEnum_3__setstate_cython__
+___pyx_unpickle_Enum__set_state
+___Pyx__GetException
+___Pyx__ExceptionReset
+___pyx_memoryview_get_slice_from_memoryview
+___pyx_memoryview_copy_contents
+___pyx_memoryview_err_dim
+___pyx_memslice_transpose
+___Pyx_decode_c_string
+___pyx_memoryview_err
+__copy_strided_to_strided
+___pyx_memoryview__slice_assign_scalar
+___pyx_tp_dealloc_memoryview
+___pyx_memoryview___repr__
+___pyx_memoryview___str__
+___pyx_tp_traverse_memoryview
+___pyx_tp_clear_memoryview
+___pyx_tp_new_memoryview
+___pyx_memoryview___len__
+___pyx_sq_item_memoryview
+___pyx_memoryview___getitem__
+___pyx_mp_ass_subscript_memoryview
+__unellipsify
+___pyx_memoryview_fromslice
+___pyx_memoryview_is_c_contig
+___pyx_memoryview_is_f_contig
+___pyx_memoryview_copy
+___pyx_memoryview_copy_fortran
+___pyx_pw___pyx_memoryview_1__reduce_cython__
+___pyx_pw___pyx_memoryview_3__setstate_cython__
+___pyx_memoryview_copy_new_contig
+___pyx_getprop___pyx_memoryview_T
+___pyx_getprop___pyx_memoryview_base
+___pyx_getprop___pyx_memoryview_shape
+___pyx_getprop___pyx_memoryview_strides
+___pyx_getprop___pyx_memoryview_suboffsets
+___pyx_getprop___pyx_memoryview_ndim
+___pyx_getprop___pyx_memoryview_itemsize
+___pyx_getprop___pyx_memoryview_nbytes
+___pyx_getprop___pyx_memoryview_size
+___pyx_tp_dealloc__memoryviewslice
+___pyx_tp_traverse__memoryviewslice
+___pyx_tp_clear__memoryviewslice
+___pyx_tp_new__memoryviewslice
+___pyx_pw___pyx_memoryviewslice_1__reduce_cython__
+___pyx_pw___pyx_memoryviewslice_3__setstate_cython__
+___pyx_getprop___pyx_memoryviewslice_base
+___Pyx_ImportType_0_29_36
+___Pyx_patch_abc_module
+___pyx_pw_6pandas_5_libs_9internals_3get_blkno_indexers
+___Pyx_PyInt_As_npy_int64
+___Pyx_UnpackTupleError
+___Pyx_unpack_tuple2_generic
+___pyx_gb_6pandas_5_libs_9internals_18get_blkno_indexers_2generator1
+___pyx_pw_6pandas_5_libs_9internals_5get_blkno_placements
+___pyx_gb_6pandas_5_libs_9internals_6generator
+___pyx_pw_6pandas_5_libs_9internals_10_unpickle_block
+___pyx_pw_15View_dot_MemoryView_1__pyx_unpickle_Enum
+___Pyx_PyInt_As_long
+___pyx_k_0_14_1
+___pyx_k_ASCII
+___pyx_k_AssertionError
+___pyx_k_Block
+___pyx_k_BlockManager
+___pyx_k_BlockPlacement
+___pyx_k_Buffer_view_does_not_expose_stri
+___pyx_k_Can_only_create_a_buffer_that_is
+___pyx_k_Cannot_assign_to_read_only_memor
+___pyx_k_Cannot_create_writable_memory_vi
+___pyx_k_Cannot_index_with_type_s
+___pyx_k_Ellipsis
+___pyx_k_Empty_shape_tuple_for_cython_arr
+___pyx_k_Format_string_allocated_too_shor
+___pyx_k_Format_string_allocated_too_shor_2
+___pyx_k_Gaps_in_blk_ref_locs
+___pyx_k_ImportError
+___pyx_k_Incompatible_checksums_0x_x_vs_0
+___pyx_k_IndexError
+___pyx_k_Indirect_dimensions_not_supporte
+___pyx_k_Invalid_mode_expected_c_or_fortr
+___pyx_k_Invalid_shape_in_axis_d_d
+___pyx_k_MemoryError
+___pyx_k_MemoryView_of_r_at_0x_x
+___pyx_k_MemoryView_of_r_object
+___pyx_k_NDArrayBackedBlock
+___pyx_k_Non_native_byte_order_not_suppor
+___pyx_k_NotImplementedError
+___pyx_k_Not_slice_like
+___pyx_k_NumpyBlock
+___pyx_k_O
+___pyx_k_PickleError
+___pyx_k_Requested_axis_not_found_in_mana
+___pyx_k_RuntimeError
+___pyx_k_SharedBlock
+___pyx_k_TypeError
+___pyx_k_Unable_to_convert_item_to_object
+___pyx_k_ValueError
+___pyx_k_View_MemoryView
+___pyx_k_W
+___pyx_k__2
+___pyx_k__3
+___pyx_k_allocate_buffer
+___pyx_k_any
+___pyx_k_args
+___pyx_k_arr
+___pyx_k_axis
+___pyx_k_blkno
+___pyx_k_class
+___pyx_k_cline_in_traceback
+___pyx_k_collections
+___pyx_k_concatenate
+___pyx_k_contiguous_and_direct
+___pyx_k_contiguous_and_indirect
+___pyx_k_cur_blkno
+___pyx_k_defaultdict
+___pyx_k_dict
+___pyx_k_diff
+___pyx_k_dtype_is_object
+___pyx_k_empty
+___pyx_k_encode
+___pyx_k_ensure_block_shape
+___pyx_k_ensure_index
+___pyx_k_ensure_int64
+___pyx_k_enumerate
+___pyx_k_error
+___pyx_k_extract_array
+___pyx_k_extract_numpy
+___pyx_k_flags
+___pyx_k_get_blkno_indexers_locals_genexp
+___pyx_k_getitem_slice
+___pyx_k_getstate
+___pyx_k_got_differing_extents_in_dimensi
+___pyx_k_group
+___pyx_k_group_dict
+___pyx_k_i
+___pyx_k_iadd_causes_length_change
+___pyx_k_id
+___pyx_k_import
+___pyx_k_intp
+___pyx_k_itemsize_0_for_cython_array
+___pyx_k_loc
+___pyx_k_main
+___pyx_k_maybe_infer_ndim
+___pyx_k_mgr_locs
+___pyx_k_mode
+___pyx_k_n
+___pyx_k_nblocks
+___pyx_k_ndarray_is_not_C_contiguous
+___pyx_k_ndarray_is_not_Fortran_contiguou
+___pyx_k_new
+___pyx_k_new_block
+___pyx_k_no_default___reduce___due_to_non
+___pyx_k_np
+___pyx_k_numpy_core_multiarray_failed_to
+___pyx_k_numpy_core_umath_failed_to_impor
+___pyx_k_obj
+___pyx_k_objlen
+___pyx_k_pack
+___pyx_k_pandas__libs_algos
+___pyx_k_pandas_core_construction
+___pyx_k_pandas_core_internals_api
+___pyx_k_pandas_core_internals_blocks
+___pyx_k_pandas_core_internals_managers
+___pyx_k_pickle
+___pyx_k_pre_0_14_1_pickles_are_no_longer
+___pyx_k_pyx_PickleError
+___pyx_k_pyx_checksum
+___pyx_k_pyx_getbuffer
+___pyx_k_pyx_result
+___pyx_k_pyx_state
+___pyx_k_pyx_type
+___pyx_k_pyx_vtable
+___pyx_k_range
+___pyx_k_reduce_ex
+___pyx_k_ref
+___pyx_k_require
+___pyx_k_requirements
+___pyx_k_result
+___pyx_k_slc_must_be_slice
+___pyx_k_slc_should_be_a_slice
+___pyx_k_slice_step_cannot_be_zero
+___pyx_k_slice_take_blocks_ax0
+___pyx_k_start
+___pyx_k_step
+___pyx_k_stop
+___pyx_k_strided_and_direct
+___pyx_k_strided_and_direct_or_indirect
+___pyx_k_strided_and_indirect
+___pyx_k_struct
+___pyx_k_sum
+___pyx_k_test
+___pyx_k_tot_len
+___pyx_k_unable_to_allocate_array_data
+___pyx_k_unable_to_allocate_shape_and_str
+___pyx_k_unbounded_slice
+___pyx_k_unknown_dtype_code_in_numpy_pxd
+___pyx_k_unpack
+___pyx_k_update
+___pyx_k_val
+___pyx_k_vals_must_be_ndarray
+___pyx_k_verify_integrity
+___pyx_k_weakref
+___pyx_string_tab
+__dyld_private
+___pyx_moduledef
+___pyx_methods
+___pyx_moduledef_slots
+___pyx_doc_6pandas_5_libs_9internals_slice_len
+___pyx_doc_6pandas_5_libs_9internals_7update_blklocs_and_blknos
+___pyx_pw_6pandas_5_libs_9internals_1slice_len.__pyx_pyargnames
+___Pyx_check_single_interpreter.main_interpreter_id
+___pyx_Generator_methods
+___pyx_Generator_memberlist
+___pyx_Generator_getsets
+___pyx_tp_as_sequence_BlockPlacement
+___pyx_tp_as_mapping_BlockPlacement
+___pyx_methods_6pandas_5_libs_9internals_BlockPlacement
+___pyx_getsets_6pandas_5_libs_9internals_BlockPlacement
+___pyx_doc_6pandas_5_libs_9internals_14BlockPlacement_18increment_above
+___pyx_doc_6pandas_5_libs_9internals_14BlockPlacement_20tile_for_unstack
+___pyx_pw_6pandas_5_libs_9internals_14BlockPlacement_1__cinit__.__pyx_pyargnames
+___pyx_methods_6pandas_5_libs_9internals_SharedBlock
+___pyx_getsets_6pandas_5_libs_9internals_SharedBlock
+___pyx_pw_6pandas_5_libs_9internals_11SharedBlock_1__cinit__.__pyx_pyargnames
+___pyx_methods_6pandas_5_libs_9internals_NumpyBlock
+___pyx_getsets_6pandas_5_libs_9internals_NumpyBlock
+___pyx_doc_6pandas_5_libs_9internals_10NumpyBlock_2getitem_block_index
+___pyx_pw_6pandas_5_libs_9internals_10NumpyBlock_1__cinit__.__pyx_pyargnames
+___pyx_methods_6pandas_5_libs_9internals_NDArrayBackedBlock
+___pyx_getsets_6pandas_5_libs_9internals_NDArrayBackedBlock
+___pyx_doc_6pandas_5_libs_9internals_18NDArrayBackedBlock_2getitem_block_index
+___pyx_pw_6pandas_5_libs_9internals_18NDArrayBackedBlock_1__cinit__.__pyx_pyargnames
+___pyx_getsets_6pandas_5_libs_9internals_Block
+___pyx_pw_6pandas_5_libs_9internals_5Block_1__cinit__.__pyx_pyargnames
+___pyx_methods_6pandas_5_libs_9internals_BlockManager
+___pyx_getsets_6pandas_5_libs_9internals_BlockManager
+___pyx_doc_6pandas_5_libs_9internals_12BlockManager_2_rebuild_blknos_and_blklocs
+___pyx_pw_6pandas_5_libs_9internals_12BlockManager_1__cinit__.__pyx_pyargnames
+___pyx_tp_as_sequence_array
+___pyx_tp_as_mapping_array
+___pyx_tp_as_buffer_array
+___pyx_methods_array
+___pyx_getsets_array
+___pyx_array___cinit__.__pyx_pyargnames
+___pyx_methods_Enum
+___pyx_MemviewEnum___init__.__pyx_pyargnames
+___pyx_tp_as_sequence_memoryview
+___pyx_tp_as_mapping_memoryview
+___pyx_tp_as_buffer_memoryview
+___pyx_methods_memoryview
+___pyx_getsets_memoryview
+___pyx_memoryview___cinit__.__pyx_pyargnames
+___pyx_methods__memoryviewslice
+___pyx_getsets__memoryviewslice
+___pyx_doc_6pandas_5_libs_9internals_2get_blkno_indexers
+___pyx_doc_6pandas_5_libs_9internals_4get_blkno_placements
+___pyx_pw_6pandas_5_libs_9internals_10_unpickle_block.__pyx_pyargnames
+__MergedGlobals
+__MergedGlobals.511
+___pyx_n_s_args
+___pyx_n_s_import
+___pyx_n_s_memview
+___pyx_n_s_name_2
+___pyx_n_s_size
+___pyx_kp_u_unknown_dtype_code_in_numpy_pxd
+___pyx_methods_6pandas_5_libs_9internals_Block
+___Pyx_patch_abc.abc_patched
+__MergedGlobals.512
+__MergedGlobals.513
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/pandas/_libs/
+internals.c
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/build/temp.ios-12.0-iphoneos-arm64-3.8/pandas/_libs/internals.o
+___pyx_pw_6pandas_5_libs_9internals_1slice_len
+com.aojoy.ascript.ios.pandas.-libs.internals
+WJ34MKGGVD
+j@i-.dB
+Bx;8Q<w;Aj]
+d!g[ l>
+,com.aojoy.ascript.ios.pandas.-libs.internals
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.pandas.-libs.internals
+WJ34MKGGVD
+$tnDEk
+:g_3@Q
+E:%/P k(
+uUAa	.*$8
+0C\A_		
+BCo67;
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		hvkPdKtGeaj7B/7alzPQcc8CzUo=
+		</data>
+		<data>
+		7/tuWoeyFTISY8wdJpWnBop7CK8=
+		</data>
+	</array>
+</dict>
+</plist>

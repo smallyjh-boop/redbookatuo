@@ -1,0 +1,4966 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__objc_stubs
+__TEXT
+__const
+__TEXT
+__gcc_except_tab__TEXT
+__cstring
+__TEXT
+__objc_classname__TEXT
+__objc_methname
+__TEXT
+__objc_methtype
+__TEXT
+__ustring
+__TEXT
+__unwind_info
+__TEXT
+__eh_frame
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__mod_init_func
+__DATA
+__const
+__DATA
+__cfstring
+__DATA
+__objc_classlist__DATA
+__objc_nlclslist__DATA
+__objc_catlist
+__DATA
+__objc_protolist__DATA
+__objc_imageinfo__DATA
+__objc_const
+__DATA
+__objc_selrefs
+__DATA
+__objc_protorefs__DATA
+__objc_classrefs__DATA
+__objc_superrefs__DATA
+__objc_ivar
+__DATA
+__objc_data
+__DATA
+__data
+__DATA
+__llvm_prf_cnts
+__DATA
+__llvm_prf_data
+__DATA
+__llvm_prf_names__DATA
+__llvm_prf_bits
+__DATA
+__llvm_prf_vnds
+__DATA
+__llvm_prf_vns
+__DATA
+__llvm_prf_vtab
+__DATA
+__DATA
+__common
+__DATA
+__LLVM_COV
+__llvm_covfun
+__LLVM_COV
+__llvm_covmap
+__LLVM_COV
+__LINKEDIT
+@rpath/AFNetworking.framework/AFNetworking
+/System/Library/Frameworks/Foundation.framework/Foundation
+/usr/lib/libobjc.A.dylib
+/usr/lib/libSystem.B.dylib
+/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics
+/System/Library/Frameworks/MobileCoreServices.framework/MobileCoreServices
+/System/Library/Frameworks/Security.framework/Security
+/System/Library/Frameworks/SystemConfiguration.framework/SystemConfiguration
+/System/Library/Frameworks/UIKit.framework/UIKit
+/System/Library/Frameworks/WebKit.framework/WebKit
+@executable_path/Frameworks
+@loader_path/Frameworks
+(h@y)l@y(
+R	l@yI
+NyZ ns
+NYZ nr
+TJ	@9_
+TJ	@9_
+hkv8	kv8(
+TTky8t
+TH{txh
+#))i#@)
+@(#)PROGRAM:AFNetworking  PROJECT:Pods-4011
+Idenfitier: %@  lastAccessDate: %@ 
+com.alamofire.autopurgingimagecache-%@
+lastAccessDate
+Unknown Pinning Mode
+AFSSLPinningModeNone
+AFSSLPinningModeCertificate
+AFSSLPinningModePublicKey
+A security policy configured with `%@` can only be applied on a manager with a secure base URL (i.e. https)
+Invalid Security Policy
+v24@?0@"NSURLSessionDataTask"8@16
+v32@?0@"NSURLResponse"8@16@"NSError"24
+DELETE
+<%@: %p, baseURL: %@, session: %@, operationQueue: %@>
+sessionConfiguration
+identifier
+<AFImageDownloaderResponseHandler>UUID: %@
+com.alamofire.imagedownloader
+com.alamofire.imagedownloader.synchronizationqueue-%@
+com.alamofire.imagedownloader.responsequeue-%@
+B32@?0@"AFImageDownloaderResponseHandler"8Q16^B24
+ImageDownloader cancelled URL request: %@
+com.alamofire.networking.reachability.change
+AFNetworkingReachabilityNotificationStatusItem
+Not Reachable
+AFNetworking
+Reachable via WWAN
+Reachable via WiFi
+Unknown
+`-init` unavailable. Use `-initWithReachability:` instead
+@"AFNetworkReachabilityManager"16@?0q8
+reachable
+reachableViaWWAN
+reachableViaWiFi
+networkReachabilityStatus
+In order to validate a domain name for self signed certificates, you MUST use pinning.
+pinnedCertificates
+com.alamofire.error.serialization.request
+com.alamofire.serialization.request.error.response
+!$&'()*+,;=
+description
+%@[%@]
+requestHeaderModificationQueue
+%@;q=%0.1g
+v32@?0@8Q16^B24
+Accept-Language
+%@/%@ (%@; iOS %@; Scale/%0.2f)
+CFBundleShortVersionString
+Any-Latin; Latin-ASCII; [:^ASCII:] Remove
+User-Agent
+Basic %@
+Authorization
+v32@?0@8@16^B24
+Content-Type
+application/x-www-form-urlencoded
+Expected URL to be a file URL
+File URL not reachable.
+form-data; name="%@"; filename="%@"
+Content-Disposition
+form-data; name="%@"
+multipart/form-data; boundary=%@
+Content-Length
+%@: %@%@
+application/json
+The `parameters` argument is not valid JSON.
+application/x-plist
+Boundary+%08X%08X
+application/octet-stream
+--%@%@
+%@--%@%@
+%@--%@--%@
+com.alamofire.error.serialization.response
+com.alamofire.serialization.response.error.response
+com.alamofire.serialization.response.error.data
+Request failed: unacceptable content-type: %@
+Request failed: %@ (%ld)
+text/json
+text/javascript
+application/xml
+text/xml
+image/tiff
+image/jpeg
+image/gif
+image/png
+image/ico
+image/x-icon
+image/bmp
+image/x-bmp
+image/x-xbitmap
+image/x-win-bitmap
+com.alamofire.networking.task.resume
+com.alamofire.networking.task.complete
+com.alamofire.networking.task.suspend
+com.alamofire.networking.session.invalidate
+com.alamofire.networking.session.download.file-manager-succeed
+com.alamofire.networking.session.download.file-manager-error
+com.alamofire.networking.task.complete.serializedresponse
+com.alamofire.networking.task.complete.responseserializer
+com.alamofire.networking.complete.finish.responsedata
+com.alamofire.networking.task.complete.error
+com.alamofire.networking.task.complete.assetpath
+com.alamofire.networking.complete.sessiontaskmetrics
+com.alamofire.networking.session.manager.lock
+com.alamofire.networking.nsurlsessiontask.resume
+com.alamofire.networking.nsurlsessiontask.suspend
+NSURLSessionTask
+v32@?0@"NSArray"8@"NSArray"16@"NSArray"24
+@"NSURL"32@?0@"NSURLSession"8@"NSURLSessionDownloadTask"16@"NSURL"24
+@unionOfArrays.self
+<%@: %p, session: %@, operationQueue: %@>
+Invalid Return Value
+The return value from the authentication challenge handler must be nil, an NSError, an NSURLCredential or an NSNumber.
+com.apple.CFNetwork
+Err-1202.w
+com.alamofire.networking.session.manager.processing
+image/*
+Accept
+v32@?0@"NSURLRequest"8@"NSHTTPURLResponse"16@"UIImage"24
+v32@?0@"NSURLRequest"8@"NSHTTPURLResponse"16@"NSError"24
+countOfBytesSent
+countOfBytesReceived
+@"NSData"24@?0@"NSHTTPURLResponse"8@"NSData"16
+LLVM_VP_MAX_NUM_VALS_PER_SITE
+LLVM Profile Warning: Unable to track new values: %s.  Consider using option -mllvm -vp-counters-per-site=<n> to allocate more value profile counters at compile time. 
+Running out of static counters
+LLVM Profile Error: %s
+LLVM Profile Note: Profile data not written to file: %s.
+already written
+LLVM Profile Error: Failed to write file : %s
+Filename not set
+LLVM Profile Error: Runtime and instrumentation version mismatch : expected %d, but get %d
+LLVM Profile Error: Failed to write file "%s": %s
+LLVM Profile Warning: Data may be corrupted during profile merging : %s
+Fail to obtain file lock due to system limit.
+%llu_%d
+%02hhx
+LLVM_PROFILE_FILE
+LLVM_PROFILE_VERBOSE
+LLVM Profile Note: Set profile file path to "%s" via %s.
+LLVM Profile Note: Override old profile path "%s" via %s to "%s" via %s.
+default.profraw
+LLVM Profile Warning: Unable to get pid for filename pattern %s. Using the default name.
+LLVM Profile Warning: Unable to get hostname for filename pattern %s. Using the default name.
+TMPDIR
+LLVM Profile Warning: Unable to get the TMPDIR environment variable, referenced in %s. Using the default path.
+LLVM Profile Warning: Unable to get binary ID for filename pattern %s. Using the default name.
+LLVM Profile Warning: %%c specifier can only be specified once in %s.
+LLVM Profile Warning: %%x specifier has been specified too many times in %s.
+LLVM Profile Warning: %%m specifier can only be specified once in %s.
+default setting
+command line
+environment variable
+runtime API
+__LLVM_PROFILE_RT_INIT_ONCE
+LLVM Profile Error: Continuous counter sync mode is enabled, but raw profile is notpage-aligned. CurrentFileOffset = %llu, pagesz = %u.
+LLVM Profile Error: Profile Merging of file %s failed: %s
+Invalid profile data to merge
+LLVM Profile Error: Unable to merge profile data, unable to get size: %s
+LLVM Profile Error: Unable to merge profile data, unable to rewind: %s
+LLVM Profile Warning: Unable to merge profile data: %s
+source profile file is too small.
+LLVM_VP_BUFFER_SIZE
+LLVM Profile Error: Unable to merge profile data: %s
+reading file failed
+source profile file is not compatible.
+LLVM Profile Error: Counters section not page-aligned (start = %p, pagesz = %u).
+LLVM Profile Error: Bitmap section not page-aligned (start = %p, pagesz = %u).
+LLVM Profile Error: Data section not page-aligned (start = %p, pagesz = %u).
+LLVM Profile Error: Continuous counter sync mode is enabled, but mmap() failed (%s).
+  - CountersBegin: %p
+  - PageAlignedCountersLength: %llu
+  - Fileno: %d
+  - FileOffsetToCounters: %llu
+LLVM Profile Error: Continuous counter sync mode is enabled, but mmap() failed (%s).
+  - BitmapBegin: %p
+  - PageAlignedBitmapLength: %llu
+  - Fileno: %d
+  - FileOffsetToBitmap: %llu
+Temporal profiles do not support profile merging at runtime. Instead, merge raw profiles using the llvm-profdata tool.
+LLVM Profile Error: %s: mmap failed: %s
+lprofGetFileContentBuffer
+LLVM Profile Note: %s
+could not use mmap; using fread instead
+LLVM Profile Error: %s: malloc failed: %s
+LLVM Profile Error: %s: expecting ftell to return zero
+LLVM Profile Error: %s: fread failed%s
+: end of file reached
+LLVM Profile Error: %s: Buffer has invalid state: %d
+lprofReleaseBuffer
+LLVM Profile Warning: Unable to install an exit signal handler for %d (errno = %d).
+LLVM_PROFILE_NO_MMAP
+kCFAllocatorNull
+CFDataCreateWithBytesNoCopy
+CFPropertyListCreateWithData
+CFPropertyListCreateFromXMLData
+CFStringCreateWithCStringNoCopy
+CFDictionaryGetValue
+CFGetTypeID
+CFStringGetTypeID
+CFStringGetCString
+CFRelease
+/System/Library/CoreServices/SystemVersion.plist
+ProductVersion
+%d.%d.%d
+AFCachedImage
+AFAutoPurgingImageCache
+AFImageRequestCache
+AFImageCache
+NSObject
+NSCoding
+AFHTTPSessionManager
+NSSecureCoding
+NSCopying
+AFImageDownloaderResponseHandler
+AFImageDownloaderMergedTask
+AFImageDownloadReceipt
+AFImageDownloader
+AFNetworkActivityIndicatorManager
+PodsDummy_AFNetworking
+AFNetworkReachabilityManager
+AFSecurityPolicy
+AFQueryStringPair
+AFHTTPRequestSerializer
+AFURLRequestSerialization
+AFStreamingMultipartFormData
+AFMultipartFormData
+AFMultipartBodyStream
+NSStreamDelegate
+AFHTTPBodyPart
+AFJSONRequestSerializer
+AFPropertyListRequestSerializer
+AFHTTPResponseSerializer
+AFURLResponseSerialization
+AFJSONResponseSerializer
+AFXMLParserResponseSerializer
+AFPropertyListResponseSerializer
+AFNetworkingSafeImageLoading
+AFImageResponseSerializer
+AFCompoundResponseSerializer
+AFURLSessionManagerTaskDelegate
+NSURLSessionTaskDelegate
+NSURLSessionDelegate
+NSURLSessionDataDelegate
+NSURLSessionDownloadDelegate
+_AFURLSessionTaskSwizzling
+AFURLSessionManager
+AFNetworking
+AFActivityIndicatorViewNotificationObserver
+_AFNetworking
+AFRefreshControlNotificationObserver
+CGImage
+DELETE:parameters:headers:success:failure:
+T@"NSDate",&,N,V_lastAccessDate
+HEAD:parameters:headers:success:failure:
+T@?,C,N,V_downloadProgressBlock
+HTTPBodyParts
+T@?,C,N,V_taskNeedNewBodyStream
+HTTPMethod
+TB,R,N,GisEmpty
+HTTPRequestHeaders
+_SSLPinningMode
+HTTPShouldUsePipelining
+_buffer
+MIMEType
+_lastAccessDate
+POST:parameters:headers:constructingBodyWithBlock:progress:success:failure:
+_mutableObservedChangedKeyPaths
+PUT:parameters:headers:success:failure:
+_operationQueue
+_readingOptions
+T@"<AFURLResponseSerialization>",&,N,V_responseSerializer
+_requestHeaderModificationQueue
+T@"AFHTTPRequestSerializer<AFURLRequestSerialization>",&,N,V_requestSerializer
+_sessionManager
+T@"AFHTTPSessionManager",&,N
+_taskDidFinishCollectingMetrics
+T@"AFImageDownloadReceipt",&,N,Saf_setActiveImageDownloadReceipt:
+_uploadProgress
+T@"AFNetworkReachabilityManager",&,N,V_reachabilityManager
+activationDelay
+T@"AFSecurityPolicy",&,N,V_securityPolicy
+af_setDownloadProgressAnimated:
+T@"NSArray",C,N,V_responseSerializers
+arrayWithArray:
+T@"NSDictionary",R,N
+baseURL
+T@"NSIndexSet",C,N,V_acceptableStatusCodes
+completionDelay
+T@"NSLock",&,N,V_lock
+completionQueue
+T@"NSMutableArray",&,N,V_queuedMergedTasks
+dealloc
+T@"NSMutableData",&,N,V_buffer
+defaultURLCache
+T@"NSMutableDictionary",&,N,V_cachedImages
+downloadTaskWithRequest:progress:destination:completionHandler:
+T@"NSMutableDictionary",&,N,V_mutableHTTPRequestHeaders
+getBytes:range:
+T@"NSMutableSet",&,N,V_mutableObservedChangedKeyPaths
+initWithActivityRefreshControl:
+T@"NSObject<OS_dispatch_group>",&,N,V_completionGroup
+isProxy
+T@"NSObject<OS_dispatch_queue>",&,N,V_requestHeaderModificationQueue
+networkActivityIndicatorVisible
+T@"NSObject<OS_dispatch_queue>",&,N,V_synchronizationQueue
+originalRequest
+T@"NSOutputStream",&,N,V_outputStream
+protectionSpace
+T@"NSProgress",&,N,V_uploadProgress
+release
+T@"NSSet",&,N,V_pinnedCertificates
+removeObserver:
+T@"NSSet",C,N,V_acceptableContentTypes
+requestWithURL:
+T@"NSString",?,R,C
+T@"NSString",C,N,V_identifier
+setCancellable:
+T@"NSString",R,C,N
+setInputStream:
+T@"NSTimer",&,N,V_completionDelayTimer
+setMergedTasks:
+T@"NSURLSession",&,N,V_session
+setReadOptions:
+T@"NSURLSessionDataTask",&,N,Saf_setURLSessionTask:
+setURL:
+T@"NSURLSessionTaskMetrics",&,N,V_sessionTaskMetrics
+startMonitoring
+T@"NSUUID",&,N,V_receiptID
+taskDescription
+T@"UIActivityIndicatorView",R,W,N,V_activityIndicatorView
+taskDidSuspend:
+T@"UIRefreshControl",R,W,N,V_refreshControl
+uploadTaskWithRequest:fromData:
+T@,&,N,V_field
+uppercaseString
+.cxx_destruct
+T@"NSArray",R,N
+GET:parameters:headers:progress:success:failure:
+T@"NSURL",C,N,V_downloadFileURL
+HTTPBodyPartEnumerator
+T@?,C,N,V_downloadTaskDidResume
+HTTPBodyStream
+TB,N,V_allowInvalidCertificates
+HTTPMethodsEncodingParametersInURI
+HTTPShouldHandleCookies
+_authenticationChallengeHandler
+JSONObjectWithData:options:error:
+_format
+PATCH:parameters:headers:success:failure:
+_memoryCapacity
+POST:parameters:headers:progress:success:failure:
+_networkReachabilityStatusBlock
+SSLPinningMode
+_preferredMemoryUsageAfterPurge
+T@"<AFImageRequestCache>",&,N,V_imageCache
+_refreshControl
+T@"AFHTTPBodyPart",&,N,V_currentHTTPBodyPart
+_securityPolicy
+T@"AFHTTPResponseSerializer<AFURLResponseSerialization>",&,D,N
+_stringEncoding
+T@"AFHTTPSessionManager",&,N,V_sessionManager
+_taskWillPerformHTTPRedirection
+T@"AFMultipartBodyStream",&,N,V_bodyStream
+_writingOptions
+T@"AFSecurityPolicy",&,D,N
+addNotificationObserverForTask:
+T@"AFURLSessionManager",W,N,V_manager
+allKeys
+T@"NSDictionary",&,N,V_headers
+base64EncodedStringWithOptions:
+T@"NSEnumerator",&,N,V_HTTPBodyPartEnumerator
+beginRefreshing
+T@"NSInputStream",&,N,V_inputStream
+completionGroup
+T@"NSMutableArray",&,N,V_HTTPBodyParts
+containsObject:
+T@"NSMutableArray",&,N,V_responseHandlers
+defaultInstance
+T@"NSMutableData",&,N,V_mutableData
+downloadFileURL
+T@"NSMutableDictionary",&,N,V_mergedTasks
+enabled
+T@"NSMutableDictionary",&,N,V_mutableTaskDelegatesKeyedByTaskIdentifier
+headers
+T@"NSMutableURLRequest",C,N,V_request
+isEmpty
+T@"NSObject<OS_dispatch_queue>",&,N,V_completionQueue
+manager
+T@"NSObject<OS_dispatch_queue>",&,N,V_responseQueue
+numberWithBool:
+T@"NSOperationQueue",&,N,V_operationQueue
+propertyForKey:
+T@"NSProgress",&,N,V_downloadProgress
+read:maxLength:
+T@"NSSet",&,N,V_HTTPMethodsEncodingParametersInURI
+removeAllImages
+T@"NSSet",&,N,V_pinnedPublicKeys
+request
+T@"NSString",&,N,V_URLIdentifier
+session
+T@"NSString",C,N,V_boundary
+setCachePolicy:
+T@"NSString",R,C
+setDataTaskDidReceiveDataBlock:
+T@"NSTimer",&,N,V_activationDelayTimer
+setMaxConcurrentOperationCount:
+T@"NSURL",&,N,V_baseURL
+setMutableData:
+T@"NSURLSessionConfiguration",&,N,V_sessionConfiguration
+setStreamError:
+T@"NSURLSessionDataTask",&,N,V_task
+setWithObjects:
+T@"NSUUID",&,N,V_identifier
+suspend
+T@"NSUUID",&,N,V_uuid
+taskDidComplete
+T@"UIImage",&,N,V_image
+timeoutInterval
+T@,&,N,V_body
+uploadTaskWithRequest:fromFile:
+T@,&,N,V_value
+T@?,C,N,V_authenticationChallengeHandler
+T@?,C,N,V_completionHandler
+T@?,C,N,V_dataTaskDidBecomeDownloadTask
+T@?,C,N,V_dataTaskDidReceiveData
+T@?,C,N,V_dataTaskDidReceiveResponse
+T@?,C,N,V_dataTaskWillCacheResponse
+T@?,C,N,V_didFinishEventsForBackgroundURLSession
+T@?,C,N,V_downloadTaskDidFinishDownloading
+T@?,C,N,V_downloadTaskDidWriteData
+T@?,C,N,V_failureBlock
+T@?,C,N,V_networkActivityActionBlock
+T@?,C,N,V_networkReachabilityStatusBlock
+T@?,C,N,V_queryStringSerialization
+T@?,C,N,V_sessionDidBecomeInvalid
+T@?,C,N,V_sessionDidReceiveAuthenticationChallenge
+T@?,C,N,V_successBlock
+T@?,C,N,V_taskDidComplete
+T@?,C,N,V_taskDidFinishCollectingMetrics
+T@?,C,N,V_taskDidSendBodyData
+T@?,C,N,V_taskWillPerformHTTPRedirection
+T@?,C,N,V_uploadProgressBlock
+TB,N,GisEnabled,V_enabled
+TB,N,GisNetworkActivityIndicatorVisible,V_networkActivityIndicatorVisible
+TB,N,V_HTTPShouldHandleCookies
+TB,N,V_HTTPShouldUsePipelining
+TB,N,V_allowsCellularAccess
+TB,N,V_automaticallyInflatesResponseImage
+TB,N,V_hasFinalBoundary
+TB,N,V_hasInitialBoundary
+TB,N,V_removesKeysWithNullValues
+TB,N,V_validatesDomainName
+TB,R,N,GhasBytesAvailable
+TB,R,N,GisNetworkActivityOccurring
+TB,R,N,GisReachable
+TB,R,N,GisReachableViaWWAN
+TB,R,N,GisReachableViaWiFi
+TQ,N,V_SSLPinningMode
+TQ,N,V_bodyContentLength
+TQ,N,V_cachePolicy
+TQ,N,V_currentMemoryUsage
+TQ,N,V_format
+TQ,N,V_memoryCapacity
+TQ,N,V_networkServiceType
+TQ,N,V_numberOfBytesInPacket
+TQ,N,V_preferredMemoryUsageAfterPurge
+TQ,N,V_queryStringSerializationStyle
+TQ,N,V_readOptions
+TQ,N,V_readingOptions
+TQ,N,V_stringEncoding
+TQ,N,V_totalBytes
+TQ,N,V_writeOptions
+TQ,N,V_writingOptions
+TQ,R,N
+T^{__SCNetworkReachability=},R,N,V_networkReachability
+Td,N,V_activationDelay
+Td,N,V_completionDelay
+Td,N,V_delay
+Td,N,V_imageScale
+Td,N,V_timeoutInterval
+Tq,N,V_activeRequestCount
+Tq,N,V_activityCount
+Tq,N,V_currentState
+Tq,N,V_downloadPrioritization
+Tq,N,V_maximumActiveDownloads
+Tq,N,V_networkReachabilityStatus
+URLByAppendingPathComponent:
+URLEncodedStringValue
+URLForDirectory:inDomain:appropriateForURL:create:error:
+URLIdentifier
+URLQueryAllowedCharacterSet
+URLSession:dataTask:didBecomeDownloadTask:
+URLSession:dataTask:didBecomeStreamTask:
+URLSession:dataTask:didReceiveData:
+URLSession:dataTask:didReceiveResponse:completionHandler:
+URLSession:dataTask:willCacheResponse:completionHandler:
+URLSession:didBecomeInvalidWithError:
+URLSession:didCreateTask:
+URLSession:didReceiveChallenge:completionHandler:
+URLSession:downloadTask:didFinishDownloadingToURL:
+URLSession:downloadTask:didResumeAtOffset:expectedTotalBytes:
+URLSession:downloadTask:didWriteData:totalBytesWritten:totalBytesExpectedToWrite:
+URLSession:task:didCompleteWithError:
+URLSession:task:didFinishCollectingMetrics:
+URLSession:task:didReceiveChallenge:completionHandler:
+URLSession:task:didReceiveInformationalResponse:
+URLSession:task:didSendBodyData:totalBytesSent:totalBytesExpectedToSend:
+URLSession:task:needNewBodyStream:
+URLSession:task:needNewBodyStreamFromOffset:completionHandler:
+URLSession:task:willBeginDelayedRequest:completionHandler:
+URLSession:task:willPerformHTTPRedirection:newRequest:completionHandler:
+URLSession:taskIsWaitingForConnectivity:
+URLSessionDidFinishEventsForBackgroundURLSession:
+URLWithString:
+URLWithString:relativeToURL:
+UTF8String
+UUIDString
+_HTTPBodyPartEnumerator
+_HTTPBodyParts
+_HTTPMethodsEncodingParametersInURI
+_HTTPShouldHandleCookies
+_HTTPShouldUsePipelining
+_URLIdentifier
+_acceptableContentTypes
+_acceptableStatusCodes
+_activationDelay
+_activationDelayTimer
+_activeRequestCount
+_activityCount
+_activityIndicatorView
+_allowInvalidCertificates
+_allowsCellularAccess
+_automaticallyInflatesResponseImage
+_baseURL
+_bodyContentLength
+_bodyStream
+_boundary
+_cachePolicy
+_cachedImages
+_completionDelay
+_completionDelayTimer
+_completionGroup
+_completionHandler
+_completionQueue
+_currentHTTPBodyPart
+_currentMemoryUsage
+_currentState
+_dataTaskDidBecomeDownloadTask
+_dataTaskDidReceiveData
+_dataTaskDidReceiveResponse
+_dataTaskWillCacheResponse
+_delay
+_didFinishEventsForBackgroundURLSession
+_downloadFileURL
+_downloadPrioritization
+_downloadProgress
+_downloadProgressBlock
+_downloadTaskDidFinishDownloading
+_downloadTaskDidResume
+_downloadTaskDidWriteData
+_enabled
+_failureBlock
+_field
+_hasFinalBoundary
+_hasInitialBoundary
+_headers
+_identifier
+_image
+_imageCache
+_imageScale
+_inputStream
+_manager
+_maximumActiveDownloads
+_mergedTasks
+_mutableData
+_mutableHTTPRequestHeaders
+_mutableTaskDelegatesKeyedByTaskIdentifier
+_networkActivityActionBlock
+_networkActivityIndicatorVisible
+_networkReachability
+_networkReachabilityStatus
+_networkServiceType
+_numberOfBytesInPacket
+_outputStream
+_phase
+_phaseReadOffset
+_pinnedCertificates
+_pinnedPublicKeys
+_queryStringSerialization
+_queryStringSerializationStyle
+_queuedMergedTasks
+_reachabilityManager
+_readOptions
+_receiptID
+_removesKeysWithNullValues
+_request
+_requestSerializer
+_responseHandlers
+_responseQueue
+_responseSerializer
+_responseSerializers
+_scheduleInCFRunLoop:forMode:
+_session
+_sessionConfiguration
+_sessionDidBecomeInvalid
+_sessionDidReceiveAuthenticationChallenge
+_sessionTaskMetrics
+_setCFClientFlags:callback:context:
+_successBlock
+_synchronizationQueue
+_taskDidComplete
+_taskDidSendBodyData
+_taskNeedNewBodyStream
+_timeoutInterval
+_totalBytes
+_unscheduleFromCFRunLoop:forMode:
+_uploadProgressBlock
+_validatesDomainName
+_value
+_writeOptions
+absoluteString
+acceptableContentTypes
+acceptableStatusCodes
+accessImage
+activationDelayTimer
+activationDelayTimerFired
+activeRequestCount
+activityCount
+activityIndicatorView
+addDelegateForDataTask:uploadProgress:downloadProgress:completionHandler:
+addDelegateForDownloadTask:progress:destination:completionHandler:
+addDelegateForUploadTask:progress:completionHandler:
+addImage:forRequest:withAdditionalIdentifier:
+addImage:withIdentifier:
+addObject:
+addObjectsFromArray:
+addObserver:forKeyPath:options:context:
+addObserver:selector:name:object:
+addResponseHandler:
+addTimer:forMode:
+addValue:forHTTPHeaderField:
+af_URLSessionTask
+af_activeImageDownloadReceipt
+af_backgroundImageDownloadReceiptForState:
+af_beginRefreshing
+af_downloadProgressAnimated
+af_endRefreshing
+af_imageDownloadReceiptForState:
+af_notificationObserver
+af_resume
+af_safeImageWithData:
+af_setActiveImageDownloadReceipt:
+af_setBackgroundImageDownloadReceipt:forState:
+af_setImageDownloadReceipt:forState:
+af_setURLSessionTask:
+af_setUploadProgressAnimated:
+af_startAnimating
+af_stopAnimating
+af_suspend
+af_uploadProgressAnimated
+allValues
+allocWithZone:
+allowInvalidCertificates
+allowsCellularAccess
+appendData:
+appendHTTPBodyPart:
+appendPartWithFileData:name:fileName:mimeType:
+appendPartWithFileURL:name:error:
+appendPartWithFileURL:name:fileName:mimeType:error:
+appendPartWithFormData:name:
+appendPartWithHeaders:body:
+appendPartWithInputStream:name:fileName:length:mimeType:
+appendString:
+arrayWithCapacity:
+arrayWithObjects:count:
+attributesOfItemAtPath:error:
+authenticationChallengeHandler
+authenticationMethod
+automaticallyInflatesResponseImage
+automaticallyNotifiesObserversForKey:
+autorelease
+backgroundSessionConfigurationWithIdentifier:
+bodyContentLength
+bodyStream
+boolValue
+boundary
+buffer
+bundleWithIdentifier:
+bytesAvailable
+cStringUsingEncoding:
+cachePolicy
+cachedImages
+canBeConvertedToEncoding:
+cancel
+cancelActivationDelayTimer
+cancelBackgroundImageDownloadTaskForState:
+cancelCompletionDelayTimer
+cancelImageDownloadTask
+cancelImageDownloadTaskForState:
+cancelTaskForImageDownloadReceipt:
+certificatesInBundle:
+checkResourceIsReachableAndReturnError:
+clearActiveDownloadInformation
+clearAuthorizationHeader
+compare:
+completionDelayTimer
+completionDelayTimerFired
+completionHandler
+componentsJoinedByString:
+componentsSeparatedByString:
+compoundSerializerWithResponseSerializers:
+configuration
+conformsToProtocol:
+containsIndex:
+contentLength
+copyWithZone:
+countByEnumeratingWithState:objects:count:
+countOfBytesExpectedToReceive
+countOfBytesExpectedToSend
+countOfBytesReceived
+countOfBytesSent
+credentialForTrust:
+currentDevice
+currentHTTPBodyPart
+currentMemoryUsage
+currentRequest
+currentRunLoop
+currentState
+currentThread
+dataTaskDidBecomeDownloadTask
+dataTaskDidReceiveData
+dataTaskDidReceiveResponse
+dataTaskWillCacheResponse
+dataTaskWithHTTPMethod:URLString:parameters:headers:uploadProgress:downloadProgress:success:failure:
+dataTaskWithRequest:
+dataTaskWithRequest:uploadProgress:downloadProgress:completionHandler:
+dataTaskWithURL:
+dataTasks
+dataUsingEncoding:
+dataWithBytes:length:
+dataWithContentsOfFile:
+dataWithJSONObject:options:error:
+dataWithPropertyList:format:options:error:
+debugDescription
+decodeBoolForKey:
+decodeObjectOfClass:forKey:
+decodeObjectOfClasses:forKey:
+decrementActivityCount
+defaultCenter
+defaultManager
+defaultPolicy
+defaultSessionConfiguration
+defaultURLSessionConfiguration
+delegate
+delegateForTask:
+dequeueMergedTask
+description
+dictionary
+dictionaryWithDictionary:
+dictionaryWithObjects:forKeys:count:
+didChangeValueForKey:
+didFinishEventsForBackgroundURLSession
+domain
+doubleValue
+downloadImageForURLRequest:success:failure:
+downloadImageForURLRequest:withReceiptID:success:failure:
+downloadPrioritization
+downloadProgress
+downloadProgressBlock
+downloadProgressForTask:
+downloadTaskDidFinishDownloading
+downloadTaskDidResume
+downloadTaskDidWriteData
+downloadTaskWithRequest:
+downloadTaskWithResumeData:
+downloadTaskWithResumeData:progress:destination:completionHandler:
+downloadTasks
+encodeBool:forKey:
+encodeObject:forKey:
+encodeWithCoder:
+endRefreshing
+enqueueMergedTask:
+enumerateKeysAndObjectsUsingBlock:
+enumerateObjectsUsingBlock:
+ephemeralSessionConfiguration
+errorWithDomain:code:userInfo:
+evaluateServerTrust:forDomain:
+exceptionWithName:reason:userInfo:
+failureBlock
+finishTasksAndInvalidate
+firstObject
+format
+fractionCompleted
+getBuffer:length:
+getTasksWithCompletionHandler:
+hasBytesAvailable
+hasFinalBoundary
+hasInitialBoundary
+hasSpaceAvailable
+hasSuffix:
+identifier
+imageCache
+imageCacheKeyFromURLRequest:withAdditionalIdentifier:
+imageOrientation
+imageScale
+imageWithData:
+imageWithIdentifier:
+imageforRequest:withAdditionalIdentifier:
+images
+incrementActivityCount
+indexOfObjectPassingTest:
+indexSetWithIndexesInRange:
+infoDictionary
+initWithActivityIndicatorView:
+initWithBaseURL:
+initWithBaseURL:sessionConfiguration:
+initWithCGImage:scale:orientation:
+initWithCoder:
+initWithData:
+initWithData:encoding:
+initWithDomain:code:userInfo:
+initWithField:value:
+initWithImage:identifier:
+initWithKey:ascending:
+initWithMemoryCapacity:diskCapacity:diskPath:
+initWithMemoryCapacity:preferredMemoryCapacity:
+initWithObjects:
+initWithParent:userInfo:
+initWithReachability:
+initWithReceiptID:task:
+initWithSessionConfiguration:
+initWithSessionManager:downloadPrioritization:maximumActiveDownloads:imageCache:
+initWithStringEncoding:
+initWithTask:
+initWithURL:
+initWithURL:append:
+initWithURLIdentifier:identifier:task:
+initWithURLRequest:stringEncoding:
+initWithUUID:success:failure:
+inputStream
+inputStreamWithData:
+inputStreamWithURL:
+insertObject:atIndex:
+instancesRespondToSelector:
+integerValue
+invalidate
+invalidateAndCancel
+invalidateSessionCancelingTasks:resetSession:
+isActiveBackgroundTaskURLEqualToURLRequest:forState:
+isActiveRequestCountBelowMaximumLimit
+isActiveTaskURLEqualToURLRequest:
+isActiveTaskURLEqualToURLRequest:forState:
+isEnabled
+isEqual:
+isEqualToData:
+isEqualToString:
+isFileURL
+isKindOfClass:
+isMainThread
+isMemberOfClass:
+isNetworkActivityIndicatorVisible
+isNetworkActivityOccurring
+isReachable
+isReachableViaWWAN
+isReachableViaWiFi
+isValidJSONObject:
+keyEnumerator
+keyPathsForValuesAffectingPinnedPublicKeys
+keyPathsForValuesAffectingValueForKey:
+lastAccessDate
+lastObject
+lastPathComponent
+length
+loadData:MIMEType:characterEncodingName:baseURL:
+loadRequest:navigation:MIMEType:textEncodingName:progress:success:failure:
+loadRequest:navigation:progress:success:failure:
+localizedNetworkReachabilityStatusString
+localizedStringForKey:value:table:
+localizedStringForStatusCode:
+localizedStringWithFormat:
+longLongValue
+mainBundle
+mainRunLoop
+mainScreen
+managerForAddress:
+managerForDomain:
+maximumActiveDownloads
+memoryCapacity
+memoryUsage
+mergedTasks
+moveItemAtURL:toURL:error:
+multipartFormRequestWithMethod:URLString:parameters:constructingBodyWithBlock:error:
+mutableCopy
+mutableCopyWithZone:
+mutableData
+mutableHTTPRequestHeaders
+mutableObservedChangedKeyPaths
+mutableTaskDelegatesKeyedByTaskIdentifier
+navigationDelegate
+networkActivityActionBlock
+networkActivityOccurring
+networkReachability
+networkReachabilityStatus
+networkReachabilityStatusBlock
+networkRequestDidFinish:
+networkRequestDidStart:
+networkServiceType
+nextObject
+numberOfBytesInPacket
+numberWithDouble:
+numberWithInteger:
+numberWithUnsignedInteger:
+object
+objectAtIndexedSubscript:
+objectEnumerator
+objectForKeyedSubscript:
+observeValueForKeyPath:ofObject:change:context:
+operationQueue
+outputStream
+pathExtension
+pathsForResourcesOfType:inDirectory:
+performSelector:
+performSelector:withObject:
+performSelector:withObject:withObject:
+pinnedCertificates
+pinnedPublicKeys
+policyWithPinningMode:
+policyWithPinningMode:withPinnedCertificates:
+postNotificationName:object:
+postNotificationName:object:userInfo:
+preferredLanguages
+preferredMemoryUsageAfterPurge
+propertyListWithData:options:format:error:
+queryStringSerialization
+queryStringSerializationStyle
+queuedMergedTasks
+rangeOfComposedCharacterSequencesForRange:
+reachabilityManager
+reachable
+reachableViaWWAN
+reachableViaWiFi
+readData:intoBuffer:maxLength:
+readOptions
+readingOptions
+receiptID
+refreshControl
+removeAllObjects
+removeCharactersInString:
+removeDelegateForTask:
+removeFromRunLoop:forMode:
+removeImageWithIdentifier:
+removeImageforRequest:withAdditionalIdentifier:
+removeMergedTaskWithURLIdentifier:
+removeNotificationObserverForTask:
+removeObject:
+removeObjectForKey:
+removeObserver:forKeyPath:
+removeObserver:forKeyPath:context:
+removeObserver:name:object:
+removeResponseHandler:
+removesKeysWithNullValues
+requestByFinalizingMultipartFormData
+requestBySerializingRequest:withParameters:error:
+requestHeaderModificationQueue
+requestSerializer
+requestWithMethod:URLString:parameters:error:
+requestWithMultipartFormRequest:writingStreamContentsToFile:completionHandler:
+respondsToSelector:
+response
+responseHandlers
+responseObjectForResponse:data:error:
+responseQueue
+responseSerializer
+responseSerializers
+resume
+retain
+retainCount
+reverseObjectEnumerator
+safelyDecrementActiveTaskCount
+safelyGetMergedTask:
+safelyRemoveMergedTaskWithURLIdentifier:
+safelyStartNextTaskIfNecessary
+scheduleInRunLoop:forMode:
+scheme
+securityPolicy
+serializer
+serializerWithFormat:readOptions:
+serializerWithFormat:writeOptions:
+serializerWithReadingOptions:
+serializerWithWritingOptions:
+serverTrust
+serverTrustErrorForServerTrust:url:
+sessionConfiguration
+sessionDidBecomeInvalid
+sessionDidReceiveAuthenticationChallenge
+sessionManager
+sessionTaskMetrics
+sessionWithConfiguration:
+sessionWithConfiguration:delegate:delegateQueue:
+setAcceptableContentTypes:
+setAcceptableStatusCodes:
+setActivationDelay:
+setActivationDelayTimer:
+setActiveRequestCount:
+setActivityCount:
+setAllowInvalidCertificates:
+setAllowsCellularAccess:
+setAnimatingWithStateOfTask:
+setAuthenticationChallengeHandler:
+setAuthorizationHeaderFieldWithUsername:password:
+setAutomaticallyInflatesResponseImage:
+setBackgroundImage:forState:
+setBackgroundImageForState:withURL:
+setBackgroundImageForState:withURL:placeholderImage:
+setBackgroundImageForState:withURLRequest:placeholderImage:success:failure:
+setBaseURL:
+setBody:
+setBodyContentLength:
+setBodyStream:
+setBoundary:
+setBuffer:
+setCachedImages:
+setCancellationHandler:
+setCompletedUnitCount:
+setCompletionDelay:
+setCompletionDelayTimer:
+setCompletionGroup:
+setCompletionHandler:
+setCompletionQueue:
+setCurrentHTTPBodyPart:
+setCurrentMemoryUsage:
+setCurrentState:
+setDataTaskDidBecomeDownloadTask:
+setDataTaskDidBecomeDownloadTaskBlock:
+setDataTaskDidReceiveData:
+setDataTaskDidReceiveResponse:
+setDataTaskDidReceiveResponseBlock:
+setDataTaskWillCacheResponse:
+setDataTaskWillCacheResponseBlock:
+setDelay:
+setDelegate:
+setDelegate:forTask:
+setDidFinishEventsForBackgroundURLSession:
+setDidFinishEventsForBackgroundURLSessionBlock:
+setDownloadFileURL:
+setDownloadPrioritization:
+setDownloadProgress:
+setDownloadProgressBlock:
+setDownloadTaskDidFinishDownloading:
+setDownloadTaskDidFinishDownloadingBlock:
+setDownloadTaskDidResume:
+setDownloadTaskDidResumeBlock:
+setDownloadTaskDidWriteData:
+setDownloadTaskDidWriteDataBlock:
+setEnabled:
+setFailureBlock:
+setField:
+setFormat:
+setHTTPBody:
+setHTTPBodyPartEnumerator:
+setHTTPBodyParts:
+setHTTPBodyStream:
+setHTTPMethod:
+setHTTPMethodsEncodingParametersInURI:
+setHTTPShouldHandleCookies:
+setHTTPShouldSetCookies:
+setHTTPShouldUsePipelining:
+setHasFinalBoundary:
+setHasInitialBoundary:
+setHeaders:
+setIdentifier:
+setImage:
+setImage:forState:
+setImageCache:
+setImageForState:withURL:
+setImageForState:withURL:placeholderImage:
+setImageForState:withURLRequest:placeholderImage:success:failure:
+setImageScale:
+setImageWithURL:
+setImageWithURL:placeholderImage:
+setImageWithURLRequest:placeholderImage:success:failure:
+setInitialAndFinalBoundaries
+setLastAccessDate:
+setLock:
+setManager:
+setMaximumActiveDownloads:
+setMemoryCapacity:
+setMutableHTTPRequestHeaders:
+setMutableObservedChangedKeyPaths:
+setMutableTaskDelegatesKeyedByTaskIdentifier:
+setName:
+setNetworkActivityActionBlock:
+setNetworkActivityIndicatorVisible:
+setNetworkReachabilityStatus:
+setNetworkReachabilityStatusBlock:
+setNetworkServiceType:
+setNetworkingActivityActionWithBlock:
+setNumberOfBytesInPacket:
+setObject:forKeyedSubscript:
+setOperationQueue:
+setOutputStream:
+setPausable:
+setPausingHandler:
+setPinnedCertificates:
+setPinnedPublicKeys:
+setPreferredMemoryUsageAfterPurge:
+setProgress:animated:
+setProgressWithDownloadProgressOfTask:animated:
+setProgressWithUploadProgressOfTask:animated:
+setProperty:forKey:
+setQueryStringSerialization:
+setQueryStringSerializationStyle:
+setQueryStringSerializationWithBlock:
+setQueryStringSerializationWithStyle:
+setQueuedMergedTasks:
+setReachabilityManager:
+setReachabilityStatusChangeBlock:
+setReadingOptions:
+setReceiptID:
+setRefreshingWithStateOfTask:
+setRemovesKeysWithNullValues:
+setRequest:
+setRequestCachePolicy:
+setRequestHeaderModificationQueue:
+setRequestSerializer:
+setResponseHandlers:
+setResponseQueue:
+setResponseSerializer:
+setResponseSerializers:
+setResumingHandler:
+setSSLPinningMode:
+setSecurityPolicy:
+setSession:
+setSessionConfiguration:
+setSessionDidBecomeInvalid:
+setSessionDidBecomeInvalidBlock:
+setSessionDidReceiveAuthenticationChallenge:
+setSessionDidReceiveAuthenticationChallengeBlock:
+setSessionManager:
+setSessionTaskMetrics:
+setSharedImageDownloader:
+setStreamStatus:
+setStringEncoding:
+setSuccessBlock:
+setSynchronizationQueue:
+setTask:
+setTaskDescription:
+setTaskDidComplete:
+setTaskDidCompleteBlock:
+setTaskDidFinishCollectingMetrics:
+setTaskDidFinishCollectingMetricsBlock:
+setTaskDidSendBodyData:
+setTaskDidSendBodyDataBlock:
+setTaskNeedNewBodyStream:
+setTaskNeedNewBodyStreamBlock:
+setTaskWillPerformHTTPRedirection:
+setTaskWillPerformHTTPRedirectionBlock:
+setTimeoutInterval:
+setTimeoutIntervalForRequest:
+setTotalBytes:
+setTotalUnitCount:
+setURLCache:
+setURLIdentifier:
+setUploadProgress:
+setUploadProgressBlock:
+setUuid:
+setValidatesDomainName:
+setValue:
+setValue:forHTTPHeaderField:
+setValue:forKey:
+setWithArray:
+setWithCapacity:
+setWithObject:
+setWithSet:
+setWriteOptions:
+setWritingOptions:
+sharedApplication
+sharedImageDownloader
+sharedManager
+shouldCacheImage:forRequest:withAdditionalIdentifier:
+sleepForTimeInterval:
+sortDescriptorWithKey:ascending:selector:
+sortUsingDescriptors:
+sortedArrayUsingDescriptors:
+startActivationDelayTimer
+startAnimating
+startCompletionDelayTimer
+startMergedTask:
+statusCode
+stopAnimating
+stopMonitoring
+stream:handleEvent:
+streamError
+streamStatus
+string
+stringByAddingPercentEncodingWithAllowedCharacters:
+stringByAppendingFormat:
+stringByAppendingString:
+stringEncoding
+stringForHeaders
+stringWithFormat:
+stringWithString:
+substringWithRange:
+successBlock
+superclass
+supportsSecureCoding
+swizzleResumeAndSuspendMethodForClass:
+synchronizationQueue
+systemVersion
+taskDescriptionForSessionTasks
+taskDidFinishCollectingMetrics
+taskDidResume:
+taskDidSendBodyData
+taskIdentifier
+taskNeedNewBodyStream
+taskWillPerformHTTPRedirection
+tasksForKeyPath:
+textEncodingName
+throttleBandwidthWithPacketSize:delay:
+timerWithTimeInterval:target:selector:userInfo:repeats:
+totalBytes
+transitionToNextPhase
+unlock
+unsignedIntegerValue
+unsignedLongLongValue
+updateCurrentStateForNetworkActivityChange
+uploadProgress
+uploadProgressBlock
+uploadProgressForTask:
+uploadTaskWithRequest:fromData:progress:completionHandler:
+uploadTaskWithRequest:fromFile:progress:completionHandler:
+uploadTaskWithStreamedRequest:
+uploadTaskWithStreamedRequest:progress:completionHandler:
+uploadTasks
+userInfo
+validateResponse:data:error:
+validatesDomainName
+valueForHTTPHeaderField:
+valueForKey:
+valueForKeyPath:
+webView:didFinishNavigation:
+webView:didStartProvisionalNavigation:
+willChangeValueForKey:
+write:maxLength:
+writeOptions
+writingOptions
+@32@0:8@16@24
+@16@0:8
+v24@0:8@16
+Q16@0:8
+v24@0:8Q16
+v16@0:8
+@"UIImage"
+@"NSString"
+@"NSDate"
+B24@0:8@16
+#16@0:8
+@24@0:8:16
+@32@0:8:16@24
+@40@0:8:16@24@32
+B16@0:8
+B24@0:8#16
+B24@0:8:16
+Vv16@0:8
+^{_NSZone=}16@0:8
+B24@0:8@"Protocol"16
+@"NSString"16@0:8
+v32@0:8@16@24
+@24@0:8@16
+v32@0:8@"UIImage"16@"NSString"24
+B24@0:8@"NSString"16
+@"UIImage"24@0:8@"NSString"16
+B40@0:8@16@24@32
+v40@0:8@16@24@32
+B32@0:8@16@24
+B40@0:8@"UIImage"16@"NSURLRequest"24@"NSString"32
+v40@0:8@"UIImage"16@"NSURLRequest"24@"NSString"32
+B32@0:8@"NSURLRequest"16@"NSString"24
+@"UIImage"32@0:8@"NSURLRequest"16@"NSString"24
+@32@0:8Q16Q24
+@"NSMutableDictionary"
+@"NSObject<OS_dispatch_queue>"
+v24@0:8@"NSCoder"16
+@24@0:8@"NSCoder"16
+@24@0:8^{_NSZone=}16
+@64@0:8@16@24@32@?40@?48@?56
+@56@0:8@16@24@32@?40@?48
+@72@0:8@16@24@32@?40@?48@?56@?64
+@80@0:8@16@24@32@40@?48@?56@?64@?72
+@"NSURL"
+@"AFHTTPRequestSerializer<AFURLRequestSerialization>"
+@40@0:8@16@?24@?32
+@?16@0:8
+v24@0:8@?16
+@"NSUUID"
+@40@0:8@16@24@32
+@"NSURLSessionDataTask"
+@"NSMutableArray"
+@48@0:8@16q24q32@40
+@48@0:8@16@24@?32@?40
+q16@0:8
+v24@0:8q16
+@"<AFImageRequestCache>"
+@"AFHTTPSessionManager"
+v20@0:8B16
+d16@0:8
+v24@0:8d16
+@"NSTimer"
+@24@0:8r^v16
+@24@0:8^{__SCNetworkReachability=}16
+^{__SCNetworkReachability=}16@0:8
+^{__SCNetworkReachability=}
+@24@0:8Q16
+@32@0:8Q16@24
+B32@0:8^{__SecTrust=}16@24
+@"NSSet"
+@40@0:8@16@24^@32
+@"NSURLRequest"40@0:8@"NSURLRequest"16@24^@32
+@48@0:8@16@24@32^@40
+@56@0:8@16@24@32@?40^@48
+@40@0:8@16@24@?32
+v48@0:8@16@24@32^v40
+@"NSMutableSet"
+B40@0:8@16@24^@32
+B56@0:8@16@24@32@40^@48
+v56@0:8@16@24@32q40@48
+v48@0:8@16@24@32@40
+v32@0:8Q16d24
+B40@0:8@"NSURL"16@"NSString"24^@32
+B56@0:8@"NSURL"16@"NSString"24@"NSString"32@"NSString"40^@48
+v56@0:8@"NSInputStream"16@"NSString"24@"NSString"32q40@"NSString"48
+v48@0:8@"NSData"16@"NSString"24@"NSString"32@"NSString"40
+v32@0:8@"NSData"16@"NSString"24
+v32@0:8@"NSDictionary"16@"NSData"24
+@32@0:8@16Q24
+@"NSMutableURLRequest"
+@"AFMultipartBodyStream"
+v32@0:8@16Q24
+v32@0:8@"NSStream"16Q24
+q32@0:8*16Q24
+B32@0:8^*16^Q24
+v32@0:8^{__CFRunLoop=}16^{__CFString=}24
+B40@0:8Q16^?24^{?=q^v^?^?^?}32
+@"<NSStreamDelegate>"
+@"NSError"
+@"NSInputStream"
+@"NSEnumerator"
+@"AFHTTPBodyPart"
+@"NSOutputStream"
+@"NSMutableData"
+q40@0:8@16*24Q32
+@"NSDictionary"
+@40@0:8@"NSURLResponse"16@"NSData"24^@32
+@"NSIndexSet"
+@"NSArray"
+v40@0:8@16@24@?32
+v32@0:8@"NSURLSession"16@"NSError"24
+v40@0:8@"NSURLSession"16@"NSURLAuthenticationChallenge"24@?<v@?q@"NSURLCredential">32
+v24@0:8@"NSURLSession"16
+v48@0:8@16@24@32@?40
+v56@0:8@16@24@32@40@?48
+v48@0:8@16@24q32@?40
+v56@0:8@16@24q32q40q48
+v32@0:8@"NSURLSession"16@"NSURLSessionTask"24
+v48@0:8@"NSURLSession"16@"NSURLSessionTask"24@"NSURLRequest"32@?<v@?q@"NSURLRequest">40
+v56@0:8@"NSURLSession"16@"NSURLSessionTask"24@"NSHTTPURLResponse"32@"NSURLRequest"40@?<v@?@"NSURLRequest">48
+v48@0:8@"NSURLSession"16@"NSURLSessionTask"24@"NSURLAuthenticationChallenge"32@?<v@?q@"NSURLCredential">40
+v40@0:8@"NSURLSession"16@"NSURLSessionTask"24@?<v@?@"NSInputStream">32
+v48@0:8@"NSURLSession"16@"NSURLSessionTask"24q32@?<v@?@"NSInputStream">40
+v56@0:8@"NSURLSession"16@"NSURLSessionTask"24q32q40q48
+v40@0:8@"NSURLSession"16@"NSURLSessionTask"24@"NSHTTPURLResponse"32
+v40@0:8@"NSURLSession"16@"NSURLSessionTask"24@"NSURLSessionTaskMetrics"32
+v40@0:8@"NSURLSession"16@"NSURLSessionTask"24@"NSError"32
+v48@0:8@"NSURLSession"16@"NSURLSessionDataTask"24@"NSURLResponse"32@?<v@?q>40
+v40@0:8@"NSURLSession"16@"NSURLSessionDataTask"24@"NSURLSessionDownloadTask"32
+v40@0:8@"NSURLSession"16@"NSURLSessionDataTask"24@"NSURLSessionStreamTask"32
+v40@0:8@"NSURLSession"16@"NSURLSessionDataTask"24@"NSData"32
+v48@0:8@"NSURLSession"16@"NSURLSessionDataTask"24@"NSCachedURLResponse"32@?<v@?@"NSCachedURLResponse">40
+v48@0:8@16@24q32q40
+v40@0:8@"NSURLSession"16@"NSURLSessionDownloadTask"24@"NSURL"32
+v56@0:8@"NSURLSession"16@"NSURLSessionDownloadTask"24q32q40q48
+v48@0:8@"NSURLSession"16@"NSURLSessionDownloadTask"24q32q40
+@"AFURLSessionManager"
+@"NSProgress"
+@"NSURLSessionTaskMetrics"
+v24@0:8#16
+v48@0:8@16@?24@?32@?40
+v40@0:8@16@?24@?32
+v24@0:8B16B20
+@48@0:8@16@?24@?32@?40
+@32@0:8^{__SecTrust=}16@24
+@"NSURLSession"
+@"NSOperationQueue"
+@"<AFURLResponseSerialization>"
+@"AFSecurityPolicy"
+@"AFNetworkReachabilityManager"
+@"NSObject<OS_dispatch_group>"
+@"NSURLSessionConfiguration"
+@"NSLock"
+@"UIActivityIndicatorView"
+v32@0:8Q16@24
+v40@0:8Q16@24@32
+v56@0:8Q16@24@32@?40@?48
+B32@0:8@16Q24
+v48@0:8@16@24@?32@?40
+v28@0:8@16B24
+@"UIRefreshControl"
+v56@0:8@16@24^@32@?40@?48
+v72@0:8@16@24@32@40^@48@?56@?64
+RQ$)S$)
+~Q$)S$)
+~q$ZQ4I
+B/\)_/$<
+~@ X4D
+bk-xky
+v=yU:n;
+!HWPo)
+=;?w6{
+iB.\:/
+B'<Nxsx
+mnhR%)
+Nw&)XKlVz
+V# ?py
+8.aEoL
+Q$)S$)
+Q$)S$)
+B/\)_/$
+EMEMEMQU
+	%	!%)!-
+1=A591E
+!)!%)-!%!%!%v1!%
+AEAEAEAEAE
+bk-xky
+	%)%)%)
+!!%%)%-,
+_jIy~Qvf^
+ciI~@iQ:
+_jIy~Qvf^::
+_jIy~Qvf^
+K~y^N~bJj
+_jIy~Qvf^
+_jIy~Qvf^:
+NPjbrFbRfNfI
+ob^bzj
+_jIy~Qvf^::'85
+_jIy~Qvf^::'4
+_jIy~Qvf^::'4
+_jIy~Qvf^::'4
+_jIy~Qvf^
+crIfYfI
+g^JfrbI~QXfj9
+_jIy~Qvf^
+_jIy~Qvf^
+gnbzjXfj9
+_jIy~Qvf^
+P@Q~zQjqqXfj9
+_jIy~Qvf^
+PPjZQjq
+s~^IQ~
+_jIy~Qvf^
+wxjRXfj9
+BSCSCSCSCSCSCSAVBRBSCSCSCSCSCSCSARBSCSARBSCSCSCSCSCp
+UB^BSAp
+SCSCSCSCSCRBRBSCSCSCSCRBRBSCSATB
+`3Dp0`*ASASASASASBZBSAp
+RARARARARARARARARARARARARARARARARARARBRB`
+RARARARATAp
+RARARARATAp p
+p `HASASASASASB`
+RARARAVAp
+RBRCSBp
+`EASASBXBUAp
+ASASASBVBSAp
+p0`$ASASASASBXBSAp
+ASASBTBSAp
+YCRE`fASASASASASASASASASB`
+SCRE`fASASASASASASASASASB`
+CRE`0ASASASB\BSAp
+ARBRCSBp
+`0ASASASASASBZBUAp
+ASASBTBSAp
+YASBRAp
+ASASASASASASASASASASASASASB`$BUAp
+RARARARARARARAWAp p
+p `6ASASASASBXBUAp
+ASASASASASASASASASASASASB`
+p `NASASASASASASASASASASB`
+ASBRCRAp
+ASASBTCRAp
+VASBRAp
+`!ASASB\BUAp
+ASASBTCRAp
+SCREVCREYCRE`
+ASASBTCRAp
+TBp(SCRE`
+ASASBTCRAp
+ASBRBSAp
+RARARASAp
+RARARARARARARARARARARA[Ap
+RARARARARAUAp
+RBRARASASDp
+p `]ASASASASASASASASASASB`
+BWAVCREYCRESAVBRCSBp
+ASASASASASASASASASASASASASASASASASASASASASASASASASASB`FBUAp
+WAp@p0`
+ASBRCRATARESARAp
+Ap0WAp@p0`
+ASBRCRATAp
+RCRBTASKp p
+RCRCp SBp
+p RCp RCp RCRCp RCp p RCRCp RCp RCp RCRCp RCRC
+RCp SBp
+RCp p RCRCp RCp RCp p
+`*AVA`
+@_NSFileSize
+@_NSKeyValueChangeNewKey
+@_NSLocalizedDescriptionKey
+@_NSLocalizedFailureReasonErrorKey
+@_NSURLAuthenticationMethodServerTrust
+@_NSURLErrorDomain
+@_NSURLErrorFailingURLErrorKey
+@_NSURLErrorFailingURLPeerTrustErrorKey
+@_NSURLErrorFailingURLStringErrorKey
+@_NSURLSessionTransferSizeUnknown
+@_NSUnderlyingErrorKey
+@_OBJC_CLASS_$_NSBundle
+@_OBJC_CLASS_$_NSCharacterSet
+@_OBJC_CLASS_$_NSError
+@_OBJC_CLASS_$_NSFileManager
+@_OBJC_CLASS_$_NSHTTPURLResponse
+@_OBJC_CLASS_$_NSIndexSet
+@_OBJC_CLASS_$_NSJSONSerialization
+@_OBJC_CLASS_$_NSLock
+@_OBJC_CLASS_$_NSMutableString
+@_OBJC_CLASS_$_NSMutableURLRequest
+@_OBJC_CLASS_$_NSNotificationCenter
+@_OBJC_CLASS_$_NSNumber
+@_OBJC_CLASS_$_NSOperationQueue
+@_OBJC_CLASS_$_NSProgress
+@_OBJC_CLASS_$_NSPropertyListSerialization
+@_OBJC_CLASS_$_NSSortDescriptor
+@_OBJC_CLASS_$_NSString
+@_OBJC_CLASS_$_NSThread
+@_OBJC_CLASS_$_NSURLCache
+@_OBJC_CLASS_$_NSURLCredential
+@_OBJC_CLASS_$_NSURLSession
+@_OBJC_CLASS_$_NSURLSessionConfiguration
+@_OBJC_CLASS_$_NSUUID
+@_OBJC_CLASS_$_NSXMLParser
+@_OBJC_CLASS_$_NSObject
+@_OBJC_METACLASS_$_NSObject
+@___objc_personality_v0
+@__objc_empty_cache
+@_objc_msgSend
+@__NSConcreteGlobalBlock
+@__NSConcreteStackBlock
+@___stack_chk_guard
+@___stderrp
+A__availability_version_check
+@__dispatch_main_q
+@__dispatch_queue_attr_concurrent
+@_free
+@dyld_stub_binder
+@_NSDefaultRunLoopMode
+@_NSGenericException
+@_NSRunLoopCommonModes
+@_OBJC_CLASS_$_NSArray
+@_OBJC_CLASS_$_NSData
+@_OBJC_CLASS_$_NSDate
+@_OBJC_CLASS_$_NSDictionary
+@_OBJC_CLASS_$_NSException
+@_OBJC_CLASS_$_NSInputStream
+@_OBJC_CLASS_$_NSLocale
+@_OBJC_CLASS_$_NSMutableArray
+@_OBJC_CLASS_$_NSMutableData
+@_OBJC_CLASS_$_NSMutableDictionary
+@_OBJC_CLASS_$_NSMutableSet
+@_OBJC_CLASS_$_NSNull
+@_OBJC_CLASS_$_NSOutputStream
+@_OBJC_CLASS_$_NSRunLoop
+@_OBJC_CLASS_$_NSSet
+@_OBJC_CLASS_$_NSTimer
+@_OBJC_CLASS_$_NSURL
+@_OBJC_EHTYPE_$_NSException
+@_OBJC_METACLASS_$_NSInputStream
+@___CFConstantStringClassReference
+@_kCFAllocatorDefault
+@_kCFBundleExecutableKey
+@_kCFBundleIdentifierKey
+@_kCFBundleVersionKey
+@_kCFRunLoopCommonModes
+@_kUTTagClassFilenameExtension
+@_kUTTagClassMIMEType
+@_OBJC_CLASS_$_UIActivityIndicatorView
+@_OBJC_CLASS_$_UIApplication
+@_OBJC_CLASS_$_UIButton
+@_OBJC_CLASS_$_UIDevice
+@_OBJC_CLASS_$_UIImage
+@_OBJC_CLASS_$_UIImageView
+@_OBJC_CLASS_$_UIProgressView
+@_OBJC_CLASS_$_UIRefreshControl
+@_OBJC_CLASS_$_UIScreen
+@_UIApplicationDidReceiveMemoryWarningNotification
+@_OBJC_CLASS_$_WKWebView
+@_CFArrayCreate
+@_CFRelease
+@_CFRetain
+@_CFRunLoopGetMain
+@_CFStringConvertEncodingToNSStringEncoding
+@_CFStringConvertIANACharSetNameToEncoding
+@_CFStringTransform
+@_CGBitmapContextCreate
+@_CGBitmapContextCreateImage
+@_CGColorSpaceCreateDeviceRGB
+@_CGColorSpaceGetModel
+@_CGColorSpaceRelease
+@_CGContextDrawImage
+@_CGContextRelease
+@_CGDataProviderCreateWithCFData
+@_CGDataProviderRelease
+@_CGImageCreateCopy
+@_CGImageCreateWithJPEGDataProvider
+@_CGImageCreateWithPNGDataProvider
+@_CGImageGetBitmapInfo
+@_CGImageGetBitsPerComponent
+@_CGImageGetColorSpace
+@_CGImageGetHeight
+@_CGImageGetWidth
+@_CGImageRelease
+@_NSClassFromString
+@_NSLog
+@_NSSelectorFromString
+@_NSStringFromClass
+@_NSStringFromSelector
+@_SCNetworkReachabilityCreateWithAddress
+@_SCNetworkReachabilityCreateWithName
+@_SCNetworkReachabilityGetFlags
+@_SCNetworkReachabilityScheduleWithRunLoop
+@_SCNetworkReachabilitySetCallback
+@_SCNetworkReachabilityUnscheduleFromRunLoop
+@_SecCertificateCopyData
+@_SecCertificateCreateWithData
+@_SecPolicyCreateBasicX509
+@_SecPolicyCreateSSL
+@_SecTrustCopyPublicKey
+@_SecTrustCreateWithCertificates
+@_SecTrustEvaluate
+@_SecTrustGetCertificateAtIndex
+@_SecTrustGetCertificateCount
+@_SecTrustSetAnchorCertificates
+@_SecTrustSetPolicies
+@_UTTypeCopyPreferredTagWithClass
+@_UTTypeCreatePreferredIdentifierForTag
+@__Block_copy
+@__Block_object_assign
+@__Block_object_dispose
+@__Block_release
+@__Unwind_Resume
+@___error
+@___stack_chk_fail
+A__availability_version_check
+@_arc4random
+@_atexit
+@_atoi
+@_bzero
+@_calloc
+@_class_addMethod
+@_class_getInstanceMethod
+@_dispatch_async
+@_dispatch_barrier_async
+@_dispatch_barrier_sync
+@_dispatch_get_global_queue
+@_dispatch_group_async
+@_dispatch_group_create
+@_dispatch_once
+@_dispatch_once_f
+@_dispatch_queue_create
+@_dispatch_semaphore_create
+@_dispatch_semaphore_signal
+@_dispatch_semaphore_wait
+@_dispatch_sync
+@_dlsym
+@_exit
+@_fclose
+@_fcntl
+@_fdopen
+@_feof
+@_fflush
+@_fileno
+@_fopen
+@_fprintf
+@_fread
+@_free
+@_fseek
+@_ftell
+@_ftruncate
+@_fwrite
+@_getenv
+@_getpagesize
+@_getpid
+@_malloc
+@_memcpy
+@_method_exchangeImplementations
+@_method_getImplementation
+@_method_getTypeEncoding
+@_mkdir
+@_mmap
+@_munmap
+@_objc_alloc
+@_objc_autorelease
+@_objc_autoreleaseReturnValue
+@_objc_begin_catch
+@_objc_copyWeak
+@_objc_destroyWeak
+@_objc_end_catch
+@_objc_enumerationMutation
+@_objc_exception_throw
+@_objc_getAssociatedObject
+@_objc_getProperty
+@_objc_initWeak
+@_objc_loadWeakRetained
+@_objc_msgSendSuper2
+@_objc_release
+@_objc_retain
+@_objc_retainAutorelease
+@_objc_retainAutoreleasedReturnValue
+@_objc_retainBlock
+@_objc_setAssociatedObject
+@_objc_setProperty_atomic_copy
+@_objc_setProperty_nonatomic_copy
+@_objc_storeStrong
+@_objc_storeWeak
+@_objc_sync_enter
+@_objc_sync_exit
+@_objc_unsafeClaimAutoreleasedReturnValue
+@_open
+@_rewind
+@_setenv
+@_sigaction
+@_snprintf
+@_sscanf
+@_strchr
+@_strcmp
+@_strdup
+@_strerror
+@_strlen
+@_strncpy
+@_uname
+DataErrorKey
+ErrorKey
+questErrorKey
+sponse
+DidChangeNotification
+TNotificationStatusItem
+DataKey
+SerializerKey
+rializedResponseKey
+ssionTaskMetrics
+AssetPathKey
+ErrorKey
+Notification
+Response
+Complete
+ResumeNotification
+SuspendNotification
+Number
+String
+OperationFailingURLRe
+;Reachability
+`TaskDid
+Version
+Dictionary
+KeyAndValue
+FromParameters
+PairsFrom
+questSerializationErrorDomain
+sponseSerializationErrorDomain
+FailToMoveFileNotification
+MoveFileSuccessfullyNotification
+idInvalidateNotification
+ownloadTaskDid
+SessionD
+JSONObjectByRemovingKeysWithNullValues
+	Networking
+PercentEscapedStringFromString
+QueryString
+StringFromNetworkReachabilityStatus
+ctivityIndicatorViewNotificationObserver
+utoPurgingImageCache
+achedImage
+ompoundResponseSerializer
+questSerializer
+sponseSerializer
+BodyPart
+SessionManager
+MergedTask
+	ResponseHandler
+Receipt
+Download
+	ResponseSerializer
+questSerializer
+sponseSerializer
+ActivityIndicatorManager
+ReachabilityManager
+questSerializer
+sponseSerializer
+ecurityPolicy
+treamingMultipartFormData
+TaskDelegate
+	JSONRe
+MultipartBodyStream
+Network
+PropertyListRe
+QueryStringPair
+RefreshControlNotificationObserver
+URLSessionManager
+XMLParserResponseSerializer
+PodsDummy_AFNetworking
+_AFURLSessionTaskSwizzling
+ctivityIndicatorViewNotificationObserver
+utoPurgingImageCache
+achedImage
+ompoundResponseSerializer
+questSerializer
+sponseSerializer
+BodyPart
+SessionManager
+MergedTask
+ResponseHandler
+Receipt
+Download
+ResponseSerializer
+questSerializer
+sponseSerializer
+ActivityIndicatorManager
+ReachabilityManager
+questSerializer
+sponseSerializer
+ecurityPolicy
+treamingMultipartFormData
+TaskDelegate
+JSONRe
+MultipartBodyStream
+Network
+PropertyListRe
+QueryStringPair
+RefreshControlNotificationObserver
+URLSessionManager
+XMLParserResponseSerializer
+PodsDummy_AFNetworking
+_AFURLSessionTaskSwizzling
+CLASS_$_
+METACLASS_$_
+PacketSize
+kAFUploadStream3GSuggested
+T88TXPH@dL
+_AFJSONObjectByRemovingKeysWithNullValues
+_AFNetworkingOperationFailingURLRequestErrorKey
+_AFNetworkingOperationFailingURLResponseDataErrorKey
+_AFNetworkingOperationFailingURLResponseErrorKey
+_AFNetworkingReachabilityDidChangeNotification
+_AFNetworkingReachabilityNotificationStatusItem
+_AFNetworkingTaskDidCompleteAssetPathKey
+_AFNetworkingTaskDidCompleteErrorKey
+_AFNetworkingTaskDidCompleteNotification
+_AFNetworkingTaskDidCompleteResponseDataKey
+_AFNetworkingTaskDidCompleteResponseSerializerKey
+_AFNetworkingTaskDidCompleteSerializedResponseKey
+_AFNetworkingTaskDidCompleteSessionTaskMetrics
+_AFNetworkingTaskDidResumeNotification
+_AFNetworkingTaskDidSuspendNotification
+_AFNetworkingVersionNumber
+_AFNetworkingVersionString
+_AFPercentEscapedStringFromString
+_AFQueryStringFromParameters
+_AFQueryStringPairsFromDictionary
+_AFQueryStringPairsFromKeyAndValue
+_AFStringFromNetworkReachabilityStatus
+_AFURLRequestSerializationErrorDomain
+_AFURLResponseSerializationErrorDomain
+_AFURLSessionDidInvalidateNotification
+_AFURLSessionDownloadTaskDidFailToMoveFileNotification
+_AFURLSessionDownloadTaskDidMoveFileSuccessfullyNotification
+_OBJC_CLASS_$_AFActivityIndicatorViewNotificationObserver
+_OBJC_CLASS_$_AFAutoPurgingImageCache
+_OBJC_CLASS_$_AFCachedImage
+_OBJC_CLASS_$_AFCompoundResponseSerializer
+_OBJC_CLASS_$_AFHTTPBodyPart
+_OBJC_CLASS_$_AFHTTPRequestSerializer
+_OBJC_CLASS_$_AFHTTPResponseSerializer
+_OBJC_CLASS_$_AFHTTPSessionManager
+_OBJC_CLASS_$_AFImageDownloadReceipt
+_OBJC_CLASS_$_AFImageDownloader
+_OBJC_CLASS_$_AFImageDownloaderMergedTask
+_OBJC_CLASS_$_AFImageDownloaderResponseHandler
+_OBJC_CLASS_$_AFImageResponseSerializer
+_OBJC_CLASS_$_AFJSONRequestSerializer
+_OBJC_CLASS_$_AFJSONResponseSerializer
+_OBJC_CLASS_$_AFMultipartBodyStream
+_OBJC_CLASS_$_AFNetworkActivityIndicatorManager
+_OBJC_CLASS_$_AFNetworkReachabilityManager
+_OBJC_CLASS_$_AFPropertyListRequestSerializer
+_OBJC_CLASS_$_AFPropertyListResponseSerializer
+_OBJC_CLASS_$_AFQueryStringPair
+_OBJC_CLASS_$_AFRefreshControlNotificationObserver
+_OBJC_CLASS_$_AFSecurityPolicy
+_OBJC_CLASS_$_AFStreamingMultipartFormData
+_OBJC_CLASS_$_AFURLSessionManager
+_OBJC_CLASS_$_AFURLSessionManagerTaskDelegate
+_OBJC_CLASS_$_AFXMLParserResponseSerializer
+_OBJC_CLASS_$_PodsDummy_AFNetworking
+_OBJC_CLASS_$__AFURLSessionTaskSwizzling
+_OBJC_METACLASS_$_AFActivityIndicatorViewNotificationObserver
+_OBJC_METACLASS_$_AFAutoPurgingImageCache
+_OBJC_METACLASS_$_AFCachedImage
+_OBJC_METACLASS_$_AFCompoundResponseSerializer
+_OBJC_METACLASS_$_AFHTTPBodyPart
+_OBJC_METACLASS_$_AFHTTPRequestSerializer
+_OBJC_METACLASS_$_AFHTTPResponseSerializer
+_OBJC_METACLASS_$_AFHTTPSessionManager
+_OBJC_METACLASS_$_AFImageDownloadReceipt
+_OBJC_METACLASS_$_AFImageDownloader
+_OBJC_METACLASS_$_AFImageDownloaderMergedTask
+_OBJC_METACLASS_$_AFImageDownloaderResponseHandler
+_OBJC_METACLASS_$_AFImageResponseSerializer
+_OBJC_METACLASS_$_AFJSONRequestSerializer
+_OBJC_METACLASS_$_AFJSONResponseSerializer
+_OBJC_METACLASS_$_AFMultipartBodyStream
+_OBJC_METACLASS_$_AFNetworkActivityIndicatorManager
+_OBJC_METACLASS_$_AFNetworkReachabilityManager
+_OBJC_METACLASS_$_AFPropertyListRequestSerializer
+_OBJC_METACLASS_$_AFPropertyListResponseSerializer
+_OBJC_METACLASS_$_AFQueryStringPair
+_OBJC_METACLASS_$_AFRefreshControlNotificationObserver
+_OBJC_METACLASS_$_AFSecurityPolicy
+_OBJC_METACLASS_$_AFStreamingMultipartFormData
+_OBJC_METACLASS_$_AFURLSessionManager
+_OBJC_METACLASS_$_AFURLSessionManagerTaskDelegate
+_OBJC_METACLASS_$_AFXMLParserResponseSerializer
+_OBJC_METACLASS_$_PodsDummy_AFNetworking
+_OBJC_METACLASS_$__AFURLSessionTaskSwizzling
+_kAFUploadStream3GSuggestedDelay
+_kAFUploadStream3GSuggestedPacketSize
+_CFArrayCreate
+_CFRelease
+_CFRetain
+_CFRunLoopGetMain
+_CFStringConvertEncodingToNSStringEncoding
+_CFStringConvertIANACharSetNameToEncoding
+_CFStringTransform
+_CGBitmapContextCreate
+_CGBitmapContextCreateImage
+_CGColorSpaceCreateDeviceRGB
+_CGColorSpaceGetModel
+_CGColorSpaceRelease
+_CGContextDrawImage
+_CGContextRelease
+_CGDataProviderCreateWithCFData
+_CGDataProviderRelease
+_CGImageCreateCopy
+_CGImageCreateWithJPEGDataProvider
+_CGImageCreateWithPNGDataProvider
+_CGImageGetBitmapInfo
+_CGImageGetBitsPerComponent
+_CGImageGetColorSpace
+_CGImageGetHeight
+_CGImageGetWidth
+_CGImageRelease
+_NSClassFromString
+_NSDefaultRunLoopMode
+_NSFileSize
+_NSGenericException
+_NSKeyValueChangeNewKey
+_NSLocalizedDescriptionKey
+_NSLocalizedFailureReasonErrorKey
+_NSLog
+_NSRunLoopCommonModes
+_NSSelectorFromString
+_NSStringFromClass
+_NSStringFromSelector
+_NSURLAuthenticationMethodServerTrust
+_NSURLErrorDomain
+_NSURLErrorFailingURLErrorKey
+_NSURLErrorFailingURLPeerTrustErrorKey
+_NSURLErrorFailingURLStringErrorKey
+_NSURLSessionTransferSizeUnknown
+_NSUnderlyingErrorKey
+_OBJC_CLASS_$_NSArray
+_OBJC_CLASS_$_NSBundle
+_OBJC_CLASS_$_NSCharacterSet
+_OBJC_CLASS_$_NSData
+_OBJC_CLASS_$_NSDate
+_OBJC_CLASS_$_NSDictionary
+_OBJC_CLASS_$_NSError
+_OBJC_CLASS_$_NSException
+_OBJC_CLASS_$_NSFileManager
+_OBJC_CLASS_$_NSHTTPURLResponse
+_OBJC_CLASS_$_NSIndexSet
+_OBJC_CLASS_$_NSInputStream
+_OBJC_CLASS_$_NSJSONSerialization
+_OBJC_CLASS_$_NSLocale
+_OBJC_CLASS_$_NSLock
+_OBJC_CLASS_$_NSMutableArray
+_OBJC_CLASS_$_NSMutableData
+_OBJC_CLASS_$_NSMutableDictionary
+_OBJC_CLASS_$_NSMutableSet
+_OBJC_CLASS_$_NSMutableString
+_OBJC_CLASS_$_NSMutableURLRequest
+_OBJC_CLASS_$_NSNotificationCenter
+_OBJC_CLASS_$_NSNull
+_OBJC_CLASS_$_NSNumber
+_OBJC_CLASS_$_NSObject
+_OBJC_CLASS_$_NSOperationQueue
+_OBJC_CLASS_$_NSOutputStream
+_OBJC_CLASS_$_NSProgress
+_OBJC_CLASS_$_NSPropertyListSerialization
+_OBJC_CLASS_$_NSRunLoop
+_OBJC_CLASS_$_NSSet
+_OBJC_CLASS_$_NSSortDescriptor
+_OBJC_CLASS_$_NSString
+_OBJC_CLASS_$_NSThread
+_OBJC_CLASS_$_NSTimer
+_OBJC_CLASS_$_NSURL
+_OBJC_CLASS_$_NSURLCache
+_OBJC_CLASS_$_NSURLCredential
+_OBJC_CLASS_$_NSURLSession
+_OBJC_CLASS_$_NSURLSessionConfiguration
+_OBJC_CLASS_$_NSUUID
+_OBJC_CLASS_$_NSXMLParser
+_OBJC_CLASS_$_UIActivityIndicatorView
+_OBJC_CLASS_$_UIApplication
+_OBJC_CLASS_$_UIButton
+_OBJC_CLASS_$_UIDevice
+_OBJC_CLASS_$_UIImage
+_OBJC_CLASS_$_UIImageView
+_OBJC_CLASS_$_UIProgressView
+_OBJC_CLASS_$_UIRefreshControl
+_OBJC_CLASS_$_UIScreen
+_OBJC_CLASS_$_WKWebView
+_OBJC_EHTYPE_$_NSException
+_OBJC_METACLASS_$_NSInputStream
+_OBJC_METACLASS_$_NSObject
+_SCNetworkReachabilityCreateWithAddress
+_SCNetworkReachabilityCreateWithName
+_SCNetworkReachabilityGetFlags
+_SCNetworkReachabilityScheduleWithRunLoop
+_SCNetworkReachabilitySetCallback
+_SCNetworkReachabilityUnscheduleFromRunLoop
+_SecCertificateCopyData
+_SecCertificateCreateWithData
+_SecPolicyCreateBasicX509
+_SecPolicyCreateSSL
+_SecTrustCopyPublicKey
+_SecTrustCreateWithCertificates
+_SecTrustEvaluate
+_SecTrustGetCertificateAtIndex
+_SecTrustGetCertificateCount
+_SecTrustSetAnchorCertificates
+_SecTrustSetPolicies
+_UIApplicationDidReceiveMemoryWarningNotification
+_UTTypeCopyPreferredTagWithClass
+_UTTypeCreatePreferredIdentifierForTag
+__Block_copy
+__Block_object_assign
+__Block_object_dispose
+__Block_release
+__NSConcreteGlobalBlock
+__NSConcreteStackBlock
+__Unwind_Resume
+___CFConstantStringClassReference
+___error
+___objc_personality_v0
+___stack_chk_fail
+___stack_chk_guard
+___stderrp
+__availability_version_check
+__dispatch_main_q
+__dispatch_queue_attr_concurrent
+__objc_empty_cache
+_arc4random
+_atexit
+_bzero
+_calloc
+_class_addMethod
+_class_getInstanceMethod
+_dispatch_async
+_dispatch_barrier_async
+_dispatch_barrier_sync
+_dispatch_get_global_queue
+_dispatch_group_async
+_dispatch_group_create
+_dispatch_once
+_dispatch_once_f
+_dispatch_queue_create
+_dispatch_semaphore_create
+_dispatch_semaphore_signal
+_dispatch_semaphore_wait
+_dispatch_sync
+_dlsym
+_fclose
+_fcntl
+_fdopen
+_fflush
+_fileno
+_fopen
+_fprintf
+_fread
+_fseek
+_ftell
+_ftruncate
+_fwrite
+_getenv
+_getpagesize
+_getpid
+_kCFAllocatorDefault
+_kCFBundleExecutableKey
+_kCFBundleIdentifierKey
+_kCFBundleVersionKey
+_kCFRunLoopCommonModes
+_kUTTagClassFilenameExtension
+_kUTTagClassMIMEType
+_malloc
+_memcpy
+_method_exchangeImplementations
+_method_getImplementation
+_method_getTypeEncoding
+_mkdir
+_munmap
+_objc_alloc
+_objc_autorelease
+_objc_autoreleaseReturnValue
+_objc_begin_catch
+_objc_copyWeak
+_objc_destroyWeak
+_objc_end_catch
+_objc_enumerationMutation
+_objc_exception_throw
+_objc_getAssociatedObject
+_objc_getProperty
+_objc_initWeak
+_objc_loadWeakRetained
+_objc_msgSend
+_objc_msgSendSuper2
+_objc_release
+_objc_retain
+_objc_retainAutorelease
+_objc_retainAutoreleasedReturnValue
+_objc_retainBlock
+_objc_setAssociatedObject
+_objc_setProperty_atomic_copy
+_objc_setProperty_nonatomic_copy
+_objc_storeStrong
+_objc_storeWeak
+_objc_sync_enter
+_objc_sync_exit
+_objc_unsafeClaimAutoreleasedReturnValue
+_rewind
+_setenv
+_sigaction
+_snprintf
+_sscanf
+_strchr
+_strcmp
+_strdup
+_strerror
+_strlen
+_strncpy
+_uname
+dyld_stub_binder
+-[AFCachedImage initWithImage:identifier:]
+-[AFCachedImage accessImage]
+-[AFCachedImage description]
+-[AFCachedImage image]
+-[AFCachedImage setImage:]
+-[AFCachedImage identifier]
+-[AFCachedImage setIdentifier:]
+-[AFCachedImage totalBytes]
+-[AFCachedImage setTotalBytes:]
+-[AFCachedImage lastAccessDate]
+-[AFCachedImage setLastAccessDate:]
+-[AFCachedImage currentMemoryUsage]
+-[AFCachedImage setCurrentMemoryUsage:]
+-[AFCachedImage .cxx_destruct]
+-[AFAutoPurgingImageCache init]
+-[AFAutoPurgingImageCache initWithMemoryCapacity:preferredMemoryCapacity:]
+-[AFAutoPurgingImageCache dealloc]
+-[AFAutoPurgingImageCache memoryUsage]
+___38-[AFAutoPurgingImageCache memoryUsage]_block_invoke
+___copy_helper_block_e8_32s40r
+___destroy_helper_block_e8_32s40r
+-[AFAutoPurgingImageCache addImage:withIdentifier:]
+___51-[AFAutoPurgingImageCache addImage:withIdentifier:]_block_invoke
+___copy_helper_block_e8_32s40s48s
+___destroy_helper_block_e8_32s40s48s
+___51-[AFAutoPurgingImageCache addImage:withIdentifier:]_block_invoke.51
+___copy_helper_block_e8_32s
+___destroy_helper_block_e8_32s
+-[AFAutoPurgingImageCache removeImageWithIdentifier:]
+___53-[AFAutoPurgingImageCache removeImageWithIdentifier:]_block_invoke
+___copy_helper_block_e8_32s40s48r
+___destroy_helper_block_e8_32s40s48r
+-[AFAutoPurgingImageCache removeAllImages]
+___42-[AFAutoPurgingImageCache removeAllImages]_block_invoke
+-[AFAutoPurgingImageCache imageWithIdentifier:]
+___Block_byref_object_copy_
+___Block_byref_object_dispose_
+___47-[AFAutoPurgingImageCache imageWithIdentifier:]_block_invoke
+-[AFAutoPurgingImageCache addImage:forRequest:withAdditionalIdentifier:]
+-[AFAutoPurgingImageCache removeImageforRequest:withAdditionalIdentifier:]
+-[AFAutoPurgingImageCache imageforRequest:withAdditionalIdentifier:]
+-[AFAutoPurgingImageCache imageCacheKeyFromURLRequest:withAdditionalIdentifier:]
+-[AFAutoPurgingImageCache shouldCacheImage:forRequest:withAdditionalIdentifier:]
+-[AFAutoPurgingImageCache memoryCapacity]
+-[AFAutoPurgingImageCache setMemoryCapacity:]
+-[AFAutoPurgingImageCache preferredMemoryUsageAfterPurge]
+-[AFAutoPurgingImageCache setPreferredMemoryUsageAfterPurge:]
+-[AFAutoPurgingImageCache cachedImages]
+-[AFAutoPurgingImageCache setCachedImages:]
+-[AFAutoPurgingImageCache currentMemoryUsage]
+-[AFAutoPurgingImageCache setCurrentMemoryUsage:]
+-[AFAutoPurgingImageCache synchronizationQueue]
+-[AFAutoPurgingImageCache setSynchronizationQueue:]
+-[AFAutoPurgingImageCache .cxx_destruct]
++[AFHTTPSessionManager manager]
+-[AFHTTPSessionManager init]
+-[AFHTTPSessionManager initWithBaseURL:]
+-[AFHTTPSessionManager initWithSessionConfiguration:]
+-[AFHTTPSessionManager initWithBaseURL:sessionConfiguration:]
+-[AFHTTPSessionManager setRequestSerializer:]
+-[AFHTTPSessionManager setResponseSerializer:]
+-[AFHTTPSessionManager setSecurityPolicy:]
+-[AFHTTPSessionManager GET:parameters:headers:progress:success:failure:]
+-[AFHTTPSessionManager HEAD:parameters:headers:success:failure:]
+___64-[AFHTTPSessionManager HEAD:parameters:headers:success:failure:]_block_invoke
+___copy_helper_block_e8_32b
+-[AFHTTPSessionManager POST:parameters:headers:progress:success:failure:]
+-[AFHTTPSessionManager POST:parameters:headers:constructingBodyWithBlock:progress:success:failure:]
+___99-[AFHTTPSessionManager POST:parameters:headers:constructingBodyWithBlock:progress:success:failure:]_block_invoke
+___copy_helper_block_e8_32s40b
+___destroy_helper_block_e8_32s40s
+___Block_byref_object_copy_
+___Block_byref_object_dispose_
+___99-[AFHTTPSessionManager POST:parameters:headers:constructingBodyWithBlock:progress:success:failure:]_block_invoke.33
+___copy_helper_block_e8_32b40b48r
+-[AFHTTPSessionManager PUT:parameters:headers:success:failure:]
+-[AFHTTPSessionManager PATCH:parameters:headers:success:failure:]
+-[AFHTTPSessionManager DELETE:parameters:headers:success:failure:]
+-[AFHTTPSessionManager dataTaskWithHTTPMethod:URLString:parameters:headers:uploadProgress:downloadProgress:success:failure:]
+___124-[AFHTTPSessionManager dataTaskWithHTTPMethod:URLString:parameters:headers:uploadProgress:downloadProgress:success:failure:]_block_invoke
+___124-[AFHTTPSessionManager dataTaskWithHTTPMethod:URLString:parameters:headers:uploadProgress:downloadProgress:success:failure:]_block_invoke_2
+-[AFHTTPSessionManager description]
++[AFHTTPSessionManager supportsSecureCoding]
+-[AFHTTPSessionManager initWithCoder:]
+-[AFHTTPSessionManager encodeWithCoder:]
+-[AFHTTPSessionManager copyWithZone:]
+-[AFHTTPSessionManager baseURL]
+-[AFHTTPSessionManager setBaseURL:]
+-[AFHTTPSessionManager requestSerializer]
+-[AFHTTPSessionManager .cxx_destruct]
+-[AFImageDownloaderResponseHandler initWithUUID:success:failure:]
+-[AFImageDownloaderResponseHandler description]
+-[AFImageDownloaderResponseHandler uuid]
+-[AFImageDownloaderResponseHandler setUuid:]
+-[AFImageDownloaderResponseHandler successBlock]
+-[AFImageDownloaderResponseHandler setSuccessBlock:]
+-[AFImageDownloaderResponseHandler failureBlock]
+-[AFImageDownloaderResponseHandler setFailureBlock:]
+-[AFImageDownloaderResponseHandler .cxx_destruct]
+-[AFImageDownloaderMergedTask initWithURLIdentifier:identifier:task:]
+-[AFImageDownloaderMergedTask addResponseHandler:]
+-[AFImageDownloaderMergedTask removeResponseHandler:]
+-[AFImageDownloaderMergedTask URLIdentifier]
+-[AFImageDownloaderMergedTask setURLIdentifier:]
+-[AFImageDownloaderMergedTask identifier]
+-[AFImageDownloaderMergedTask setIdentifier:]
+-[AFImageDownloaderMergedTask task]
+-[AFImageDownloaderMergedTask setTask:]
+-[AFImageDownloaderMergedTask responseHandlers]
+-[AFImageDownloaderMergedTask setResponseHandlers:]
+-[AFImageDownloaderMergedTask .cxx_destruct]
+-[AFImageDownloadReceipt initWithReceiptID:task:]
+-[AFImageDownloadReceipt task]
+-[AFImageDownloadReceipt setTask:]
+-[AFImageDownloadReceipt receiptID]
+-[AFImageDownloadReceipt setReceiptID:]
+-[AFImageDownloadReceipt .cxx_destruct]
++[AFImageDownloader defaultURLCache]
++[AFImageDownloader defaultURLSessionConfiguration]
+-[AFImageDownloader init]
+-[AFImageDownloader initWithSessionConfiguration:]
+-[AFImageDownloader initWithSessionManager:downloadPrioritization:maximumActiveDownloads:imageCache:]
++[AFImageDownloader defaultInstance]
+___36+[AFImageDownloader defaultInstance]_block_invoke
+-[AFImageDownloader downloadImageForURLRequest:success:failure:]
+-[AFImageDownloader downloadImageForURLRequest:withReceiptID:success:failure:]
+___Block_byref_object_copy_
+___Block_byref_object_dispose_
+___78-[AFImageDownloader downloadImageForURLRequest:withReceiptID:success:failure:]_block_invoke
+___78-[AFImageDownloader downloadImageForURLRequest:withReceiptID:success:failure:]_block_invoke_2
+___copy_helper_block_e8_32s40s48b
+___78-[AFImageDownloader downloadImageForURLRequest:withReceiptID:success:failure:]_block_invoke.84
+___78-[AFImageDownloader downloadImageForURLRequest:withReceiptID:success:failure:]_block_invoke_2.85
+___78-[AFImageDownloader downloadImageForURLRequest:withReceiptID:success:failure:]_block_invoke_3
+___78-[AFImageDownloader downloadImageForURLRequest:withReceiptID:success:failure:]_block_invoke_4
+___copy_helper_block_e8_32s40s48s56s
+___destroy_helper_block_e8_32s40s48s56s
+___78-[AFImageDownloader downloadImageForURLRequest:withReceiptID:success:failure:]_block_invoke.86
+___copy_helper_block_e8_32s40s48s56s64s72s80w
+___destroy_helper_block_e8_32s40s48s56s64s72s80w
+___copy_helper_block_e8_32s40s48s56s64w
+___destroy_helper_block_e8_32s40s48s56s64w
+___copy_helper_block_e8_32s40s48s56b64b72r
+___destroy_helper_block_e8_32s40s48s56s64s72r
+-[AFImageDownloader cancelTaskForImageDownloadReceipt:]
+___55-[AFImageDownloader cancelTaskForImageDownloadReceipt:]_block_invoke
+___55-[AFImageDownloader cancelTaskForImageDownloadReceipt:]_block_invoke_2
+___55-[AFImageDownloader cancelTaskForImageDownloadReceipt:]_block_invoke.94
+___copy_helper_block_e8_32s40s
+-[AFImageDownloader safelyRemoveMergedTaskWithURLIdentifier:]
+___61-[AFImageDownloader safelyRemoveMergedTaskWithURLIdentifier:]_block_invoke
+-[AFImageDownloader removeMergedTaskWithURLIdentifier:]
+-[AFImageDownloader safelyDecrementActiveTaskCount]
+___51-[AFImageDownloader safelyDecrementActiveTaskCount]_block_invoke
+-[AFImageDownloader safelyStartNextTaskIfNecessary]
+___51-[AFImageDownloader safelyStartNextTaskIfNecessary]_block_invoke
+-[AFImageDownloader startMergedTask:]
+-[AFImageDownloader enqueueMergedTask:]
+-[AFImageDownloader dequeueMergedTask]
+-[AFImageDownloader isActiveRequestCountBelowMaximumLimit]
+-[AFImageDownloader safelyGetMergedTask:]
+___41-[AFImageDownloader safelyGetMergedTask:]_block_invoke
+-[AFImageDownloader imageCache]
+-[AFImageDownloader setImageCache:]
+-[AFImageDownloader sessionManager]
+-[AFImageDownloader setSessionManager:]
+-[AFImageDownloader downloadPrioritization]
+-[AFImageDownloader setDownloadPrioritization:]
+-[AFImageDownloader synchronizationQueue]
+-[AFImageDownloader setSynchronizationQueue:]
+-[AFImageDownloader responseQueue]
+-[AFImageDownloader setResponseQueue:]
+-[AFImageDownloader maximumActiveDownloads]
+-[AFImageDownloader setMaximumActiveDownloads:]
+-[AFImageDownloader activeRequestCount]
+-[AFImageDownloader setActiveRequestCount:]
+-[AFImageDownloader queuedMergedTasks]
+-[AFImageDownloader setQueuedMergedTasks:]
+-[AFImageDownloader mergedTasks]
+-[AFImageDownloader setMergedTasks:]
+-[AFImageDownloader .cxx_destruct]
++[AFNetworkActivityIndicatorManager sharedManager]
+___50+[AFNetworkActivityIndicatorManager sharedManager]_block_invoke
+-[AFNetworkActivityIndicatorManager init]
+-[AFNetworkActivityIndicatorManager dealloc]
+-[AFNetworkActivityIndicatorManager setEnabled:]
+-[AFNetworkActivityIndicatorManager setNetworkingActivityActionWithBlock:]
+-[AFNetworkActivityIndicatorManager isNetworkActivityOccurring]
+-[AFNetworkActivityIndicatorManager setNetworkActivityIndicatorVisible:]
+-[AFNetworkActivityIndicatorManager incrementActivityCount]
+___59-[AFNetworkActivityIndicatorManager incrementActivityCount]_block_invoke
+-[AFNetworkActivityIndicatorManager decrementActivityCount]
+___59-[AFNetworkActivityIndicatorManager decrementActivityCount]_block_invoke
+-[AFNetworkActivityIndicatorManager networkRequestDidStart:]
+_AFNetworkRequestFromNotification
+-[AFNetworkActivityIndicatorManager networkRequestDidFinish:]
+-[AFNetworkActivityIndicatorManager setCurrentState:]
+-[AFNetworkActivityIndicatorManager updateCurrentStateForNetworkActivityChange]
+-[AFNetworkActivityIndicatorManager startActivationDelayTimer]
+-[AFNetworkActivityIndicatorManager activationDelayTimerFired]
+-[AFNetworkActivityIndicatorManager startCompletionDelayTimer]
+-[AFNetworkActivityIndicatorManager completionDelayTimerFired]
+-[AFNetworkActivityIndicatorManager cancelActivationDelayTimer]
+-[AFNetworkActivityIndicatorManager cancelCompletionDelayTimer]
+-[AFNetworkActivityIndicatorManager isEnabled]
+-[AFNetworkActivityIndicatorManager isNetworkActivityIndicatorVisible]
+-[AFNetworkActivityIndicatorManager activationDelay]
+-[AFNetworkActivityIndicatorManager setActivationDelay:]
+-[AFNetworkActivityIndicatorManager completionDelay]
+-[AFNetworkActivityIndicatorManager setCompletionDelay:]
+-[AFNetworkActivityIndicatorManager activityCount]
+-[AFNetworkActivityIndicatorManager setActivityCount:]
+-[AFNetworkActivityIndicatorManager activationDelayTimer]
+-[AFNetworkActivityIndicatorManager setActivationDelayTimer:]
+-[AFNetworkActivityIndicatorManager completionDelayTimer]
+-[AFNetworkActivityIndicatorManager setCompletionDelayTimer:]
+-[AFNetworkActivityIndicatorManager networkActivityActionBlock]
+-[AFNetworkActivityIndicatorManager setNetworkActivityActionBlock:]
+-[AFNetworkActivityIndicatorManager currentState]
+-[AFNetworkActivityIndicatorManager .cxx_destruct]
++[AFNetworkReachabilityManager sharedManager]
+___45+[AFNetworkReachabilityManager sharedManager]_block_invoke
++[AFNetworkReachabilityManager managerForDomain:]
++[AFNetworkReachabilityManager managerForAddress:]
++[AFNetworkReachabilityManager manager]
+-[AFNetworkReachabilityManager initWithReachability:]
+-[AFNetworkReachabilityManager init]
+-[AFNetworkReachabilityManager dealloc]
+-[AFNetworkReachabilityManager isReachable]
+-[AFNetworkReachabilityManager isReachableViaWWAN]
+-[AFNetworkReachabilityManager isReachableViaWiFi]
+-[AFNetworkReachabilityManager startMonitoring]
+___47-[AFNetworkReachabilityManager startMonitoring]_block_invoke
+___copy_helper_block_e8_32w
+___destroy_helper_block_e8_32w
+_AFNetworkReachabilityRetainCallback
+_AFNetworkReachabilityReleaseCallback
+_AFNetworkReachabilityCallback
+___47-[AFNetworkReachabilityManager startMonitoring]_block_invoke.22
+_AFPostReachabilityStatusChange
+-[AFNetworkReachabilityManager stopMonitoring]
+-[AFNetworkReachabilityManager localizedNetworkReachabilityStatusString]
+-[AFNetworkReachabilityManager setReachabilityStatusChangeBlock:]
++[AFNetworkReachabilityManager keyPathsForValuesAffectingValueForKey:]
+-[AFNetworkReachabilityManager networkReachabilityStatus]
+-[AFNetworkReachabilityManager setNetworkReachabilityStatus:]
+-[AFNetworkReachabilityManager networkReachability]
+-[AFNetworkReachabilityManager networkReachabilityStatusBlock]
+-[AFNetworkReachabilityManager setNetworkReachabilityStatusBlock:]
+-[AFNetworkReachabilityManager .cxx_destruct]
+___AFPostReachabilityStatusChange_block_invoke
++[AFSecurityPolicy certificatesInBundle:]
++[AFSecurityPolicy defaultPolicy]
++[AFSecurityPolicy policyWithPinningMode:]
++[AFSecurityPolicy policyWithPinningMode:withPinnedCertificates:]
+-[AFSecurityPolicy init]
+-[AFSecurityPolicy setPinnedCertificates:]
+-[AFSecurityPolicy evaluateServerTrust:forDomain:]
+_AFServerTrustIsValid
++[AFSecurityPolicy keyPathsForValuesAffectingPinnedPublicKeys]
++[AFSecurityPolicy supportsSecureCoding]
+-[AFSecurityPolicy initWithCoder:]
+-[AFSecurityPolicy encodeWithCoder:]
+-[AFSecurityPolicy copyWithZone:]
+-[AFSecurityPolicy SSLPinningMode]
+-[AFSecurityPolicy setSSLPinningMode:]
+-[AFSecurityPolicy pinnedCertificates]
+-[AFSecurityPolicy allowInvalidCertificates]
+-[AFSecurityPolicy setAllowInvalidCertificates:]
+-[AFSecurityPolicy validatesDomainName]
+-[AFSecurityPolicy setValidatesDomainName:]
+-[AFSecurityPolicy pinnedPublicKeys]
+-[AFSecurityPolicy setPinnedPublicKeys:]
+-[AFSecurityPolicy .cxx_destruct]
+-[AFQueryStringPair initWithField:value:]
+-[AFQueryStringPair URLEncodedStringValue]
+-[AFQueryStringPair field]
+-[AFQueryStringPair setField:]
+-[AFQueryStringPair value]
+-[AFQueryStringPair setValue:]
+-[AFQueryStringPair .cxx_destruct]
++[AFHTTPRequestSerializer serializer]
+-[AFHTTPRequestSerializer init]
+___31-[AFHTTPRequestSerializer init]_block_invoke
+-[AFHTTPRequestSerializer dealloc]
+-[AFHTTPRequestSerializer setAllowsCellularAccess:]
+-[AFHTTPRequestSerializer setCachePolicy:]
+-[AFHTTPRequestSerializer setHTTPShouldHandleCookies:]
+-[AFHTTPRequestSerializer setHTTPShouldUsePipelining:]
+-[AFHTTPRequestSerializer setNetworkServiceType:]
+-[AFHTTPRequestSerializer setTimeoutInterval:]
+-[AFHTTPRequestSerializer HTTPRequestHeaders]
+___Block_byref_object_copy_
+___Block_byref_object_dispose_
+___45-[AFHTTPRequestSerializer HTTPRequestHeaders]_block_invoke
+-[AFHTTPRequestSerializer setValue:forHTTPHeaderField:]
+___55-[AFHTTPRequestSerializer setValue:forHTTPHeaderField:]_block_invoke
+-[AFHTTPRequestSerializer valueForHTTPHeaderField:]
+___51-[AFHTTPRequestSerializer valueForHTTPHeaderField:]_block_invoke
+-[AFHTTPRequestSerializer setAuthorizationHeaderFieldWithUsername:password:]
+-[AFHTTPRequestSerializer clearAuthorizationHeader]
+___51-[AFHTTPRequestSerializer clearAuthorizationHeader]_block_invoke
+-[AFHTTPRequestSerializer setQueryStringSerializationWithStyle:]
+-[AFHTTPRequestSerializer setQueryStringSerializationWithBlock:]
+-[AFHTTPRequestSerializer requestWithMethod:URLString:parameters:error:]
+-[AFHTTPRequestSerializer multipartFormRequestWithMethod:URLString:parameters:constructingBodyWithBlock:error:]
+-[AFHTTPRequestSerializer requestWithMultipartFormRequest:writingStreamContentsToFile:completionHandler:]
+___105-[AFHTTPRequestSerializer requestWithMultipartFormRequest:writingStreamContentsToFile:completionHandler:]_block_invoke
+___105-[AFHTTPRequestSerializer requestWithMultipartFormRequest:writingStreamContentsToFile:completionHandler:]_block_invoke_2
+___copy_helper_block_e8_32b40r
+___copy_helper_block_e8_32s40s48b56r
+___destroy_helper_block_e8_32s40s48s56r
+-[AFHTTPRequestSerializer requestBySerializingRequest:withParameters:error:]
+___76-[AFHTTPRequestSerializer requestBySerializingRequest:withParameters:error:]_block_invoke
++[AFHTTPRequestSerializer automaticallyNotifiesObserversForKey:]
+-[AFHTTPRequestSerializer observeValueForKeyPath:ofObject:change:context:]
++[AFHTTPRequestSerializer supportsSecureCoding]
+-[AFHTTPRequestSerializer initWithCoder:]
+-[AFHTTPRequestSerializer encodeWithCoder:]
+___43-[AFHTTPRequestSerializer encodeWithCoder:]_block_invoke
+-[AFHTTPRequestSerializer copyWithZone:]
+___40-[AFHTTPRequestSerializer copyWithZone:]_block_invoke
+-[AFHTTPRequestSerializer stringEncoding]
+-[AFHTTPRequestSerializer setStringEncoding:]
+-[AFHTTPRequestSerializer allowsCellularAccess]
+-[AFHTTPRequestSerializer cachePolicy]
+-[AFHTTPRequestSerializer HTTPShouldHandleCookies]
+-[AFHTTPRequestSerializer HTTPShouldUsePipelining]
+-[AFHTTPRequestSerializer networkServiceType]
+-[AFHTTPRequestSerializer timeoutInterval]
+-[AFHTTPRequestSerializer HTTPMethodsEncodingParametersInURI]
+-[AFHTTPRequestSerializer setHTTPMethodsEncodingParametersInURI:]
+-[AFHTTPRequestSerializer mutableObservedChangedKeyPaths]
+-[AFHTTPRequestSerializer setMutableObservedChangedKeyPaths:]
+-[AFHTTPRequestSerializer mutableHTTPRequestHeaders]
+-[AFHTTPRequestSerializer setMutableHTTPRequestHeaders:]
+-[AFHTTPRequestSerializer requestHeaderModificationQueue]
+-[AFHTTPRequestSerializer setRequestHeaderModificationQueue:]
+-[AFHTTPRequestSerializer queryStringSerializationStyle]
+-[AFHTTPRequestSerializer setQueryStringSerializationStyle:]
+-[AFHTTPRequestSerializer queryStringSerialization]
+-[AFHTTPRequestSerializer setQueryStringSerialization:]
+-[AFHTTPRequestSerializer .cxx_destruct]
+-[AFStreamingMultipartFormData initWithURLRequest:stringEncoding:]
+-[AFStreamingMultipartFormData setRequest:]
+-[AFStreamingMultipartFormData appendPartWithFileURL:name:error:]
+-[AFStreamingMultipartFormData appendPartWithFileURL:name:fileName:mimeType:error:]
+-[AFStreamingMultipartFormData appendPartWithInputStream:name:fileName:length:mimeType:]
+-[AFStreamingMultipartFormData appendPartWithFileData:name:fileName:mimeType:]
+-[AFStreamingMultipartFormData appendPartWithFormData:name:]
+-[AFStreamingMultipartFormData appendPartWithHeaders:body:]
+-[AFStreamingMultipartFormData throttleBandwidthWithPacketSize:delay:]
+-[AFStreamingMultipartFormData requestByFinalizingMultipartFormData]
+-[AFStreamingMultipartFormData request]
+-[AFStreamingMultipartFormData stringEncoding]
+-[AFStreamingMultipartFormData setStringEncoding:]
+-[AFStreamingMultipartFormData boundary]
+-[AFStreamingMultipartFormData setBoundary:]
+-[AFStreamingMultipartFormData bodyStream]
+-[AFStreamingMultipartFormData setBodyStream:]
+-[AFStreamingMultipartFormData .cxx_destruct]
+-[AFMultipartBodyStream initWithStringEncoding:]
+-[AFMultipartBodyStream setInitialAndFinalBoundaries]
+-[AFMultipartBodyStream appendHTTPBodyPart:]
+-[AFMultipartBodyStream isEmpty]
+-[AFMultipartBodyStream read:maxLength:]
+-[AFMultipartBodyStream getBuffer:length:]
+-[AFMultipartBodyStream hasBytesAvailable]
+-[AFMultipartBodyStream open]
+-[AFMultipartBodyStream close]
+-[AFMultipartBodyStream propertyForKey:]
+-[AFMultipartBodyStream setProperty:forKey:]
+-[AFMultipartBodyStream scheduleInRunLoop:forMode:]
+-[AFMultipartBodyStream removeFromRunLoop:forMode:]
+-[AFMultipartBodyStream contentLength]
+-[AFMultipartBodyStream _scheduleInCFRunLoop:forMode:]
+-[AFMultipartBodyStream _unscheduleFromCFRunLoop:forMode:]
+-[AFMultipartBodyStream _setCFClientFlags:callback:context:]
+-[AFMultipartBodyStream copyWithZone:]
+-[AFMultipartBodyStream delegate]
+-[AFMultipartBodyStream setDelegate:]
+-[AFMultipartBodyStream streamStatus]
+-[AFMultipartBodyStream setStreamStatus:]
+-[AFMultipartBodyStream streamError]
+-[AFMultipartBodyStream setStreamError:]
+-[AFMultipartBodyStream numberOfBytesInPacket]
+-[AFMultipartBodyStream setNumberOfBytesInPacket:]
+-[AFMultipartBodyStream delay]
+-[AFMultipartBodyStream setDelay:]
+-[AFMultipartBodyStream inputStream]
+-[AFMultipartBodyStream setInputStream:]
+-[AFMultipartBodyStream stringEncoding]
+-[AFMultipartBodyStream setStringEncoding:]
+-[AFMultipartBodyStream HTTPBodyParts]
+-[AFMultipartBodyStream setHTTPBodyParts:]
+-[AFMultipartBodyStream HTTPBodyPartEnumerator]
+-[AFMultipartBodyStream setHTTPBodyPartEnumerator:]
+-[AFMultipartBodyStream currentHTTPBodyPart]
+-[AFMultipartBodyStream setCurrentHTTPBodyPart:]
+-[AFMultipartBodyStream outputStream]
+-[AFMultipartBodyStream setOutputStream:]
+-[AFMultipartBodyStream buffer]
+-[AFMultipartBodyStream setBuffer:]
+-[AFMultipartBodyStream .cxx_destruct]
+-[AFHTTPBodyPart init]
+-[AFHTTPBodyPart dealloc]
+-[AFHTTPBodyPart inputStream]
+-[AFHTTPBodyPart stringForHeaders]
+-[AFHTTPBodyPart contentLength]
+-[AFHTTPBodyPart hasBytesAvailable]
+-[AFHTTPBodyPart read:maxLength:]
+-[AFHTTPBodyPart readData:intoBuffer:maxLength:]
+-[AFHTTPBodyPart transitionToNextPhase]
+___39-[AFHTTPBodyPart transitionToNextPhase]_block_invoke
+-[AFHTTPBodyPart copyWithZone:]
+-[AFHTTPBodyPart stringEncoding]
+-[AFHTTPBodyPart setStringEncoding:]
+-[AFHTTPBodyPart headers]
+-[AFHTTPBodyPart setHeaders:]
+-[AFHTTPBodyPart boundary]
+-[AFHTTPBodyPart setBoundary:]
+-[AFHTTPBodyPart body]
+-[AFHTTPBodyPart setBody:]
+-[AFHTTPBodyPart bodyContentLength]
+-[AFHTTPBodyPart setBodyContentLength:]
+-[AFHTTPBodyPart setInputStream:]
+-[AFHTTPBodyPart hasInitialBoundary]
+-[AFHTTPBodyPart setHasInitialBoundary:]
+-[AFHTTPBodyPart hasFinalBoundary]
+-[AFHTTPBodyPart setHasFinalBoundary:]
+-[AFHTTPBodyPart .cxx_destruct]
++[AFJSONRequestSerializer serializer]
++[AFJSONRequestSerializer serializerWithWritingOptions:]
+-[AFJSONRequestSerializer requestBySerializingRequest:withParameters:error:]
+___76-[AFJSONRequestSerializer requestBySerializingRequest:withParameters:error:]_block_invoke
+-[AFJSONRequestSerializer initWithCoder:]
+-[AFJSONRequestSerializer encodeWithCoder:]
+-[AFJSONRequestSerializer copyWithZone:]
+-[AFJSONRequestSerializer writingOptions]
+-[AFJSONRequestSerializer setWritingOptions:]
++[AFPropertyListRequestSerializer serializer]
++[AFPropertyListRequestSerializer serializerWithFormat:writeOptions:]
+-[AFPropertyListRequestSerializer requestBySerializingRequest:withParameters:error:]
+___84-[AFPropertyListRequestSerializer requestBySerializingRequest:withParameters:error:]_block_invoke
+-[AFPropertyListRequestSerializer initWithCoder:]
+-[AFPropertyListRequestSerializer encodeWithCoder:]
+-[AFPropertyListRequestSerializer copyWithZone:]
+-[AFPropertyListRequestSerializer format]
+-[AFPropertyListRequestSerializer setFormat:]
+-[AFPropertyListRequestSerializer writeOptions]
+-[AFPropertyListRequestSerializer setWriteOptions:]
+_AFHTTPRequestSerializerObservedKeyPaths
+___AFHTTPRequestSerializerObservedKeyPaths_block_invoke
++[AFHTTPResponseSerializer serializer]
+-[AFHTTPResponseSerializer init]
+-[AFHTTPResponseSerializer validateResponse:data:error:]
+_AFErrorWithUnderlyingError
+-[AFHTTPResponseSerializer responseObjectForResponse:data:error:]
++[AFHTTPResponseSerializer supportsSecureCoding]
+-[AFHTTPResponseSerializer initWithCoder:]
+-[AFHTTPResponseSerializer encodeWithCoder:]
+-[AFHTTPResponseSerializer copyWithZone:]
+-[AFHTTPResponseSerializer acceptableStatusCodes]
+-[AFHTTPResponseSerializer setAcceptableStatusCodes:]
+-[AFHTTPResponseSerializer acceptableContentTypes]
+-[AFHTTPResponseSerializer setAcceptableContentTypes:]
+-[AFHTTPResponseSerializer .cxx_destruct]
++[AFJSONResponseSerializer serializer]
++[AFJSONResponseSerializer serializerWithReadingOptions:]
+-[AFJSONResponseSerializer init]
+-[AFJSONResponseSerializer responseObjectForResponse:data:error:]
+_AFErrorOrUnderlyingErrorHasCodeInDomain
++[AFJSONResponseSerializer supportsSecureCoding]
+-[AFJSONResponseSerializer initWithCoder:]
+-[AFJSONResponseSerializer encodeWithCoder:]
+-[AFJSONResponseSerializer copyWithZone:]
+-[AFJSONResponseSerializer readingOptions]
+-[AFJSONResponseSerializer setReadingOptions:]
+-[AFJSONResponseSerializer removesKeysWithNullValues]
+-[AFJSONResponseSerializer setRemovesKeysWithNullValues:]
++[AFXMLParserResponseSerializer serializer]
+-[AFXMLParserResponseSerializer init]
+-[AFXMLParserResponseSerializer responseObjectForResponse:data:error:]
++[AFPropertyListResponseSerializer serializer]
++[AFPropertyListResponseSerializer serializerWithFormat:readOptions:]
+-[AFPropertyListResponseSerializer init]
+-[AFPropertyListResponseSerializer responseObjectForResponse:data:error:]
++[AFPropertyListResponseSerializer supportsSecureCoding]
+-[AFPropertyListResponseSerializer initWithCoder:]
+-[AFPropertyListResponseSerializer encodeWithCoder:]
+-[AFPropertyListResponseSerializer copyWithZone:]
+-[AFPropertyListResponseSerializer format]
+-[AFPropertyListResponseSerializer setFormat:]
+-[AFPropertyListResponseSerializer readOptions]
+-[AFPropertyListResponseSerializer setReadOptions:]
++[UIImage(AFNetworkingSafeImageLoading) af_safeImageWithData:]
+___62+[UIImage(AFNetworkingSafeImageLoading) af_safeImageWithData:]_block_invoke
+-[AFImageResponseSerializer init]
+-[AFImageResponseSerializer responseObjectForResponse:data:error:]
+_AFImageWithDataAtScale
++[AFImageResponseSerializer supportsSecureCoding]
+-[AFImageResponseSerializer initWithCoder:]
+-[AFImageResponseSerializer encodeWithCoder:]
+-[AFImageResponseSerializer copyWithZone:]
+-[AFImageResponseSerializer imageScale]
+-[AFImageResponseSerializer setImageScale:]
+-[AFImageResponseSerializer automaticallyInflatesResponseImage]
+-[AFImageResponseSerializer setAutomaticallyInflatesResponseImage:]
++[AFCompoundResponseSerializer compoundSerializerWithResponseSerializers:]
+-[AFCompoundResponseSerializer responseObjectForResponse:data:error:]
++[AFCompoundResponseSerializer supportsSecureCoding]
+-[AFCompoundResponseSerializer initWithCoder:]
+-[AFCompoundResponseSerializer encodeWithCoder:]
+-[AFCompoundResponseSerializer copyWithZone:]
+-[AFCompoundResponseSerializer responseSerializers]
+-[AFCompoundResponseSerializer setResponseSerializers:]
+-[AFCompoundResponseSerializer .cxx_destruct]
+-[AFURLSessionManagerTaskDelegate initWithTask:]
+___48-[AFURLSessionManagerTaskDelegate initWithTask:]_block_invoke
+___48-[AFURLSessionManagerTaskDelegate initWithTask:]_block_invoke.28
+___48-[AFURLSessionManagerTaskDelegate initWithTask:]_block_invoke_2
+-[AFURLSessionManagerTaskDelegate dealloc]
+-[AFURLSessionManagerTaskDelegate observeValueForKeyPath:ofObject:change:context:]
+-[AFURLSessionManagerTaskDelegate URLSession:task:didCompleteWithError:]
+___Block_byref_object_copy_
+___Block_byref_object_dispose_
+___72-[AFURLSessionManagerTaskDelegate URLSession:task:didCompleteWithError:]_block_invoke
+___72-[AFURLSessionManagerTaskDelegate URLSession:task:didCompleteWithError:]_block_invoke_2
+___copy_helper_block_e8_32s40s48s56s64r
+___destroy_helper_block_e8_32s40s48s56s64r
+___72-[AFURLSessionManagerTaskDelegate URLSession:task:didCompleteWithError:]_block_invoke.35
+___72-[AFURLSessionManagerTaskDelegate URLSession:task:didCompleteWithError:]_block_invoke_2.36
+___72-[AFURLSessionManagerTaskDelegate URLSession:task:didCompleteWithError:]_block_invoke_3
+___copy_helper_block_e8_32s40s48s56s64s72r
+-[AFURLSessionManagerTaskDelegate URLSession:task:didFinishCollectingMetrics:]
+-[AFURLSessionManagerTaskDelegate URLSession:dataTask:didReceiveData:]
+-[AFURLSessionManagerTaskDelegate URLSession:task:didSendBodyData:totalBytesSent:totalBytesExpectedToSend:]
+-[AFURLSessionManagerTaskDelegate URLSession:downloadTask:didWriteData:totalBytesWritten:totalBytesExpectedToWrite:]
+-[AFURLSessionManagerTaskDelegate URLSession:downloadTask:didResumeAtOffset:expectedTotalBytes:]
+-[AFURLSessionManagerTaskDelegate URLSession:downloadTask:didFinishDownloadingToURL:]
+-[AFURLSessionManagerTaskDelegate manager]
+-[AFURLSessionManagerTaskDelegate setManager:]
+-[AFURLSessionManagerTaskDelegate mutableData]
+-[AFURLSessionManagerTaskDelegate setMutableData:]
+-[AFURLSessionManagerTaskDelegate uploadProgress]
+-[AFURLSessionManagerTaskDelegate setUploadProgress:]
+-[AFURLSessionManagerTaskDelegate downloadProgress]
+-[AFURLSessionManagerTaskDelegate setDownloadProgress:]
+-[AFURLSessionManagerTaskDelegate downloadFileURL]
+-[AFURLSessionManagerTaskDelegate setDownloadFileURL:]
+-[AFURLSessionManagerTaskDelegate sessionTaskMetrics]
+-[AFURLSessionManagerTaskDelegate setSessionTaskMetrics:]
+-[AFURLSessionManagerTaskDelegate downloadTaskDidFinishDownloading]
+-[AFURLSessionManagerTaskDelegate setDownloadTaskDidFinishDownloading:]
+-[AFURLSessionManagerTaskDelegate uploadProgressBlock]
+-[AFURLSessionManagerTaskDelegate setUploadProgressBlock:]
+-[AFURLSessionManagerTaskDelegate downloadProgressBlock]
+-[AFURLSessionManagerTaskDelegate setDownloadProgressBlock:]
+-[AFURLSessionManagerTaskDelegate completionHandler]
+-[AFURLSessionManagerTaskDelegate setCompletionHandler:]
+-[AFURLSessionManagerTaskDelegate .cxx_destruct]
++[_AFURLSessionTaskSwizzling load]
++[_AFURLSessionTaskSwizzling swizzleResumeAndSuspendMethodForClass:]
+-[_AFURLSessionTaskSwizzling state]
+-[_AFURLSessionTaskSwizzling af_resume]
+-[_AFURLSessionTaskSwizzling af_suspend]
+-[AFURLSessionManager init]
+-[AFURLSessionManager initWithSessionConfiguration:]
+___52-[AFURLSessionManager initWithSessionConfiguration:]_block_invoke
+-[AFURLSessionManager dealloc]
+-[AFURLSessionManager session]
+-[AFURLSessionManager taskDescriptionForSessionTasks]
+-[AFURLSessionManager taskDidResume:]
+___37-[AFURLSessionManager taskDidResume:]_block_invoke
+-[AFURLSessionManager taskDidSuspend:]
+___38-[AFURLSessionManager taskDidSuspend:]_block_invoke
+-[AFURLSessionManager delegateForTask:]
+-[AFURLSessionManager setDelegate:forTask:]
+-[AFURLSessionManager addDelegateForDataTask:uploadProgress:downloadProgress:completionHandler:]
+-[AFURLSessionManager addDelegateForUploadTask:progress:completionHandler:]
+-[AFURLSessionManager addDelegateForDownloadTask:progress:destination:completionHandler:]
+___89-[AFURLSessionManager addDelegateForDownloadTask:progress:destination:completionHandler:]_block_invoke
+-[AFURLSessionManager removeDelegateForTask:]
+-[AFURLSessionManager tasksForKeyPath:]
+___39-[AFURLSessionManager tasksForKeyPath:]_block_invoke
+-[AFURLSessionManager tasks]
+-[AFURLSessionManager dataTasks]
+-[AFURLSessionManager uploadTasks]
+-[AFURLSessionManager downloadTasks]
+-[AFURLSessionManager invalidateSessionCancelingTasks:resetSession:]
+-[AFURLSessionManager setResponseSerializer:]
+-[AFURLSessionManager addNotificationObserverForTask:]
+-[AFURLSessionManager removeNotificationObserverForTask:]
+-[AFURLSessionManager dataTaskWithRequest:uploadProgress:downloadProgress:completionHandler:]
+-[AFURLSessionManager uploadTaskWithRequest:fromFile:progress:completionHandler:]
+-[AFURLSessionManager uploadTaskWithRequest:fromData:progress:completionHandler:]
+-[AFURLSessionManager uploadTaskWithStreamedRequest:progress:completionHandler:]
+-[AFURLSessionManager downloadTaskWithRequest:progress:destination:completionHandler:]
+-[AFURLSessionManager downloadTaskWithResumeData:progress:destination:completionHandler:]
+-[AFURLSessionManager uploadProgressForTask:]
+-[AFURLSessionManager downloadProgressForTask:]
+-[AFURLSessionManager setSessionDidBecomeInvalidBlock:]
+-[AFURLSessionManager setSessionDidReceiveAuthenticationChallengeBlock:]
+-[AFURLSessionManager setDidFinishEventsForBackgroundURLSessionBlock:]
+-[AFURLSessionManager setTaskNeedNewBodyStreamBlock:]
+-[AFURLSessionManager setTaskWillPerformHTTPRedirectionBlock:]
+-[AFURLSessionManager setTaskDidSendBodyDataBlock:]
+-[AFURLSessionManager setTaskDidCompleteBlock:]
+-[AFURLSessionManager setTaskDidFinishCollectingMetricsBlock:]
+-[AFURLSessionManager setDataTaskDidReceiveResponseBlock:]
+-[AFURLSessionManager setDataTaskDidBecomeDownloadTaskBlock:]
+-[AFURLSessionManager setDataTaskDidReceiveDataBlock:]
+-[AFURLSessionManager setDataTaskWillCacheResponseBlock:]
+-[AFURLSessionManager setDownloadTaskDidFinishDownloadingBlock:]
+-[AFURLSessionManager setDownloadTaskDidWriteDataBlock:]
+-[AFURLSessionManager setDownloadTaskDidResumeBlock:]
+-[AFURLSessionManager description]
+-[AFURLSessionManager respondsToSelector:]
+-[AFURLSessionManager URLSession:didBecomeInvalidWithError:]
+-[AFURLSessionManager URLSession:didReceiveChallenge:completionHandler:]
+-[AFURLSessionManager URLSession:task:willPerformHTTPRedirection:newRequest:completionHandler:]
+-[AFURLSessionManager URLSession:task:didReceiveChallenge:completionHandler:]
+-[AFURLSessionManager serverTrustErrorForServerTrust:url:]
+-[AFURLSessionManager URLSession:task:needNewBodyStream:]
+-[AFURLSessionManager URLSession:task:didSendBodyData:totalBytesSent:totalBytesExpectedToSend:]
+-[AFURLSessionManager URLSession:task:didCompleteWithError:]
+-[AFURLSessionManager URLSession:task:didFinishCollectingMetrics:]
+-[AFURLSessionManager URLSession:dataTask:didReceiveResponse:completionHandler:]
+-[AFURLSessionManager URLSession:dataTask:didBecomeDownloadTask:]
+-[AFURLSessionManager URLSession:dataTask:didReceiveData:]
+-[AFURLSessionManager URLSession:dataTask:willCacheResponse:completionHandler:]
+-[AFURLSessionManager URLSessionDidFinishEventsForBackgroundURLSession:]
+___72-[AFURLSessionManager URLSessionDidFinishEventsForBackgroundURLSession:]_block_invoke
+-[AFURLSessionManager URLSession:downloadTask:didFinishDownloadingToURL:]
+-[AFURLSessionManager URLSession:downloadTask:didWriteData:totalBytesWritten:totalBytesExpectedToWrite:]
+-[AFURLSessionManager URLSession:downloadTask:didResumeAtOffset:expectedTotalBytes:]
++[AFURLSessionManager supportsSecureCoding]
+-[AFURLSessionManager initWithCoder:]
+-[AFURLSessionManager encodeWithCoder:]
+-[AFURLSessionManager copyWithZone:]
+-[AFURLSessionManager setSession:]
+-[AFURLSessionManager operationQueue]
+-[AFURLSessionManager setOperationQueue:]
+-[AFURLSessionManager responseSerializer]
+-[AFURLSessionManager securityPolicy]
+-[AFURLSessionManager setSecurityPolicy:]
+-[AFURLSessionManager reachabilityManager]
+-[AFURLSessionManager setReachabilityManager:]
+-[AFURLSessionManager completionQueue]
+-[AFURLSessionManager setCompletionQueue:]
+-[AFURLSessionManager completionGroup]
+-[AFURLSessionManager setCompletionGroup:]
+-[AFURLSessionManager sessionConfiguration]
+-[AFURLSessionManager setSessionConfiguration:]
+-[AFURLSessionManager mutableTaskDelegatesKeyedByTaskIdentifier]
+-[AFURLSessionManager setMutableTaskDelegatesKeyedByTaskIdentifier:]
+-[AFURLSessionManager lock]
+-[AFURLSessionManager setLock:]
+-[AFURLSessionManager sessionDidBecomeInvalid]
+-[AFURLSessionManager setSessionDidBecomeInvalid:]
+-[AFURLSessionManager sessionDidReceiveAuthenticationChallenge]
+-[AFURLSessionManager setSessionDidReceiveAuthenticationChallenge:]
+-[AFURLSessionManager didFinishEventsForBackgroundURLSession]
+-[AFURLSessionManager setDidFinishEventsForBackgroundURLSession:]
+-[AFURLSessionManager taskWillPerformHTTPRedirection]
+-[AFURLSessionManager setTaskWillPerformHTTPRedirection:]
+-[AFURLSessionManager authenticationChallengeHandler]
+-[AFURLSessionManager setAuthenticationChallengeHandler:]
+-[AFURLSessionManager taskNeedNewBodyStream]
+-[AFURLSessionManager setTaskNeedNewBodyStream:]
+-[AFURLSessionManager taskDidSendBodyData]
+-[AFURLSessionManager setTaskDidSendBodyData:]
+-[AFURLSessionManager taskDidComplete]
+-[AFURLSessionManager setTaskDidComplete:]
+-[AFURLSessionManager taskDidFinishCollectingMetrics]
+-[AFURLSessionManager setTaskDidFinishCollectingMetrics:]
+-[AFURLSessionManager dataTaskDidReceiveResponse]
+-[AFURLSessionManager setDataTaskDidReceiveResponse:]
+-[AFURLSessionManager dataTaskDidBecomeDownloadTask]
+-[AFURLSessionManager setDataTaskDidBecomeDownloadTask:]
+-[AFURLSessionManager dataTaskDidReceiveData]
+-[AFURLSessionManager setDataTaskDidReceiveData:]
+-[AFURLSessionManager dataTaskWillCacheResponse]
+-[AFURLSessionManager setDataTaskWillCacheResponse:]
+-[AFURLSessionManager downloadTaskDidFinishDownloading]
+-[AFURLSessionManager setDownloadTaskDidFinishDownloading:]
+-[AFURLSessionManager downloadTaskDidWriteData]
+-[AFURLSessionManager setDownloadTaskDidWriteData:]
+-[AFURLSessionManager downloadTaskDidResume]
+-[AFURLSessionManager setDownloadTaskDidResume:]
+-[AFURLSessionManager .cxx_destruct]
+_url_session_manager_completion_group
+___url_session_manager_completion_group_block_invoke
+___url_session_manager_processing_queue_block_invoke
+-[UIActivityIndicatorView(AFNetworking) af_notificationObserver]
+-[UIActivityIndicatorView(AFNetworking) setAnimatingWithStateOfTask:]
+-[AFActivityIndicatorViewNotificationObserver initWithActivityIndicatorView:]
+-[AFActivityIndicatorViewNotificationObserver setAnimatingWithStateOfTask:]
+-[AFActivityIndicatorViewNotificationObserver af_startAnimating]
+___64-[AFActivityIndicatorViewNotificationObserver af_startAnimating]_block_invoke
+-[AFActivityIndicatorViewNotificationObserver af_stopAnimating]
+___63-[AFActivityIndicatorViewNotificationObserver af_stopAnimating]_block_invoke
+-[AFActivityIndicatorViewNotificationObserver dealloc]
+-[AFActivityIndicatorViewNotificationObserver activityIndicatorView]
+-[AFActivityIndicatorViewNotificationObserver .cxx_destruct]
+-[UIButton(_AFNetworking) af_imageDownloadReceiptForState:]
+_af_imageDownloadReceiptKeyForState
+-[UIButton(_AFNetworking) af_setImageDownloadReceipt:forState:]
+-[UIButton(_AFNetworking) af_backgroundImageDownloadReceiptForState:]
+_af_backgroundImageDownloadReceiptKeyForState
+-[UIButton(_AFNetworking) af_setBackgroundImageDownloadReceipt:forState:]
++[UIButton(AFNetworking) sharedImageDownloader]
++[UIButton(AFNetworking) setSharedImageDownloader:]
+-[UIButton(AFNetworking) setImageForState:withURL:]
+-[UIButton(AFNetworking) setImageForState:withURL:placeholderImage:]
+-[UIButton(AFNetworking) setImageForState:withURLRequest:placeholderImage:success:failure:]
+___91-[UIButton(AFNetworking) setImageForState:withURLRequest:placeholderImage:success:failure:]_block_invoke
+___copy_helper_block_e8_32s40b48w
+___destroy_helper_block_e8_32s40s48w
+___91-[UIButton(AFNetworking) setImageForState:withURLRequest:placeholderImage:success:failure:]_block_invoke.12
+-[UIButton(AFNetworking) setBackgroundImageForState:withURL:]
+-[UIButton(AFNetworking) setBackgroundImageForState:withURL:placeholderImage:]
+-[UIButton(AFNetworking) setBackgroundImageForState:withURLRequest:placeholderImage:success:failure:]
+___101-[UIButton(AFNetworking) setBackgroundImageForState:withURLRequest:placeholderImage:success:failure:]_block_invoke
+___101-[UIButton(AFNetworking) setBackgroundImageForState:withURLRequest:placeholderImage:success:failure:]_block_invoke_2
+-[UIButton(AFNetworking) cancelImageDownloadTaskForState:]
+-[UIButton(AFNetworking) cancelBackgroundImageDownloadTaskForState:]
+-[UIButton(AFNetworking) isActiveTaskURLEqualToURLRequest:forState:]
+-[UIButton(AFNetworking) isActiveBackgroundTaskURLEqualToURLRequest:forState:]
+-[UIImageView(_AFNetworking) af_activeImageDownloadReceipt]
+-[UIImageView(_AFNetworking) af_setActiveImageDownloadReceipt:]
++[UIImageView(AFNetworking) sharedImageDownloader]
++[UIImageView(AFNetworking) setSharedImageDownloader:]
+-[UIImageView(AFNetworking) setImageWithURL:]
+-[UIImageView(AFNetworking) setImageWithURL:placeholderImage:]
+-[UIImageView(AFNetworking) setImageWithURLRequest:placeholderImage:success:failure:]
+___85-[UIImageView(AFNetworking) setImageWithURLRequest:placeholderImage:success:failure:]_block_invoke
+___85-[UIImageView(AFNetworking) setImageWithURLRequest:placeholderImage:success:failure:]_block_invoke.13
+-[UIImageView(AFNetworking) cancelImageDownloadTask]
+-[UIImageView(AFNetworking) clearActiveDownloadInformation]
+-[UIImageView(AFNetworking) isActiveTaskURLEqualToURLRequest:]
+-[UIProgressView(AFNetworking) af_uploadProgressAnimated]
+-[UIProgressView(AFNetworking) af_setUploadProgressAnimated:]
+-[UIProgressView(AFNetworking) af_downloadProgressAnimated]
+-[UIProgressView(AFNetworking) af_setDownloadProgressAnimated:]
+-[UIProgressView(AFNetworking) setProgressWithUploadProgressOfTask:animated:]
+-[UIProgressView(AFNetworking) setProgressWithDownloadProgressOfTask:animated:]
+-[UIProgressView(AFNetworking) observeValueForKeyPath:ofObject:change:context:]
+___79-[UIProgressView(AFNetworking) observeValueForKeyPath:ofObject:change:context:]_block_invoke
+___79-[UIProgressView(AFNetworking) observeValueForKeyPath:ofObject:change:context:]_block_invoke.12
+-[UIRefreshControl(AFNetworking) af_notificationObserver]
+-[UIRefreshControl(AFNetworking) setRefreshingWithStateOfTask:]
+-[AFRefreshControlNotificationObserver initWithActivityRefreshControl:]
+-[AFRefreshControlNotificationObserver setRefreshingWithStateOfTask:]
+-[AFRefreshControlNotificationObserver af_beginRefreshing]
+___58-[AFRefreshControlNotificationObserver af_beginRefreshing]_block_invoke
+-[AFRefreshControlNotificationObserver af_endRefreshing]
+___56-[AFRefreshControlNotificationObserver af_endRefreshing]_block_invoke
+-[AFRefreshControlNotificationObserver dealloc]
+-[AFRefreshControlNotificationObserver refreshControl]
+-[AFRefreshControlNotificationObserver .cxx_destruct]
+-[WKWebView(_AFNetworking) af_URLSessionTask]
+-[WKWebView(_AFNetworking) af_setURLSessionTask:]
+-[WKWebView(AFNetworking) sessionManager]
+___41-[WKWebView(AFNetworking) sessionManager]_block_invoke
+-[WKWebView(AFNetworking) setSessionManager:]
+-[WKWebView(AFNetworking) responseSerializer]
+___45-[WKWebView(AFNetworking) responseSerializer]_block_invoke
+-[WKWebView(AFNetworking) setResponseSerializer:]
+-[WKWebView(AFNetworking) loadRequest:navigation:progress:success:failure:]
+___75-[WKWebView(AFNetworking) loadRequest:navigation:progress:success:failure:]_block_invoke
+-[WKWebView(AFNetworking) loadRequest:navigation:MIMEType:textEncodingName:progress:success:failure:]
+___Block_byref_object_copy_
+___Block_byref_object_dispose_
+___101-[WKWebView(AFNetworking) loadRequest:navigation:MIMEType:textEncodingName:progress:success:failure:]_block_invoke
+___copy_helper_block_e8_32s40s48s56s64s72b80b88r
+___destroy_helper_block_e8_32s40s48s56s64s72s80s88r
+___llvm_profile_get_magic
+___llvm_profile_get_num_padding_bytes
+___llvm_profile_get_version
+_lprofProfileDumped
+_getValueProfRecordHeaderSize
+_getValueProfRecordValueData
+_getValueProfRecordNext
+_getFirstValueProfRecord
+_lprofSetupValueProfiler
+___llvm_profile_instrument_target_value
+_lprofGetVPDataReader
+_initializeValueProfRuntimeRecord
+_getNumValueDataForSiteWrapper
+_getValueProfDataSizeWrapper
+_getNextNValueData
+_getNumValueSitesRT
+_getNumValueDataRT
+___llvm_profile_is_continuous_mode_enabled
+___llvm_profile_enable_continuous_mode
+___llvm_profile_disable_continuous_mode
+___llvm_profile_set_page_size
+___llvm_profile_get_size_for_buffer
+___llvm_profile_get_size_for_buffer_internal
+___llvm_profile_get_num_data
+___llvm_profile_get_data_size
+___llvm_profile_get_num_vtable
+___llvm_profile_get_num_bitmap_bytes
+___llvm_profile_get_name_size
+___llvm_profile_get_vtable_section_size
+___llvm_profile_counter_entry_size
+___llvm_profile_get_num_counters
+___llvm_profile_get_counters_size
+___llvm_profile_get_padding_sizes_for_counters
+_initBufferWriter
+_getCurFilenameLength
+_getCurFilename
+_parseAndSetFilename
+___llvm_profile_initialize
+___llvm_profile_write_file
+_writeFile
+_writeFileWithoutReturn
+_getProfileFileSizeForMerging
+_mmapForContinuousMode
+_fileWriter
+_binaryIdsStringWriter
+_truncateCurrentFile
+_initializeProfileForContinuousMode
+_createProfileDir
+_exitSignalHandler
+_lprofGetLoadModuleSignature
+___llvm_profile_check_compatibility
+___llvm_profile_merge_from_buffer
+_lprofMergeValueProfData
+_lprofBufferWriter
+_lprofBufferIOWrite
+_lprofWriteData
+_lprofWriteDataImpl
+_createHeader
+_writeValueProfData
+_writeOneValueProfData
+___llvm_profile_begin_data
+___llvm_profile_end_data
+___llvm_profile_begin_names
+___llvm_profile_end_names
+___llvm_profile_begin_counters
+___llvm_profile_end_counters
+___llvm_profile_begin_bitmap
+___llvm_profile_end_bitmap
+___llvm_profile_begin_vtables
+___llvm_profile_end_vtables
+___llvm_profile_begin_vtabnames
+___llvm_profile_end_vtabnames
+___llvm_profile_begin_vnodes
+___llvm_profile_end_vnodes
+_lprofSuspendSigKill
+___llvm_write_binary_ids
+__GLOBAL__sub_I_InstrProfilingRuntime.cpp
+___llvm_profile_recursive_mkdir
+_lprofGetHostName
+_lprofLockFileHandle
+_lprofUnlockFileHandle
+_lprofOpenFileEx
+_lprofGetFileContentBuffer
+_lprofReleaseBuffer
+_lprofFindFirstDirSeparator
+_lprofInstallSignalHandler
+_lprofRestoreSigKill
+_lprofAtExit
+_compatibilityInitializeAvailabilityCheck
+___isPlatformVersionAtLeast
+_initializeAvailabilityCheck
+__initializeAvailabilityCheck
+_OUTLINED_FUNCTION_0
+-[AFSecurityPolicy setPinnedCertificates:].cold.1
+-[AFSecurityPolicy setPinnedCertificates:].cold.2
+-[AFSecurityPolicy setPinnedCertificates:].cold.3
+-[AFSecurityPolicy evaluateServerTrust:forDomain:].cold.1
+-[AFSecurityPolicy evaluateServerTrust:forDomain:].cold.2
+_AFServerTrustIsValid.cold.1
+_AFHTTPRequestSerializerObservedKeyPaths.cold.1
++[UIImage(AFNetworkingSafeImageLoading) af_safeImageWithData:].cold.1
+-[AFURLSessionManagerTaskDelegate URLSession:task:didCompleteWithError:].cold.1
+_url_session_manager_completion_group.cold.1
+-[WKWebView(AFNetworking) sessionManager].cold.1
+-[WKWebView(AFNetworking) responseSerializer].cold.1
+___isPlatformVersionAtLeast.cold.1
+___isPlatformVersionAtLeast.cold.2
+_objc_msgSend$CGImage
+_objc_msgSend$HTTPBodyPartEnumerator
+_objc_msgSend$HTTPBodyParts
+_objc_msgSend$HTTPBodyStream
+_objc_msgSend$HTTPMethod
+_objc_msgSend$HTTPMethodsEncodingParametersInURI
+_objc_msgSend$HTTPRequestHeaders
+_objc_msgSend$JSONObjectWithData:options:error:
+_objc_msgSend$MIMEType
+_objc_msgSend$SSLPinningMode
+_objc_msgSend$URL
+_objc_msgSend$URLByAppendingPathComponent:
+_objc_msgSend$URLEncodedStringValue
+_objc_msgSend$URLForDirectory:inDomain:appropriateForURL:create:error:
+_objc_msgSend$URLQueryAllowedCharacterSet
+_objc_msgSend$URLSession:dataTask:didReceiveData:
+_objc_msgSend$URLSession:downloadTask:didFinishDownloadingToURL:
+_objc_msgSend$URLSession:downloadTask:didResumeAtOffset:expectedTotalBytes:
+_objc_msgSend$URLSession:downloadTask:didWriteData:totalBytesWritten:totalBytesExpectedToWrite:
+_objc_msgSend$URLSession:task:didCompleteWithError:
+_objc_msgSend$URLSession:task:didFinishCollectingMetrics:
+_objc_msgSend$URLSession:task:didSendBodyData:totalBytesSent:totalBytesExpectedToSend:
+_objc_msgSend$URLWithString:
+_objc_msgSend$URLWithString:relativeToURL:
+_objc_msgSend$UTF8String
+_objc_msgSend$UUID
+_objc_msgSend$UUIDString
+_objc_msgSend$absoluteString
+_objc_msgSend$acceptableContentTypes
+_objc_msgSend$acceptableStatusCodes
+_objc_msgSend$accessImage
+_objc_msgSend$activationDelay
+_objc_msgSend$activationDelayTimer
+_objc_msgSend$activeRequestCount
+_objc_msgSend$activityCount
+_objc_msgSend$activityIndicatorView
+_objc_msgSend$addDelegateForDataTask:uploadProgress:downloadProgress:completionHandler:
+_objc_msgSend$addDelegateForDownloadTask:progress:destination:completionHandler:
+_objc_msgSend$addDelegateForUploadTask:progress:completionHandler:
+_objc_msgSend$addImage:forRequest:withAdditionalIdentifier:
+_objc_msgSend$addImage:withIdentifier:
+_objc_msgSend$addNotificationObserverForTask:
+_objc_msgSend$addObject:
+_objc_msgSend$addObjectsFromArray:
+_objc_msgSend$addObserver:forKeyPath:options:context:
+_objc_msgSend$addObserver:selector:name:object:
+_objc_msgSend$addResponseHandler:
+_objc_msgSend$addTimer:forMode:
+_objc_msgSend$addValue:forHTTPHeaderField:
+_objc_msgSend$af_URLSessionTask
+_objc_msgSend$af_activeImageDownloadReceipt
+_objc_msgSend$af_backgroundImageDownloadReceiptForState:
+_objc_msgSend$af_downloadProgressAnimated
+_objc_msgSend$af_imageDownloadReceiptForState:
+_objc_msgSend$af_notificationObserver
+_objc_msgSend$af_resume
+_objc_msgSend$af_safeImageWithData:
+_objc_msgSend$af_setActiveImageDownloadReceipt:
+_objc_msgSend$af_setBackgroundImageDownloadReceipt:forState:
+_objc_msgSend$af_setDownloadProgressAnimated:
+_objc_msgSend$af_setImageDownloadReceipt:forState:
+_objc_msgSend$af_setURLSessionTask:
+_objc_msgSend$af_setUploadProgressAnimated:
+_objc_msgSend$af_suspend
+_objc_msgSend$af_uploadProgressAnimated
+_objc_msgSend$allKeys
+_objc_msgSend$allValues
+_objc_msgSend$allocWithZone:
+_objc_msgSend$allowInvalidCertificates
+_objc_msgSend$appendData:
+_objc_msgSend$appendHTTPBodyPart:
+_objc_msgSend$appendPartWithFileURL:name:fileName:mimeType:error:
+_objc_msgSend$appendPartWithFormData:name:
+_objc_msgSend$appendPartWithHeaders:body:
+_objc_msgSend$appendString:
+_objc_msgSend$array
+_objc_msgSend$arrayWithArray:
+_objc_msgSend$arrayWithCapacity:
+_objc_msgSend$arrayWithObjects:count:
+_objc_msgSend$attributesOfItemAtPath:error:
+_objc_msgSend$authenticationChallengeHandler
+_objc_msgSend$authenticationMethod
+_objc_msgSend$automaticallyInflatesResponseImage
+_objc_msgSend$backgroundSessionConfigurationWithIdentifier:
+_objc_msgSend$base64EncodedStringWithOptions:
+_objc_msgSend$baseURL
+_objc_msgSend$beginRefreshing
+_objc_msgSend$body
+_objc_msgSend$bodyContentLength
+_objc_msgSend$bodyStream
+_objc_msgSend$boolValue
+_objc_msgSend$boundary
+_objc_msgSend$bundleWithIdentifier:
+_objc_msgSend$cStringUsingEncoding:
+_objc_msgSend$cachePolicy
+_objc_msgSend$cachedImages
+_objc_msgSend$canBeConvertedToEncoding:
+_objc_msgSend$cancel
+_objc_msgSend$cancelActivationDelayTimer
+_objc_msgSend$cancelBackgroundImageDownloadTaskForState:
+_objc_msgSend$cancelCompletionDelayTimer
+_objc_msgSend$cancelImageDownloadTask
+_objc_msgSend$cancelImageDownloadTaskForState:
+_objc_msgSend$cancelTaskForImageDownloadReceipt:
+_objc_msgSend$certificatesInBundle:
+_objc_msgSend$checkResourceIsReachableAndReturnError:
+_objc_msgSend$class
+_objc_msgSend$clearActiveDownloadInformation
+_objc_msgSend$close
+_objc_msgSend$code
+_objc_msgSend$completionDelay
+_objc_msgSend$completionDelayTimer
+_objc_msgSend$completionGroup
+_objc_msgSend$completionHandler
+_objc_msgSend$completionQueue
+_objc_msgSend$componentsJoinedByString:
+_objc_msgSend$componentsSeparatedByString:
+_objc_msgSend$configuration
+_objc_msgSend$conformsToProtocol:
+_objc_msgSend$containsIndex:
+_objc_msgSend$containsObject:
+_objc_msgSend$contentLength
+_objc_msgSend$copy
+_objc_msgSend$copyWithZone:
+_objc_msgSend$count
+_objc_msgSend$countByEnumeratingWithState:objects:count:
+_objc_msgSend$countOfBytesExpectedToReceive
+_objc_msgSend$countOfBytesExpectedToSend
+_objc_msgSend$countOfBytesReceived
+_objc_msgSend$countOfBytesSent
+_objc_msgSend$credentialForTrust:
+_objc_msgSend$currentDevice
+_objc_msgSend$currentHTTPBodyPart
+_objc_msgSend$currentMemoryUsage
+_objc_msgSend$currentRequest
+_objc_msgSend$currentRunLoop
+_objc_msgSend$currentState
+_objc_msgSend$currentThread
+_objc_msgSend$data
+_objc_msgSend$dataTaskDidBecomeDownloadTask
+_objc_msgSend$dataTaskDidReceiveData
+_objc_msgSend$dataTaskDidReceiveResponse
+_objc_msgSend$dataTaskWillCacheResponse
+_objc_msgSend$dataTaskWithHTTPMethod:URLString:parameters:headers:uploadProgress:downloadProgress:success:failure:
+_objc_msgSend$dataTaskWithRequest:
+_objc_msgSend$dataTaskWithRequest:uploadProgress:downloadProgress:completionHandler:
+_objc_msgSend$dataTaskWithURL:
+_objc_msgSend$dataUsingEncoding:
+_objc_msgSend$dataWithBytes:length:
+_objc_msgSend$dataWithContentsOfFile:
+_objc_msgSend$dataWithJSONObject:options:error:
+_objc_msgSend$dataWithPropertyList:format:options:error:
+_objc_msgSend$date
+_objc_msgSend$decodeBoolForKey:
+_objc_msgSend$decodeObjectOfClass:forKey:
+_objc_msgSend$decodeObjectOfClasses:forKey:
+_objc_msgSend$decrementActivityCount
+_objc_msgSend$defaultCenter
+_objc_msgSend$defaultInstance
+_objc_msgSend$defaultManager
+_objc_msgSend$defaultPolicy
+_objc_msgSend$defaultSessionConfiguration
+_objc_msgSend$defaultURLCache
+_objc_msgSend$defaultURLSessionConfiguration
+_objc_msgSend$delay
+_objc_msgSend$delegateForTask:
+_objc_msgSend$dequeueMergedTask
+_objc_msgSend$description
+_objc_msgSend$dictionary
+_objc_msgSend$dictionaryWithDictionary:
+_objc_msgSend$dictionaryWithObjects:forKeys:count:
+_objc_msgSend$didChangeValueForKey:
+_objc_msgSend$didFinishEventsForBackgroundURLSession
+_objc_msgSend$domain
+_objc_msgSend$doubleValue
+_objc_msgSend$downloadFileURL
+_objc_msgSend$downloadImageForURLRequest:withReceiptID:success:failure:
+_objc_msgSend$downloadPrioritization
+_objc_msgSend$downloadProgress
+_objc_msgSend$downloadProgressBlock
+_objc_msgSend$downloadProgressForTask:
+_objc_msgSend$downloadTaskDidFinishDownloading
+_objc_msgSend$downloadTaskDidResume
+_objc_msgSend$downloadTaskDidWriteData
+_objc_msgSend$downloadTaskWithRequest:
+_objc_msgSend$downloadTaskWithResumeData:
+_objc_msgSend$encodeBool:forKey:
+_objc_msgSend$encodeObject:forKey:
+_objc_msgSend$endRefreshing
+_objc_msgSend$enqueueMergedTask:
+_objc_msgSend$enumerateKeysAndObjectsUsingBlock:
+_objc_msgSend$enumerateObjectsUsingBlock:
+_objc_msgSend$ephemeralSessionConfiguration
+_objc_msgSend$errorWithDomain:code:userInfo:
+_objc_msgSend$evaluateServerTrust:forDomain:
+_objc_msgSend$exceptionWithName:reason:userInfo:
+_objc_msgSend$failureBlock
+_objc_msgSend$field
+_objc_msgSend$finishTasksAndInvalidate
+_objc_msgSend$firstObject
+_objc_msgSend$format
+_objc_msgSend$getBytes:range:
+_objc_msgSend$getTasksWithCompletionHandler:
+_objc_msgSend$hasBytesAvailable
+_objc_msgSend$hasFinalBoundary
+_objc_msgSend$hasInitialBoundary
+_objc_msgSend$hasSpaceAvailable
+_objc_msgSend$hasSuffix:
+_objc_msgSend$headers
+_objc_msgSend$host
+_objc_msgSend$identifier
+_objc_msgSend$image
+_objc_msgSend$imageCache
+_objc_msgSend$imageCacheKeyFromURLRequest:withAdditionalIdentifier:
+_objc_msgSend$imageOrientation
+_objc_msgSend$imageScale
+_objc_msgSend$imageWithData:
+_objc_msgSend$imageWithIdentifier:
+_objc_msgSend$imageforRequest:withAdditionalIdentifier:
+_objc_msgSend$images
+_objc_msgSend$incrementActivityCount
+_objc_msgSend$indexOfObjectPassingTest:
+_objc_msgSend$indexSetWithIndexesInRange:
+_objc_msgSend$infoDictionary
+_objc_msgSend$init
+_objc_msgSend$initWithActivityIndicatorView:
+_objc_msgSend$initWithActivityRefreshControl:
+_objc_msgSend$initWithBaseURL:
+_objc_msgSend$initWithBaseURL:sessionConfiguration:
+_objc_msgSend$initWithCGImage:scale:orientation:
+_objc_msgSend$initWithData:
+_objc_msgSend$initWithData:encoding:
+_objc_msgSend$initWithDomain:code:userInfo:
+_objc_msgSend$initWithField:value:
+_objc_msgSend$initWithImage:identifier:
+_objc_msgSend$initWithKey:ascending:
+_objc_msgSend$initWithMemoryCapacity:diskCapacity:diskPath:
+_objc_msgSend$initWithMemoryCapacity:preferredMemoryCapacity:
+_objc_msgSend$initWithObjects:
+_objc_msgSend$initWithParent:userInfo:
+_objc_msgSend$initWithReachability:
+_objc_msgSend$initWithReceiptID:task:
+_objc_msgSend$initWithSessionConfiguration:
+_objc_msgSend$initWithSessionManager:downloadPrioritization:maximumActiveDownloads:imageCache:
+_objc_msgSend$initWithStringEncoding:
+_objc_msgSend$initWithTask:
+_objc_msgSend$initWithURL:
+_objc_msgSend$initWithURL:append:
+_objc_msgSend$initWithURLIdentifier:identifier:task:
+_objc_msgSend$initWithURLRequest:stringEncoding:
+_objc_msgSend$initWithUUID:success:failure:
+_objc_msgSend$inputStream
+_objc_msgSend$inputStreamWithData:
+_objc_msgSend$inputStreamWithURL:
+_objc_msgSend$insertObject:atIndex:
+_objc_msgSend$instancesRespondToSelector:
+_objc_msgSend$integerValue
+_objc_msgSend$invalidate
+_objc_msgSend$invalidateAndCancel
+_objc_msgSend$isActiveBackgroundTaskURLEqualToURLRequest:forState:
+_objc_msgSend$isActiveRequestCountBelowMaximumLimit
+_objc_msgSend$isActiveTaskURLEqualToURLRequest:
+_objc_msgSend$isActiveTaskURLEqualToURLRequest:forState:
+_objc_msgSend$isEmpty
+_objc_msgSend$isEnabled
+_objc_msgSend$isEqual:
+_objc_msgSend$isEqualToData:
+_objc_msgSend$isEqualToString:
+_objc_msgSend$isFileURL
+_objc_msgSend$isKindOfClass:
+_objc_msgSend$isMainThread
+_objc_msgSend$isNetworkActivityOccurring
+_objc_msgSend$isReachableViaWWAN
+_objc_msgSend$isReachableViaWiFi
+_objc_msgSend$isValidJSONObject:
+_objc_msgSend$keyEnumerator
+_objc_msgSend$lastAccessDate
+_objc_msgSend$lastObject
+_objc_msgSend$lastPathComponent
+_objc_msgSend$length
+_objc_msgSend$loadData:MIMEType:characterEncodingName:baseURL:
+_objc_msgSend$loadRequest:navigation:MIMEType:textEncodingName:progress:success:failure:
+_objc_msgSend$localizedStringForKey:value:table:
+_objc_msgSend$localizedStringForStatusCode:
+_objc_msgSend$localizedStringWithFormat:
+_objc_msgSend$lock
+_objc_msgSend$longLongValue
+_objc_msgSend$mainBundle
+_objc_msgSend$mainRunLoop
+_objc_msgSend$mainScreen
+_objc_msgSend$manager
+_objc_msgSend$managerForAddress:
+_objc_msgSend$maximumActiveDownloads
+_objc_msgSend$memoryCapacity
+_objc_msgSend$mergedTasks
+_objc_msgSend$model
+_objc_msgSend$moveItemAtURL:toURL:error:
+_objc_msgSend$multipartFormRequestWithMethod:URLString:parameters:constructingBodyWithBlock:error:
+_objc_msgSend$mutableCopy
+_objc_msgSend$mutableCopyWithZone:
+_objc_msgSend$mutableData
+_objc_msgSend$mutableHTTPRequestHeaders
+_objc_msgSend$mutableObservedChangedKeyPaths
+_objc_msgSend$mutableTaskDelegatesKeyedByTaskIdentifier
+_objc_msgSend$navigationDelegate
+_objc_msgSend$networkActivityActionBlock
+_objc_msgSend$networkReachability
+_objc_msgSend$networkReachabilityStatus
+_objc_msgSend$networkReachabilityStatusBlock
+_objc_msgSend$nextObject
+_objc_msgSend$null
+_objc_msgSend$numberOfBytesInPacket
+_objc_msgSend$numberWithBool:
+_objc_msgSend$numberWithDouble:
+_objc_msgSend$numberWithInteger:
+_objc_msgSend$numberWithUnsignedInteger:
+_objc_msgSend$object
+_objc_msgSend$objectAtIndexedSubscript:
+_objc_msgSend$objectEnumerator
+_objc_msgSend$objectForKeyedSubscript:
+_objc_msgSend$open
+_objc_msgSend$operationQueue
+_objc_msgSend$originalRequest
+_objc_msgSend$path
+_objc_msgSend$pathExtension
+_objc_msgSend$pathsForResourcesOfType:inDirectory:
+_objc_msgSend$pinnedCertificates
+_objc_msgSend$pinnedPublicKeys
+_objc_msgSend$policyWithPinningMode:withPinnedCertificates:
+_objc_msgSend$postNotificationName:object:
+_objc_msgSend$postNotificationName:object:userInfo:
+_objc_msgSend$preferredLanguages
+_objc_msgSend$preferredMemoryUsageAfterPurge
+_objc_msgSend$propertyListWithData:options:format:error:
+_objc_msgSend$protectionSpace
+_objc_msgSend$query
+_objc_msgSend$queryStringSerialization
+_objc_msgSend$queryStringSerializationStyle
+_objc_msgSend$queuedMergedTasks
+_objc_msgSend$rangeOfComposedCharacterSequencesForRange:
+_objc_msgSend$read:maxLength:
+_objc_msgSend$readData:intoBuffer:maxLength:
+_objc_msgSend$readOptions
+_objc_msgSend$readingOptions
+_objc_msgSend$receiptID
+_objc_msgSend$refreshControl
+_objc_msgSend$removeAllObjects
+_objc_msgSend$removeCharactersInString:
+_objc_msgSend$removeDelegateForTask:
+_objc_msgSend$removeImageWithIdentifier:
+_objc_msgSend$removeMergedTaskWithURLIdentifier:
+_objc_msgSend$removeNotificationObserverForTask:
+_objc_msgSend$removeObject:
+_objc_msgSend$removeObjectForKey:
+_objc_msgSend$removeObserver:
+_objc_msgSend$removeObserver:forKeyPath:
+_objc_msgSend$removeObserver:forKeyPath:context:
+_objc_msgSend$removeObserver:name:object:
+_objc_msgSend$removeResponseHandler:
+_objc_msgSend$removesKeysWithNullValues
+_objc_msgSend$request
+_objc_msgSend$requestByFinalizingMultipartFormData
+_objc_msgSend$requestBySerializingRequest:withParameters:error:
+_objc_msgSend$requestHeaderModificationQueue
+_objc_msgSend$requestSerializer
+_objc_msgSend$requestWithMethod:URLString:parameters:error:
+_objc_msgSend$requestWithURL:
+_objc_msgSend$respondsToSelector:
+_objc_msgSend$response
+_objc_msgSend$responseHandlers
+_objc_msgSend$responseObjectForResponse:data:error:
+_objc_msgSend$responseQueue
+_objc_msgSend$responseSerializer
+_objc_msgSend$responseSerializers
+_objc_msgSend$resume
+_objc_msgSend$reverseObjectEnumerator
+_objc_msgSend$safelyDecrementActiveTaskCount
+_objc_msgSend$safelyGetMergedTask:
+_objc_msgSend$safelyRemoveMergedTaskWithURLIdentifier:
+_objc_msgSend$safelyStartNextTaskIfNecessary
+_objc_msgSend$scale
+_objc_msgSend$scheduleInRunLoop:forMode:
+_objc_msgSend$scheme
+_objc_msgSend$securityPolicy
+_objc_msgSend$serializer
+_objc_msgSend$serializerWithFormat:readOptions:
+_objc_msgSend$serializerWithFormat:writeOptions:
+_objc_msgSend$serializerWithReadingOptions:
+_objc_msgSend$serializerWithWritingOptions:
+_objc_msgSend$serverTrust
+_objc_msgSend$serverTrustErrorForServerTrust:url:
+_objc_msgSend$session
+_objc_msgSend$sessionConfiguration
+_objc_msgSend$sessionDidBecomeInvalid
+_objc_msgSend$sessionDidReceiveAuthenticationChallenge
+_objc_msgSend$sessionManager
+_objc_msgSend$sessionTaskMetrics
+_objc_msgSend$sessionWithConfiguration:
+_objc_msgSend$sessionWithConfiguration:delegate:delegateQueue:
+_objc_msgSend$set
+_objc_msgSend$setAcceptableContentTypes:
+_objc_msgSend$setAcceptableStatusCodes:
+_objc_msgSend$setActivationDelay:
+_objc_msgSend$setActivationDelayTimer:
+_objc_msgSend$setActiveRequestCount:
+_objc_msgSend$setActivityCount:
+_objc_msgSend$setAllowInvalidCertificates:
+_objc_msgSend$setAllowsCellularAccess:
+_objc_msgSend$setAnimatingWithStateOfTask:
+_objc_msgSend$setAutomaticallyInflatesResponseImage:
+_objc_msgSend$setBackgroundImage:forState:
+_objc_msgSend$setBackgroundImageForState:withURL:placeholderImage:
+_objc_msgSend$setBackgroundImageForState:withURLRequest:placeholderImage:success:failure:
+_objc_msgSend$setBaseURL:
+_objc_msgSend$setBody:
+_objc_msgSend$setBodyContentLength:
+_objc_msgSend$setBodyStream:
+_objc_msgSend$setBoundary:
+_objc_msgSend$setCachedImages:
+_objc_msgSend$setCancellable:
+_objc_msgSend$setCancellationHandler:
+_objc_msgSend$setCompletedUnitCount:
+_objc_msgSend$setCompletionDelay:
+_objc_msgSend$setCompletionDelayTimer:
+_objc_msgSend$setCompletionHandler:
+_objc_msgSend$setCurrentHTTPBodyPart:
+_objc_msgSend$setCurrentMemoryUsage:
+_objc_msgSend$setCurrentState:
+_objc_msgSend$setDataTaskDidBecomeDownloadTask:
+_objc_msgSend$setDataTaskDidReceiveData:
+_objc_msgSend$setDataTaskDidReceiveResponse:
+_objc_msgSend$setDataTaskWillCacheResponse:
+_objc_msgSend$setDelay:
+_objc_msgSend$setDelegate:forTask:
+_objc_msgSend$setDidFinishEventsForBackgroundURLSession:
+_objc_msgSend$setDownloadFileURL:
+_objc_msgSend$setDownloadPrioritization:
+_objc_msgSend$setDownloadProgressBlock:
+_objc_msgSend$setDownloadTaskDidFinishDownloading:
+_objc_msgSend$setDownloadTaskDidResume:
+_objc_msgSend$setDownloadTaskDidWriteData:
+_objc_msgSend$setFailureBlock:
+_objc_msgSend$setField:
+_objc_msgSend$setFormat:
+_objc_msgSend$setHTTPBody:
+_objc_msgSend$setHTTPBodyPartEnumerator:
+_objc_msgSend$setHTTPBodyParts:
+_objc_msgSend$setHTTPBodyStream:
+_objc_msgSend$setHTTPMethod:
+_objc_msgSend$setHTTPMethodsEncodingParametersInURI:
+_objc_msgSend$setHTTPShouldSetCookies:
+_objc_msgSend$setHTTPShouldUsePipelining:
+_objc_msgSend$setHasFinalBoundary:
+_objc_msgSend$setHasInitialBoundary:
+_objc_msgSend$setHeaders:
+_objc_msgSend$setIdentifier:
+_objc_msgSend$setImage:
+_objc_msgSend$setImage:forState:
+_objc_msgSend$setImageCache:
+_objc_msgSend$setImageForState:withURL:placeholderImage:
+_objc_msgSend$setImageForState:withURLRequest:placeholderImage:success:failure:
+_objc_msgSend$setImageScale:
+_objc_msgSend$setImageWithURL:placeholderImage:
+_objc_msgSend$setImageWithURLRequest:placeholderImage:success:failure:
+_objc_msgSend$setInitialAndFinalBoundaries
+_objc_msgSend$setLastAccessDate:
+_objc_msgSend$setLock:
+_objc_msgSend$setManager:
+_objc_msgSend$setMaxConcurrentOperationCount:
+_objc_msgSend$setMaximumActiveDownloads:
+_objc_msgSend$setMemoryCapacity:
+_objc_msgSend$setMergedTasks:
+_objc_msgSend$setMutableData:
+_objc_msgSend$setMutableHTTPRequestHeaders:
+_objc_msgSend$setMutableObservedChangedKeyPaths:
+_objc_msgSend$setMutableTaskDelegatesKeyedByTaskIdentifier:
+_objc_msgSend$setName:
+_objc_msgSend$setNetworkActivityActionBlock:
+_objc_msgSend$setNetworkActivityIndicatorVisible:
+_objc_msgSend$setNetworkReachabilityStatus:
+_objc_msgSend$setNetworkReachabilityStatusBlock:
+_objc_msgSend$setNumberOfBytesInPacket:
+_objc_msgSend$setObject:forKeyedSubscript:
+_objc_msgSend$setOperationQueue:
+_objc_msgSend$setPausable:
+_objc_msgSend$setPausingHandler:
+_objc_msgSend$setPinnedCertificates:
+_objc_msgSend$setPinnedPublicKeys:
+_objc_msgSend$setPreferredMemoryUsageAfterPurge:
+_objc_msgSend$setProgress:animated:
+_objc_msgSend$setQueryStringSerialization:
+_objc_msgSend$setQueryStringSerializationStyle:
+_objc_msgSend$setQueuedMergedTasks:
+_objc_msgSend$setReachabilityManager:
+_objc_msgSend$setReadOptions:
+_objc_msgSend$setReadingOptions:
+_objc_msgSend$setReceiptID:
+_objc_msgSend$setRefreshingWithStateOfTask:
+_objc_msgSend$setRemovesKeysWithNullValues:
+_objc_msgSend$setRequest:
+_objc_msgSend$setRequestCachePolicy:
+_objc_msgSend$setRequestHeaderModificationQueue:
+_objc_msgSend$setRequestSerializer:
+_objc_msgSend$setResponseHandlers:
+_objc_msgSend$setResponseQueue:
+_objc_msgSend$setResponseSerializer:
+_objc_msgSend$setResponseSerializers:
+_objc_msgSend$setResumingHandler:
+_objc_msgSend$setSSLPinningMode:
+_objc_msgSend$setSecurityPolicy:
+_objc_msgSend$setSession:
+_objc_msgSend$setSessionConfiguration:
+_objc_msgSend$setSessionDidBecomeInvalid:
+_objc_msgSend$setSessionDidReceiveAuthenticationChallenge:
+_objc_msgSend$setSessionManager:
+_objc_msgSend$setSessionTaskMetrics:
+_objc_msgSend$setStreamError:
+_objc_msgSend$setStreamStatus:
+_objc_msgSend$setStringEncoding:
+_objc_msgSend$setSuccessBlock:
+_objc_msgSend$setSynchronizationQueue:
+_objc_msgSend$setTask:
+_objc_msgSend$setTaskDescription:
+_objc_msgSend$setTaskDidComplete:
+_objc_msgSend$setTaskDidFinishCollectingMetrics:
+_objc_msgSend$setTaskDidSendBodyData:
+_objc_msgSend$setTaskNeedNewBodyStream:
+_objc_msgSend$setTaskWillPerformHTTPRedirection:
+_objc_msgSend$setTimeoutIntervalForRequest:
+_objc_msgSend$setTotalBytes:
+_objc_msgSend$setTotalUnitCount:
+_objc_msgSend$setURL:
+_objc_msgSend$setURLCache:
+_objc_msgSend$setURLIdentifier:
+_objc_msgSend$setUploadProgressBlock:
+_objc_msgSend$setUuid:
+_objc_msgSend$setValidatesDomainName:
+_objc_msgSend$setValue:
+_objc_msgSend$setValue:forHTTPHeaderField:
+_objc_msgSend$setValue:forKey:
+_objc_msgSend$setWithArray:
+_objc_msgSend$setWithCapacity:
+_objc_msgSend$setWithObject:
+_objc_msgSend$setWithObjects:
+_objc_msgSend$setWithSet:
+_objc_msgSend$setWriteOptions:
+_objc_msgSend$setWritingOptions:
+_objc_msgSend$sharedApplication
+_objc_msgSend$sharedImageDownloader
+_objc_msgSend$sharedManager
+_objc_msgSend$shouldCacheImage:forRequest:withAdditionalIdentifier:
+_objc_msgSend$size
+_objc_msgSend$sleepForTimeInterval:
+_objc_msgSend$sortDescriptorWithKey:ascending:selector:
+_objc_msgSend$sortUsingDescriptors:
+_objc_msgSend$sortedArrayUsingDescriptors:
+_objc_msgSend$startActivationDelayTimer
+_objc_msgSend$startAnimating
+_objc_msgSend$startCompletionDelayTimer
+_objc_msgSend$startMergedTask:
+_objc_msgSend$state
+_objc_msgSend$statusCode
+_objc_msgSend$stopAnimating
+_objc_msgSend$stopMonitoring
+_objc_msgSend$streamError
+_objc_msgSend$streamStatus
+_objc_msgSend$string
+_objc_msgSend$stringByAddingPercentEncodingWithAllowedCharacters:
+_objc_msgSend$stringByAppendingFormat:
+_objc_msgSend$stringByAppendingString:
+_objc_msgSend$stringEncoding
+_objc_msgSend$stringForHeaders
+_objc_msgSend$stringWithFormat:
+_objc_msgSend$stringWithString:
+_objc_msgSend$substringWithRange:
+_objc_msgSend$successBlock
+_objc_msgSend$superclass
+_objc_msgSend$suspend
+_objc_msgSend$swizzleResumeAndSuspendMethodForClass:
+_objc_msgSend$synchronizationQueue
+_objc_msgSend$systemVersion
+_objc_msgSend$task
+_objc_msgSend$taskDescription
+_objc_msgSend$taskDescriptionForSessionTasks
+_objc_msgSend$taskDidComplete
+_objc_msgSend$taskDidFinishCollectingMetrics
+_objc_msgSend$taskDidSendBodyData
+_objc_msgSend$taskIdentifier
+_objc_msgSend$taskNeedNewBodyStream
+_objc_msgSend$taskWillPerformHTTPRedirection
+_objc_msgSend$tasksForKeyPath:
+_objc_msgSend$textEncodingName
+_objc_msgSend$timerWithTimeInterval:target:selector:userInfo:repeats:
+_objc_msgSend$totalBytes
+_objc_msgSend$transitionToNextPhase
+_objc_msgSend$unlock
+_objc_msgSend$unsignedIntegerValue
+_objc_msgSend$unsignedLongLongValue
+_objc_msgSend$updateCurrentStateForNetworkActivityChange
+_objc_msgSend$uploadProgress
+_objc_msgSend$uploadProgressBlock
+_objc_msgSend$uploadTaskWithRequest:fromData:
+_objc_msgSend$uploadTaskWithRequest:fromFile:
+_objc_msgSend$uploadTaskWithStreamedRequest:
+_objc_msgSend$uploadTaskWithStreamedRequest:progress:completionHandler:
+_objc_msgSend$uppercaseString
+_objc_msgSend$userInfo
+_objc_msgSend$uuid
+_objc_msgSend$validateResponse:data:error:
+_objc_msgSend$validatesDomainName
+_objc_msgSend$value
+_objc_msgSend$valueForHTTPHeaderField:
+_objc_msgSend$valueForKey:
+_objc_msgSend$valueForKeyPath:
+_objc_msgSend$webView:didFinishNavigation:
+_objc_msgSend$webView:didStartProvisionalNavigation:
+_objc_msgSend$willChangeValueForKey:
+_objc_msgSend$write:maxLength:
+_objc_msgSend$writeOptions
+_objc_msgSend$writingOptions
+GCC_except_table17
+GCC_except_table28
+GCC_except_table32
+GCC_except_table34
+GCC_except_table14
+GCC_except_table26
+GCC_except_table35
+GCC_except_table38
+GCC_except_table64
+GCC_except_table77
+GCC_except_table6
+GCC_except_table8
+GCC_except_table12
+GCC_except_table17
+GCC_except_table12
+GCC_except_table23
+GCC_except_table33
+GCC_except_table44
+GCC_except_table0
+GCC_except_table8
+GCC_except_table60
+GCC_except_table74
+GCC_except_table10
+GCC_except_table17
+GCC_except_table6
+GCC_except_table6
+GCC_except_table12
+___block_descriptor_48_e8_32s40r_e5_v8
+___block_descriptor_56_e8_32s40s48s_e5_v8
+___block_descriptor_40_e8_32s_e5_v8
+___block_descriptor_56_e8_32s40s48r_e5_v8
+___block_descriptor_40_e8_32bs_e33_v24
+"NSURLSessionDataTask"8
+___block_descriptor_48_e8_32s40bs_e5_v8
+___block_descriptor_56_e8_32bs40bs48r_e38_v32
+"NSURLResponse"8
+"NSError"24l
+___block_descriptor_40_e5_v8
+___block_descriptor_56_e8_32s40s48bs_e5_v8
+___block_descriptor_64_e8_32s40s48s56s_e5_v8
+___block_descriptor_88_e8_32s40s48s56s64s72s80w_e5_v8
+___block_descriptor_72_e8_32s40s48s56s64w_e38_v32
+"NSURLResponse"8
+"NSError"24l
+___block_descriptor_80_e8_32s40s48s56bs64bs72r_e5_v8
+___block_descriptor_40_e8_32s_e49_B32
+"AFImageDownloaderResponseHandler"8Q16^B24l
+___block_descriptor_48_e8_32s40s_e5_v8
+___block_descriptor_40_e8_32w_e38_
+"AFNetworkReachabilityManager"16
+___block_descriptor_48_e8_32bs_e5_v8
+___block_descriptor_40_e8_32s_e15_v32
+8Q16^B24l
+___block_descriptor_48_e8_32bs40r_e5_v8
+___block_descriptor_64_e8_32s40s48bs56r_e5_v8
+___block_descriptor_48_e8_32s40s_e15_v32
+16^B24l
+___block_descriptor_56_e8_32s40s_e5_v8
+___block_descriptor_32_e5_v8
+___block_literal_global
+___block_literal_global
+___block_descriptor_40_e8_32w_e5_v8
+_AuthenticationChallengeErrorKey
+___block_descriptor_72_e8_32s40s48s56s64r_e5_v8
+___block_descriptor_80_e8_32s40s48s56s64s72r_e5_v8
+___block_descriptor_40_e8_32s_e41_v32
+"NSArray"8
+"NSArray"16
+"NSArray"24l
+___block_descriptor_40_e8_32bs_e68_
+"NSURL"32
+"NSURLSession"8
+"NSURLSessionDownloadTask"16
+"NSURL"24l
+___block_descriptor_56_e8_32s40s48r_e41_v32
+"NSArray"8
+"NSArray"16
+"NSArray"24l
+___block_literal_global
+___block_literal_global.479
+___block_descriptor_64_e8_32s40bs48w_e56_v32
+"NSURLRequest"8
+"NSHTTPURLResponse"16
+"UIImage"24l
+___block_descriptor_64_e8_32s40bs48w_e56_v32
+"NSURLRequest"8
+"NSHTTPURLResponse"16
+"NSError"24l
+___block_descriptor_56_e8_32s40bs48w_e56_v32
+"NSURLRequest"8
+"NSHTTPURLResponse"16
+"UIImage"24l
+___block_descriptor_56_e8_32s40bs48w_e56_v32
+"NSURLRequest"8
+"NSHTTPURLResponse"16
+"NSError"24l
+___block_literal_global
+___block_literal_global.9
+___block_descriptor_40_e8_32bs_e46_
+"NSData"24
+"NSHTTPURLResponse"8
+"NSData"16l
+___block_descriptor_96_e8_32s40s48s56s64s72bs80bs88r_e38_v32
+"NSURLResponse"8
+"NSError"24l
+__OBJC_LABEL_PROTOCOL_$_NSObject
+__OBJC_LABEL_PROTOCOL_$_AFImageCache
+__OBJC_LABEL_PROTOCOL_$_AFImageRequestCache
+__OBJC_LABEL_PROTOCOL_$_NSCoding
+__OBJC_LABEL_PROTOCOL_$_NSSecureCoding
+__OBJC_LABEL_PROTOCOL_$_NSCopying
+__OBJC_LABEL_PROTOCOL_$_AFURLRequestSerialization
+__OBJC_LABEL_PROTOCOL_$_AFMultipartFormData
+__OBJC_LABEL_PROTOCOL_$_NSStreamDelegate
+__OBJC_LABEL_PROTOCOL_$_AFURLResponseSerialization
+__OBJC_LABEL_PROTOCOL_$_NSURLSessionDelegate
+__OBJC_LABEL_PROTOCOL_$_NSURLSessionTaskDelegate
+__OBJC_LABEL_PROTOCOL_$_NSURLSessionDataDelegate
+__OBJC_LABEL_PROTOCOL_$_NSURLSessionDownloadDelegate
+__OBJC_METACLASS_RO_$_AFCachedImage
+__OBJC_$_INSTANCE_METHODS_AFCachedImage
+__OBJC_$_INSTANCE_VARIABLES_AFCachedImage
+__OBJC_$_PROP_LIST_AFCachedImage
+__OBJC_CLASS_RO_$_AFCachedImage
+__OBJC_$_PROTOCOL_INSTANCE_METHODS_NSObject
+__OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_NSObject
+__OBJC_$_PROP_LIST_NSObject
+__OBJC_$_PROTOCOL_METHOD_TYPES_NSObject
+__OBJC_$_PROTOCOL_REFS_AFImageCache
+__OBJC_$_PROTOCOL_INSTANCE_METHODS_AFImageCache
+__OBJC_$_PROTOCOL_METHOD_TYPES_AFImageCache
+__OBJC_$_PROTOCOL_REFS_AFImageRequestCache
+__OBJC_$_PROTOCOL_INSTANCE_METHODS_AFImageRequestCache
+__OBJC_$_PROTOCOL_METHOD_TYPES_AFImageRequestCache
+__OBJC_CLASS_PROTOCOLS_$_AFAutoPurgingImageCache
+__OBJC_METACLASS_RO_$_AFAutoPurgingImageCache
+__OBJC_$_INSTANCE_METHODS_AFAutoPurgingImageCache
+__OBJC_$_INSTANCE_VARIABLES_AFAutoPurgingImageCache
+__OBJC_$_PROP_LIST_AFAutoPurgingImageCache
+__OBJC_CLASS_RO_$_AFAutoPurgingImageCache
+__OBJC_$_PROTOCOL_INSTANCE_METHODS_NSCoding
+__OBJC_$_PROTOCOL_METHOD_TYPES_NSCoding
+__OBJC_$_CLASS_METHODS_AFHTTPSessionManager
+__OBJC_$_PROTOCOL_REFS_NSSecureCoding
+__OBJC_$_PROTOCOL_CLASS_METHODS_NSSecureCoding
+__OBJC_$_PROTOCOL_METHOD_TYPES_NSSecureCoding
+__OBJC_$_CLASS_PROP_LIST_NSSecureCoding
+__OBJC_$_PROTOCOL_INSTANCE_METHODS_NSCopying
+__OBJC_$_PROTOCOL_METHOD_TYPES_NSCopying
+__OBJC_CLASS_PROTOCOLS_$_AFHTTPSessionManager
+__OBJC_$_CLASS_PROP_LIST_AFHTTPSessionManager
+__OBJC_METACLASS_RO_$_AFHTTPSessionManager
+__OBJC_$_INSTANCE_METHODS_AFHTTPSessionManager
+__OBJC_$_INSTANCE_VARIABLES_AFHTTPSessionManager
+__OBJC_$_PROP_LIST_AFHTTPSessionManager
+__OBJC_CLASS_RO_$_AFHTTPSessionManager
+__OBJC_METACLASS_RO_$_AFImageDownloaderResponseHandler
+__OBJC_$_INSTANCE_METHODS_AFImageDownloaderResponseHandler
+__OBJC_$_INSTANCE_VARIABLES_AFImageDownloaderResponseHandler
+__OBJC_$_PROP_LIST_AFImageDownloaderResponseHandler
+__OBJC_CLASS_RO_$_AFImageDownloaderResponseHandler
+__OBJC_METACLASS_RO_$_AFImageDownloaderMergedTask
+__OBJC_$_INSTANCE_METHODS_AFImageDownloaderMergedTask
+__OBJC_$_INSTANCE_VARIABLES_AFImageDownloaderMergedTask
+__OBJC_$_PROP_LIST_AFImageDownloaderMergedTask
+__OBJC_CLASS_RO_$_AFImageDownloaderMergedTask
+__OBJC_METACLASS_RO_$_AFImageDownloadReceipt
+__OBJC_$_INSTANCE_METHODS_AFImageDownloadReceipt
+__OBJC_$_INSTANCE_VARIABLES_AFImageDownloadReceipt
+__OBJC_$_PROP_LIST_AFImageDownloadReceipt
+__OBJC_CLASS_RO_$_AFImageDownloadReceipt
+__OBJC_$_CLASS_METHODS_AFImageDownloader
+__OBJC_METACLASS_RO_$_AFImageDownloader
+__OBJC_$_INSTANCE_METHODS_AFImageDownloader
+__OBJC_$_INSTANCE_VARIABLES_AFImageDownloader
+__OBJC_$_PROP_LIST_AFImageDownloader
+__OBJC_CLASS_RO_$_AFImageDownloader
+__OBJC_$_CLASS_METHODS_AFNetworkActivityIndicatorManager
+__OBJC_METACLASS_RO_$_AFNetworkActivityIndicatorManager
+__OBJC_$_INSTANCE_METHODS_AFNetworkActivityIndicatorManager
+__OBJC_$_INSTANCE_VARIABLES_AFNetworkActivityIndicatorManager
+__OBJC_$_PROP_LIST_AFNetworkActivityIndicatorManager
+__OBJC_CLASS_RO_$_AFNetworkActivityIndicatorManager
+__OBJC_METACLASS_RO_$_PodsDummy_AFNetworking
+__OBJC_CLASS_RO_$_PodsDummy_AFNetworking
+__OBJC_$_CLASS_METHODS_AFNetworkReachabilityManager
+__OBJC_METACLASS_RO_$_AFNetworkReachabilityManager
+__OBJC_$_INSTANCE_METHODS_AFNetworkReachabilityManager
+__OBJC_$_INSTANCE_VARIABLES_AFNetworkReachabilityManager
+__OBJC_$_PROP_LIST_AFNetworkReachabilityManager
+__OBJC_CLASS_RO_$_AFNetworkReachabilityManager
+__OBJC_$_CLASS_METHODS_AFSecurityPolicy
+__OBJC_CLASS_PROTOCOLS_$_AFSecurityPolicy
+__OBJC_$_CLASS_PROP_LIST_AFSecurityPolicy
+__OBJC_METACLASS_RO_$_AFSecurityPolicy
+__OBJC_$_INSTANCE_METHODS_AFSecurityPolicy
+__OBJC_$_INSTANCE_VARIABLES_AFSecurityPolicy
+__OBJC_$_PROP_LIST_AFSecurityPolicy
+__OBJC_CLASS_RO_$_AFSecurityPolicy
+__OBJC_METACLASS_RO_$_AFQueryStringPair
+__OBJC_$_INSTANCE_METHODS_AFQueryStringPair
+__OBJC_$_INSTANCE_VARIABLES_AFQueryStringPair
+__OBJC_$_PROP_LIST_AFQueryStringPair
+__OBJC_CLASS_RO_$_AFQueryStringPair
+__OBJC_$_CLASS_METHODS_AFHTTPRequestSerializer
+__OBJC_$_PROTOCOL_REFS_AFURLRequestSerialization
+__OBJC_$_PROTOCOL_INSTANCE_METHODS_AFURLRequestSerialization
+__OBJC_$_PROTOCOL_METHOD_TYPES_AFURLRequestSerialization
+__OBJC_CLASS_PROTOCOLS_$_AFHTTPRequestSerializer
+__OBJC_$_CLASS_PROP_LIST_AFHTTPRequestSerializer
+__OBJC_METACLASS_RO_$_AFHTTPRequestSerializer
+__OBJC_$_INSTANCE_METHODS_AFHTTPRequestSerializer
+__OBJC_$_INSTANCE_VARIABLES_AFHTTPRequestSerializer
+__OBJC_$_PROP_LIST_AFHTTPRequestSerializer
+__OBJC_CLASS_RO_$_AFHTTPRequestSerializer
+__OBJC_$_PROTOCOL_INSTANCE_METHODS_AFMultipartFormData
+__OBJC_$_PROTOCOL_METHOD_TYPES_AFMultipartFormData
+__OBJC_CLASS_PROTOCOLS_$_AFStreamingMultipartFormData
+__OBJC_METACLASS_RO_$_AFStreamingMultipartFormData
+__OBJC_$_INSTANCE_METHODS_AFStreamingMultipartFormData
+__OBJC_$_INSTANCE_VARIABLES_AFStreamingMultipartFormData
+__OBJC_$_PROP_LIST_AFStreamingMultipartFormData
+__OBJC_CLASS_RO_$_AFStreamingMultipartFormData
+__OBJC_$_PROTOCOL_REFS_NSStreamDelegate
+__OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_NSStreamDelegate
+__OBJC_$_PROTOCOL_METHOD_TYPES_NSStreamDelegate
+__OBJC_CLASS_PROTOCOLS_$_AFMultipartBodyStream
+__OBJC_METACLASS_RO_$_AFMultipartBodyStream
+__OBJC_$_INSTANCE_METHODS_AFMultipartBodyStream
+__OBJC_$_INSTANCE_VARIABLES_AFMultipartBodyStream
+__OBJC_$_PROP_LIST_AFMultipartBodyStream
+__OBJC_CLASS_RO_$_AFMultipartBodyStream
+__OBJC_CLASS_PROTOCOLS_$_AFHTTPBodyPart
+__OBJC_METACLASS_RO_$_AFHTTPBodyPart
+__OBJC_$_INSTANCE_METHODS_AFHTTPBodyPart
+__OBJC_$_INSTANCE_VARIABLES_AFHTTPBodyPart
+__OBJC_$_PROP_LIST_AFHTTPBodyPart
+__OBJC_CLASS_RO_$_AFHTTPBodyPart
+__OBJC_$_CLASS_METHODS_AFJSONRequestSerializer
+__OBJC_METACLASS_RO_$_AFJSONRequestSerializer
+__OBJC_$_INSTANCE_METHODS_AFJSONRequestSerializer
+__OBJC_$_INSTANCE_VARIABLES_AFJSONRequestSerializer
+__OBJC_$_PROP_LIST_AFJSONRequestSerializer
+__OBJC_CLASS_RO_$_AFJSONRequestSerializer
+__OBJC_$_CLASS_METHODS_AFPropertyListRequestSerializer
+__OBJC_METACLASS_RO_$_AFPropertyListRequestSerializer
+__OBJC_$_INSTANCE_METHODS_AFPropertyListRequestSerializer
+__OBJC_$_INSTANCE_VARIABLES_AFPropertyListRequestSerializer
+__OBJC_$_PROP_LIST_AFPropertyListRequestSerializer
+__OBJC_CLASS_RO_$_AFPropertyListRequestSerializer
+__OBJC_$_CLASS_METHODS_AFHTTPResponseSerializer
+__OBJC_$_PROTOCOL_REFS_AFURLResponseSerialization
+__OBJC_$_PROTOCOL_INSTANCE_METHODS_AFURLResponseSerialization
+__OBJC_$_PROTOCOL_METHOD_TYPES_AFURLResponseSerialization
+__OBJC_CLASS_PROTOCOLS_$_AFHTTPResponseSerializer
+__OBJC_$_CLASS_PROP_LIST_AFHTTPResponseSerializer
+__OBJC_METACLASS_RO_$_AFHTTPResponseSerializer
+__OBJC_$_INSTANCE_METHODS_AFHTTPResponseSerializer
+__OBJC_$_INSTANCE_VARIABLES_AFHTTPResponseSerializer
+__OBJC_$_PROP_LIST_AFHTTPResponseSerializer
+__OBJC_CLASS_RO_$_AFHTTPResponseSerializer
+__OBJC_$_CLASS_METHODS_AFJSONResponseSerializer
+__OBJC_METACLASS_RO_$_AFJSONResponseSerializer
+__OBJC_$_INSTANCE_METHODS_AFJSONResponseSerializer
+__OBJC_$_INSTANCE_VARIABLES_AFJSONResponseSerializer
+__OBJC_$_PROP_LIST_AFJSONResponseSerializer
+__OBJC_CLASS_RO_$_AFJSONResponseSerializer
+__OBJC_$_CLASS_METHODS_AFXMLParserResponseSerializer
+__OBJC_METACLASS_RO_$_AFXMLParserResponseSerializer
+__OBJC_$_INSTANCE_METHODS_AFXMLParserResponseSerializer
+__OBJC_CLASS_RO_$_AFXMLParserResponseSerializer
+__OBJC_$_CLASS_METHODS_AFPropertyListResponseSerializer
+__OBJC_METACLASS_RO_$_AFPropertyListResponseSerializer
+__OBJC_$_INSTANCE_METHODS_AFPropertyListResponseSerializer
+__OBJC_$_INSTANCE_VARIABLES_AFPropertyListResponseSerializer
+__OBJC_$_PROP_LIST_AFPropertyListResponseSerializer
+__OBJC_CLASS_RO_$_AFPropertyListResponseSerializer
+__OBJC_$_CATEGORY_CLASS_METHODS_UIImage_$_AFNetworkingSafeImageLoading
+__OBJC_$_CATEGORY_UIImage_$_AFNetworkingSafeImageLoading
+__OBJC_$_CLASS_METHODS_AFImageResponseSerializer
+__OBJC_METACLASS_RO_$_AFImageResponseSerializer
+__OBJC_$_INSTANCE_METHODS_AFImageResponseSerializer
+__OBJC_$_INSTANCE_VARIABLES_AFImageResponseSerializer
+__OBJC_$_PROP_LIST_AFImageResponseSerializer
+__OBJC_CLASS_RO_$_AFImageResponseSerializer
+__OBJC_$_CLASS_METHODS_AFCompoundResponseSerializer
+__OBJC_METACLASS_RO_$_AFCompoundResponseSerializer
+__OBJC_$_INSTANCE_METHODS_AFCompoundResponseSerializer
+__OBJC_$_INSTANCE_VARIABLES_AFCompoundResponseSerializer
+__OBJC_$_PROP_LIST_AFCompoundResponseSerializer
+__OBJC_CLASS_RO_$_AFCompoundResponseSerializer
+__OBJC_$_PROTOCOL_REFS_NSURLSessionDelegate
+__OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_NSURLSessionDelegate
+__OBJC_$_PROTOCOL_METHOD_TYPES_NSURLSessionDelegate
+__OBJC_$_PROTOCOL_REFS_NSURLSessionTaskDelegate
+__OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_NSURLSessionTaskDelegate
+__OBJC_$_PROTOCOL_METHOD_TYPES_NSURLSessionTaskDelegate
+__OBJC_$_PROTOCOL_REFS_NSURLSessionDataDelegate
+__OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_NSURLSessionDataDelegate
+__OBJC_$_PROTOCOL_METHOD_TYPES_NSURLSessionDataDelegate
+__OBJC_$_PROTOCOL_REFS_NSURLSessionDownloadDelegate
+__OBJC_$_PROTOCOL_INSTANCE_METHODS_NSURLSessionDownloadDelegate
+__OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_NSURLSessionDownloadDelegate
+__OBJC_$_PROTOCOL_METHOD_TYPES_NSURLSessionDownloadDelegate
+__OBJC_CLASS_PROTOCOLS_$_AFURLSessionManagerTaskDelegate
+__OBJC_METACLASS_RO_$_AFURLSessionManagerTaskDelegate
+__OBJC_$_INSTANCE_METHODS_AFURLSessionManagerTaskDelegate
+__OBJC_$_INSTANCE_VARIABLES_AFURLSessionManagerTaskDelegate
+__OBJC_$_PROP_LIST_AFURLSessionManagerTaskDelegate
+__OBJC_CLASS_RO_$_AFURLSessionManagerTaskDelegate
+__OBJC_$_CLASS_METHODS__AFURLSessionTaskSwizzling
+__OBJC_METACLASS_RO_$__AFURLSessionTaskSwizzling
+__OBJC_$_INSTANCE_METHODS__AFURLSessionTaskSwizzling
+__OBJC_CLASS_RO_$__AFURLSessionTaskSwizzling
+__OBJC_$_CLASS_METHODS_AFURLSessionManager
+__OBJC_CLASS_PROTOCOLS_$_AFURLSessionManager
+__OBJC_$_CLASS_PROP_LIST_AFURLSessionManager
+__OBJC_METACLASS_RO_$_AFURLSessionManager
+__OBJC_$_INSTANCE_METHODS_AFURLSessionManager
+__OBJC_$_INSTANCE_VARIABLES_AFURLSessionManager
+__OBJC_$_PROP_LIST_AFURLSessionManager
+__OBJC_CLASS_RO_$_AFURLSessionManager
+__OBJC_$_CATEGORY_INSTANCE_METHODS_UIActivityIndicatorView_$_AFNetworking
+__OBJC_$_CATEGORY_UIActivityIndicatorView_$_AFNetworking
+__OBJC_METACLASS_RO_$_AFActivityIndicatorViewNotificationObserver
+__OBJC_$_INSTANCE_METHODS_AFActivityIndicatorViewNotificationObserver
+__OBJC_$_INSTANCE_VARIABLES_AFActivityIndicatorViewNotificationObserver
+__OBJC_$_PROP_LIST_AFActivityIndicatorViewNotificationObserver
+__OBJC_CLASS_RO_$_AFActivityIndicatorViewNotificationObserver
+__OBJC_$_CATEGORY_UIButton_$__AFNetworking
+__OBJC_$_PROP_LIST_UIImageView_$__AFNetworking
+__OBJC_$_CATEGORY_UIImageView_$__AFNetworking
+__OBJC_$_CATEGORY_INSTANCE_METHODS_UIProgressView_$_AFNetworking
+__OBJC_$_CATEGORY_UIProgressView_$_AFNetworking
+__OBJC_$_CATEGORY_INSTANCE_METHODS_UIRefreshControl_$_AFNetworking
+__OBJC_$_CATEGORY_UIRefreshControl_$_AFNetworking
+__OBJC_METACLASS_RO_$_AFRefreshControlNotificationObserver
+__OBJC_$_INSTANCE_METHODS_AFRefreshControlNotificationObserver
+__OBJC_$_INSTANCE_VARIABLES_AFRefreshControlNotificationObserver
+__OBJC_$_PROP_LIST_AFRefreshControlNotificationObserver
+__OBJC_CLASS_RO_$_AFRefreshControlNotificationObserver
+__OBJC_$_CATEGORY_WKWebView_$__AFNetworking
+__OBJC_PROTOCOL_REFERENCE_$_NSCoding
+__OBJC_PROTOCOL_REFERENCE_$_NSCopying
+_OBJC_IVAR_$_AFCachedImage._image
+_OBJC_IVAR_$_AFCachedImage._identifier
+_OBJC_IVAR_$_AFCachedImage._totalBytes
+_OBJC_IVAR_$_AFCachedImage._lastAccessDate
+_OBJC_IVAR_$_AFCachedImage._currentMemoryUsage
+_OBJC_IVAR_$_AFAutoPurgingImageCache._memoryCapacity
+_OBJC_IVAR_$_AFAutoPurgingImageCache._preferredMemoryUsageAfterPurge
+_OBJC_IVAR_$_AFAutoPurgingImageCache._cachedImages
+_OBJC_IVAR_$_AFAutoPurgingImageCache._currentMemoryUsage
+_OBJC_IVAR_$_AFAutoPurgingImageCache._synchronizationQueue
+_OBJC_IVAR_$_AFHTTPSessionManager._requestSerializer
+_OBJC_IVAR_$_AFHTTPSessionManager._baseURL
+_OBJC_IVAR_$_AFImageDownloaderResponseHandler._uuid
+_OBJC_IVAR_$_AFImageDownloaderResponseHandler._successBlock
+_OBJC_IVAR_$_AFImageDownloaderResponseHandler._failureBlock
+_OBJC_IVAR_$_AFImageDownloaderMergedTask._URLIdentifier
+_OBJC_IVAR_$_AFImageDownloaderMergedTask._identifier
+_OBJC_IVAR_$_AFImageDownloaderMergedTask._task
+_OBJC_IVAR_$_AFImageDownloaderMergedTask._responseHandlers
+_OBJC_IVAR_$_AFImageDownloadReceipt._task
+_OBJC_IVAR_$_AFImageDownloadReceipt._receiptID
+_OBJC_IVAR_$_AFImageDownloader._imageCache
+_OBJC_IVAR_$_AFImageDownloader._sessionManager
+_OBJC_IVAR_$_AFImageDownloader._downloadPrioritization
+_OBJC_IVAR_$_AFImageDownloader._synchronizationQueue
+_OBJC_IVAR_$_AFImageDownloader._responseQueue
+_OBJC_IVAR_$_AFImageDownloader._maximumActiveDownloads
+_OBJC_IVAR_$_AFImageDownloader._activeRequestCount
+_OBJC_IVAR_$_AFImageDownloader._queuedMergedTasks
+_OBJC_IVAR_$_AFImageDownloader._mergedTasks
+_OBJC_IVAR_$_AFNetworkActivityIndicatorManager._enabled
+_OBJC_IVAR_$_AFNetworkActivityIndicatorManager._networkActivityIndicatorVisible
+_OBJC_IVAR_$_AFNetworkActivityIndicatorManager._activationDelay
+_OBJC_IVAR_$_AFNetworkActivityIndicatorManager._completionDelay
+_OBJC_IVAR_$_AFNetworkActivityIndicatorManager._activityCount
+_OBJC_IVAR_$_AFNetworkActivityIndicatorManager._activationDelayTimer
+_OBJC_IVAR_$_AFNetworkActivityIndicatorManager._completionDelayTimer
+_OBJC_IVAR_$_AFNetworkActivityIndicatorManager._networkActivityActionBlock
+_OBJC_IVAR_$_AFNetworkActivityIndicatorManager._currentState
+_OBJC_IVAR_$_AFNetworkReachabilityManager._networkReachabilityStatus
+_OBJC_IVAR_$_AFNetworkReachabilityManager._networkReachability
+_OBJC_IVAR_$_AFNetworkReachabilityManager._networkReachabilityStatusBlock
+_OBJC_IVAR_$_AFSecurityPolicy._allowInvalidCertificates
+_OBJC_IVAR_$_AFSecurityPolicy._validatesDomainName
+_OBJC_IVAR_$_AFSecurityPolicy._SSLPinningMode
+_OBJC_IVAR_$_AFSecurityPolicy._pinnedCertificates
+_OBJC_IVAR_$_AFSecurityPolicy._pinnedPublicKeys
+_OBJC_IVAR_$_AFQueryStringPair._field
+_OBJC_IVAR_$_AFQueryStringPair._value
+_OBJC_IVAR_$_AFHTTPRequestSerializer._allowsCellularAccess
+_OBJC_IVAR_$_AFHTTPRequestSerializer._HTTPShouldHandleCookies
+_OBJC_IVAR_$_AFHTTPRequestSerializer._HTTPShouldUsePipelining
+_OBJC_IVAR_$_AFHTTPRequestSerializer._stringEncoding
+_OBJC_IVAR_$_AFHTTPRequestSerializer._cachePolicy
+_OBJC_IVAR_$_AFHTTPRequestSerializer._networkServiceType
+_OBJC_IVAR_$_AFHTTPRequestSerializer._timeoutInterval
+_OBJC_IVAR_$_AFHTTPRequestSerializer._HTTPMethodsEncodingParametersInURI
+_OBJC_IVAR_$_AFHTTPRequestSerializer._mutableObservedChangedKeyPaths
+_OBJC_IVAR_$_AFHTTPRequestSerializer._mutableHTTPRequestHeaders
+_OBJC_IVAR_$_AFHTTPRequestSerializer._requestHeaderModificationQueue
+_OBJC_IVAR_$_AFHTTPRequestSerializer._queryStringSerializationStyle
+_OBJC_IVAR_$_AFHTTPRequestSerializer._queryStringSerialization
+_OBJC_IVAR_$_AFStreamingMultipartFormData._request
+_OBJC_IVAR_$_AFStreamingMultipartFormData._stringEncoding
+_OBJC_IVAR_$_AFStreamingMultipartFormData._boundary
+_OBJC_IVAR_$_AFStreamingMultipartFormData._bodyStream
+_OBJC_IVAR_$_AFMultipartBodyStream.delegate
+_OBJC_IVAR_$_AFMultipartBodyStream.streamStatus
+_OBJC_IVAR_$_AFMultipartBodyStream.streamError
+_OBJC_IVAR_$_AFMultipartBodyStream._numberOfBytesInPacket
+_OBJC_IVAR_$_AFMultipartBodyStream._delay
+_OBJC_IVAR_$_AFMultipartBodyStream._inputStream
+_OBJC_IVAR_$_AFMultipartBodyStream._stringEncoding
+_OBJC_IVAR_$_AFMultipartBodyStream._HTTPBodyParts
+_OBJC_IVAR_$_AFMultipartBodyStream._HTTPBodyPartEnumerator
+_OBJC_IVAR_$_AFMultipartBodyStream._currentHTTPBodyPart
+_OBJC_IVAR_$_AFMultipartBodyStream._outputStream
+_OBJC_IVAR_$_AFMultipartBodyStream._buffer
+_OBJC_IVAR_$_AFHTTPBodyPart._phase
+_OBJC_IVAR_$_AFHTTPBodyPart._inputStream
+_OBJC_IVAR_$_AFHTTPBodyPart._phaseReadOffset
+_OBJC_IVAR_$_AFHTTPBodyPart._hasInitialBoundary
+_OBJC_IVAR_$_AFHTTPBodyPart._hasFinalBoundary
+_OBJC_IVAR_$_AFHTTPBodyPart._stringEncoding
+_OBJC_IVAR_$_AFHTTPBodyPart._headers
+_OBJC_IVAR_$_AFHTTPBodyPart._boundary
+_OBJC_IVAR_$_AFHTTPBodyPart._body
+_OBJC_IVAR_$_AFHTTPBodyPart._bodyContentLength
+_OBJC_IVAR_$_AFJSONRequestSerializer._writingOptions
+_OBJC_IVAR_$_AFPropertyListRequestSerializer._format
+_OBJC_IVAR_$_AFPropertyListRequestSerializer._writeOptions
+_OBJC_IVAR_$_AFHTTPResponseSerializer._acceptableStatusCodes
+_OBJC_IVAR_$_AFHTTPResponseSerializer._acceptableContentTypes
+_OBJC_IVAR_$_AFJSONResponseSerializer._removesKeysWithNullValues
+_OBJC_IVAR_$_AFJSONResponseSerializer._readingOptions
+_OBJC_IVAR_$_AFPropertyListResponseSerializer._format
+_OBJC_IVAR_$_AFPropertyListResponseSerializer._readOptions
+_OBJC_IVAR_$_AFImageResponseSerializer._automaticallyInflatesResponseImage
+_OBJC_IVAR_$_AFImageResponseSerializer._imageScale
+_OBJC_IVAR_$_AFCompoundResponseSerializer._responseSerializers
+_OBJC_IVAR_$_AFURLSessionManagerTaskDelegate._manager
+_OBJC_IVAR_$_AFURLSessionManagerTaskDelegate._mutableData
+_OBJC_IVAR_$_AFURLSessionManagerTaskDelegate._uploadProgress
+_OBJC_IVAR_$_AFURLSessionManagerTaskDelegate._downloadProgress
+_OBJC_IVAR_$_AFURLSessionManagerTaskDelegate._downloadFileURL
+_OBJC_IVAR_$_AFURLSessionManagerTaskDelegate._sessionTaskMetrics
+_OBJC_IVAR_$_AFURLSessionManagerTaskDelegate._downloadTaskDidFinishDownloading
+_OBJC_IVAR_$_AFURLSessionManagerTaskDelegate._uploadProgressBlock
+_OBJC_IVAR_$_AFURLSessionManagerTaskDelegate._downloadProgressBlock
+_OBJC_IVAR_$_AFURLSessionManagerTaskDelegate._completionHandler
+_OBJC_IVAR_$_AFURLSessionManager._session
+_OBJC_IVAR_$_AFURLSessionManager._operationQueue
+_OBJC_IVAR_$_AFURLSessionManager._responseSerializer
+_OBJC_IVAR_$_AFURLSessionManager._securityPolicy
+_OBJC_IVAR_$_AFURLSessionManager._reachabilityManager
+_OBJC_IVAR_$_AFURLSessionManager._completionQueue
+_OBJC_IVAR_$_AFURLSessionManager._completionGroup
+_OBJC_IVAR_$_AFURLSessionManager._sessionConfiguration
+_OBJC_IVAR_$_AFURLSessionManager._mutableTaskDelegatesKeyedByTaskIdentifier
+_OBJC_IVAR_$_AFURLSessionManager._lock
+_OBJC_IVAR_$_AFURLSessionManager._sessionDidBecomeInvalid
+_OBJC_IVAR_$_AFURLSessionManager._sessionDidReceiveAuthenticationChallenge
+_OBJC_IVAR_$_AFURLSessionManager._didFinishEventsForBackgroundURLSession
+_OBJC_IVAR_$_AFURLSessionManager._taskWillPerformHTTPRedirection
+_OBJC_IVAR_$_AFURLSessionManager._authenticationChallengeHandler
+_OBJC_IVAR_$_AFURLSessionManager._taskNeedNewBodyStream
+_OBJC_IVAR_$_AFURLSessionManager._taskDidSendBodyData
+_OBJC_IVAR_$_AFURLSessionManager._taskDidComplete
+_OBJC_IVAR_$_AFURLSessionManager._taskDidFinishCollectingMetrics
+_OBJC_IVAR_$_AFURLSessionManager._dataTaskDidReceiveResponse
+_OBJC_IVAR_$_AFURLSessionManager._dataTaskDidBecomeDownloadTask
+_OBJC_IVAR_$_AFURLSessionManager._dataTaskDidReceiveData
+_OBJC_IVAR_$_AFURLSessionManager._dataTaskWillCacheResponse
+_OBJC_IVAR_$_AFURLSessionManager._downloadTaskDidFinishDownloading
+_OBJC_IVAR_$_AFURLSessionManager._downloadTaskDidWriteData
+_OBJC_IVAR_$_AFURLSessionManager._downloadTaskDidResume
+_OBJC_IVAR_$_AFActivityIndicatorViewNotificationObserver._activityIndicatorView
+_OBJC_IVAR_$_AFRefreshControlNotificationObserver._refreshControl
+__OBJC_$_INSTANCE_METHODS_UIButton(_AFNetworking|AFNetworking)
+__OBJC_$_CLASS_METHODS_UIButton(_AFNetworking|AFNetworking)
+__OBJC_$_INSTANCE_METHODS_UIImageView(_AFNetworking|AFNetworking)
+__OBJC_$_CLASS_METHODS_UIImageView(_AFNetworking|AFNetworking)
+__OBJC_$_INSTANCE_METHODS_WKWebView(_AFNetworking|AFNetworking)
+__OBJC_PROTOCOL_$_NSObject
+__OBJC_PROTOCOL_$_AFImageCache
+__OBJC_PROTOCOL_$_AFImageRequestCache
+__OBJC_PROTOCOL_$_NSCoding
+__OBJC_PROTOCOL_$_NSSecureCoding
+__OBJC_PROTOCOL_$_NSCopying
+_AFHTTPRequestSerializerObserverContext
+__OBJC_PROTOCOL_$_AFURLRequestSerialization
+__OBJC_PROTOCOL_$_AFMultipartFormData
+__OBJC_PROTOCOL_$_NSStreamDelegate
+__OBJC_PROTOCOL_$_AFURLResponseSerialization
+__OBJC_PROTOCOL_$_NSURLSessionDelegate
+__OBJC_PROTOCOL_$_NSURLSessionTaskDelegate
+__OBJC_PROTOCOL_$_NSURLSessionDataDelegate
+__OBJC_PROTOCOL_$_NSURLSessionDownloadDelegate
+_AFTaskCountOfBytesSentContext
+_AFTaskCountOfBytesReceivedContext
+_VPMaxNumValsPerSite
+_TheVPDataReader
+___llvm_profile_filename
+___llvm_profile_raw_version
+_CurrentVNode
+_EndVNode
+_lprofDirMode
+__dyld_private
+_defaultInstance.sharedInstance
+_defaultInstance.onceToken
+_sharedManager._sharedManager
+_sharedManager.oncePredicate
+_sharedManager._sharedManager
+_sharedManager.onceToken
+_AFHTTPRequestSerializerObservedKeyPaths._AFHTTPRequestSerializerObservedKeyPaths
+_AFHTTPRequestSerializerObservedKeyPaths.onceToken
+_imageLock
+_af_safeImageWithData:.onceToken
+_url_session_manager_completion_group.af_url_session_manager_completion_group
+_url_session_manager_completion_group.onceToken
+_url_session_manager_processing_queue.af_url_session_manager_processing_queue
+_url_session_manager_processing_queue.onceToken
+_AFImageDownloadReceiptHighlighted
+_AFImageDownloadReceiptSelected
+_AFImageDownloadReceiptDisabled
+_AFImageDownloadReceiptNormal
+_AFBackgroundImageDownloadReceiptHighlighted
+_AFBackgroundImageDownloadReceiptSelected
+_AFBackgroundImageDownloadReceiptDisabled
+_AFBackgroundImageDownloadReceiptNormal
+_sessionManager._af_defaultHTTPSessionManager
+_sessionManager.onceToken
+_responseSerializer._af_defaultResponseSerializer
+_responseSerializer.onceToken
+_ProfileDumped
+_RTRecord
+__MergedGlobals
+__MergedGlobals
+___llvm_profile_register_write_file_atexit.HasBeenRegistered
+__MergedGlobals
+_BufferIOBuffer
+__MergedGlobals
+__MergedGlobals
+_FreeHook
+_DynamicBufferIOBuffer
+_VPBufferSize
+___llvm_profile_runtime
+_VPMergeHook
+___covrec_E24470BF6BA76B7Eu
+___covrec_41545A16BF6DE401u
+___covrec_3841B98DB26E5395u
+___covrec_F4E98D1327311603u
+___covrec_319F7A75F367367Eu
+___covrec_EC448EF589A1B0E7u
+___covrec_65D39A8811C50656u
+___covrec_9BD3F57A7883F1Fu
+___covrec_865B6C55C1D379E9u
+___covrec_6FEED067D88B25FAu
+___covrec_A942B9993FA639D4u
+___covrec_E6B310CE74D3D316u
+___covrec_196718F99874BAB5u
+___covrec_41D4ECF36EEC5791u
+___covrec_6F99D28143443E1Bu
+___covrec_EA54F7AB7F15F916u
+___covrec_5B952F5C3874B005u
+___covrec_27F135BA96BFB649u
+___covrec_20F961862E63C747u
+___covrec_60EC47EEA2D66826u
+___covrec_C6666FCC9975E6CEu
+___covrec_B6B1F450FC4F2321u
+___covrec_4007A692A8EF975Au
+___covrec_748BA77780FBA479u
+___covrec_43BE54CBEB92FC05u
+___covrec_E9BCE26E53A414B2u
+___covrec_1968DD10119D4491u
+___covrec_A37A5F059EDE847Fu
+___covrec_CBAD0D48B30C728Eu
+___covrec_E5A0133EDAA01FC6u
+___covrec_9C1BAC26A3F108CFu
+___covrec_F6F0D25BABC79A79u
+___covrec_20F582CD95637693u
+___covrec_5FD45CEB529794E2u
+___covrec_86DD8C4B65C2F7Cu
+___covrec_FDBDE69E7C8D6BCDu
+___covrec_5297E4049C065550u
+___covrec_67D6ABD18AFCE492u
+___covrec_5849CFC2B0A12734u
+___covrec_48B62AE748EC7B39u
+___covrec_189E2325CA2CA118u
+___covrec_4C08806E00DB8171u
+___covrec_7EB9A354C3E3FDBBu
+___covrec_7BA5A2D488A153BFu
+___covrec_11F98205C1F7A08Du
+___covrec_77964BBD7524782Fu
+___covrec_78E1C3AA30A2B758u
+___covrec_C2C95020AD4977AEu
+___covrec_3F4DA1F05438C7F1u
+___covrec_150D3D02B01673D7u
+___covrec_D0117711ABBF7D7Bu
+___covrec_56AD526DDA311F3Eu
+___covrec_9F86235E04F186A3u
+___covrec_44A6FD2C6E02BDA9u
+___covrec_A39DFB1DF7E18524u
+___covrec_9777B869392A9A8Au
+___covrec_8B9A4C855AF2634Cu
+___covrec_BA654E4AED94BFA4u
+___covrec_D76C12F247151682u
+___covrec_D3A4A985C3AA465u
+___covrec_47ED8FB3F2F7DD03u
+___covrec_75FF88E3C1336598u
+___covrec_BCC245D6D39713BFu
+___covrec_C6123F5DF4FEB73u
+___covrec_537EE5FE80B6166Cu
+___covrec_3ED138623F63DB54u
+___covrec_E45BC043D509F1A6u
+___covrec_9B599C5CFDC63970u
+___covrec_89CA277076182802u
+___covrec_3A7CC8AF78AC21ABu
+___covrec_CFD3B9D00948E23Au
+___covrec_ADF3CBFBF5B2641Bu
+___covrec_FBC9CCA9E5DACA7Au
+___covrec_DD186845FDDEE553u
+___covrec_F0360B82541A4625u
+___covrec_AEA143D8CA31143Fu
+___covrec_62D1C550C558E67u
+___covrec_ADF00E84C558232Au
+___covrec_F6DD8DA2B1728791u
+___covrec_8C9A691ACE4BC3A0u
+___covrec_DEC7E1B0D44BFBC9u
+___covrec_9940F3E6B57326F6u
+___covrec_B61C66D238D3AFE4u
+___covrec_C14A721C281AF4E9u
+___covrec_C790F339D370FB8Du
+___covrec_E76283CA0437F0A8u
+___covrec_5D3EF2C866BEFA8Fu
+___covrec_9B1915616B3B0B43u
+___covrec_92309B876AFA7CC9u
+___covrec_7B8E2AE7034973EDu
+___covrec_33B4FC22768F147Du
+___covrec_88705F0B289E47A7u
+___covrec_1A2F257A02D2DE55u
+___covrec_C03880A8538ACFCDu
+___covrec_5A24717E115AD0BFu
+___covrec_F2568060927603FAu
+___covrec_C39EA9EEFF67DBF5u
+___covrec_441E7C5F0BB40287u
+___covrec_7331C269E1873AEEu
+___covrec_73EC9645DFB0EF2u
+___covrec_4AE54D2D5D90E778u
+___covrec_C1BBA6E6EECE4E4Bu
+___covrec_242F5F295C2F42FBu
+___covrec_78B71D9447FFFA5Fu
+___covrec_6749AB49B14C0217u
+___covrec_8D021A389F8710AAu
+___covrec_FE8140750F11390u
+___covrec_5AA68AA0F1E3B16Cu
+___covrec_EB972D9C96CB5C71u
+___covrec_7F0927846C629CEDu
+___covrec_1098C87BBD5143EDu
+___covrec_79536F65B856F3D5u
+___covrec_693F29E31DB5AD8Au
+___covrec_6935F848F232C873u
+___covrec_ED6EC129BBFBFE8Eu
+___covrec_8EA4F372CBF27A2Eu
+___covrec_55D8235F07CF2265u
+___covrec_82B6EA292F076653u
+___covrec_260E107D0220CB3Fu
+___covrec_B5BF10022662BE4Bu
+___covrec_17143052B1F6ABE5u
+___covrec_69676E4024B3F83Fu
+___covrec_DB9FEC02597189B5u
+___covrec_8B4D7DF4DC1A603Du
+___covrec_F68FE75547B8CBFEu
+___covrec_817020B6DBD7122Eu
+___covrec_12ABAEAA8BBA029Au
+___covrec_85D557AC65FABA57u
+___covrec_E49412F92DF090A9u
+___covrec_C93EA5AD2D0AE7E9u
+___covrec_B185A6C6263BCE5Du
+___covrec_B7DCF9B4569842DCu
+___covrec_5B4340A216A2DB81u
+___covrec_D6FA655F591A9991u
+___covrec_BFF82AAA84A7AE84u
+___covrec_6FCE24556CDEEEFCu
+___covrec_6AB89C3D392700E8u
+___covrec_D53AAB025FDA294Au
+___covrec_1F45A05BD653E95Eu
+___covrec_C548BBF926A7E418u
+___covrec_59B490AC53596F95u
+___covrec_1EDFAA6CFD33DF9Au
+___covrec_717FCBEA14892448u
+___covrec_27C62A926EA97EC3u
+___covrec_9C7401458CA249F0u
+___covrec_EF08763697A8AD3Eu
+___covrec_1A635980EC50A62Cu
+___covrec_582E5527AC56BA6Cu
+___covrec_1FE417619E54EE8Eu
+___covrec_54A47EF7A2C96F2Cu
+___covrec_B92C751E595E8319u
+___covrec_4F9D3FF248687D2Fu
+___covrec_9D3F89C82CF00DD8u
+___covrec_C8E7D4F748B1C2C3u
+___covrec_FC70939D9D592CB7u
+___covrec_F43AF2C05F877627u
+___covrec_65E6F2490914FA28u
+___covrec_5646ABCAE6C4243Bu
+___covrec_510062997C4BD85Bu
+___covrec_45D1304DC4BE256Au
+___covrec_39A2A7C05FBA71E0u
+___covrec_A46E5D1204E77B78u
+___covrec_8AEF7485F7324CB4u
+___covrec_7298B9720024572Eu
+___covrec_FDFE401C42FB5304u
+___covrec_8B5CA0D9A1FD25D5u
+___covrec_8F3CBC09F2946E92u
+___covrec_81FAA8962E18A938u
+___covrec_E5D9056FE5DD647Fu
+___covrec_6554430A51F23128u
+___covrec_BDC1B814715CBAEDu
+___covrec_A9F958DA879A6CD4u
+___covrec_2CE643ABDA8880D1u
+___covrec_505E381F6DE9750Cu
+___covrec_5FF5FEE22FDBDA81u
+___covrec_A87E7BEE65605DB2u
+___covrec_B98CEA00EFD91F6Bu
+___covrec_C1D942067151FA30u
+___covrec_9C9EFBCFDD39F7E2u
+___covrec_21CC0602885CBFF2u
+___covrec_6542DE313592133Eu
+___covrec_464C9CD35DA6882Bu
+___covrec_5EA7550F949FA65Cu
+___covrec_6FF0AC41C43A21A0u
+___covrec_701F91AD99046E84u
+___covrec_CF8E8E7D903BC270u
+___covrec_C183B5176F5DB6C5u
+___covrec_956A8526471A2C55u
+___covrec_AF048951A6A67CE9u
+___covrec_1E92B4B4D56D69A1u
+___covrec_908921DCB5A3A5C8u
+___covrec_DDD4B053BBC498D8u
+___covrec_B6A12DAE7F6AC01Au
+___covrec_B9AA50876FC019DEu
+___covrec_E4916B3FAF674BA8u
+___covrec_6F4A18D55F4E0C85u
+___covrec_20407E94110A3E0Bu
+___covrec_1DFBC62A78028108u
+___covrec_826179F18E87A951u
+___covrec_CA88756E89BF4B54u
+___covrec_C1D84AA960F1CF59u
+___covrec_16CC167F8D9A7CEu
+___covrec_63279507446D5387u
+___covrec_B543F2FA98693075u
+___covrec_315B6172FB697A1u
+___covrec_80F960E98546ACC7u
+___covrec_681CE3F2654DB0ADu
+___covrec_81618B3BCF070814u
+___covrec_4560BDD3BA899D05u
+___covrec_A8D5833AD604BD2Cu
+___covrec_34690A5F47DCE177u
+___covrec_D69A5EB86092FE2u
+___covrec_35DA5410369AA6D0u
+___covrec_985A763C846BBE23u
+___covrec_734D75DE9A3790D6u
+___covrec_29EA76FF3B1D15E5u
+___covrec_23AC38C20232840Eu
+___covrec_A68B826C76C5AA96u
+___covrec_E915B930931DE575u
+___covrec_6E9E56B2434EFB26u
+___covrec_3A0236D973E100F7u
+___covrec_2D564FA0F562DA54u
+___covrec_919142165FE33447u
+___covrec_9B6F543B17805BFu
+___covrec_4E1B80D63ECA0470u
+___covrec_56218AD8FE412BBDu
+___covrec_8C0C162149A55740u
+___covrec_9ECE387D225F6CBAu
+___covrec_C867C7F6DB7B2736u
+___covrec_81D575BB0FBB4739u
+___covrec_475282A521BF1308u
+___covrec_4CC35DC075F061A7u
+___covrec_54F43B9479F4CDEFu
+___covrec_9F09C23A92AF6D11u
+___covrec_A3C92FFEBE4315F2u
+___covrec_D45094F9E94D41C4u
+___covrec_8D17D0EACEA52204u
+___covrec_70958A21144D454Au
+___covrec_4D988F7287918795u
+___covrec_9FF219E0067DB273u
+___covrec_C8E009D2A9DF5F37u
+___covrec_E2576BB5D297DABBu
+___covrec_30512F676181A524u
+___covrec_A61550B184698DA6u
+___covrec_D989B64CB0226F78u
+___covrec_B2DCC7FDC23E583Bu
+___covrec_4C648E42602A90EFu
+___covrec_389F6B6DC69491AFu
+___covrec_2B17058BBC64F767u
+___covrec_AE9373A97CFFD08Cu
+___covrec_BC312EB23AE5C1C0u
+___covrec_97B44AFB7C11BC2u
+___covrec_6E49073B61CDC446u
+___covrec_5758A8C4F1E9AB61u
+___covrec_284493CB4DF77CFCu
+___covrec_B73FB20FD5CF4004u
+___covrec_BF70F0EA3BBD2FB2u
+___covrec_762104D4D82B4F0u
+___covrec_5E909B753AEC5014u
+___covrec_C2D4D5F970EC76C3u
+___covrec_4989B9B34E8BCFB3u
+___covrec_9B7E26E12D4E42E5u
+___covrec_5F0CC1481A1FCC9Eu
+___covrec_A71B79F59626BC4Fu
+___covrec_D0D7F4581028ABEBu
+___covrec_B18A4F77B96F1328u
+___covrec_B48328DF39C80405u
+___covrec_5824120E2127B1C5u
+___covrec_FE86CC608881E1E9u
+___covrec_D2EB3865D84134E4u
+___covrec_B7318EE02F18F4D4u
+___covrec_FE4D46FB3822DD02u
+___covrec_3AB2E4D77E79A756u
+___covrec_F41E1BF897A882D9u
+___covrec_35E9B401795197ADu
+___covrec_EDA41512E71C340Eu
+___covrec_88218EB802D6A2B8u
+___covrec_C220AA42F6752C8Bu
+___covrec_AAF2EB2D68890597u
+___covrec_88DE7FB6CFC3AF49u
+___covrec_BA1AEB62804C7EC4u
+___covrec_DC8BDEB2A77FAF80u
+___covrec_DF8573AED8B08953u
+___covrec_A0D126159D3DDB20u
+___covrec_D96A718033F02B48u
+___covrec_CB9E1AE2EF4CB5B6u
+___covrec_BAACC608D85123B7u
+___covrec_5121156E40891DAu
+___covrec_2E24CBCF78BEB727u
+___covrec_C4EBF4CC8E5B5600u
+___covrec_55CC0B30AE198C28u
+___covrec_1C1725812CD7B1E4u
+___covrec_EDAF8F5DAC9EBA60u
+___covrec_137A908AD76C4F2Cu
+___covrec_42E0BBB6B87FCAFFu
+___covrec_A6EFEA3506250631u
+___covrec_FB6CE943E586DF27u
+___covrec_55D40E3E89152B3u
+___covrec_48D178E2ECD2FEF4u
+___covrec_7F11D9051DF4200Bu
+___covrec_E22E32CF580D2804u
+___covrec_EAF230E4177EDE22u
+___covrec_BE1A51982ED85F80u
+___covrec_B67370ED7BB8155Fu
+___covrec_A0ECA89C540A409Cu
+___covrec_E25B889F5EA5FCA4u
+___covrec_CEDD6AB2A301A01Bu
+___covrec_62105CC9740A9B91u
+___covrec_988AFEF1AA62407Cu
+___covrec_52AFB1DB0C137184u
+___covrec_19697965B61832F7u
+___covrec_E4BC15B1C4DDE53Eu
+___covrec_F5D5485E1366BFFu
+___covrec_D47DBE4653175C29u
+___covrec_398E4F3A5CAD0352u
+___covrec_C33DC83679F7E0EEu
+___covrec_7A0B8E79E11E4320u
+___covrec_BA8A7E133EF91A02u
+___covrec_8DACA4A011C9793Cu
+___covrec_5179CF5F9E8967E2u
+___covrec_C967F4D1C2DA1959u
+___covrec_8943A7555D568EB9u
+___covrec_629D28BFDB191C74u
+___covrec_493352CC2E6975A6u
+___covrec_618A8860FEB9AEB6u
+___covrec_FB73711E1A709661u
+___covrec_3EB8A39A9750707Du
+___covrec_3434A1D09301619Eu
+___covrec_47156D8CA5E4B841u
+___covrec_55F1A5A8D4AB2941u
+___covrec_851365DE1A86D381u
+___covrec_5CDA95EF9AD7310Au
+___covrec_8F0AF88CF7B74262u
+___covrec_3648E1DB7A8C883Bu
+___covrec_FC0552C41FAB28AAu
+___covrec_511069A56D2769AAu
+___covrec_876BBCF4B4FA22B6u
+___covrec_5BA7EE1F3ACA171Fu
+___covrec_AE59AFE446F0438u
+___covrec_3CB4796B782D6B62u
+___covrec_DC7CC01C4616FC5Cu
+___covrec_C8F95FACF4410096u
+___covrec_3CC2A55295A0E9F3u
+___covrec_8C426DF84C637221u
+___covrec_D39930BABEA509A0u
+___covrec_EDA9E46CF43F80D5u
+___covrec_415BEC1416B3D7AFu
+___covrec_3C35359588C9AC5Bu
+___covrec_FEA547F83227719u
+___covrec_567F04264EEBEC3Eu
+___covrec_C7C913B58631A755u
+___covrec_3FA6B720C52E37B6u
+___covrec_8FE4F99A06ADB34Au
+___covrec_A38C17A3CBEFC4E2u
+___covrec_5FE3A4CFB0131E95u
+___covrec_D7397A8DE27724D2u
+___covrec_A1EEE953220DB56Cu
+___covrec_33AD7CAEAAFBFF3Du
+___covrec_85CC8CE2D67D7EE2u
+___covrec_C8717DDE7A9D37A6u
+___covrec_EF1F033F474C0069u
+___covrec_60D7082755C7567Cu
+___covrec_1313311588F66D30u
+___covrec_C8D30DA32B740490u
+___covrec_767E913934D17A00u
+___covrec_5B6A410E41E39DB3u
+___covrec_D966F6DF5718485Au
+___covrec_2B37D01EC8C3CF68u
+___covrec_5CEE6710440B9F4Eu
+___covrec_C826ADEA06AFD8B0u
+___covrec_486427EB6586A190u
+___covrec_61CC2AF9D8431E7Au
+___covrec_93D19A97A8DD0DCCu
+___covrec_E332C5BD26BCDA19u
+___covrec_1E21F6DA55B20D6Fu
+___covrec_CCE3F866DF44D7AAu
+___covrec_89B7988D80DB3DD7u
+___covrec_CD57A01FD4EC2215u
+___covrec_788A90A8E1BDB125u
+___covrec_9BC1F168BB01D8EBu
+___covrec_E4D1CD615FBEA883u
+___covrec_5AAEFC2941CE63D3u
+___covrec_C48B7F7B1D3B0237u
+___covrec_6C1D77B7CBDD53E1u
+___covrec_8D59C8C758D0D7ACu
+___covrec_6FEC43DDC454ABE8u
+___covrec_44D476ED549F43DCu
+___covrec_5F146F171DEC7606u
+___covrec_B3CE1CFF727F65CAu
+___covrec_5EB5D09324D809Bu
+___covrec_267FE5A2E1E56A40u
+___covrec_1BACC55D8DE2E1E5u
+___covrec_5919138B7986B745u
+___covrec_7BC7BA2E263C2F83u
+___covrec_2FC5A772D60994A8u
+___covrec_14AC995F1D24D124u
+___covrec_C2AEEBDF350BD881u
+___covrec_2672CE7310F695B3u
+___covrec_D781B4572617B172u
+___covrec_A00C994BF81C61CDu
+___covrec_8A6412A8B2AEB8C7u
+___covrec_ADF02E18A968A073u
+___covrec_6654AAF659688A71u
+___covrec_A532C0DC2178AA0Au
+___covrec_24B705475EB08FD8u
+___covrec_F59E1F95EA185403u
+___covrec_2B38850CC5EFD76Bu
+___covrec_AD11316C5AF38712u
+___covrec_A4A6DCCED2DDC99Eu
+___covrec_B125E519FB0A2821u
+___covrec_CC51DDB6BF5FA71u
+___covrec_E8D02E5DA6C19CF2u
+___covrec_190D0ED244DA5D04u
+___covrec_FCDBCC619E91597Bu
+___covrec_3B76FECF3AB86C23u
+___covrec_16FD1D0BC9D5991Au
+___covrec_3C12EBD1C8541FDu
+___covrec_149078120EC96B3u
+___covrec_9DA5EC31D19C0CDBu
+___covrec_FA64106E652E5D8Au
+___covrec_3353A37ACA0D1B26u
+___covrec_2FB3ACACF40EE69Au
+___covrec_892CDB01C198025Cu
+___covrec_836644D36C460372u
+___covrec_7412F9A3ECCEB510u
+___covrec_3B60BCA4BCEE0F2Au
+___covrec_D817CA4A5B0AF34Du
+___covrec_B570958B421DB2Du
+___covrec_59A784C334B5342Du
+___covrec_E0F7AAF11277A69Eu
+___covrec_A4FD5213E3C7142Cu
+___covrec_1FD940571AD177FEu
+___covrec_A13D8116637D6966u
+___covrec_509F04167F4F40CBu
+___covrec_219EAB68FE4ADF87u
+___covrec_FCEC2EFDCDAA1EE4u
+___covrec_F2A1C7548E5EEDF4u
+___covrec_360B646D41C5DC10u
+___covrec_A553F1940B9899AAu
+___covrec_EDEA89B08FD9BC2Eu
+___covrec_181437D732F385E4u
+___covrec_C94050925C66A2u
+___covrec_795D8A984459A9EAu
+___covrec_34A1AA094F0A93C2u
+___covrec_44D129BD8092AB89u
+___covrec_F46C82ACBA5B369Du
+___covrec_5786C6D996CB56D2u
+___covrec_F723CD7789CB4026u
+___covrec_74F2A2DC3D7BD254u
+___covrec_1B0E20040FE7F877u
+___covrec_72EEA4AEF2FF05AAu
+___covrec_4FA33741C1FF8F89u
+___covrec_86A374D4DD9806C9u
+___covrec_A1CA79484BA87595u
+___covrec_B43621E77DABB8ECu
+___covrec_3E32B0ED7F3EA349u
+___covrec_52C48E4E5691996Bu
+___covrec_6098FB9B4D6A130Fu
+___covrec_8B3205BBD8AA88F2u
+___covrec_20888A213E0EA55Du
+___covrec_DCF5E2335BD175B0u
+___covrec_DE282EE41466E854u
+___covrec_21B7B08AE00EC894u
+___covrec_1D73D518E3D4FD46u
+___covrec_8079D0725629F8CBu
+___covrec_C69C90F89AD20635u
+___covrec_81AE0CEA343B107u
+___covrec_21B645194AB40760u
+___covrec_9A68A90D50A2945Au
+___covrec_98CAE799A11B70B2u
+___covrec_8F688A4584971826u
+___covrec_F170EF73B7DCE45Eu
+___covrec_F27F2DD43F0E6B3u
+___covrec_27BE3A2D7531EA91u
+___covrec_E8C4AE8322C5B12Bu
+___covrec_BE67ED15AD31AEC3u
+/tmp/ascript-release-4011/derived/Build/Intermediates.noindex/Pods.build/Release-iphoneos/AFNetworking.build/DerivedSources/
+AFNetworking_vers.c
+/tmp/ascript-release-4011/derived/Build/Intermediates.noindex/Pods.build/Release-iphoneos/AFNetworking.build/Objects-normal/arm64/AFNetworking_vers.o
+/tmp/ascript-release-4011/source/Pods/AFNetworking/UIKit+AFNetworking/
+AFAutoPurgingImageCache.m
+/tmp/ascript-release-4011/derived/Build/Intermediates.noindex/Pods.build/Release-iphoneos/AFNetworking.build/Objects-normal/arm64/AFAutoPurgingImageCache.o
+-[AFCachedImage initWithImage:identifier:]
+/tmp/ascript-release-4011/source/Pods/AFNetworking/AFNetworking/
+AFHTTPSessionManager.m
+/tmp/ascript-release-4011/derived/Build/Intermediates.noindex/Pods.build/Release-iphoneos/AFNetworking.build/Objects-normal/arm64/AFHTTPSessionManager.o
+/tmp/ascript-release-4011/source/Pods/AFNetworking/UIKit+AFNetworking/
+AFImageDownloader.m
+/tmp/ascript-release-4011/derived/Build/Intermediates.noindex/Pods.build/Release-iphoneos/AFNetworking.build/Objects-normal/arm64/AFImageDownloader.o
+/tmp/ascript-release-4011/source/Pods/AFNetworking/UIKit+AFNetworking/
+AFNetworkActivityIndicatorManager.m
+/tmp/ascript-release-4011/derived/Build/Intermediates.noindex/Pods.build/Release-iphoneos/AFNetworking.build/Objects-normal/arm64/AFNetworkActivityIndicatorManager.o
+/tmp/ascript-release-4011/source/Pods/Target Support Files/AFNetworking/
+AFNetworking-dummy.m
+/tmp/ascript-release-4011/derived/Build/Intermediates.noindex/Pods.build/Release-iphoneos/AFNetworking.build/Objects-normal/arm64/AFNetworking-dummy.o
+/tmp/ascript-release-4011/source/Pods/AFNetworking/AFNetworking/
+AFNetworkReachabilityManager.m
+/tmp/ascript-release-4011/derived/Build/Intermediates.noindex/Pods.build/Release-iphoneos/AFNetworking.build/Objects-normal/arm64/AFNetworkReachabilityManager.o
+/tmp/ascript-release-4011/source/Pods/AFNetworking/AFNetworking/
+AFSecurityPolicy.m
+/tmp/ascript-release-4011/derived/Build/Intermediates.noindex/Pods.build/Release-iphoneos/AFNetworking.build/Objects-normal/arm64/AFSecurityPolicy.o
+/tmp/ascript-release-4011/source/Pods/AFNetworking/AFNetworking/
+AFURLRequestSerialization.m
+/tmp/ascript-release-4011/derived/Build/Intermediates.noindex/Pods.build/Release-iphoneos/AFNetworking.build/Objects-normal/arm64/AFURLRequestSerialization.o
+/tmp/ascript-release-4011/source/Pods/AFNetworking/AFNetworking/
+AFURLResponseSerialization.m
+/tmp/ascript-release-4011/derived/Build/Intermediates.noindex/Pods.build/Release-iphoneos/AFNetworking.build/Objects-normal/arm64/AFURLResponseSerialization.o
+/tmp/ascript-release-4011/source/Pods/AFNetworking/AFNetworking/
+AFURLSessionManager.m
+/tmp/ascript-release-4011/derived/Build/Intermediates.noindex/Pods.build/Release-iphoneos/AFNetworking.build/Objects-normal/arm64/AFURLSessionManager.o
+/tmp/ascript-release-4011/source/Pods/AFNetworking/UIKit+AFNetworking/
+UIActivityIndicatorView+AFNetworking.m
+/tmp/ascript-release-4011/derived/Build/Intermediates.noindex/Pods.build/Release-iphoneos/AFNetworking.build/Objects-normal/arm64/UIActivityIndicatorView+AFNetworking.o
+/tmp/ascript-release-4011/source/Pods/AFNetworking/UIKit+AFNetworking/
+UIButton+AFNetworking.m
+/tmp/ascript-release-4011/derived/Build/Intermediates.noindex/Pods.build/Release-iphoneos/AFNetworking.build/Objects-normal/arm64/UIButton+AFNetworking.o
+/tmp/ascript-release-4011/source/Pods/AFNetworking/UIKit+AFNetworking/
+UIImageView+AFNetworking.m
+/tmp/ascript-release-4011/derived/Build/Intermediates.noindex/Pods.build/Release-iphoneos/AFNetworking.build/Objects-normal/arm64/UIImageView+AFNetworking.o
+/tmp/ascript-release-4011/source/Pods/AFNetworking/UIKit+AFNetworking/
+UIProgressView+AFNetworking.m
+/tmp/ascript-release-4011/derived/Build/Intermediates.noindex/Pods.build/Release-iphoneos/AFNetworking.build/Objects-normal/arm64/UIProgressView+AFNetworking.o
+/tmp/ascript-release-4011/source/Pods/AFNetworking/UIKit+AFNetworking/
+UIRefreshControl+AFNetworking.m
+/tmp/ascript-release-4011/derived/Build/Intermediates.noindex/Pods.build/Release-iphoneos/AFNetworking.build/Objects-normal/arm64/UIRefreshControl+AFNetworking.o
+/tmp/ascript-release-4011/source/Pods/AFNetworking/UIKit+AFNetworking/
+WKWebView+AFNetworking.m
+/tmp/ascript-release-4011/derived/Build/Intermediates.noindex/Pods.build/Release-iphoneos/AFNetworking.build/Objects-normal/arm64/WKWebView+AFNetworking.o
+/AppleInternal/Library/BuildRoots/4~CQHLugCT8LLpsvVwycED1RsXuO6umlnGyirvZdM/Library/Caches/com.apple.xbs/TemporaryDirectory.SGtlAl/Sources/clang_compiler_rt/compiler-rt/lib/profile/
+InstrProfiling.c
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.profile_ios.a(InstrProfiling.c.o)
+/AppleInternal/Library/BuildRoots/4~CQHLugCT8LLpsvVwycED1RsXuO6umlnGyirvZdM/Library/Caches/com.apple.xbs/TemporaryDirectory.SGtlAl/Sources/clang_compiler_rt/compiler-rt/lib/profile/
+InstrProfilingInternal.c
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.profile_ios.a(InstrProfilingInternal.c.o)
+/AppleInternal/Library/BuildRoots/4~CQHLugCT8LLpsvVwycED1RsXuO6umlnGyirvZdM/Library/Caches/com.apple.xbs/TemporaryDirectory.SGtlAl/Sources/clang_compiler_rt/compiler-rt/lib/profile/
+InstrProfilingValue.c
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.profile_ios.a(InstrProfilingValue.c.o)
+/AppleInternal/Library/BuildRoots/4~CQHLugCT8LLpsvVwycED1RsXuO6umlnGyirvZdM/Library/Caches/com.apple.xbs/TemporaryDirectory.SGtlAl/Sources/clang_compiler_rt/compiler-rt/lib/profile/
+InstrProfilingBuffer.c
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.profile_ios.a(InstrProfilingBuffer.c.o)
+/AppleInternal/Library/BuildRoots/4~CQHLugCT8LLpsvVwycED1RsXuO6umlnGyirvZdM/Library/Caches/com.apple.xbs/TemporaryDirectory.SGtlAl/Sources/clang_compiler_rt/compiler-rt/lib/profile/
+InstrProfilingFile.c
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.profile_ios.a(InstrProfilingFile.c.o)
+/AppleInternal/Library/BuildRoots/4~CQHLugCT8LLpsvVwycED1RsXuO6umlnGyirvZdM/Library/Caches/com.apple.xbs/TemporaryDirectory.SGtlAl/Sources/clang_compiler_rt/compiler-rt/lib/profile/
+InstrProfilingMerge.c
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.profile_ios.a(InstrProfilingMerge.c.o)
+/AppleInternal/Library/BuildRoots/4~CQHLugCT8LLpsvVwycED1RsXuO6umlnGyirvZdM/Library/Caches/com.apple.xbs/TemporaryDirectory.SGtlAl/Sources/clang_compiler_rt/compiler-rt/lib/profile/
+InstrProfilingMergeFile.c
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.profile_ios.a(InstrProfilingMergeFile.c.o)
+/AppleInternal/Library/BuildRoots/4~CQHLugCT8LLpsvVwycED1RsXuO6umlnGyirvZdM/Library/Caches/com.apple.xbs/TemporaryDirectory.SGtlAl/Sources/clang_compiler_rt/compiler-rt/lib/profile/
+InstrProfilingWriter.c
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.profile_ios.a(InstrProfilingWriter.c.o)
+/AppleInternal/Library/BuildRoots/4~CQHLugCT8LLpsvVwycED1RsXuO6umlnGyirvZdM/Library/Caches/com.apple.xbs/TemporaryDirectory.SGtlAl/Sources/clang_compiler_rt/compiler-rt/lib/profile/
+InstrProfilingPlatformDarwin.c
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.profile_ios.a(InstrProfilingPlatformDarwin.c.o)
+/AppleInternal/Library/BuildRoots/4~CQHLugCT8LLpsvVwycED1RsXuO6umlnGyirvZdM/Library/Caches/com.apple.xbs/TemporaryDirectory.SGtlAl/Sources/clang_compiler_rt/compiler-rt/lib/profile/
+InstrProfilingRuntime.cpp
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.profile_ios.a(InstrProfilingRuntime.cpp.o)
+/AppleInternal/Library/BuildRoots/4~CQHLugCT8LLpsvVwycED1RsXuO6umlnGyirvZdM/Library/Caches/com.apple.xbs/TemporaryDirectory.SGtlAl/Sources/clang_compiler_rt/compiler-rt/lib/profile/
+InstrProfilingUtil.c
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.profile_ios.a(InstrProfilingUtil.c.o)
+com.alamofire.AFNetworking
+WJ34MKGGVD
+FwCdd#M
+.x:."5K
+Z1nRGGYh
+]nd;E.
+=[ KHy
+com.alamofire.AFNetworking
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.alamofire.AFNetworking
+WJ34MKGGVD
+DWX!iRC,
+	Hlnoq
+*|5EkI
+q1`5Te
+,t2[Zg
+>=8*OC
+2$lG b
+;|D#8W
+vZ(>+G>E
+Vh_!3^
+PY#wm/
++nn;2P
+5D+r>,
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		3fEMgPo+PW51rV04T7l4o4jNOvo=
+		</data>
+		<data>
+		a+nMUuClqf7PWqWDeyz0bAvadIs=
+		</data>
+	</array>
+</dict>
+</plist>

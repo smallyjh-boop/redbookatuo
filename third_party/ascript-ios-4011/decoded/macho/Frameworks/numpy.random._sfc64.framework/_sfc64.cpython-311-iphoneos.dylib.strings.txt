@@ -1,0 +1,588 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__cstring
+__TEXT
+__const
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__data
+__DATA
+__common
+__DATA
+__DATA
+__LINKEDIT
+numpy/random/_sfc64.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+T	 C)(y
+	 C) y
+_sfc64
+loader
+__loader__
+origin
+__file__
+parent
+__package__
+submodule_search_locations
+__path__
+Interpreter change detected - this module can only be loaded into one interpreter per process.
+Module '_sfc64' has already been imported. Re-initialisation is not supported.
+builtins
+cython_runtime
+__builtins__
+numpy.random._sfc64
+init numpy.random._sfc64
+_sfc64.pyx
+<stringsource>
+compile time Python version %d.%d of module '%.100s' %s runtime version %d.%d
+does not match
+numpy.core.multiarray failed to import (auto-generated because you didn't call 'numpy.import_array()' after cimporting numpy; use '<void>numpy._import_array' to disable if you are certain you don't need it).
+numpy.core._multiarray_umath
+_ARRAY_API
+_ARRAY_API not found
+_ARRAY_API is not PyCapsule object
+_ARRAY_API is NULL pointer
+module compiled against ABI version 0x%x but this version of numpy is 0x%x
+module compiled against API version 0x%x but this version of numpy is 0x%x . Check the section C-API incompatibility at the Troubleshooting ImportError section at https://numpy.org/devdocs/user/troubleshooting-importerror.html#c-api-incompatibility for indications on how to solve this problem .
+FATAL: module compiled as unknown endian
+FATAL: module compiled as little endian, but detected different endianness at runtime
+name '%U' is not defined
+numpy.random.bit_generator
+BitGenerator
+%.200s.%.200s is not a type object
+%.200s.%.200s size changed, may indicate binary incompatibility. Expected %zd from C header, got %zd from PyObject
+%s.%s size changed, may indicate binary incompatibility. Expected %zd from C header, got %zd from PyObject
+numpy.random._sfc64.SFC64
+    SFC64(seed=None)
+    BitGenerator for Chris Doty-Humphrey's Small Fast Chaotic PRNG.
+    Parameters
+    ----------
+    seed : {None, int, array_like[ints], SeedSequence}, optional
+        A seed to initialize the `BitGenerator`. If None, then fresh,
+        unpredictable entropy will be pulled from the OS. If an ``int`` or
+        ``array_like[ints]`` is passed, then it will be passed to
+        `SeedSequence` to derive the initial `BitGenerator` state. One may also
+        pass in a `SeedSequence` instance.
+    Notes
+    -----
+    ``SFC64`` is a 256-bit implementation of Chris Doty-Humphrey's Small Fast
+    Chaotic PRNG ([1]_). ``SFC64`` has a few different cycles that one might be
+    on, depending on the seed; the expected period will be about
+    :math:`2^{255}` ([2]_). ``SFC64`` incorporates a 64-bit counter which means
+    that the absolute minimum cycle length is :math:`2^{64}` and that distinct
+    seeds will not run into each other for at least :math:`2^{64}` iterations.
+    ``SFC64`` provides a capsule containing function pointers that produce
+    doubles, and unsigned 32 and 64- bit integers. These are not
+    directly consumable in Python and must be consumed by a ``Generator``
+    or similar object that supports low-level access.
+    **State and Seeding**
+    The ``SFC64`` state vector consists of 4 unsigned 64-bit values. The last
+    is a 64-bit counter that increments by 1 each iteration.
+    The input seed is processed by `SeedSequence` to generate the first
+    3 values, then the ``SFC64`` algorithm is iterated a small number of times
+    to mix.
+    **Compatibility Guarantee**
+    ``SFC64`` makes a guarantee that a fixed seed will always produce the same
+    random integer stream.
+    References
+    ----------
+    .. [1] `"PractRand"
+            <http://pracrand.sourceforge.net/RNG_engines.txt>`_
+    .. [2] `"Random Invertible Mapping Statistics"
+            <http://www.pcg-random.org/posts/random-invertible-mapping-statistics.html>`_
+at least
+at most
+exactly
+%.200s() takes %.8s %zd positional argument%.1s (%zd given)
+%.200s() keywords must be strings
+%s() got an unexpected keyword argument '%U'
+numpy.random._sfc64.SFC64.__reduce_cython__
+instance exception may not have a separate value
+calling %R should have returned an instance of BaseException, not %R
+raise: exception class must be a subclass of BaseException
+numpy.random._sfc64.SFC64.__setstate_cython__
+%s() got multiple values for keyword argument '%U'
+        Get or set the PRNG state
+        Returns
+        -------
+        state : dict
+            Dictionary containing the information required to describe the
+            state of the PRNG
+        
+numpy.random._sfc64.SFC64.state.__get__
+ while calling a Python object
+NULL result without error in PyObject_Call
+__del__
+numpy.random._sfc64.SFC64.state.__set__
+'%.200s' object does not support slice %.10s
+assignment
+value too large to convert to int
+an integer is required
+__int__ returned non-int (type %.200s).  The ability to return an instance of a strict subclass of int is deprecated, and may be removed in a future version of Python.
+__%.4s__ returned non-%.4s (type %.200s)
+value too large to convert to uint32_t
+can't convert negative value to uint32_t
+numpy.random._sfc64.SFC64.__init__
+Missing type object
+Cannot convert %.200s to %.200s
+base class '%.200s' is not a heap type
+extension type '%.200s' has no __dict__ slot, but base type '%.200s' has: either add 'cdef dict __dict__' to the extension type or add '__slots__ = [...]' to the base type
+multiple bases have vtable conflict: '%.200s' and '%.200s'
+invalid vtable found for imported type
+Unable to initialize pickling for %.200s
+flatiter
+broadcast
+ndarray
+generic
+number
+integer
+signedinteger
+unsignedinteger
+inexact
+floating
+complexfloating
+flexible
+character
+SeedSequence
+SeedlessSequence
+numpy.random._common
+POISSON_LAM_MAX
+double
+LEGACY_POISSON_LAM_MAX
+MAXSIZE
+uint64_t
+__pyx_capi__
+%.200s does not export expected C variable %.200s
+C variable %.200s.%.200s has wrong signature (expected %.500s, got %.500s)
+%s (%s:%d)
+numpy/random/_sfc64.cpython-311-iphoneos.dylib.p/numpy/random/_sfc64.pyx.c
+ImportError
+TypeError
+ValueError
+__all__
+bit_generator
+__class__
+cline_in_traceback
+disable
+enable
+format
+generate_state
+__getstate__
+has_uint32
+__import__
+_initializing
+isenabled
+__main__
+__name__
+numpy.core.multiarray failed to import
+numpy.core.umath failed to import
+__pyx_state
+__pyx_vtable__
+__reduce__
+__reduce_ex__
+self._bitgen cannot be converted to a Python object for pickling
+__setstate__
+__spec__
+state must be a dict
+state must be for a {0} RNG
+__test__
+uint64
+uinteger
+__reduce_cython__
+__setstate_cython__
+__init__
+pXRBRFT
+>@_PyBaseObject_Type
+@_PyCFunction_Type
+@_PyCapsule_Type
+@_PyDict_Type
+@_PyExc_AttributeError
+@_PyExc_DeprecationWarning
+@_PyExc_ImportError
+@_PyExc_KeyError
+@_PyExc_NameError
+@_PyExc_NotImplementedError
+@_PyExc_OverflowError
+@_PyExc_RuntimeError
+@_PyExc_SystemError
+@_PyExc_TypeError
+@_PyExc_ValueError
+@_PyLong_Type
+@_PyMethod_Type
+@_PyObject_GenericGetAttr
+@_PyUnicode_Type
+@_Py_Version
+@__Py_FalseStruct
+@__Py_NoneStruct
+@__Py_TrueStruct
+@___stack_chk_guard
+@dyld_stub_binder
+>@_PyBytes_FromStringAndSize
+>@_PyCapsule_GetName
+>@_PyCapsule_GetPointer
+>@_PyCapsule_IsValid
+>@_PyCapsule_New
+>@_PyCode_NewEmpty
+>@_PyDict_DelItem
+>@_PyDict_GetItemString
+>@_PyDict_GetItemWithError
+>@_PyDict_New
+>@_PyDict_Next
+>@_PyDict_SetItem
+>@_PyDict_SetItemString
+>@_PyDict_Size
+>@_PyErr_Clear
+>@_PyErr_ExceptionMatches
+>@_PyErr_Format
+>@_PyErr_GivenExceptionMatches
+>@_PyErr_Occurred
+>@_PyErr_SetObject
+>@_PyErr_SetString
+>@_PyErr_WarnEx
+>@_PyErr_WarnFormat
+>@_PyFrame_New
+>@_PyGC_Disable
+>@_PyGC_Enable
+>@_PyImport_AddModule
+>@_PyImport_GetModule
+>@_PyImport_GetModuleDict
+>@_PyImport_ImportModule
+>@_PyImport_ImportModuleLevelObject
+>@_PyInterpreterState_GetID
+>@_PyList_New
+>@_PyLong_AsLong
+>@_PyLong_AsUnsignedLong
+>@_PyLong_FromLong
+>@_PyMem_Malloc
+>@_PyMem_Realloc
+>@_PyModuleDef_Init
+>@_PyModule_GetDict
+>@_PyModule_GetName
+>@_PyModule_NewObject
+>@_PyOS_snprintf
+>@_PyObject_Call
+>@_PyObject_GetAttr
+>@_PyObject_GetAttrString
+>@_PyObject_GetItem
+>@_PyObject_Hash
+>@_PyObject_IsSubclass
+>@_PyObject_IsTrue
+>@_PyObject_Not
+>@_PyObject_RichCompare
+>@_PyObject_RichCompareBool
+>@_PyObject_SetAttr
+>@_PyObject_SetAttrString
+>@_PyObject_VectorcallDict
+>@_PySlice_New
+>@_PyThreadState_Get
+>@_PyTraceBack_Here
+>@_PyTuple_New
+>@_PyTuple_Pack
+>@_PyType_IsSubtype
+>@_PyType_Modified
+>@_PyType_Ready
+>@_PyUnicode_AsUTF8
+>@_PyUnicode_Compare
+>@_PyUnicode_Decode
+>@_PyUnicode_FromFormat
+>@_PyUnicode_FromStringAndSize
+>@_PyUnicode_InternFromString
+>@_PyVectorcall_Function
+>@_Py_EnterRecursiveCall
+>@_Py_LeaveRecursiveCall
+>@__PyDict_GetItem_KnownHash
+>@__PyObject_GenericGetAttrWithDict
+>@__PyObject_GetDictPtr
+>@__PyThreadState_UncheckedGet
+>@__PyType_Lookup
+>@__PyUnicode_Ready
+>@__Py_Dealloc
+@___stack_chk_fail
+@_free
+@_malloc
+@_memcmp
+_PyInit__sfc64
+_PyInit__sfc64
+_PyBaseObject_Type
+_PyBytes_FromStringAndSize
+_PyCFunction_Type
+_PyCapsule_GetName
+_PyCapsule_GetPointer
+_PyCapsule_IsValid
+_PyCapsule_New
+_PyCapsule_Type
+_PyCode_NewEmpty
+_PyDict_DelItem
+_PyDict_GetItemString
+_PyDict_GetItemWithError
+_PyDict_New
+_PyDict_Next
+_PyDict_SetItem
+_PyDict_SetItemString
+_PyDict_Size
+_PyDict_Type
+_PyErr_Clear
+_PyErr_ExceptionMatches
+_PyErr_Format
+_PyErr_GivenExceptionMatches
+_PyErr_Occurred
+_PyErr_SetObject
+_PyErr_SetString
+_PyErr_WarnEx
+_PyErr_WarnFormat
+_PyExc_AttributeError
+_PyExc_DeprecationWarning
+_PyExc_ImportError
+_PyExc_KeyError
+_PyExc_NameError
+_PyExc_NotImplementedError
+_PyExc_OverflowError
+_PyExc_RuntimeError
+_PyExc_SystemError
+_PyExc_TypeError
+_PyExc_ValueError
+_PyFrame_New
+_PyGC_Disable
+_PyGC_Enable
+_PyImport_AddModule
+_PyImport_GetModule
+_PyImport_GetModuleDict
+_PyImport_ImportModule
+_PyImport_ImportModuleLevelObject
+_PyInterpreterState_GetID
+_PyList_New
+_PyLong_AsLong
+_PyLong_AsUnsignedLong
+_PyLong_FromLong
+_PyLong_Type
+_PyMem_Malloc
+_PyMem_Realloc
+_PyMethod_Type
+_PyModuleDef_Init
+_PyModule_GetDict
+_PyModule_GetName
+_PyModule_NewObject
+_PyOS_snprintf
+_PyObject_Call
+_PyObject_GenericGetAttr
+_PyObject_GetAttr
+_PyObject_GetAttrString
+_PyObject_GetItem
+_PyObject_Hash
+_PyObject_IsSubclass
+_PyObject_IsTrue
+_PyObject_Not
+_PyObject_RichCompare
+_PyObject_RichCompareBool
+_PyObject_SetAttr
+_PyObject_SetAttrString
+_PyObject_VectorcallDict
+_PySlice_New
+_PyThreadState_Get
+_PyTraceBack_Here
+_PyTuple_New
+_PyTuple_Pack
+_PyType_IsSubtype
+_PyType_Modified
+_PyType_Ready
+_PyUnicode_AsUTF8
+_PyUnicode_Compare
+_PyUnicode_Decode
+_PyUnicode_FromFormat
+_PyUnicode_FromStringAndSize
+_PyUnicode_InternFromString
+_PyUnicode_Type
+_PyVectorcall_Function
+_Py_EnterRecursiveCall
+_Py_LeaveRecursiveCall
+_Py_Version
+__PyDict_GetItem_KnownHash
+__PyObject_GenericGetAttrWithDict
+__PyObject_GetDictPtr
+__PyThreadState_UncheckedGet
+__PyType_Lookup
+__PyUnicode_Ready
+__Py_Dealloc
+__Py_FalseStruct
+__Py_NoneStruct
+__Py_TrueStruct
+___stack_chk_fail
+___stack_chk_guard
+_malloc
+_memcmp
+dyld_stub_binder
+___pyx_pymod_create
+___pyx_pymod_exec__sfc64
+___Pyx_InitCachedConstants
+___Pyx_modinit_type_init_code
+___Pyx_modinit_type_import_code
+___Pyx_modinit_variable_import_code
+___Pyx_ImportDottedModule
+___Pyx_AddTraceback
+___Pyx_GetBuiltinName
+___Pyx_PyObject_GetAttrStrNoError
+___Pyx_PyObject_GetAttrStr_ClearAttributeError
+___Pyx_ImportType_3_0_4
+___pyx_f_5numpy_6random_6_sfc64_5SFC64__reset_state_variables
+___pyx_tp_traverse_5numpy_6random_6_sfc64_SFC64
+___pyx_tp_clear_5numpy_6random_6_sfc64_SFC64
+___pyx_pw_5numpy_6random_6_sfc64_5SFC64_1__init__
+___pyx_tp_new_5numpy_6random_6_sfc64_SFC64
+___Pyx_call_next_tp_traverse
+___Pyx_call_next_tp_clear
+___pyx_pw_5numpy_6random_6_sfc64_5SFC64_3__reduce_cython__
+___pyx_pw_5numpy_6random_6_sfc64_5SFC64_5__setstate_cython__
+___Pyx_CheckKeywordStrings
+___Pyx_Raise
+___Pyx_ParseOptionalKeywords
+___pyx_getprop_5numpy_6random_6_sfc64_5SFC64_state
+___pyx_setprop_5numpy_6random_6_sfc64_5SFC64_state
+___Pyx__GetModuleGlobalName
+___Pyx_PyObject_FastCallDict
+___Pyx_PyDict_GetItem
+___Pyx_PyInt_As_int
+___Pyx_PyInt_As_uint32_t
+___Pyx_PyNumber_IntOrLong
+___Pyx_PyNumber_IntOrLongWrongResultType
+___pyx_f_5numpy_6random_6_sfc64_sfc64_uint64
+___pyx_f_5numpy_6random_6_sfc64_sfc64_uint32
+___pyx_f_5numpy_6random_6_sfc64_sfc64_double
+___Pyx_PyDict_GetItemStr
+___Pyx_GetVtable
+___Pyx_setup_reduce_is_named
+___Pyx_ImportVoidPtr_3_0_4
+_sfc64_set_seed
+_sfc64_get_state
+_sfc64_set_state
+___pyx_k_ImportError
+___pyx_k_SFC64
+___pyx_k_TypeError
+___pyx_k_ValueError
+___pyx_k__8
+___pyx_k__9
+___pyx_k_all
+___pyx_k_bit_generator
+___pyx_k_class
+___pyx_k_cline_in_traceback
+___pyx_k_disable
+___pyx_k_empty
+___pyx_k_enable
+___pyx_k_format
+___pyx_k_gc
+___pyx_k_generate_state
+___pyx_k_get
+___pyx_k_getstate
+___pyx_k_has_uint32
+___pyx_k_import
+___pyx_k_initializing
+___pyx_k_isenabled
+___pyx_k_main
+___pyx_k_name
+___pyx_k_np
+___pyx_k_numpy_core_multiarray_failed_to
+___pyx_k_numpy_core_umath_failed_to_impor
+___pyx_k_pyx_state
+___pyx_k_pyx_vtable
+___pyx_k_reduce
+___pyx_k_reduce_ex
+___pyx_k_seed
+___pyx_k_self__bitgen_cannot_be_converted
+___pyx_k_setstate
+___pyx_k_spec
+___pyx_k_state_must_be_a_dict
+___pyx_k_state_must_be_for_a_0_RNG
+___pyx_k_test
+___pyx_k_uint64
+___pyx_k_uinteger
+__dyld_private
+___pyx_moduledef
+___pyx_moduledef_slots
+___Pyx_check_single_interpreter.main_interpreter_id
+___pyx_type_5numpy_6random_6_sfc64_SFC64
+___pyx_methods_5numpy_6random_6_sfc64_SFC64
+___pyx_getsets_5numpy_6random_6_sfc64_SFC64
+___pyx_module_is_main_numpy__random___sfc64
+___pyx_methods
+__MergedGlobals
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/random/_sfc64.cpython-311-iphoneos.dylib.p/numpy/random/
+_sfc64.pyx.c
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/random/_sfc64.cpython-311-iphoneos.dylib.p/meson-generated_numpy_random__sfc64.pyx.c.o
+___pyx_pymod_create
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/../../numpy/random/src/sfc64/
+sfc64.c
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/random/_sfc64.cpython-311-iphoneos.dylib.p/src_sfc64_sfc64.c.o
+com.aojoy.ascript.ios.numpy.random.-sfc64
+WJ34MKGGVD
+c5'=u)
+wqjF`.5
+)com.aojoy.ascript.ios.numpy.random.-sfc64
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.numpy.random.-sfc64
+WJ34MKGGVD
+\VOt S
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		In/2fSQoh6A4SBBm99eKeavFzlk=
+		</data>
+		<data>
+		wb8OWWKkHS4S+u+BD6ATnFX2OWk=
+		</data>
+	</array>
+</dict>
+</plist>

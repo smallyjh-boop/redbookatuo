@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>边缘检测</title>
+    <script>
+        (function () {
+            try {
+                var t = window.parent.document.documentElement.getAttribute('data-theme');
+                if (t) document.documentElement.setAttribute('data-theme', t);
+            } catch (e) { }
+        })();
+    </script>
+    <link rel="stylesheet" href="/static/libs/bootstrap/css/bootstrap.min.css" crossorigin="anonymous">
+    <link rel="stylesheet" href="/static/libs/bootstrap-icons/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="/static/libs/quickwebsite/quick-website.css" crossorigin="anonymous">
+    <link href="/static/libs/jquery-menu/jquery.contextMenu.min.css" rel="stylesheet" type="text/css">
+
+    <script src="/static/libs/jquery/jquery.min.js"></script>
+    <script src="/static/libs/jquery-menu/jquery.contextMenu.js"></script>
+    <script src="/static/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+    <style>
+        ::-webkit-scrollbar { width: 4px; height: 4px; }
+        ::-webkit-scrollbar-thumb { background: var(--divider-color); border-radius: 2px; }
+        body, html { height: 100vh; margin: 0; font-size: 13px; overflow: hidden; background: var(--background-color); color: var(--normal-text-color); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+        .main-layout { display: flex; height: 100vh; width: 100%; }
+        .interaction-panel { width: 50%; display: flex; flex-direction: column; border-right: 1px solid var(--divider-color); background: var(--background-color-highlight); overflow: hidden; }
+        .code-panel { width: 50%; display: flex; flex-direction: column; background: var(--background-color); }
+        .module-header { height: 28px; padding: 0 10px; background: var(--background-color-highlight); color: var(--normal-text-color); font-size: 11px; font-weight: bold; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--divider-color); text-transform: uppercase; letter-spacing: 0.3px; flex-shrink: 0; }
+        .config-area { flex: 0 0 auto; padding: 8px 10px; background: var(--background-color-highlight); border-bottom: 1px solid var(--divider-color); overflow-y: auto; max-height: 55vh; }
+        .config-item { display: flex; align-items: center; margin-bottom: 6px; gap: 8px; }
+        .config-label { flex: 0 0 72px; color: var(--normal-text-color); font-size: 12px; white-space: nowrap; }
+        .config-control-wrap { flex: 1; display: flex; align-items: center; gap: 4px; }
+        .form-control-vs { flex: 1; background: var(--input-bg-color); border: 1px solid var(--divider-color); color: var(--normal-text-color); font-size: 12px; padding: 3px 8px; border-radius: 3px; height: 26px; outline: none; }
+        .form-control-vs:focus { border-color: #007acc; }
+        select.form-control-vs { appearance: auto; }
+        .btn-vsc { background: #007acc; color: #fff; border: none; font-size: 12px; padding: 4px 12px; border-radius: 3px; cursor: pointer; height: 28px; display: flex; align-items: center; justify-content: center; }
+        .btn-vsc:hover { background: #005a9e; color: #fff; }
+        .btn-vsc-outline { background: transparent; color: var(--normal-text-color); border: 1px solid var(--divider-color); font-size: 11px; padding: 2px 8px; border-radius: 3px; cursor: pointer; }
+        .btn-vsc-outline:hover { border-color: #007acc; color: #007acc; }
+        .btn-del-mini { cursor: pointer; color: var(--normal-text-color); opacity: 0.5; }
+        .btn-del-mini:hover { opacity: 1; color: #f25767; }
+        .result-panel { flex: 1; display: flex; flex-direction: column; min-height: 0; }
+        .results-list { flex: 1; overflow-y: auto; background: var(--background-color); }
+        .res-item { padding: 5px 10px; border-bottom: 1px solid var(--divider-color); font-size: 11px; color: var(--normal-text-color); cursor: pointer; display: flex; align-items: center; gap: 6px; }
+        .res-item:hover { background: var(--background-color-highlight-hover); }
+        .res-item .res-text { flex: 1; font-weight: bold; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .res-item .res-pos { font-size: 10px; opacity: 0.5; font-family: Consolas, monospace; flex-shrink: 0; }
+        .res-item .res-type { font-size: 9px; color: #007acc; flex-shrink: 0; padding: 1px 4px; border: 1px solid #007acc; border-radius: 2px; }
+        .code-display { flex: 1; padding: 12px; font-family: Consolas, monospace; color: var(--normal-text-color); font-size: 13px; line-height: 1.6; overflow-y: auto; white-space: pre-wrap; word-break: break-all; background: var(--background-color); }
+        .empty-hint { text-align: center; opacity: 0.3; margin-top: 20px; font-size: 12px; }
+        .section-title { font-size: 10px; opacity: 0.4; text-transform: uppercase; letter-spacing: 0.5px; margin: 4px 0 2px; }
+    </style>
+</head>
+
+<body>
+    <div class="main-layout">
+        <div class="interaction-panel">
+            <div class="module-header">配置参数</div>
+            <div class="config-area">
+                <div class="config-item">
+                    <span class="config-label">检测算法</span>
+                    <div class="config-control-wrap">
+                        <select id="cfg_algo" class="form-control-vs">
+                            <option value="canny" selected>Canny — 经典双阈值</option>
+                            <option value="sobel">Sobel — 方向梯度</option>
+                            <option value="laplacian">Laplacian — 二阶导数</option>
+                            <option value="adaptive">自适应阈值 — 局部二值化</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Canny params -->
+                <div class="config-item algo-canny">
+                    <span class="config-label">低阈值</span>
+                    <div class="config-control-wrap">
+                        <input type="number" id="cfg_low" class="form-control-vs" value="50" min="0" max="500" style="flex:1;">
+                        <span class="config-label" style="flex:0 0 50px; text-align:right;">高阈值</span>
+                        <input type="number" id="cfg_high" class="form-control-vs" value="150" min="0" max="500" style="flex:1;">
+                    </div>
+                </div>
+
+                <!-- Sobel params -->
+                <div class="config-item algo-sobel" style="display:none;">
+                    <span class="config-label">核大小</span>
+                    <div class="config-control-wrap">
+                        <select id="cfg_sobel_ksize" class="form-control-vs">
+                            <option value="3" selected>3</option>
+                            <option value="5">5</option>
+                            <option value="7">7</option>
+                        </select>
+                        <span class="config-label" style="flex:0 0 50px; text-align:right;">方向</span>
+                        <select id="cfg_sobel_dir" class="form-control-vs">
+                            <option value="xy" selected>X+Y 合并</option>
+                            <option value="x">仅 X 方向</option>
+                            <option value="y">仅 Y 方向</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Adaptive params -->
+                <div class="config-item algo-adaptive" style="display:none;">
+                    <span class="config-label">块大小</span>
+                    <div class="config-control-wrap">
+                        <input type="number" id="cfg_block" class="form-control-vs" value="11" min="3" max="99" step="2" style="flex:1;">
+                        <span class="config-label" style="flex:0 0 50px; text-align:right;">偏移量</span>
+                        <input type="number" id="cfg_c" class="form-control-vs" value="2" min="-50" max="50" style="flex:1;">
+                    </div>
+                </div>
+
+                <div class="section-title">预处理</div>
+                <div class="config-item">
+                    <span class="config-label">高斯模糊</span>
+                    <div class="config-control-wrap">
+                        <select id="cfg_blur" class="form-control-vs">
+                            <option value="0">关闭</option>
+                            <option value="3" selected>3x3 轻度去噪</option>
+                            <option value="5">5x5 中度去噪</option>
+                            <option value="7">7x7 强力去噪</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="section-title">轮廓过滤</div>
+                <div class="config-item">
+                    <span class="config-label">轮廓模式</span>
+                    <div class="config-control-wrap">
+                        <select id="cfg_retr" class="form-control-vs">
+                            <option value="external" selected>仅外轮廓</option>
+                            <option value="list">所有轮廓</option>
+                            <option value="tree">层级树</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="config-item">
+                    <span class="config-label">面积范围</span>
+                    <div class="config-control-wrap">
+                        <input type="number" id="cfg_area_min" class="form-control-vs" value="100" min="0" placeholder="最小" style="flex:1;">
+                        <span style="opacity:0.3;">~</span>
+                        <input type="number" id="cfg_area_max" class="form-control-vs" value="" min="0" placeholder="最大(空=不限)" style="flex:1;">
+                    </div>
+                </div>
+                <div class="config-item">
+                    <span class="config-label">宽高范围</span>
+                    <div class="config-control-wrap">
+                        <input type="number" id="cfg_w_min" class="form-control-vs" value="0" placeholder="宽min" style="flex:1;">
+                        <span style="opacity:0.3;">~</span>
+                        <input type="number" id="cfg_w_max" class="form-control-vs" value="" placeholder="宽max" style="flex:1;">
+                        <span style="opacity:0.3; margin:0 2px;">|</span>
+                        <input type="number" id="cfg_h_min" class="form-control-vs" value="0" placeholder="高min" style="flex:1;">
+                        <span style="opacity:0.3;">~</span>
+                        <input type="number" id="cfg_h_max" class="form-control-vs" value="" placeholder="高max" style="flex:1;">
+                    </div>
+                </div>
+
+                <div class="section-title">输出</div>
+                <div class="config-item">
+                    <span class="config-label">轮廓近似</span>
+                    <div class="config-control-wrap">
+                        <select id="cfg_approx" class="form-control-vs" style="flex:1;">
+                            <option value="0" selected>关闭</option>
+                            <option value="0.02">轻度简化 (2%)</option>
+                            <option value="0.04">中度简化 (4%)</option>
+                            <option value="0.08">强力简化 (8%)</option>
+                        </select>
+                        <span class="config-label" style="flex:0 0 50px; text-align:right;">识别形状</span>
+                        <select id="cfg_shape" class="form-control-vs" style="flex:0 0 auto; width:auto;">
+                            <option value="0">关闭</option>
+                            <option value="1" selected>开启</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div style="display: flex; gap: 6px; margin-top: 6px;">
+                    <button class="btn-vsc" style="flex: 1;" id="btn_test">
+                        <span id="btn_test_content"><i class="bi bi-play-fill" style="margin-right:4px;"></i>测试检测</span>
+                    </button>
+                    <button class="btn-vsc-outline" style="display:none; flex: 1; height: 28px;" id="btn_submit">
+                        <i class="bi bi-plus" style="margin-right:2px;"></i>添加至GP
+                    </button>
+                </div>
+            </div>
+
+            <div class="result-panel">
+                <div class="module-header">
+                    <div>检测结果 <span style="opacity:0.5; margin-left:4px;" id="res_count">0</span></div>
+                    <i class="bi bi-trash btn-del-mini" id="btn_clear_res" title="清空"></i>
+                </div>
+                <div class="results-list" id="res_list">
+                    <div class="empty-hint">调整参数后点击测试</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-panel">
+            <div class="module-header">
+                <span>代码预览</span>
+                <button class="btn-vsc-outline" id="btn_copy" style="font-size:10px; padding:1px 6px;">
+                    <i class="bi bi-clipboard" style="margin-right:3px;"></i>COPY
+                </button>
+            </div>
+            <div class="code-display" id="code_display"></div>
+        </div>
+    </div>
+
+    <script src="./gpapi.js"></script>
+    <script>
+        (function () {
+            try {
+                new MutationObserver(function () {
+                    var t = window.parent.document.documentElement.getAttribute('data-theme');
+                    if (t) document.documentElement.setAttribute('data-theme', t);
+                }).observe(window.parent.document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+            } catch (e) { }
+        })();
+    </script>
+</body>
+
+</html>

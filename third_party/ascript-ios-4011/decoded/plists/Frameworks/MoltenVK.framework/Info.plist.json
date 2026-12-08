@@ -1,0 +1,29 @@
+{
+ "BuildMachineOSBuild": "23H124",
+ "CFBundleDevelopmentRegion": "en",
+ "CFBundleExecutable": "MoltenVK",
+ "CFBundleIdentifier": "com.moltenvk.framework",
+ "CFBundleInfoDictionaryVersion": "6.0",
+ "CFBundleName": "MoltenVK",
+ "CFBundlePackageType": "FMWK",
+ "CFBundleShortVersionString": "1.2.11",
+ "CFBundleSupportedPlatforms": [
+  "iPhoneOS"
+ ],
+ "CFBundleVersion": "1.2.11",
+ "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+ "DTPlatformBuild": "21F77",
+ "DTPlatformName": "iphoneos",
+ "DTPlatformVersion": "17.5",
+ "DTSDKBuild": "21F77",
+ "DTSDKName": "iphoneos17.5",
+ "DTXcode": "1540",
+ "DTXcodeBuild": "15F31d",
+ "MinimumOSVersion": "13.0",
+ "UIDeviceFamily": [
+  1
+ ],
+ "UIRequiredDeviceCapabilities": [
+  "arm64"
+ ]
+}

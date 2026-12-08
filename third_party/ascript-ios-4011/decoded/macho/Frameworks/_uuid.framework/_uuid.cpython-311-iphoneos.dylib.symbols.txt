@@ -1,0 +1,15 @@
+0000000000007e34 T _PyInit__uuid
+                 U _PyModuleDef_Init
+                 U _PyModule_AddIntConstant
+                 U __Py_BuildValue_SizeT
+                 U __Py_NoneStruct
+                 U ___stack_chk_fail
+                 U ___stack_chk_guard
+0000000000008040 d __dyld_private
+0000000000007e40 t _py_uuid_generate_time_safe
+0000000000007eb8 t _uuid_exec
+                 U _uuid_generate_time
+00000000000080b0 d _uuid_methods
+00000000000080f0 d _uuid_slots
+0000000000008048 d _uuidmodule
+                 U dyld_stub_binder

@@ -1,0 +1,170 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__const
+__TEXT
+__cstring
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__data
+__DATA
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-cpython-311/PIL/_imagingtk.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+PyImagingPhoto
+PyImagingPhotoGet
+Tcl_CreateCommand
+Tcl_AppendResult
+Tk_PhotoGetImage
+Tk_FindPhoto
+Tk_PhotoPutBlock_Panic
+Tk_PhotoPutBlock
+Tk_PhotoSetSize
+PIL._tkinter_finder
+TKINTER_LIB
+Cannot dlopen tkinter module file
+usage: 
+ destPhoto srcImage
+destination photo must exist
+bad name
+bad display memory
+Bad mode
+ srcPhoto destImage
+source photo must exist
+_imagingtk
+tkinit
+>@_PyExc_RuntimeError
+@__Py_NoneStruct
+@dyld_stub_binder
+>@_PyArg_ParseTuple
+q >@_PyBytes_AsString
+q(>@_PyErr_Clear
+q0>@_PyErr_SetString
+q8>@_PyImport_ImportModule
+q@>@_PyLong_AsVoidPtr
+qH>@_PyModule_Create2
+qP>@_PyObject_GetAttrString
+qX>@_PyUnicode_EncodeFSDefault
+q`>@__Py_Dealloc
+@_atol
+@_dlclose
+@_dlerror
+@_dlopen
+@_dlsym
+@_strcmp
+@_strncmp
+func_loader
+PyInit__imagingtk
+	TkImaging_Init
+!load_tkinter_funcs
+_PyInit__imagingtk
+_TkImaging_Init
+__dfunc
+__func_loader
+_load_tkinter_funcs
+_PyArg_ParseTuple
+_PyBytes_AsString
+_PyErr_Clear
+_PyErr_SetString
+_PyExc_RuntimeError
+_PyImport_ImportModule
+_PyLong_AsVoidPtr
+_PyModule_Create2
+_PyObject_GetAttrString
+_PyUnicode_EncodeFSDefault
+__Py_Dealloc
+__Py_NoneStruct
+_dlclose
+_dlerror
+_dlopen
+_dlsym
+_strcmp
+_strncmp
+dyld_stub_binder
+_PyImagingPhotoPut
+_PyImagingPhotoGet
+__tkinit
+__dyld_private
+_PyInit__imagingtk.module_def
+_functions
+__MergedGlobals
+/Users/rkm/beeware/mobile-forge/build/cp311/Pillow/9.4.0/src/Tk/
+tkImaging.c
+/Users/rkm/beeware/mobile-forge/build/cp311/Pillow/9.4.0/build/temp.ios-12.0-iphoneos-arm64-cpython-311/src/Tk/tkImaging.o
+_PyImagingPhotoPut
+/Users/rkm/beeware/mobile-forge/build/cp311/Pillow/9.4.0/src/
+_imagingtk.c
+/Users/rkm/beeware/mobile-forge/build/cp311/Pillow/9.4.0/build/temp.ios-12.0-iphoneos-arm64-cpython-311/src/_imagingtk.o
+com.aojoy.ascript.ios.PIL.-imagingtk
+WJ34MKGGVD
+$com.aojoy.ascript.ios.PIL.-imagingtk
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.PIL.-imagingtk
+WJ34MKGGVD
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		OYtAVaHv3fqYhAnbxMixzmW7jfY=
+		</data>
+		<data>
+		4bWn2zLJK63ZFmoW997wuL3pwLI=
+		</data>
+	</array>
+</dict>
+</plist>

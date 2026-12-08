@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+
+<head>
+  <!-- 必须的 meta 标签 -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+  <meta name="renderer" content="webkit">
+  <meta name="description" content="">
+  <meta name="author" content="Webpixels">
+
+  <!-- Bootstrap 的 CSS 文件 -->
+  <link rel="stylesheet" href="/static/libs/bootstrap/css/bootstrap.min.css" crossorigin="anonymous">
+  <!-- Jquery -->
+  <script src="/static/libs/jquery/jquery.min.js"></script>
+  <!-- Bootstrap 的 JS 文件 -->
+  <script src="/static/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+  <title>Hello, world!</title>
+</head>
+
+<body class="container-fluid" style="padding: 0px; margin: 0px;">
+  <div class="plug-list-con-header row col-12">
+    <span id="title" class="col-auto text-primary" style=" font-size: small; padding: 5px;">膨胀</span>
+    <span class="col-auto mr-auto" style="font-size:smaller;">消除黑色噪点,填补小的孔洞或断裂的区域,强调或扩展图像中的高亮区域</span>
+    <span id="loading" class="spinner-border spinner-border-sm mr-3" role="status" aria-hidden="true"></span>
+  </div>
+  <div class="" style="width: 100%;">
+
+    <img id="img_des" src="/static/img/ico/favicon.png" class=""
+      style="width: 100%;height: 40vh;object-fit:contain;" />
+
+    <div class="card-body">
+
+      
+
+      <div class="input-group input-group-sm">
+        <div class="input-group-prepend">
+          <span class="input-group-text">内核</span>
+        </div>
+        <input id="input_1" type="text" class="form-control" placeholder="膨胀内核大小" value="5" aria-describedby="button-addon4">
+        <div class="input-group-append" id="button-addon4">
+          <button id="input_1_cut" class="btn btn-outline-secondary" type="button">-</button>
+          <button id="input_1_add" class="btn btn-outline-secondary" type="button">+</button>
+        </div>
+      </div>
+      <div class="input-group mt-2  input-group-sm">
+        <div class="input-group-prepend">
+          <span class="input-group-text">次数</span>
+        </div>
+        <input id="input_2" type="text" class="form-control" placeholder="膨胀次数" value="1" aria-describedby="button-addon4">
+        <div class="input-group-append" id="button-addon4">
+          <button id="input_2_cut" class="btn btn-outline-secondary" type="button">-</button>
+          <button id="input_2_add" class="btn btn-outline-secondary" type="button">+</button>
+        </div>
+      </div>
+
+      <div class="input-group mt-2">
+        <button id="submit" type="button" class="btn btn-sm btn-primary btn-lg btn-block">膨胀</button>
+      </div>
+      
+
+    </div>
+  </div>
+
+  <script src="./gpapi.js"></script>
+  <script src="/static/js/editor/editor_theme.js"></script>
+
+</body>

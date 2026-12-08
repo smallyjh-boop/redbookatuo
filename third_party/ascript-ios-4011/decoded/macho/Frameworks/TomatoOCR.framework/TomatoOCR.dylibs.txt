@@ -1,0 +1,10 @@
+/home/user/redbookatuo/third_party/ascript-ios-4011/raw/AScriptServer.app/Frameworks/TomatoOCR.framework/TomatoOCR:
+	@rpath/TomatoOCR.framework/TomatoOCR (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/Frameworks/Security.framework/Security (compatibility version 1.0.0, current version 61439.122.1)
+	/System/Library/Frameworks/UIKit.framework/UIKit (compatibility version 1.0.0, current version 8506.1.101)
+	/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics (compatibility version 64.0.0, current version 1889.5.3)
+	/System/Library/Frameworks/Foundation.framework/Foundation (compatibility version 300.0.0, current version 3502.0.0)
+	/usr/lib/libobjc.A.dylib (compatibility version 1.0.0, current version 228.0.0)
+	/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 1900.180.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1351.0.0)
+	/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation (compatibility version 150.0.0, current version 3502.0.0)

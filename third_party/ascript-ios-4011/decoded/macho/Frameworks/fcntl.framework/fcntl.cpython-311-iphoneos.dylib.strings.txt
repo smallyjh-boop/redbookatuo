@@ -1,0 +1,283 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__cstring
+__TEXT
+__const
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__data
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.11/fcntl.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+fcntl.fcntl
+fcntl string arg too long
+I;fcntl requires a file or file descriptor, an integer and optionally a third integer or a string
+fcntl.ioctl
+w*:ioctl
+ioctl string arg too long
+s*:ioctl
+i;ioctl requires a file or file descriptor, an integer and optionally an integer or buffer argument
+fcntl.flock
+fcntl.lockf
+unrecognized lockf argument
+LOCK_SH
+LOCK_EX
+LOCK_NB
+LOCK_UN
+F_DUPFD
+F_DUPFD_CLOEXEC
+F_GETFD
+F_SETFD
+F_GETFL
+F_SETFL
+F_GETLK
+F_SETLK
+F_SETLKW
+F_GETOWN
+F_SETOWN
+F_GETPATH
+F_RDLCK
+F_WRLCK
+F_UNLCK
+FASYNC
+F_SETLEASE
+F_GETLEASE
+F_FULLFSYNC
+F_NOCACHE
+FD_CLOEXEC
+This module performs file control and I/O control on file
+descriptors.  It is an interface to the fcntl() and ioctl() Unix
+routines.  File descriptors can be obtained with the fileno() method of
+a file or socket object.
+fcntl($module, fd, cmd, arg=0, /)
+Perform the operation `cmd` on file descriptor fd.
+The values used for `cmd` are operating system dependent, and are available
+as constants in the fcntl module, using the same names as used in
+the relevant C header files.  The argument arg is optional, and
+defaults to 0; it may be an int or a string.  If arg is given as a string,
+the return value of fcntl is a string of that length, containing the
+resulting value put in the arg buffer by the operating system.  The length
+of the arg string is not allowed to exceed 1024 bytes.  If the arg given
+is an integer or if none is specified, the result value is an integer
+corresponding to the return value of the fcntl call in the C code.
+ioctl($module, fd, request, arg=0, mutate_flag=True, /)
+Perform the operation `request` on file descriptor `fd`.
+The values used for `request` are operating system dependent, and are available
+as constants in the fcntl or termios library modules, using the same names as
+used in the relevant C header files.
+The argument `arg` is optional, and defaults to 0; it may be an int or a
+buffer containing character data (most likely a string or an array).
+If the argument is a mutable buffer (such as an array) and if the
+mutate_flag argument (which is only allowed in this case) is true then the
+buffer is (in effect) passed to the operating system and changes made by
+the OS will be reflected in the contents of the buffer after the call has
+returned.  The return value is the integer returned by the ioctl system
+If the argument is a mutable buffer and the mutable_flag argument is false,
+the behavior is as if a string had been passed.
+If the argument is an immutable buffer (most likely a string) then a copy
+of the buffer is passed to the operating system and the return value is a
+string of the same length containing whatever the operating system put in
+the buffer.  The length of the arg buffer in this case is not allowed to
+exceed 1024 bytes.
+If the arg given is an integer or if none is specified, the result value is
+an integer corresponding to the return value of the ioctl call in the C
+flock($module, fd, operation, /)
+Perform the lock operation `operation` on file descriptor `fd`.
+See the Unix manual page for flock(2) for details (On some systems, this
+function is emulated using fcntl()).
+lockf($module, fd, cmd, len=0, start=0, whence=0, /)
+A wrapper around the fcntl() locking calls.
+`fd` is the file descriptor of the file to lock or unlock, and operation is one
+of the following values:
+    LOCK_UN - unlock
+    LOCK_SH - acquire a shared lock
+    LOCK_EX - acquire an exclusive lock
+When operation is LOCK_SH or LOCK_EX, it can also be bitwise ORed with
+LOCK_NB to avoid blocking on lock acquisition.  If LOCK_NB is used and the
+lock cannot be acquired, an OSError will be raised and the exception will
+have an errno attribute set to EACCES or EAGAIN (depending on the operating
+system -- for portability, check for either value).
+`len` is the number of bytes to lock, with the default meaning to lock to
+EOF.  `start` is the byte offset, relative to `whence`, to that the lock
+starts.  `whence` is as with fileobj.seek(), specifically:
+    0 - relative to the start of the file (SEEK_SET)
+    1 - relative to the current buffer position (SEEK_CUR)
+    2 - relative to the end of the file (SEEK_END)
+FRARCRASASASAp(Q
+>@_PyExc_OSError
+@_PyExc_ValueError
+@__Py_NoneStruct
+@___stack_chk_guard
+@dyld_stub_binder
+q(>@_PyBuffer_Release
+q0>@_PyBytes_FromStringAndSize
+q8>@_PyErr_CheckSignals
+q@>@_PyErr_Clear
+qH>@_PyErr_Occurred
+qP>@_PyErr_SetFromErrno
+qX>@_PyErr_SetString
+q`>@_PyEval_RestoreThread
+qh>@_PyEval_SaveThread
+qp>@_PyLong_AsLong
+qx>@_PyLong_AsUnsignedLongMask
+>@_PyLong_FromLong
+>@_PyModuleDef_Init
+>@_PyModule_AddIntConstant
+>@_PyObject_IsTrue
+>@_PySys_Audit
+>@__PyArg_CheckPositional
+>@__PyArg_Parse_SizeT
+>@__PyLong_AsInt
+>@__PyLong_FileDescriptor_Converter
+@___error
+@___memcpy_chk
+@___stack_chk_fail
+@_fcntl
+@_flock
+@_ioctl
+@_memcpy
+_PyInit_fcntl
+_PyInit_fcntl
+_PyBuffer_Release
+_PyBytes_FromStringAndSize
+_PyErr_CheckSignals
+_PyErr_Clear
+_PyErr_Occurred
+_PyErr_SetFromErrno
+_PyErr_SetString
+_PyEval_RestoreThread
+_PyEval_SaveThread
+_PyExc_OSError
+_PyExc_ValueError
+_PyLong_AsLong
+_PyLong_AsUnsignedLongMask
+_PyLong_FromLong
+_PyModuleDef_Init
+_PyModule_AddIntConstant
+_PyObject_IsTrue
+_PySys_Audit
+__PyArg_CheckPositional
+__PyArg_Parse_SizeT
+__PyLong_AsInt
+__PyLong_FileDescriptor_Converter
+__Py_NoneStruct
+___error
+___memcpy_chk
+___stack_chk_fail
+___stack_chk_guard
+_fcntl
+_flock
+_ioctl
+_memcpy
+dyld_stub_binder
+_fcntl_fcntl
+_fcntl_ioctl
+_fcntl_flock
+_fcntl_lockf
+_fcntl_flock_impl
+_fcntl_exec
+_module_doc
+_fcntl_fcntl__doc__
+_fcntl_ioctl__doc__
+_fcntl_flock__doc__
+_fcntl_lockf__doc__
+__dyld_private
+_fcntlmodule
+_fcntl_methods
+_fcntl_slots
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/
+fcntlmodule.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/fcntlmodule.o
+_PyInit_fcntl
+_fcntl_fcntl
+_fcntl_ioctl
+_fcntl_flock
+_fcntl_lockf
+_fcntl_flock_impl
+_fcntl_exec
+_module_doc
+_fcntl_fcntl__doc__
+_fcntl_ioctl__doc__
+_fcntl_flock__doc__
+_fcntl_lockf__doc__
+_fcntlmodule
+_fcntl_methods
+_fcntl_slots
+com.aojoy.ascript.ios.fcntl
+WJ34MKGGVD
+M1%`a"Ro
+com.aojoy.ascript.ios.fcntl
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.fcntl
+WJ34MKGGVD
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+#|.B0<
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		Rbzcmu40cC3gle32UoxAo6pvfY0=
+		</data>
+		<data>
+		0MIA2tH4eEhdpvl544cG7014hPk=
+		</data>
+	</array>
+</dict>
+</plist>
+N>y`!rW
+(&L4Q<

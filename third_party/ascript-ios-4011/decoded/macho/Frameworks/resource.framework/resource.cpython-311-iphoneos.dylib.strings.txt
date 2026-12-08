@@ -1,0 +1,255 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__const
+__TEXT
+__cstring
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__data
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.11/resource.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+>getrusage($module, who, /)
+getrlimit($module, resource, /)
+setrlimit($module, resource, limits, /)
+getpagesize($module, /)
+struct_rusage: Result from getrusage.
+This object may be accessed either as a tuple of
+    (utime,stime,maxrss,ixrss,idrss,isrss,minflt,majflt,
+    nswap,inblock,oublock,msgsnd,msgrcv,nsignals,nvcsw,nivcsw)
+or via the attributes ru_utime, ru_stime, ru_maxrss, and so on.
+resource
+getrusage
+getrlimit
+setrlimit
+getpagesize
+invalid who parameter
+invalid resource specified
+resource.setrlimit
+current limit exceeds maximum limit
+not allowed to raise maximum limit
+expected a tuple of 2 integers
+RLIMIT_CPU
+RLIMIT_FSIZE
+RLIMIT_DATA
+RLIMIT_STACK
+RLIMIT_CORE
+RLIMIT_NOFILE
+RLIMIT_AS
+RLIMIT_RSS
+RLIMIT_NPROC
+RLIMIT_MEMLOCK
+RUSAGE_SELF
+RUSAGE_CHILDREN
+RLIM_INFINITY
+resource.struct_rusage
+ru_utime
+user time used
+ru_stime
+system time used
+ru_maxrss
+max. resident set size
+ru_ixrss
+shared memory size
+ru_idrss
+unshared data size
+ru_isrss
+unshared stack size
+ru_minflt
+page faults not requiring I/O
+ru_majflt
+page faults requiring I/O
+ru_nswap
+number of swap outs
+ru_inblock
+block input operations
+ru_oublock
+block output operations
+ru_msgsnd
+IPC messages sent
+ru_msgrcv
+IPC messages received
+ru_nsignals
+signals received
+ru_nvcsw
+voluntary context switches
+ru_nivcsw
+involuntary context switches
+WASASASAp(p
+SA` >@_PyExc_OSError
+@_PyExc_ValueError
+@__Py_NoneStruct
+@dyld_stub_binder
+q >@_PyErr_Occurred
+q(>@_PyErr_SetFromErrno
+q0>@_PyErr_SetString
+q8>@_PyFloat_FromDouble
+q@>@_PyLong_AsLong
+qH>@_PyLong_FromLong
+qP>@_PyModuleDef_Init
+qX>@_PyModule_AddIntConstant
+q`>@_PyModule_AddObject
+qh>@_PyModule_AddType
+qp>@_PyModule_GetState
+qx>@_PySequence_Tuple
+>@_PyStructSequence_New
+>@_PyStructSequence_NewType
+>@_PySys_Audit
+>@_Py_BuildValue
+>@__PyArg_CheckPositional
+>@__PyLong_AsInt
+>@__Py_Dealloc
+@___error
+@_getpagesize
+@_getrlimit
+@_getrusage
+@_setrlimit
+_PyInit_resource
+_PyInit_resource
+_PyErr_Occurred
+_PyErr_SetFromErrno
+_PyErr_SetString
+_PyExc_OSError
+_PyExc_ValueError
+_PyFloat_FromDouble
+_PyLong_AsLong
+_PyLong_FromLong
+_PyModuleDef_Init
+_PyModule_AddIntConstant
+_PyModule_AddObject
+_PyModule_AddType
+_PyModule_GetState
+_PySequence_Tuple
+_PyStructSequence_New
+_PyStructSequence_NewType
+_PySys_Audit
+_Py_BuildValue
+__PyArg_CheckPositional
+__PyLong_AsInt
+__Py_Dealloc
+__Py_NoneStruct
+___error
+_getpagesize
+_getrlimit
+_getrusage
+_setrlimit
+dyld_stub_binder
+_resourcemodule_traverse
+_resourcemodule_clear
+_resourcemodule_free
+_resource_getrusage
+_resource_getrlimit
+_resource_setrlimit
+_resource_getpagesize
+_resource_getrusage_impl
+_resource_exec
+_resource_getrusage__doc__
+_resource_getrlimit__doc__
+_resource_setrlimit__doc__
+_resource_getpagesize__doc__
+_struct_rusage__doc__
+__dyld_private
+_resourcemodule
+_resource_methods
+_resource_slots
+_struct_rusage_desc
+_struct_rusage_fields
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/
+resource.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/resource.o
+_PyInit_resource
+_resourcemodule_traverse
+_resourcemodule_clear
+_resourcemodule_free
+_resource_getrusage
+_resource_getrlimit
+_resource_setrlimit
+_resource_getpagesize
+_resource_getrusage_impl
+_resource_exec
+_resource_getrusage__doc__
+_resource_getrlimit__doc__
+_resource_setrlimit__doc__
+_resource_getpagesize__doc__
+_struct_rusage__doc__
+_resourcemodule
+_resource_methods
+_resource_slots
+_struct_rusage_desc
+_struct_rusage_fields
+com.aojoy.ascript.ios.resource
+WJ34MKGGVD
+|/9yx*
+com.aojoy.ascript.ios.resource
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.resource
+WJ34MKGGVD
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		AnQ8ZkLk0Ab0qOWM1mmseWyepvw=
+		</data>
+		<data>
+		sTlgIMUXscKE2PPOdCLPLixJArs=
+		</data>
+	</array>
+</dict>
+</plist>
+S8Z7!W9

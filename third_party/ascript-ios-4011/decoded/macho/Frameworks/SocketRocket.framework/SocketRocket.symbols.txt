@@ -1,0 +1,1172 @@
+0000000000004014 t +[NSRunLoop(SRWebSocket) SR_networkRunLoop]
+0000000000008244 t +[SRRunLoopThread sharedThread]
+00000000000135f0 t +[SRRunLoopThread sharedThread].cold.1
+00000000000085dc t +[SRSecurityPolicy defaultPolicy]
+0000000000008600 t +[SRSecurityPolicy pinnningPolicyWithCertificates:]
+00000000000097b0 t +[SRWebSocket automaticallyNotifiesObserversOfReadyState]
+000000000000409c t -[NSMutableURLRequest(SRWebSocket) setSR_SSLPinnedCertificates:]
+0000000000004084 t -[NSURLRequest(SRWebSocket) SR_SSLPinnedCertificates]
+0000000000004f4c t -[SRDelegateController .cxx_destruct]
+0000000000004f44 t -[SRDelegateController accessQueue]
+0000000000004ed8 t -[SRDelegateController availableDelegateMethods]
+0000000000004460 t -[SRDelegateController delegate]
+000000000000476c t -[SRDelegateController dispatchQueue]
+000000000000413c t -[SRDelegateController init]
+0000000000004a00 t -[SRDelegateController operationQueue]
+0000000000004b3c t -[SRDelegateController performDelegateBlock:]
+0000000000004e30 t -[SRDelegateController performDelegateQueueBlock:]
+0000000000004f10 t -[SRDelegateController setAvailableDelegateMethods:]
+00000000000041f8 t -[SRDelegateController setDelegate:]
+000000000000461c t -[SRDelegateController setDispatchQueue:]
+00000000000048a8 t -[SRDelegateController setOperationQueue:]
+0000000000005a04 t -[SRIOConsumer .cxx_destruct]
+00000000000059d4 t -[SRIOConsumer bytesNeeded]
+00000000000059e4 t -[SRIOConsumer consumer]
+00000000000059ec t -[SRIOConsumer handler]
+00000000000059f4 t -[SRIOConsumer readToCurrentFrame]
+000000000000590c t -[SRIOConsumer resetWithScanner:handler:bytesNeeded:readToCurrentFrame:unmaskBytes:]
+00000000000135a8 t -[SRIOConsumer resetWithScanner:handler:bytesNeeded:readToCurrentFrame:unmaskBytes:].cold.1
+00000000000059dc t -[SRIOConsumer setBytesNeeded:]
+00000000000059fc t -[SRIOConsumer unmaskBytes]
+0000000000005c3c t -[SRIOConsumerPool .cxx_destruct]
+0000000000005ae4 t -[SRIOConsumerPool consumerWithScanner:handler:bytesNeeded:readToCurrentFrame:unmaskBytes:]
+0000000000005a34 t -[SRIOConsumerPool initWithBufferCapacity:]
+0000000000005acc t -[SRIOConsumerPool init]
+0000000000005bd0 t -[SRIOConsumerPool returnConsumer:]
+0000000000006104 t -[SRPinningSecurityPolicy .cxx_destruct]
+0000000000005ed0 t -[SRPinningSecurityPolicy evaluateServerTrust:forDomain:]
+0000000000005dcc t -[SRPinningSecurityPolicy initWithCertificates:]
+00000000000060f4 t -[SRPinningSecurityPolicy pinnedCertificates]
+00000000000080bc t -[SRProxyConnect .cxx_destruct]
+000000000000674c t -[SRProxyConnect _configureProxy]
+0000000000007a6c t -[SRProxyConnect _dequeueInput]
+00000000000063a4 t -[SRProxyConnect _didConnect]
+000000000000659c t -[SRProxyConnect _failWithError:]
+0000000000006c68 t -[SRProxyConnect _fetchPAC:withProxySettings:]
+00000000000072f0 t -[SRProxyConnect _initializeStreams]
+0000000000007228 t -[SRProxyConnect _openConnection]
+0000000000007964 t -[SRProxyConnect _processInputStream]
+0000000000007814 t -[SRProxyConnect _proxyDidConnect]
+0000000000007c20 t -[SRProxyConnect _proxyHTTPHeadersDidFinish]
+0000000000007b24 t -[SRProxyConnect _proxyProcessHTTPResponseWithData:]
+00000000000069d8 t -[SRProxyConnect _readProxySettingWithType:settings:]
+0000000000007018 t -[SRProxyConnect _runPACScript:withProxySettings:]
+0000000000007d10 t -[SRProxyConnect _writeData:]
+0000000000006214 t -[SRProxyConnect dealloc]
+0000000000006118 t -[SRProxyConnect initWithURL:]
+000000000000804c t -[SRProxyConnect inputStream]
+000000000000635c t -[SRProxyConnect openNetworkStreamWithCompletion:]
+0000000000008084 t -[SRProxyConnect outputStream]
+0000000000008054 t -[SRProxyConnect setInputStream:]
+000000000000808c t -[SRProxyConnect setOutputStream:]
+000000000000801c t -[SRProxyConnect setUrl:]
+0000000000007644 t -[SRProxyConnect stream:handleEvent:]
+0000000000008014 t -[SRProxyConnect url]
+000000000000859c t -[SRRunLoopThread .cxx_destruct]
+0000000000008304 t -[SRRunLoopThread init]
+0000000000008390 t -[SRRunLoopThread main]
+0000000000008504 t -[SRRunLoopThread runLoop]
+000000000000855c t -[SRRunLoopThread setRunLoop:]
+000000000000881c t -[SRSecurityPolicy certificateChainValidationEnabled]
+0000000000008804 t -[SRSecurityPolicy evaluateServerTrust:forDomain:]
+0000000000008644 t -[SRSecurityPolicy initWithCertificateChainValidationEnabled:]
+00000000000086c8 t -[SRSecurityPolicy init]
+00000000000086e0 t -[SRSecurityPolicy updateSecurityOptionsInStream:]
+000000000000ef60 t -[SRWebSocket .cxx_destruct]
+0000000000009d98 t -[SRWebSocket _HTTPHeadersDidFinish]
+000000000000cf2c t -[SRWebSocket _addConsumerWithDataLength:callback:readToCurrentFrame:unmaskBytes:]
+00000000000138f0 t -[SRWebSocket _addConsumerWithDataLength:callback:readToCurrentFrame:unmaskBytes:].cold.1
+000000000000ceb8 t -[SRWebSocket _addConsumerWithScanner:callback:]
+000000000000cfdc t -[SRWebSocket _addConsumerWithScanner:callback:dataLength:]
+0000000000009cbc t -[SRWebSocket _checkHandshake:]
+000000000000d184 t -[SRWebSocket _cleanupSelfReference:]
+000000000000a840 t -[SRWebSocket _closeWithProtocolError:]
+0000000000009ac0 t -[SRWebSocket _connectionDoneWithError:readStream:writeStream:]
+000000000000a994 t -[SRWebSocket _failWithError:]
+000000000000bf38 t -[SRWebSocket _handleFrameHeader:curData:]
+000000000001378c t -[SRWebSocket _handleFrameHeader:curData:].cold.1
+000000000000b944 t -[SRWebSocket _handleFrameWithData:opCode:]
+000000000000b300 t -[SRWebSocket _handlePingWithData:]
+000000000000d43c t -[SRWebSocket _innerPumpScanner]
+0000000000013928 t -[SRWebSocket _innerPumpScanner].cold.1
+000000000000e0c8 t -[SRWebSocket _pumpScanner]
+000000000000c8ac t -[SRWebSocket _pumpWriting]
+000000000000c260 t -[SRWebSocket _readFrameContinue]
+00000000000137c4 t -[SRWebSocket _readFrameContinue].cold.1
+00000000000137d8 t -[SRWebSocket _readFrameContinue].cold.2
+000000000000c7d0 t -[SRWebSocket _readFrameNew]
+000000000000a000 t -[SRWebSocket _readHTTPHeader]
+000000000000d2a8 t -[SRWebSocket _readUntilBytes:length:callback:]
+000000000000d284 t -[SRWebSocket _readUntilHeaderCompleteWithCallback:]
+000000000000d090 t -[SRWebSocket _scheduleCleanup]
+000000000000e144 t -[SRWebSocket _sendFrameWithOpcode:data:]
+0000000000013960 t -[SRWebSocket _sendFrameWithOpcode:data:].cold.1
+000000000000a24c t -[SRWebSocket _updateSecureStreamOptions]
+000000000000ab84 t -[SRWebSocket _writeData:]
+000000000000ef48 t -[SRWebSocket allowsUntrustedSSLCertificates]
+00000000000095c0 t -[SRWebSocket assertOnWorkQueue]
+000000000001363c t -[SRWebSocket assertOnWorkQueue].cold.1
+000000000000b8fc t -[SRWebSocket closeConnection]
+000000000000a514 t -[SRWebSocket closeWithCode:reason:]
+00000000000136e4 t -[SRWebSocket closeWithCode:reason:].cold.1
+000000000000a4f8 t -[SRWebSocket close]
+0000000000009600 t -[SRWebSocket dealloc]
+000000000000ef58 t -[SRWebSocket delegateController]
+000000000000ee18 t -[SRWebSocket delegateDispatchQueue]
+000000000000eecc t -[SRWebSocket delegateOperationQueue]
+000000000000ed04 t -[SRWebSocket delegate]
+000000000000a154 t -[SRWebSocket didConnect]
+00000000000136ac t -[SRWebSocket didConnect].cold.1
+000000000000b57c t -[SRWebSocket handleCloseWithData:]
+000000000000b484 t -[SRWebSocket handlePong:]
+0000000000009464 t -[SRWebSocket initWithURL:]
+000000000000947c t -[SRWebSocket initWithURL:protocols:]
+0000000000009524 t -[SRWebSocket initWithURL:protocols:allowsUntrustedSSLCertificates:]
+0000000000009494 t -[SRWebSocket initWithURL:securityPolicy:]
+000000000000944c t -[SRWebSocket initWithURLRequest:]
+0000000000009434 t -[SRWebSocket initWithURLRequest:protocols:]
+0000000000009328 t -[SRWebSocket initWithURLRequest:protocols:allowsUntrustedSSLCertificates:]
+00000000000090c4 t -[SRWebSocket initWithURLRequest:protocols:securityPolicy:]
+0000000000013604 t -[SRWebSocket initWithURLRequest:protocols:securityPolicy:].cold.1
+0000000000009418 t -[SRWebSocket initWithURLRequest:securityPolicy:]
+00000000000097c8 t -[SRWebSocket open]
+0000000000013674 t -[SRWebSocket open].cold.1
+000000000000ef40 t -[SRWebSocket protocol]
+000000000000976c t -[SRWebSocket readyState]
+000000000000ef28 t -[SRWebSocket receivedHTTPHeaders]
+000000000000ef30 t -[SRWebSocket requestCookies]
+000000000000e6d8 t -[SRWebSocket safeHandleEvent:stream:]
+0000000000013998 t -[SRWebSocket safeHandleEvent:stream:].cold.1
+000000000000a318 t -[SRWebSocket scheduleInRunLoop:forMode:]
+000000000000ad44 t -[SRWebSocket send:]
+000000000000afa4 t -[SRWebSocket sendData:error:]
+000000000000b008 t -[SRWebSocket sendDataNoCopy:error:]
+000000000000b160 t -[SRWebSocket sendPing:error:]
+000000000000ae1c t -[SRWebSocket sendString:error:]
+000000000000ef50 t -[SRWebSocket setAllowsUntrustedSSLCertificates:]
+000000000000ed58 t -[SRWebSocket setDelegate:]
+000000000000edb8 t -[SRWebSocket setDelegateDispatchQueue:]
+000000000000ee6c t -[SRWebSocket setDelegateOperationQueue:]
+00000000000096a0 t -[SRWebSocket setReadyState:]
+000000000000ef38 t -[SRWebSocket setRequestCookies:]
+000000000000e35c t -[SRWebSocket stream:handleEvent:]
+000000000000a408 t -[SRWebSocket unscheduleFromRunLoop:forMode:]
+000000000000ef20 t -[SRWebSocket url]
+000000000001a4f4 s GCC_except_table104
+000000000001a3b0 s GCC_except_table12
+000000000001a348 s GCC_except_table13
+000000000001a3d8 s GCC_except_table15
+000000000001a358 s GCC_except_table17
+000000000001a368 s GCC_except_table19
+000000000001a3ec s GCC_except_table47
+000000000001a338 s GCC_except_table5
+000000000001a388 s GCC_except_table7
+000000000001a40c s GCC_except_table79
+000000000001a438 s GCC_except_table83
+000000000001a4ac s GCC_except_table91
+000000000001a4c0 s GCC_except_table92
+000000000001a4d4 s GCC_except_table97
+000000000002c300 b _BufferIOBuffer
+                 U _CC_SHA1
+                 U _CFHTTPMessageAppendBytes
+                 U _CFHTTPMessageCopyAllHeaderFields
+                 U _CFHTTPMessageCopyHeaderFieldValue
+                 U _CFHTTPMessageCopySerializedMessage
+                 U _CFHTTPMessageCreateEmpty
+                 U _CFHTTPMessageCreateRequest
+                 U _CFHTTPMessageGetResponseStatusCode
+                 U _CFHTTPMessageIsHeaderComplete
+                 U _CFHTTPMessageSetHeaderFieldValue
+                 U _CFNetworkCopyProxiesForAutoConfigurationScript
+                 U _CFNetworkCopyProxiesForURL
+                 U _CFNetworkCopySystemProxySettings
+                 U _CFRelease
+                 U _CFRunLoopAddSource
+                 U _CFRunLoopGetCurrent
+                 U _CFRunLoopSourceCreate
+                 U _CFStreamCreatePairWithSocketToHost
+0000000000016070 s _CRLFCRLFBytes
+000000000002baf8 d _CurrentVNode
+000000000002e428 s _DynamicBufferIOBuffer
+000000000002bb00 d _EndVNode
+000000000002e420 s _FreeHook
+                 U _NSDefaultRunLoopMode
+                 U _NSInternalInconsistencyException
+                 U _NSInvalidArgumentException
+                 U _NSLocalizedDescriptionKey
+                 U _NSLog
+                 U _NSStreamNetworkServiceType
+                 U _NSStreamNetworkServiceTypeBackground
+                 U _NSStreamNetworkServiceTypeCallSignaling
+                 U _NSStreamNetworkServiceTypeVideo
+                 U _NSStreamNetworkServiceTypeVoIP
+                 U _NSStreamNetworkServiceTypeVoice
+                 U _NSStreamSOCKSProxyConfigurationKey
+                 U _NSStreamSOCKSProxyHostKey
+                 U _NSStreamSOCKSProxyPasswordKey
+                 U _NSStreamSOCKSProxyPortKey
+                 U _NSStreamSOCKSProxyUserKey
+                 U _NSURLErrorDomain
+                 U _NSUnderlyingErrorKey
+                 U _OBJC_CLASS_$_NSArray
+                 U _OBJC_CLASS_$_NSData
+                 U _OBJC_CLASS_$_NSDate
+                 U _OBJC_CLASS_$_NSDictionary
+                 U _OBJC_CLASS_$_NSError
+                 U _OBJC_CLASS_$_NSException
+                 U _OBJC_CLASS_$_NSHTTPCookie
+                 U _OBJC_CLASS_$_NSMutableArray
+                 U _OBJC_CLASS_$_NSMutableData
+                 U _OBJC_CLASS_$_NSMutableDictionary
+                 U _OBJC_CLASS_$_NSMutableSet
+                 U _OBJC_CLASS_$_NSMutableString
+                 U _OBJC_CLASS_$_NSMutableURLRequest
+                 U _OBJC_CLASS_$_NSNumber
+                 U _OBJC_CLASS_$_NSObject
+                 U _OBJC_CLASS_$_NSRunLoop
+                 U _OBJC_CLASS_$_NSString
+                 U _OBJC_CLASS_$_NSThread
+                 U _OBJC_CLASS_$_NSTimer
+                 U _OBJC_CLASS_$_NSURL
+                 U _OBJC_CLASS_$_NSURLRequest
+                 U _OBJC_CLASS_$_NSURLSession
+00000000000201d0 S _OBJC_CLASS_$_PodsDummy_SocketRocket
+00000000000201f8 S _OBJC_CLASS_$_SRDelegateController
+0000000000020270 S _OBJC_CLASS_$_SRIOConsumer
+0000000000020298 S _OBJC_CLASS_$_SRIOConsumerPool
+00000000000202e8 S _OBJC_CLASS_$_SRPinningSecurityPolicy
+0000000000020338 S _OBJC_CLASS_$_SRProxyConnect
+0000000000020388 S _OBJC_CLASS_$_SRRunLoopThread
+00000000000203d8 S _OBJC_CLASS_$_SRSecurityPolicy
+0000000000020428 S _OBJC_CLASS_$_SRWebSocket
+0000000000020098 s _OBJC_IVAR_$_SRDelegateController._accessQueue
+0000000000020088 s _OBJC_IVAR_$_SRDelegateController._availableDelegateMethods
+000000000002008c s _OBJC_IVAR_$_SRDelegateController._delegate
+0000000000020090 s _OBJC_IVAR_$_SRDelegateController._dispatchQueue
+0000000000020094 s _OBJC_IVAR_$_SRDelegateController._operationQueue
+00000000000200a4 S _OBJC_IVAR_$_SRIOConsumer._bytesNeeded
+00000000000200a0 S _OBJC_IVAR_$_SRIOConsumer._handler
+00000000000200a8 S _OBJC_IVAR_$_SRIOConsumer._readToCurrentFrame
+000000000002009c S _OBJC_IVAR_$_SRIOConsumer._scanner
+00000000000200ac S _OBJC_IVAR_$_SRIOConsumer._unmaskBytes
+00000000000200b4 s _OBJC_IVAR_$_SRIOConsumerPool._bufferedConsumers
+00000000000200b0 s _OBJC_IVAR_$_SRIOConsumerPool._poolSize
+00000000000200b8 s _OBJC_IVAR_$_SRPinningSecurityPolicy._pinnedCertificates
+00000000000200bc s _OBJC_IVAR_$_SRProxyConnect._completion
+00000000000200dc s _OBJC_IVAR_$_SRProxyConnect._connectionRequiresSSL
+00000000000200c0 s _OBJC_IVAR_$_SRProxyConnect._httpProxyHost
+00000000000200c4 s _OBJC_IVAR_$_SRProxyConnect._httpProxyPort
+00000000000200e0 s _OBJC_IVAR_$_SRProxyConnect._inputQueue
+00000000000200ec s _OBJC_IVAR_$_SRProxyConnect._inputStream
+00000000000200f0 s _OBJC_IVAR_$_SRProxyConnect._outputStream
+00000000000200c8 s _OBJC_IVAR_$_SRProxyConnect._receivedHTTPHeaders
+00000000000200cc s _OBJC_IVAR_$_SRProxyConnect._socksProxyHost
+00000000000200d8 s _OBJC_IVAR_$_SRProxyConnect._socksProxyPassword
+00000000000200d0 s _OBJC_IVAR_$_SRProxyConnect._socksProxyPort
+00000000000200d4 s _OBJC_IVAR_$_SRProxyConnect._socksProxyUsername
+00000000000200e8 s _OBJC_IVAR_$_SRProxyConnect._url
+00000000000200e4 s _OBJC_IVAR_$_SRProxyConnect._writeQueue
+00000000000200f8 s _OBJC_IVAR_$_SRRunLoopThread._runLoop
+00000000000200f4 s _OBJC_IVAR_$_SRRunLoopThread._waitGroup
+00000000000200fc s _OBJC_IVAR_$_SRSecurityPolicy._certificateChainValidationEnabled
+000000000002018c s _OBJC_IVAR_$_SRWebSocket._allowsUntrustedSSLCertificates
+000000000002016c s _OBJC_IVAR_$_SRWebSocket._cleanupScheduled
+0000000000020170 s _OBJC_IVAR_$_SRWebSocket._closeCode
+000000000002013c s _OBJC_IVAR_$_SRWebSocket._closeReason
+0000000000020158 s _OBJC_IVAR_$_SRWebSocket._closeWhenFinishedWriting
+0000000000020184 s _OBJC_IVAR_$_SRWebSocket._consumerPool
+000000000002010c s _OBJC_IVAR_$_SRWebSocket._consumers
+000000000002012c s _OBJC_IVAR_$_SRWebSocket._currentFrameCount
+0000000000020138 s _OBJC_IVAR_$_SRWebSocket._currentFrameData
+0000000000020128 s _OBJC_IVAR_$_SRWebSocket._currentFrameOpcode
+0000000000020150 s _OBJC_IVAR_$_SRWebSocket._currentReadMaskKey
+0000000000020154 s _OBJC_IVAR_$_SRWebSocket._currentReadMaskOffset
+0000000000020134 s _OBJC_IVAR_$_SRWebSocket._currentStringScanPosition
+00000000000201a4 s _OBJC_IVAR_$_SRWebSocket._delegateController
+0000000000020168 s _OBJC_IVAR_$_SRWebSocket._didFail
+000000000002015c s _OBJC_IVAR_$_SRWebSocket._failed
+0000000000020110 s _OBJC_IVAR_$_SRWebSocket._inputStream
+0000000000020174 s _OBJC_IVAR_$_SRWebSocket._isPumping
+0000000000020100 s _OBJC_IVAR_$_SRWebSocket._kvoLock
+0000000000020120 s _OBJC_IVAR_$_SRWebSocket._outputBuffer
+0000000000020124 s _OBJC_IVAR_$_SRWebSocket._outputBufferOffset
+0000000000020114 s _OBJC_IVAR_$_SRWebSocket._outputStream
+0000000000020104 s _OBJC_IVAR_$_SRWebSocket._propertyLock
+00000000000201a0 s _OBJC_IVAR_$_SRWebSocket._protocol
+0000000000020188 s _OBJC_IVAR_$_SRWebSocket._proxyConnect
+0000000000020118 s _OBJC_IVAR_$_SRWebSocket._readBuffer
+000000000002011c s _OBJC_IVAR_$_SRWebSocket._readBufferOffset
+0000000000020130 s _OBJC_IVAR_$_SRWebSocket._readOpCount
+0000000000020190 s _OBJC_IVAR_$_SRWebSocket._readyState
+0000000000020198 s _OBJC_IVAR_$_SRWebSocket._receivedHTTPHeaders
+000000000002019c s _OBJC_IVAR_$_SRWebSocket._requestCookies
+0000000000020148 s _OBJC_IVAR_$_SRWebSocket._requestRequiresSSL
+0000000000020180 s _OBJC_IVAR_$_SRWebSocket._requestedProtocols
+0000000000020178 s _OBJC_IVAR_$_SRWebSocket._scheduledRunloops
+0000000000020140 s _OBJC_IVAR_$_SRWebSocket._secKey
+0000000000020144 s _OBJC_IVAR_$_SRWebSocket._securityPolicy
+000000000002017c s _OBJC_IVAR_$_SRWebSocket._selfRetain
+0000000000020164 s _OBJC_IVAR_$_SRWebSocket._sentClose
+000000000002014c s _OBJC_IVAR_$_SRWebSocket._streamSecurityValidated
+0000000000020194 s _OBJC_IVAR_$_SRWebSocket._url
+0000000000020160 s _OBJC_IVAR_$_SRWebSocket._urlRequest
+0000000000020108 s _OBJC_IVAR_$_SRWebSocket._workQueue
+                 U _OBJC_METACLASS_$_NSObject
+                 U _OBJC_METACLASS_$_NSThread
+00000000000201a8 S _OBJC_METACLASS_$_PodsDummy_SocketRocket
+0000000000020220 S _OBJC_METACLASS_$_SRDelegateController
+0000000000020248 S _OBJC_METACLASS_$_SRIOConsumer
+00000000000202c0 S _OBJC_METACLASS_$_SRIOConsumerPool
+0000000000020310 S _OBJC_METACLASS_$_SRPinningSecurityPolicy
+0000000000020360 S _OBJC_METACLASS_$_SRProxyConnect
+00000000000203b0 S _OBJC_METACLASS_$_SRRunLoopThread
+0000000000020400 S _OBJC_METACLASS_$_SRSecurityPolicy
+0000000000020450 S _OBJC_METACLASS_$_SRWebSocket
+                 U _OSSpinLockLock
+                 U _OSSpinLockUnlock
+000000000002c020 b _ProfileDumped
+000000000002c028 b _RTRecord
+0000000000005404 T _SRBase64EncodedStringFromData
+0000000000008d70 T _SRBasicAuthorizationHeaderFromURL
+0000000000005cc8 T _SRDebugLog
+00000000000040cc T _SRDefaultBufferSize
+0000000000013594 t _SRDefaultBufferSize.cold.1
+000000000002c008 b _SRDefaultBufferSize.onceToken
+000000000002c000 b _SRDefaultBufferSize.size
+0000000000005c48 T _SRErrorLog
+0000000000005094 T _SRErrorWithCodeDescription
+00000000000050bc T _SRErrorWithCodeDescriptionUnderlyingError
+0000000000004f90 T _SRErrorWithDomainCodeDescription
+0000000000005494 T _SRHTTPConnectMessageCreate
+00000000000051dc T _SRHTTPErrorWithCodeDescription
+000000000001c720 S _SRHTTPResponseErrorKey
+0000000000008824 T _SRMaskBytesSIMD
+0000000000005d70 T _SRMutexDestroy
+0000000000005cdc T _SRMutexInitRecursive
+0000000000005da4 T _SRMutexLock
+0000000000005db8 T _SRMutexUnlock
+000000000000814c T _SRRandomData
+000000000000537c T _SRSHA1HashFromBytes
+0000000000005314 T _SRSHA1HashFromString
+0000000000008f00 T _SRStreamNetworkServiceTypeFromURLRequest
+0000000000008a78 T _SRURLOrigin
+0000000000008cc0 T _SRURLRequiresSSL
+000000000001c718 S _SRWebSocketErrorDomain
+                 U _SecCertificateCopyData
+                 U _SecRandomCopyBytes
+                 U _SecTrustGetCertificateAtIndex
+                 U _SecTrustGetCertificateCount
+0000000000016030 S _SocketRocketVersionNumber
+0000000000016000 S _SocketRocketVersionString
+000000000002bab8 d _TheVPDataReader
+000000000002e430 s _VPBufferSize
+000000000002bab0 d _VPMaxNumValsPerSite
+000000000002e438 s _VPMergeHook
+                 U __Block_object_assign
+                 U __Block_object_dispose
+0000000000012f8c t __GLOBAL__sub_I_InstrProfilingRuntime.cpp
+000000000002c050 b __MergedGlobals
+000000000002c060 b __MergedGlobals
+000000000002c218 b __MergedGlobals
+000000000002e300 b __MergedGlobals
+                 U __NSConcreteGlobalBlock
+                 U __NSConcreteStackBlock
+000000000001d670 s __OBJC_$_CATEGORY_CLASS_METHODS_NSRunLoop_$_SRWebSocket
+000000000001d748 s __OBJC_$_CATEGORY_INSTANCE_METHODS_NSMutableURLRequest_$_SRWebSocket
+000000000001d6d0 s __OBJC_$_CATEGORY_INSTANCE_METHODS_NSURLRequest_$_SRWebSocket
+000000000001d780 s __OBJC_$_CATEGORY_NSMutableURLRequest_$_SRWebSocket
+000000000001d690 s __OBJC_$_CATEGORY_NSRunLoop_$_SRWebSocket
+000000000001d708 s __OBJC_$_CATEGORY_NSURLRequest_$_SRWebSocket
+000000000001e868 s __OBJC_$_CLASS_METHODS_SRRunLoopThread
+000000000001e9f8 s __OBJC_$_CLASS_METHODS_SRSecurityPolicy
+000000000001eb80 s __OBJC_$_CLASS_METHODS_SRWebSocket
+000000000001d898 s __OBJC_$_INSTANCE_METHODS_SRDelegateController
+000000000001db68 s __OBJC_$_INSTANCE_METHODS_SRIOConsumer
+000000000001ddc0 s __OBJC_$_INSTANCE_METHODS_SRIOConsumerPool
+000000000001df18 s __OBJC_$_INSTANCE_METHODS_SRPinningSecurityPolicy
+000000000001e380 s __OBJC_$_INSTANCE_METHODS_SRProxyConnect
+000000000001e8d0 s __OBJC_$_INSTANCE_METHODS_SRRunLoopThread
+000000000001ea78 s __OBJC_$_INSTANCE_METHODS_SRSecurityPolicy
+000000000001ec00 s __OBJC_$_INSTANCE_METHODS_SRWebSocket
+000000000001d9d8 s __OBJC_$_INSTANCE_VARIABLES_SRDelegateController
+000000000001dc30 s __OBJC_$_INSTANCE_VARIABLES_SRIOConsumer
+000000000001de40 s __OBJC_$_INSTANCE_VARIABLES_SRIOConsumerPool
+000000000001df80 s __OBJC_$_INSTANCE_VARIABLES_SRPinningSecurityPolicy
+000000000001e5e0 s __OBJC_$_INSTANCE_VARIABLES_SRProxyConnect
+000000000001e950 s __OBJC_$_INSTANCE_VARIABLES_SRRunLoopThread
+000000000001eaf8 s __OBJC_$_INSTANCE_VARIABLES_SRSecurityPolicy
+000000000001f268 s __OBJC_$_INSTANCE_VARIABLES_SRWebSocket
+000000000001d768 s __OBJC_$_PROP_LIST_NSMutableURLRequest_$_SRWebSocket
+000000000001e1f8 s __OBJC_$_PROP_LIST_NSObject
+000000000001d6f0 s __OBJC_$_PROP_LIST_NSURLRequest_$_SRWebSocket
+000000000001da80 s __OBJC_$_PROP_LIST_SRDelegateController
+000000000001dcd8 s __OBJC_$_PROP_LIST_SRIOConsumer
+000000000001dfa8 s __OBJC_$_PROP_LIST_SRPinningSecurityPolicy
+000000000001e7a8 s __OBJC_$_PROP_LIST_SRProxyConnect
+000000000001e998 s __OBJC_$_PROP_LIST_SRRunLoopThread
+000000000001eb20 s __OBJC_$_PROP_LIST_SRSecurityPolicy
+000000000001f7b0 s __OBJC_$_PROP_LIST_SRWebSocket
+000000000001e008 s __OBJC_$_PROTOCOL_INSTANCE_METHODS_NSObject
+000000000001e1d8 s __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_NSObject
+000000000001e2f8 s __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_NSStreamDelegate
+000000000001e240 s __OBJC_$_PROTOCOL_METHOD_TYPES_NSObject
+000000000001e318 s __OBJC_$_PROTOCOL_METHOD_TYPES_NSStreamDelegate
+000000000001e2e0 s __OBJC_$_PROTOCOL_REFS_NSStreamDelegate
+000000000001e320 s __OBJC_CLASS_PROTOCOLS_$_SRProxyConnect
+000000000001eba0 s __OBJC_CLASS_PROTOCOLS_$_SRWebSocket
+000000000001d808 s __OBJC_CLASS_RO_$_PodsDummy_SocketRocket
+000000000001dad8 s __OBJC_CLASS_RO_$_SRDelegateController
+000000000001dd30 s __OBJC_CLASS_RO_$_SRIOConsumer
+000000000001de88 s __OBJC_CLASS_RO_$_SRIOConsumerPool
+000000000001dfc0 s __OBJC_CLASS_RO_$_SRPinningSecurityPolicy
+000000000001e820 s __OBJC_CLASS_RO_$_SRProxyConnect
+000000000001e9b0 s __OBJC_CLASS_RO_$_SRRunLoopThread
+000000000001eb38 s __OBJC_CLASS_RO_$_SRSecurityPolicy
+000000000001f898 s __OBJC_CLASS_RO_$_SRWebSocket
+000000000001d658 s __OBJC_LABEL_PROTOCOL_$_NSObject
+000000000001d660 s __OBJC_LABEL_PROTOCOL_$_NSStreamDelegate
+000000000001d7c0 s __OBJC_METACLASS_RO_$_PodsDummy_SocketRocket
+000000000001d850 s __OBJC_METACLASS_RO_$_SRDelegateController
+000000000001db20 s __OBJC_METACLASS_RO_$_SRIOConsumer
+000000000001dd78 s __OBJC_METACLASS_RO_$_SRIOConsumerPool
+000000000001ded0 s __OBJC_METACLASS_RO_$_SRPinningSecurityPolicy
+000000000001e338 s __OBJC_METACLASS_RO_$_SRProxyConnect
+000000000001e888 s __OBJC_METACLASS_RO_$_SRRunLoopThread
+000000000001ea30 s __OBJC_METACLASS_RO_$_SRSecurityPolicy
+000000000001ebb8 s __OBJC_METACLASS_RO_$_SRWebSocket
+000000000002b9f0 d __OBJC_PROTOCOL_$_NSObject
+000000000002ba50 d __OBJC_PROTOCOL_$_NSStreamDelegate
+                 U __Unwind_Resume
+0000000000009974 t ___19-[SRWebSocket open]_block_invoke
+0000000000009a30 t ___19-[SRWebSocket open]_block_invoke.23
+000000000000ad04 t ___26-[SRWebSocket _writeData:]_block_invoke
+000000000000b548 t ___26-[SRWebSocket handlePong:]_block_invoke
+000000000000cde8 t ___27-[SRWebSocket _pumpWriting]_block_invoke
+000000000000ce78 t ___27-[SRWebSocket _pumpWriting]_block_invoke.110
+000000000000c838 t ___28-[SRWebSocket _readFrameNew]_block_invoke
+0000000000007e0c t ___29-[SRProxyConnect _writeData:]_block_invoke
+000000000000aa34 t ___30-[SRWebSocket _failWithError:]_block_invoke
+000000000000ab50 t ___30-[SRWebSocket _failWithError:]_block_invoke_2
+000000000000a060 t ___30-[SRWebSocket _readHTTPHeader]_block_invoke
+000000000000b2e0 t ___30-[SRWebSocket sendPing:error:]_block_invoke
+0000000000008298 t ___31+[SRRunLoopThread sharedThread]_block_invoke
+0000000000004570 t ___32-[SRDelegateController delegate]_block_invoke
+000000000000da4c t ___32-[SRWebSocket _innerPumpScanner]_block_invoke
+000000000000e0b0 t ___32-[SRWebSocket _innerPumpScanner]_block_invoke.120
+000000000000da70 t ___32-[SRWebSocket _innerPumpScanner]_block_invoke_2
+000000000000af50 t ___32-[SRWebSocket sendString:error:]_block_invoke
+000000000000c308 t ___33-[SRWebSocket _readFrameContinue]_block_invoke
+000000000000c658 t ___33-[SRWebSocket _readFrameContinue]_block_invoke_2
+0000000000013810 t ___33-[SRWebSocket _readFrameContinue]_block_invoke_2.cold.1
+0000000000013848 t ___33-[SRWebSocket _readFrameContinue]_block_invoke_2.cold.2
+0000000000013880 t ___33-[SRWebSocket _readFrameContinue]_block_invoke_2.cold.3
+00000000000138b8 t ___33-[SRWebSocket _readFrameContinue]_block_invoke_2.cold.4
+000000000000e604 t ___34-[SRWebSocket stream:handleEvent:]_block_invoke
+000000000000e678 t ___34-[SRWebSocket stream:handleEvent:]_block_invoke_2
+000000000000e690 t ___34-[SRWebSocket stream:handleEvent:]_block_invoke_3
+000000000000b3b8 t ___35-[SRWebSocket _handlePingWithData:]_block_invoke
+000000000000b464 t ___35-[SRWebSocket _handlePingWithData:]_block_invoke_2
+000000000000b8e4 t ___35-[SRWebSocket handleCloseWithData:]_block_invoke
+00000000000042b0 t ___36-[SRDelegateController setDelegate:]_block_invoke
+0000000000009fcc t ___36-[SRWebSocket _HTTPHeadersDidFinish]_block_invoke
+000000000000a5f0 t ___36-[SRWebSocket closeWithCode:reason:]_block_invoke
+000000000001371c t ___36-[SRWebSocket closeWithCode:reason:]_block_invoke.cold.1
+0000000000013754 t ___36-[SRWebSocket closeWithCode:reason:]_block_invoke.cold.2
+000000000000b120 t ___36-[SRWebSocket sendDataNoCopy:error:]_block_invoke
+0000000000004864 t ___37-[SRDelegateController dispatchQueue]_block_invoke
+000000000000d264 t ___37-[SRWebSocket _cleanupSelfReference:]_block_invoke
+0000000000004af8 t ___38-[SRDelegateController operationQueue]_block_invoke
+000000000000ebb0 t ___38-[SRWebSocket safeHandleEvent:stream:]_block_invoke
+000000000000ecc0 t ___38-[SRWebSocket safeHandleEvent:stream:]_block_invoke_2
+000000000000a8f8 t ___39-[SRWebSocket _closeWithProtocolError:]_block_invoke
+000000000000a97c t ___39-[SRWebSocket _closeWithProtocolError:]_block_invoke_2
+00000000000046d4 t ___41-[SRDelegateController setDispatchQueue:]_block_invoke
+0000000000004960 t ___42-[SRDelegateController setOperationQueue:]_block_invoke
+000000000000c1a4 t ___42-[SRWebSocket _handleFrameHeader:curData:]_block_invoke
+000000000000bd04 t ___43-[SRWebSocket _handleFrameWithData:opCode:]_block_invoke
+000000000000beb0 t ___43-[SRWebSocket _handleFrameWithData:opCode:]_block_invoke.82
+000000000000bd1c t ___43-[SRWebSocket _handleFrameWithData:opCode:]_block_invoke_2
+000000000000bd34 t ___43-[SRWebSocket _handleFrameWithData:opCode:]_block_invoke_3
+0000000000004cd0 t ___45-[SRDelegateController performDelegateBlock:]_block_invoke
+0000000000004db0 t ___45-[SRDelegateController performDelegateBlock:]_block_invoke.20
+0000000000006f10 t ___46-[SRProxyConnect _fetchPAC:withProxySettings:]_block_invoke
+000000000000d34c t ___47-[SRWebSocket _readUntilBytes:length:callback:]_block_invoke
+0000000000009c74 t ___63-[SRWebSocket _connectionDoneWithError:readStream:writeStream:]_block_invoke
+0000000000009c9c t ___63-[SRWebSocket _connectionDoneWithError:readStream:writeStream:]_block_invoke.26
+0000000000004558 t ___Block_byref_object_copy_
+000000000000acec t ___Block_byref_object_copy_
+0000000000004568 t ___Block_byref_object_dispose_
+000000000000acfc t ___Block_byref_object_dispose_
+                 U ___CFConstantStringClassReference
+000000000000410c t ___SRDefaultBufferSize_block_invoke
+0000000000005844 t ___SRHTTPConnectMessageCreate_block_invoke
+00000000000058f4 t ___SRHTTPConnectMessageCreate_block_invoke_2
+                 U ___assert_rtn
+000000000001c7e8 s ___block_descriptor_32_e32_v24?0"SRWebSocket"8"NSData"16l
+000000000001c558 s ___block_descriptor_32_e5_v8?0l
+000000000001c678 s ___block_descriptor_40_e15_v32?0816^B24l
+000000000001c658 s ___block_descriptor_40_e35_v32?0"NSString"8"NSString"16^B24l
+000000000001c928 s ___block_descriptor_40_e8_32r_e32_v24?0"SRWebSocket"8"NSData"16l
+000000000001c888 s ___block_descriptor_40_e8_32r_e5_v8?0l
+000000000001c9a8 s ___block_descriptor_40_e8_32s_e47_B40?0"NSObject<OS_dispatch_data>"8Q16r^v24Q32l
+000000000001c788 s ___block_descriptor_40_e8_32s_e5_v8?0l
+000000000001c7b8 s ___block_descriptor_40_e8_32s_e80_v18?0"<SRWebSocketDelegate>"8{SRDelegateAvailableMethods=b1b1b1b1b1b1b1b1b1}16l
+000000000001c758 s ___block_descriptor_40_e8_32w_e54_v32?0"NSError"8"NSInputStream"16"NSOutputStream"24l
+000000000001c728 s ___block_descriptor_40_e8_32w_e5_v8?0l
+000000000001c988 s ___block_descriptor_48_e16_Q16?0"NSData"8l
+000000000001c5c8 s ___block_descriptor_48_e8_32s40r_e5_v8?0l
+000000000001c598 s ___block_descriptor_48_e8_32s40s_e5_v8?0l
+000000000001c858 s ___block_descriptor_48_e8_32s40s_e80_v18?0"<SRWebSocketDelegate>"8{SRDelegateAvailableMethods=b1b1b1b1b1b1b1b1b1}16l
+000000000001c698 s ___block_descriptor_48_e8_32s40w_e46_v32?0"NSData"8"NSURLResponse"16"NSError"24l
+000000000001c8e8 s ___block_descriptor_49_e32_v24?0"SRWebSocket"8"NSData"16l
+000000000001c628 s ___block_descriptor_56_e8_32bs40r48r_e5_v8?0l
+000000000001c958 s ___block_descriptor_56_e8_32s40r48r_e47_B40?0"NSObject<OS_dispatch_data>"8Q16r^v24Q32l
+000000000001c5f8 s ___block_descriptor_56_e8_32s40r48r_e5_v8?0l
+000000000001c8b8 s ___block_descriptor_56_e8_32s40s48s_e80_v18?0"<SRWebSocketDelegate>"8{SRDelegateAvailableMethods=b1b1b1b1b1b1b1b1b1}16l
+000000000001c828 s ___block_descriptor_56_e8_32s40w_e5_v8?0l
+000000000001c6c8 s ___block_descriptor_64_e8_32s40s48r_e5_v8?0l
+000000000001c578 s ___block_literal_global
+000000000001c6f8 s ___block_literal_global
+000000000001c808 s ___block_literal_global
+000000000001c908 s ___block_literal_global.92
+0000000000004de4 t ___copy_helper_block_e8_32b40r48r
+000000000000ad28 t ___copy_helper_block_e8_32r
+0000000000009c8c t ___copy_helper_block_e8_32s
+00000000000045bc t ___copy_helper_block_e8_32s40r
+0000000000004d34 t ___copy_helper_block_e8_32s40r48r
+0000000000004410 t ___copy_helper_block_e8_32s40s
+0000000000007fa4 t ___copy_helper_block_e8_32s40s48r
+000000000000be50 t ___copy_helper_block_e8_32s40s48s
+0000000000006fc0 t ___copy_helper_block_e8_32s40w
+0000000000009a1c t ___copy_helper_block_e8_32w
+0000000000032ba0 s ___covrec_105225E9434BB062u
+0000000000033570 s ___covrec_11BE5DCE8FF1C80Cu
+00000000000336e8 s ___covrec_13D7608B58212757u
+0000000000033de0 s ___covrec_15F8298FAD76EAF5u
+00000000000320d0 s ___covrec_189BB1C6C15191C6u
+0000000000035978 s ___covrec_1A853B02F8C2E873u
+0000000000034910 s ___covrec_1B0381F7C663B00Du
+0000000000031f00 s ___covrec_1C606AD36EE2EEF9u
+0000000000030708 s ___covrec_1EFB05ECE75438B0u
+00000000000305d0 s ___covrec_209D9D0BAC73ECC8u
+0000000000030108 s ___covrec_20AC551C92A4C006u
+0000000000030d88 s ___covrec_20FC6B338CAB05F2u
+00000000000358d8 s ___covrec_21022BCB4D0D5062u
+0000000000030230 s ___covrec_23DB25378B0E592Fu
+00000000000305a0 s ___covrec_23E15DCD30CC3131u
+0000000000035348 s ___covrec_2433241FEF943322u
+0000000000031bc0 s ___covrec_24454E2D2DD0DF66u
+0000000000032690 s ___covrec_253BDFD04931454Eu
+0000000000031f88 s ___covrec_26153168B89C4EEEu
+0000000000031af8 s ___covrec_2717F7A2AD3B03F3u
+0000000000030350 s ___covrec_272624F551865825u
+00000000000320f8 s ___covrec_27C0A13F47CB181Au
+0000000000030848 s ___covrec_2B576FD91D36CA3Au
+00000000000309a8 s ___covrec_2C02109B921F40AEu
+00000000000332c8 s ___covrec_2CCE79B24991742Fu
+00000000000311e0 s ___covrec_2D2732955C61D891u
+00000000000338d8 s ___covrec_2D99445FF41E1E06u
+0000000000033438 s ___covrec_2E4DBD9A8B0C3AAFu
+00000000000324e0 s ___covrec_31C82AEE5E6A587u
+0000000000032f30 s ___covrec_31D8BA1F160ADE56u
+0000000000031bf8 s ___covrec_33BD22DEF452DAF6u
+0000000000031d78 s ___covrec_387C95CC2A06186Cu
+0000000000032818 s ___covrec_387E169BA96D7014u
+0000000000032368 s ___covrec_391DCF0AFF26F354u
+00000000000312d8 s ___covrec_3ABB7BEDB649F303u
+0000000000030258 s ___covrec_3C9DBFF39C2A920Eu
+0000000000035068 s ___covrec_3E2A76BFDB745C61u
+0000000000031190 s ___covrec_3F1F58F6493F6EE0u
+00000000000350c0 s ___covrec_3F4C145513143B6Bu
+0000000000034890 s ___covrec_3FA85F7802B34D8Au
+0000000000030a38 s ___covrec_43451B3CC01BE335u
+0000000000033500 s ___covrec_43461D8F74189C5Au
+0000000000032948 s ___covrec_469415A62399CCBFu
+0000000000030438 s ___covrec_47FA10F4A1786249u
+00000000000322c8 s ___covrec_4B7B549512B09AA5u
+0000000000034308 s ___covrec_4C54C3090ABB1D50u
+00000000000319a0 s ___covrec_4CA0FA8D2A1D5A30u
+00000000000347c0 s ___covrec_4D3672F48FC3B699u
+0000000000030328 s ___covrec_4DFA5ED332BF50FBu
+0000000000031448 s ___covrec_4F3DB2E6B1C03611u
+0000000000032bd0 s ___covrec_529123317478519Cu
+0000000000031dd0 s ___covrec_54F5185245FFDF6Eu
+0000000000032b70 s ___covrec_5A5B27B67CF98656u
+0000000000031970 s ___covrec_5AE14DA54AC1FF30u
+0000000000032f08 s ___covrec_5BDB16CA5402FF97u
+0000000000030a10 s ___covrec_5E0410689BB3F6FBu
+00000000000345f8 s ___covrec_5F332919DFB6ADCEu
+00000000000333a8 s ___covrec_5FE37671152A358u
+0000000000033528 s ___covrec_5FFE51692C82D98Fu
+0000000000030400 s ___covrec_614F1685E46F03EEu
+0000000000032af8 s ___covrec_6390B917FA93C158u
+0000000000035030 s ___covrec_63BBC643DEEDC815u
+00000000000315f0 s ___covrec_646181652B42E47Fu
+00000000000354a0 s ___covrec_6915AF88A08FB7D8u
+0000000000030b20 s ___covrec_6C1515523F60F863u
+00000000000317f0 s ___covrec_6C29A1C0B168A0A1u
+0000000000032668 s ___covrec_6D4FE5F17E9AEC38u
+0000000000033888 s ___covrec_6E9672C60A86AA4Bu
+0000000000031eb8 s ___covrec_6F1C161844E93DB0u
+0000000000030890 s ___covrec_6F2FA880694E3A4u
+00000000000308b8 s ___covrec_6F9825AE22C8EB3Au
+0000000000030f98 s ___covrec_72790F82146E55E1u
+00000000000317c8 s ___covrec_728861BCC77F3E8Au
+0000000000030a60 s ___covrec_76172C2AA797D294u
+00000000000319c8 s ___covrec_7688AF0F36EC719Cu
+00000000000338b0 s ___covrec_795931036946F55Du
+00000000000334d8 s ___covrec_7C954C5A8FA521DCu
+0000000000033030 s ___covrec_7D728469C92B3D68u
+0000000000031b60 s ___covrec_7E757933FB552733u
+0000000000030028 s ___covrec_7F177F5077A72647u
+0000000000030c08 s ___covrec_7F9BD732239D7909u
+0000000000034b50 s ___covrec_8042FD14079FB142u
+0000000000032298 s ___covrec_81A559BFD5EB3FD8u
+00000000000358b0 s ___covrec_822C4B98B247EEB4u
+00000000000330a0 s ___covrec_8837C67C186A4E3Bu
+00000000000336c0 s ___covrec_8949C117499A0F14u
+0000000000032740 s ___covrec_8A21988CE922460Du
+0000000000031770 s ___covrec_8A74265DB4902BBCu
+0000000000032420 s ___covrec_8C6BB939E5B155E4u
+0000000000035900 s ___covrec_8D530B4A00341F11u
+00000000000309d8 s ___covrec_8E5F9740868D7FD1u
+0000000000033ef8 s ___covrec_8F2C3DA1011D3D67u
+0000000000030500 s ___covrec_8FE691DA234E074u
+00000000000323c8 s ___covrec_907D21DF7B745245u
+0000000000035478 s ___covrec_90A475AE1763DA68u
+00000000000330d8 s ___covrec_926FE7F4B16C610Eu
+0000000000032508 s ___covrec_942053ABEDFCB221u
+0000000000035158 s ___covrec_94C5F2E4035C3722u
+0000000000030488 s ___covrec_95AC7ADECA2AEBBDu
+0000000000030c78 s ___covrec_988DFDCE741BCBAEu
+0000000000030628 s ___covrec_98DC7DA0D7ADC65Fu
+0000000000030460 s ___covrec_9D15A1E93B164FC3u
+00000000000301f8 s ___covrec_9E6A8EC8361BD9A6u
+0000000000032208 s ___covrec_9FE084D6BD895615u
+0000000000033718 s ___covrec_A2B57E7215D4E12Eu
+00000000000349c8 s ___covrec_A636C94C93065A67u
+0000000000032c08 s ___covrec_A842229A5055CE11u
+0000000000035840 s ___covrec_A8B4510562EA06FBu
+00000000000329f0 s ___covrec_A8F362369A7B472Au
+0000000000033460 s ___covrec_A94E139D91C3FC34u
+0000000000031b20 s ___covrec_A9959D942E555AECu
+0000000000030000 s ___covrec_A99A7A9F23F21779u
+0000000000030e58 s ___covrec_A9E6C129A9E98B5Cu
+0000000000035450 s ___covrec_ABAA22ED4D9229F8u
+0000000000032f58 s ___covrec_ABBAE55CDBA9C66Au
+00000000000327a0 s ___covrec_AC4EE01AB490CD44u
+0000000000030300 s ___covrec_ADE7402242E93767u
+0000000000032fe8 s ___covrec_AE243A029933509u
+0000000000034ab0 s ___covrec_AFDC9FDA0F8ECC14u
+0000000000032338 s ___covrec_B09D2B2CBA65B632u
+0000000000035098 s ___covrec_B12DCE46214DBD07u
+0000000000030528 s ___covrec_B1F86CFD582C3DB6u
+0000000000030550 s ___covrec_B28A7939F41466E1u
+0000000000035950 s ___covrec_B35C72491E00300u
+00000000000318f8 s ___covrec_B3BA728012D6C97u
+0000000000032538 s ___covrec_B404B80E61BCB481u
+00000000000303d8 s ___covrec_B435EE41A830BDD3u
+0000000000030280 s ___covrec_B4A1F66C3AC58A71u
+0000000000032ed8 s ___covrec_B8C813CEC090A90Bu
+0000000000030130 s ___covrec_BB42D6D29F8F1B84u
+0000000000031a10 s ___covrec_BD0EF3708BFB25FCu
+0000000000030ba0 s ___covrec_BE4DBE589AE4D470u
+00000000000331f8 s ___covrec_BFDC8F38CA21C64Cu
+0000000000033348 s ___covrec_C0892F4C48E72AE2u
+00000000000312a8 s ___covrec_C0C511CDCC695404u
+00000000000302c8 s ___covrec_C0E61AE410FB8EE9u
+0000000000035888 s ___covrec_C2F59255B4C49557u
+0000000000032768 s ___covrec_C3A7056390A5742Au
+00000000000345c0 s ___covrec_C498393ABA87B754u
+0000000000031578 s ___covrec_C4AC5354675C1186u
+00000000000357b8 s ___covrec_C57E8FAA83987A03u
+00000000000301c8 s ___covrec_C5ADB61B0A11A05Cu
+0000000000032990 s ___covrec_C662BFE966E8D678u
+0000000000030920 s ___covrec_C7D6199E86E07461u
+00000000000303a0 s ___covrec_C97E13B1FBED552Fu
+0000000000031c60 s ___covrec_CA09FC27AF589EE2u
+0000000000030788 s ___covrec_CA29EE48F2FD7FEEu
+0000000000034948 s ___covrec_CA9A6CB1AAA89517u
+0000000000034868 s ___covrec_CD9A337C5713962Du
+0000000000030760 s ___covrec_CDD7E763EA7B400Du
+0000000000030ca0 s ___covrec_D0342B1827757F50u
+0000000000030078 s ___covrec_D18C4D8C6AF77B80u
+0000000000033278 s ___covrec_D1A224AEB59882Fu
+0000000000035b50 s ___covrec_D273AE40D6A8C735u
+0000000000030578 s ___covrec_D2B4CE2B1894CD20u
+0000000000031670 s ___covrec_D37657FF4CB11659u
+0000000000032cb0 s ___covrec_D3F03A08EE65C1B6u
+00000000000300d8 s ___covrec_D4F24A50BB79B9D2u
+0000000000033a28 s ___covrec_D6175FBC896A9996u
+0000000000035428 s ___covrec_DB41AD3808BB4627u
+00000000000325f8 s ___covrec_DEF05E68FDABB616u
+0000000000032f90 s ___covrec_DF2F71F49BC36F0Du
+0000000000034588 s ___covrec_DF4D04A3E3BE565Eu
+00000000000332a0 s ___covrec_E1D0BE903B4B3ABAu
+0000000000031d30 s ___covrec_E38FC2781CFAE8DAu
+0000000000032498 s ___covrec_E9E4E5BBFEF1CDE4u
+0000000000030198 s ___covrec_ED7795A001212715u
+00000000000300b0 s ___covrec_EF0DE376E493C620u
+0000000000032a78 s ___covrec_F06CC677AA3DA6E8u
+0000000000031ac8 s ___covrec_F24A4DE888E7CBCAu
+00000000000339c8 s ___covrec_F29D836BD44EE8C8u
+0000000000034a80 s ___covrec_F2AA086E98D1C5EEu
+00000000000310a8 s ___covrec_F2ADC437EBAC0890u
+0000000000034a20 s ___covrec_F45B4CAEEEB85EAu
+0000000000034a58 s ___covrec_F4A3173F60DBF478u
+0000000000032260 s ___covrec_F4D2C357EB7272E8u
+00000000000323a0 s ___covrec_F4F6614047A188A6u
+0000000000030050 s ___covrec_F5E56F808D8DE2E2u
+0000000000030968 s ___covrec_F75C44D7A7CA1DD0u
+00000000000316d8 s ___covrec_F7A35920013214CBu
+00000000000304d8 s ___covrec_F7AA12A661E83C87u
+0000000000033d58 s ___covrec_F87A793CC773515Bu
+0000000000032300 s ___covrec_F97A1CFAAFC1A505u
+0000000000033490 s ___covrec_F9C99070CDA8D04Au
+0000000000035928 s ___covrec_FCBCB1C98A0F9C6Du
+00000000000307d0 s ___covrec_FCC9730BAB451F03u
+0000000000034820 s ___covrec_FDA5C02AC1694EF5u
+0000000000030a88 s ___covrec_FFDC380E79AD80C1u
+0000000000031c30 s ___covrec_FFE04B7DC77050AEu
+000000000000ad38 t ___destroy_helper_block_e8_32r
+0000000000009c94 t ___destroy_helper_block_e8_32s
+00000000000045f0 t ___destroy_helper_block_e8_32s40r
+0000000000004d78 t ___destroy_helper_block_e8_32s40r48r
+0000000000004438 t ___destroy_helper_block_e8_32s40s
+0000000000007fe0 t ___destroy_helper_block_e8_32s40s48r
+000000000000be80 t ___destroy_helper_block_e8_32s40s48s
+0000000000006ff0 t ___destroy_helper_block_e8_32s40w
+0000000000009a28 t ___destroy_helper_block_e8_32w
+                 U ___error
+0000000000012f24 t ___llvm_profile_begin_bitmap
+0000000000012f0c t ___llvm_profile_begin_counters
+0000000000012edc t ___llvm_profile_begin_data
+0000000000012ef4 t ___llvm_profile_begin_names
+0000000000012f6c t ___llvm_profile_begin_vnodes
+0000000000012f3c t ___llvm_profile_begin_vtables
+0000000000012f54 t ___llvm_profile_begin_vtabnames
+0000000000011b7c t ___llvm_profile_check_compatibility
+000000000000fd10 t ___llvm_profile_counter_entry_size
+000000000000fa28 t ___llvm_profile_disable_continuous_mode
+000000000000fa18 t ___llvm_profile_enable_continuous_mode
+0000000000012f30 t ___llvm_profile_end_bitmap
+0000000000012f18 t ___llvm_profile_end_counters
+0000000000012ee8 t ___llvm_profile_end_data
+0000000000012f00 t ___llvm_profile_end_names
+0000000000012f78 t ___llvm_profile_end_vnodes
+0000000000012f48 t ___llvm_profile_end_vtables
+0000000000012f60 t ___llvm_profile_end_vtabnames
+000000000002bae8 d ___llvm_profile_filename
+000000000000fd7c t ___llvm_profile_get_counters_size
+000000000000fce0 t ___llvm_profile_get_data_size
+000000000000f068 t ___llvm_profile_get_magic
+000000000000fd08 t ___llvm_profile_get_name_size
+000000000000fd08 t ___llvm_profile_get_num_bitmap_bytes
+000000000000fd30 t ___llvm_profile_get_num_counters
+000000000000fcd0 t ___llvm_profile_get_num_data
+000000000000f07c t ___llvm_profile_get_num_padding_bytes
+000000000000fcf0 t ___llvm_profile_get_num_vtable
+000000000000fdd8 t ___llvm_profile_get_padding_sizes_for_counters
+000000000000fa40 t ___llvm_profile_get_size_for_buffer
+000000000000fb08 t ___llvm_profile_get_size_for_buffer_internal
+000000000000f088 t ___llvm_profile_get_version
+000000000000fd08 t ___llvm_profile_get_vtable_section_size
+0000000000010ba0 t ___llvm_profile_initialize
+000000000000f28c t ___llvm_profile_instrument_target_value
+000000000000f9fc t ___llvm_profile_is_continuous_mode_enabled
+0000000000011d50 t ___llvm_profile_merge_from_buffer
+000000000002baf0 d ___llvm_profile_raw_version
+0000000000012fa8 t ___llvm_profile_recursive_mkdir
+000000000002c210 b ___llvm_profile_register_write_file_atexit.HasBeenRegistered
+000000000002e434 s ___llvm_profile_runtime
+000000000000fa34 t ___llvm_profile_set_page_size
+0000000000010c5c t ___llvm_profile_write_file
+0000000000012f84 t ___llvm_write_binary_ids
+                 U ___memcpy_chk
+                 U ___objc_personality_v0
+                 U ___stack_chk_fail
+                 U ___stack_chk_guard
+                 U ___stderrp
+                 U __dispatch_data_empty
+                 U __dispatch_main_q
+                 U __dispatch_queue_attr_concurrent
+000000000002bb10 d __dyld_private
+                 U __objc_empty_cache
+                 U _atexit
+                 U _atoi
+00000000000115bc t _binaryIdsStringWriter
+                 U _bzero
+                 U _calloc
+00000000000127d8 t _createHeader
+0000000000011a10 t _createProfileDir
+                 U _dispatch_after
+                 U _dispatch_async
+                 U _dispatch_barrier_async
+                 U _dispatch_data_apply
+                 U _dispatch_data_create
+                 U _dispatch_data_create_concat
+                 U _dispatch_data_create_subrange
+                 U _dispatch_data_get_size
+                 U _dispatch_get_specific
+                 U _dispatch_group_create
+                 U _dispatch_group_enter
+                 U _dispatch_group_leave
+                 U _dispatch_group_wait
+                 U _dispatch_once
+                 U _dispatch_queue_create
+                 U _dispatch_queue_set_specific
+                 U _dispatch_sync
+                 U _dispatch_time
+                 U _exit
+0000000000011a98 t _exitSignalHandler
+                 U _fclose
+                 U _fcntl
+                 U _fdopen
+                 U _feof
+                 U _fflush
+0000000000011480 t _fileWriter
+                 U _fileno
+                 U _fopen
+                 U _fprintf
+                 U _fread
+                 U _free
+                 U _fseek
+                 U _ftell
+                 U _ftruncate
+                 U _fwrite
+0000000000010248 t _getCurFilename
+000000000000ff48 t _getCurFilenameLength
+000000000000f21c t _getFirstValueProfRecord
+000000000000f868 t _getNextNValueData
+000000000000f774 t _getNumValueDataForSiteWrapper
+000000000000f8b4 t _getNumValueDataRT
+000000000000f8a4 t _getNumValueSitesRT
+000000000001110c t _getProfileFileSizeForMerging
+000000000000f788 t _getValueProfDataSizeWrapper
+000000000000f0a0 t _getValueProfRecordHeaderSize
+000000000000f0c0 t _getValueProfRecordNext
+000000000000f0ac t _getValueProfRecordValueData
+                 U _getenv
+                 U _getpagesize
+                 U _getpid
+00000000000090a0 t _importCategories
+0000000000004000 T _import_NSRunLoop_SRWebSocket
+0000000000004070 T _import_NSURLRequest_SRWebSocket
+000000000000ff38 t _initBufferWriter
+0000000000011760 t _initializeProfileForContinuousMode
+000000000000f564 t _initializeValueProfRuntimeRecord
+                 U _kCFHTTPVersion1_1
+                 U _kCFProxyAutoConfigurationJavaScriptKey
+                 U _kCFProxyAutoConfigurationURLKey
+                 U _kCFProxyHostNameKey
+                 U _kCFProxyPasswordKey
+                 U _kCFProxyPortNumberKey
+                 U _kCFProxyTypeAutoConfigurationJavaScript
+                 U _kCFProxyTypeAutoConfigurationURL
+                 U _kCFProxyTypeHTTP
+                 U _kCFProxyTypeHTTPS
+                 U _kCFProxyTypeKey
+                 U _kCFProxyTypeSOCKS
+                 U _kCFProxyUsernameKey
+                 U _kCFRunLoopDefaultMode
+                 U _kCFStreamPropertySSLPeerTrust
+                 U _kCFStreamPropertySSLSettings
+                 U _kCFStreamPropertySocketSecurityLevel
+                 U _kCFStreamSSLValidatesCertificateChain
+                 U _kSecRandomDefault
+0000000000013590 t _lprofAtExit
+0000000000012288 t _lprofBufferIOWrite
+0000000000012218 t _lprofBufferWriter
+000000000002bb08 d _lprofDirMode
+000000000001352c t _lprofFindFirstDirSeparator
+0000000000013280 t _lprofGetFileContentBuffer
+0000000000013004 t _lprofGetHostName
+0000000000011aa8 t _lprofGetLoadModuleSignature
+000000000000f558 t _lprofGetVPDataReader
+0000000000013534 t _lprofInstallSignalHandler
+0000000000013084 t _lprofLockFileHandle
+0000000000012124 t _lprofMergeValueProfData
+00000000000131ac t _lprofOpenFileEx
+000000000000f094 t _lprofProfileDumped
+0000000000013488 t _lprofReleaseBuffer
+000000000001358c t _lprofRestoreSigKill
+000000000000f224 t _lprofSetupValueProfiler
+0000000000012f84 t _lprofSuspendSigKill
+0000000000013118 t _lprofUnlockFileHandle
+00000000000123bc t _lprofWriteData
+00000000000124a4 t _lprofWriteDataImpl
+                 U _malloc
+                 U _memcpy
+                 U _memmove
+                 U _memset_pattern4
+                 U _mkdir
+                 U _mmap
+0000000000011220 t _mmapForContinuousMode
+                 U _munmap
+                 U _objc_alloc
+                 U _objc_autorelease
+                 U _objc_autoreleasePoolPush
+                 U _objc_autoreleaseReturnValue
+                 U _objc_begin_catch
+                 U _objc_copyStruct
+                 U _objc_copyWeak
+                 U _objc_destroyWeak
+                 U _objc_end_catch
+                 U _objc_enumerationMutation
+                 U _objc_exception_rethrow
+                 U _objc_exception_throw
+                 U _objc_initWeak
+                 U _objc_loadWeakRetained
+                 U _objc_msgSend
+00000000000145a0 s _objc_msgSend$HTTPMethod
+00000000000145c0 s _objc_msgSend$SR_SSLPinnedCertificates
+00000000000145e0 s _objc_msgSend$SR_networkRunLoop
+0000000000014600 s _objc_msgSend$URL
+0000000000014620 s _objc_msgSend$URLWithString:
+0000000000014640 s _objc_msgSend$UTF8String
+0000000000014660 s _objc_msgSend$_HTTPHeadersDidFinish
+0000000000014680 s _objc_msgSend$_addConsumerWithDataLength:callback:readToCurrentFrame:unmaskBytes:
+00000000000146a0 s _objc_msgSend$_addConsumerWithScanner:callback:
+00000000000146c0 s _objc_msgSend$_addConsumerWithScanner:callback:dataLength:
+00000000000146e0 s _objc_msgSend$_checkHandshake:
+0000000000014700 s _objc_msgSend$_closeWithProtocolError:
+0000000000014720 s _objc_msgSend$_configureProxy
+0000000000014740 s _objc_msgSend$_connectionDoneWithError:readStream:writeStream:
+0000000000014760 s _objc_msgSend$_dequeueInput
+0000000000014780 s _objc_msgSend$_didConnect
+00000000000147a0 s _objc_msgSend$_failWithError:
+00000000000147c0 s _objc_msgSend$_fetchPAC:withProxySettings:
+00000000000147e0 s _objc_msgSend$_handleFrameHeader:curData:
+0000000000014800 s _objc_msgSend$_handleFrameWithData:opCode:
+0000000000014820 s _objc_msgSend$_handlePingWithData:
+0000000000014840 s _objc_msgSend$_initializeStreams
+0000000000014860 s _objc_msgSend$_innerPumpScanner
+0000000000014880 s _objc_msgSend$_openConnection
+00000000000148a0 s _objc_msgSend$_processInputStream
+00000000000148c0 s _objc_msgSend$_proxyDidConnect
+00000000000148e0 s _objc_msgSend$_proxyHTTPHeadersDidFinish
+0000000000014900 s _objc_msgSend$_proxyProcessHTTPResponseWithData:
+0000000000014920 s _objc_msgSend$_pumpScanner
+0000000000014940 s _objc_msgSend$_pumpWriting
+0000000000014960 s _objc_msgSend$_readFrameContinue
+0000000000014980 s _objc_msgSend$_readFrameNew
+00000000000149a0 s _objc_msgSend$_readHTTPHeader
+00000000000149c0 s _objc_msgSend$_readProxySettingWithType:settings:
+00000000000149e0 s _objc_msgSend$_readUntilBytes:length:callback:
+0000000000014a00 s _objc_msgSend$_readUntilHeaderCompleteWithCallback:
+0000000000014a20 s _objc_msgSend$_runPACScript:withProxySettings:
+0000000000014a40 s _objc_msgSend$_scheduleCleanup
+0000000000014a60 s _objc_msgSend$_sendFrameWithOpcode:data:
+0000000000014a80 s _objc_msgSend$_updateSecureStreamOptions
+0000000000014aa0 s _objc_msgSend$_writeData:
+0000000000014ac0 s _objc_msgSend$accessQueue
+0000000000014ae0 s _objc_msgSend$addObject:
+0000000000014b00 s _objc_msgSend$addOperationWithBlock:
+0000000000014b20 s _objc_msgSend$addTimer:forMode:
+0000000000014b40 s _objc_msgSend$allHTTPHeaderFields
+0000000000014b60 s _objc_msgSend$appendBytes:length:
+0000000000014b80 s _objc_msgSend$appendFormat:
+0000000000014ba0 s _objc_msgSend$arrayWithCapacity:
+0000000000014bc0 s _objc_msgSend$arrayWithObjects:count:
+0000000000014be0 s _objc_msgSend$assertOnWorkQueue
+0000000000014c00 s _objc_msgSend$availableDelegateMethods
+0000000000014c20 s _objc_msgSend$base64EncodedStringWithOptions:
+0000000000014c40 s _objc_msgSend$base64Encoding
+0000000000014c60 s _objc_msgSend$bytes
+0000000000014c80 s _objc_msgSend$bytesNeeded
+0000000000014ca0 s _objc_msgSend$certificateChainValidationEnabled
+0000000000014cc0 s _objc_msgSend$class
+0000000000014ce0 s _objc_msgSend$close
+0000000000014d00 s _objc_msgSend$closeConnection
+0000000000014d20 s _objc_msgSend$closeWithCode:reason:
+0000000000014d40 s _objc_msgSend$componentsJoinedByString:
+0000000000014d60 s _objc_msgSend$consumer
+0000000000014d80 s _objc_msgSend$consumerWithScanner:handler:bytesNeeded:readToCurrentFrame:unmaskBytes:
+0000000000014da0 s _objc_msgSend$copy
+0000000000014dc0 s _objc_msgSend$count
+0000000000014de0 s _objc_msgSend$countByEnumeratingWithState:objects:count:
+0000000000014e00 s _objc_msgSend$currentRunLoop
+0000000000014e20 s _objc_msgSend$data
+0000000000014e40 s _objc_msgSend$dataTaskWithRequest:completionHandler:
+0000000000014e60 s _objc_msgSend$dataUsingEncoding:
+0000000000014e80 s _objc_msgSend$dataWithBytes:length:
+0000000000014ea0 s _objc_msgSend$dataWithCapacity:
+0000000000014ec0 s _objc_msgSend$dataWithLength:
+0000000000014ee0 s _objc_msgSend$delegate
+0000000000014f00 s _objc_msgSend$delegateController
+0000000000014f20 s _objc_msgSend$dictionaryWithCapacity:
+0000000000014f40 s _objc_msgSend$dictionaryWithObjects:forKeys:count:
+0000000000014f60 s _objc_msgSend$didChangeValueForKey:
+0000000000014f80 s _objc_msgSend$didConnect
+0000000000014fa0 s _objc_msgSend$dispatchQueue
+0000000000014fc0 s _objc_msgSend$distantFuture
+0000000000014fe0 s _objc_msgSend$enumerateKeysAndObjectsUsingBlock:
+0000000000015000 s _objc_msgSend$errorWithDomain:code:userInfo:
+0000000000015020 s _objc_msgSend$evaluateServerTrust:forDomain:
+0000000000015040 s _objc_msgSend$exceptionWithName:reason:userInfo:
+0000000000015060 s _objc_msgSend$firstObject
+0000000000015080 s _objc_msgSend$getBytes:length:
+00000000000150a0 s _objc_msgSend$getBytes:maxLength:usedLength:encoding:options:range:remainingRange:
+00000000000150c0 s _objc_msgSend$getBytes:range:
+00000000000150e0 s _objc_msgSend$handleCloseWithData:
+0000000000015100 s _objc_msgSend$handlePong:
+0000000000015120 s _objc_msgSend$handler
+0000000000015140 s _objc_msgSend$hasBytesAvailable
+0000000000015160 s _objc_msgSend$hasSpaceAvailable
+0000000000015180 s _objc_msgSend$host
+00000000000151a0 s _objc_msgSend$indexOfObject:
+00000000000151c0 s _objc_msgSend$init
+00000000000151e0 s _objc_msgSend$initWithBufferCapacity:
+0000000000015200 s _objc_msgSend$initWithBytesNoCopy:length:encoding:freeWhenDone:
+0000000000015220 s _objc_msgSend$initWithCertificateChainValidationEnabled:
+0000000000015240 s _objc_msgSend$initWithData:encoding:
+0000000000015260 s _objc_msgSend$initWithFormat:arguments:
+0000000000015280 s _objc_msgSend$initWithLength:
+00000000000152a0 s _objc_msgSend$initWithURL:
+00000000000152c0 s _objc_msgSend$initWithURL:protocols:
+00000000000152e0 s _objc_msgSend$initWithURL:protocols:allowsUntrustedSSLCertificates:
+0000000000015300 s _objc_msgSend$initWithURLRequest:protocols:
+0000000000015320 s _objc_msgSend$initWithURLRequest:protocols:allowsUntrustedSSLCertificates:
+0000000000015340 s _objc_msgSend$initWithURLRequest:protocols:securityPolicy:
+0000000000015360 s _objc_msgSend$inputStream
+0000000000015380 s _objc_msgSend$intValue
+00000000000153a0 s _objc_msgSend$integerValue
+00000000000153c0 s _objc_msgSend$isEqualToData:
+00000000000153e0 s _objc_msgSend$isEqualToString:
+0000000000015400 s _objc_msgSend$isFileURL
+0000000000015420 s _objc_msgSend$isKindOfClass:
+0000000000015440 s _objc_msgSend$lastObject
+0000000000015460 s _objc_msgSend$length
+0000000000015480 s _objc_msgSend$lengthOfBytesUsingEncoding:
+00000000000154a0 s _objc_msgSend$localizedDescription
+00000000000154c0 s _objc_msgSend$lowercaseString
+00000000000154e0 s _objc_msgSend$maximumLengthOfBytesUsingEncoding:
+0000000000015500 s _objc_msgSend$mutableBytes
+0000000000015520 s _objc_msgSend$mutableCopy
+0000000000015540 s _objc_msgSend$networkServiceType
+0000000000015560 s _objc_msgSend$new
+0000000000015580 s _objc_msgSend$numberWithBool:
+00000000000155a0 s _objc_msgSend$numberWithInteger:
+00000000000155c0 s _objc_msgSend$numberWithUnsignedChar:
+00000000000155e0 s _objc_msgSend$numberWithUnsignedInt:
+0000000000015600 s _objc_msgSend$objectAtIndex:
+0000000000015620 s _objc_msgSend$objectForKeyedSubscript:
+0000000000015640 s _objc_msgSend$open
+0000000000015660 s _objc_msgSend$openNetworkStreamWithCompletion:
+0000000000015680 s _objc_msgSend$operationQueue
+00000000000156a0 s _objc_msgSend$outputStream
+00000000000156c0 s _objc_msgSend$password
+00000000000156e0 s _objc_msgSend$performDelegateBlock:
+0000000000015700 s _objc_msgSend$performDelegateQueueBlock:
+0000000000015720 s _objc_msgSend$pinnedCertificates
+0000000000015740 s _objc_msgSend$pinnningPolicyWithCertificates:
+0000000000015760 s _objc_msgSend$port
+0000000000015780 s _objc_msgSend$propertyForKey:
+00000000000157a0 s _objc_msgSend$raise:format:
+00000000000157c0 s _objc_msgSend$read:maxLength:
+00000000000157e0 s _objc_msgSend$readToCurrentFrame
+0000000000015800 s _objc_msgSend$readyState
+0000000000015820 s _objc_msgSend$removeFromRunLoop:forMode:
+0000000000015840 s _objc_msgSend$removeLastObject
+0000000000015860 s _objc_msgSend$removeObject:
+0000000000015880 s _objc_msgSend$removeObjectAtIndex:
+00000000000158a0 s _objc_msgSend$requestCookies
+00000000000158c0 s _objc_msgSend$requestHeaderFieldsWithCookies:
+00000000000158e0 s _objc_msgSend$requestWithURL:
+0000000000015900 s _objc_msgSend$resetWithScanner:handler:bytesNeeded:readToCurrentFrame:unmaskBytes:
+0000000000015920 s _objc_msgSend$respondsToSelector:
+0000000000015940 s _objc_msgSend$resume
+0000000000015960 s _objc_msgSend$returnConsumer:
+0000000000015980 s _objc_msgSend$runLoop
+00000000000159a0 s _objc_msgSend$runMode:beforeDate:
+00000000000159c0 s _objc_msgSend$safeHandleEvent:stream:
+00000000000159e0 s _objc_msgSend$scheduleInRunLoop:forMode:
+0000000000015a00 s _objc_msgSend$scheme
+0000000000015a20 s _objc_msgSend$sendData:error:
+0000000000015a40 s _objc_msgSend$sendDataNoCopy:error:
+0000000000015a60 s _objc_msgSend$sendString:error:
+0000000000015a80 s _objc_msgSend$setAvailableDelegateMethods:
+0000000000015aa0 s _objc_msgSend$setBytesNeeded:
+0000000000015ac0 s _objc_msgSend$setDelegate:
+0000000000015ae0 s _objc_msgSend$setDispatchQueue:
+0000000000015b00 s _objc_msgSend$setInputStream:
+0000000000015b20 s _objc_msgSend$setLength:
+0000000000015b40 s _objc_msgSend$setName:
+0000000000015b60 s _objc_msgSend$setObject:forKeyedSubscript:
+0000000000015b80 s _objc_msgSend$setOperationQueue:
+0000000000015ba0 s _objc_msgSend$setOutputStream:
+0000000000015bc0 s _objc_msgSend$setProperty:forKey:
+0000000000015be0 s _objc_msgSend$setQualityOfService:
+0000000000015c00 s _objc_msgSend$setReadyState:
+0000000000015c20 s _objc_msgSend$sharedSession
+0000000000015c40 s _objc_msgSend$sharedThread
+0000000000015c60 s _objc_msgSend$start
+0000000000015c80 s _objc_msgSend$streamError
+0000000000015ca0 s _objc_msgSend$streamStatus
+0000000000015cc0 s _objc_msgSend$string
+0000000000015ce0 s _objc_msgSend$stringByAppendingFormat:
+0000000000015d00 s _objc_msgSend$stringByAppendingString:
+0000000000015d20 s _objc_msgSend$stringValue
+0000000000015d40 s _objc_msgSend$stringWithContentsOfURL:usedEncoding:error:
+0000000000015d60 s _objc_msgSend$stringWithFormat:
+0000000000015d80 s _objc_msgSend$subdataWithRange:
+0000000000015da0 s _objc_msgSend$timeoutInterval
+0000000000015dc0 s _objc_msgSend$timerWithTimeInterval:target:selector:userInfo:repeats:
+0000000000015de0 s _objc_msgSend$unmaskBytes
+0000000000015e00 s _objc_msgSend$unscheduleFromRunLoop:forMode:
+0000000000015e20 s _objc_msgSend$unsignedIntValue
+0000000000015e40 s _objc_msgSend$updateSecurityOptionsInStream:
+0000000000015e60 s _objc_msgSend$url
+0000000000015e80 s _objc_msgSend$user
+0000000000015ea0 s _objc_msgSend$webSocket:didCloseWithCode:reason:wasClean:
+0000000000015ec0 s _objc_msgSend$webSocket:didFailWithError:
+0000000000015ee0 s _objc_msgSend$webSocket:didReceiveMessage:
+0000000000015f00 s _objc_msgSend$webSocket:didReceiveMessageWithData:
+0000000000015f20 s _objc_msgSend$webSocket:didReceiveMessageWithString:
+0000000000015f40 s _objc_msgSend$webSocket:didReceivePingWithData:
+0000000000015f60 s _objc_msgSend$webSocket:didReceivePong:
+0000000000015f80 s _objc_msgSend$webSocketDidOpen:
+0000000000015fa0 s _objc_msgSend$webSocketShouldConvertTextFrameToString:
+0000000000015fc0 s _objc_msgSend$willChangeValueForKey:
+0000000000015fe0 s _objc_msgSend$write:maxLength:
+                 U _objc_msgSendSuper2
+                 U _objc_release
+                 U _objc_retain
+                 U _objc_retainAutorelease
+                 U _objc_retainAutoreleasedReturnValue
+                 U _objc_retainBlock
+                 U _objc_setProperty_nonatomic_copy
+                 U _objc_storeStrong
+                 U _objc_storeWeak
+                 U _objc_sync_enter
+                 U _objc_sync_exit
+                 U _objc_terminate
+                 U _open
+00000000000105fc t _parseAndSetFilename
+                 U _pthread_mutex_destroy
+                 U _pthread_mutex_init
+                 U _pthread_mutex_lock
+                 U _pthread_mutex_unlock
+                 U _pthread_mutexattr_destroy
+                 U _pthread_mutexattr_init
+                 U _pthread_mutexattr_settype
+                 U _setenv
+000000000002c018 b _sharedThread.onceToken
+000000000002c010 b _sharedThread.thread
+                 U _sigaction
+                 U _snprintf
+                 U _strchr
+                 U _strcmp
+                 U _strdup
+                 U _strerror
+                 U _strlen
+                 U _strncpy
+0000000000011694 t _truncateCurrentFile
+                 U _uname
+                 U _usleep
+000000000000daa8 t _validate_dispatch_data_partial_string
+0000000000010e0c t _writeFile
+0000000000011108 t _writeFileWithoutReturn
+0000000000012adc t _writeOneValueProfData
+0000000000012984 t _writeValueProfData
+                 U dyld_stub_binder

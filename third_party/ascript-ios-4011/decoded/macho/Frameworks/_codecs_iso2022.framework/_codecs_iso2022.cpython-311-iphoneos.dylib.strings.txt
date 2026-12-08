@@ -1,0 +1,292 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__const
+__TEXT
+__cstring
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__const
+__DATA
+__data
+__DATA
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.11/_codecs_iso2022.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+T	hh8*
+T9i(8j
+T8i+8h
+Tk%@9_
+Tk%@9_
+Tk%@9_
+Tk%@9_
+>_codecs_iso2022
+getcodec
+encoding name must be a string.
+no such codec is supported.
+multibytecodec.__map_*
+_multibytecodec
+__create_codec
+iso2022_kr
+iso2022_jp
+iso2022_jp_1
+iso2022_jp_2
+iso2022_jp_2004
+iso2022_jp_3
+iso2022_jp_ext
+_codecs_kr
+__map_cp949
+__map_ksx1001
+map data must be a Capsule.
+_codecs_jp
+__map_jisxcommon
+__map_jisx0208
+__map_jisx0212
+_codecs_cn
+__map_gbcommon
+__map_gb2312
+__map_jisx0213_bmp
+__map_jisx0213_1_bmp
+__map_jisx0213_2_bmp
+__map_jisx0213_emp
+__map_jisx0213_1_emp
+__map_jisx0213_2_emp
+__map_jisx0213_pair
+SESBRASESASBRASESASASASBRASBRBRESASASASESASASASESASBRBRASJp
+RCRAp(Q
+>@_PyExc_LookupError
+@_PyExc_TypeError
+@_PyExc_ValueError
+@dyld_stub_binder
+q >@_PyCapsule_GetPointer
+q(>@_PyCapsule_IsValid
+q0>@_PyCapsule_New
+q8>@_PyErr_SetString
+q@>@_PyImport_ImportModule
+qH>@_PyImport_ImportModuleNoBlock
+qP>@_PyModuleDef_Init
+qX>@_PyObject_CallOneArg
+q`>@_PyObject_GetAttrString
+qh>@_PyUnicode_AsUTF8
+qp>@__PyUnicodeWriter_PrepareInternal
+qx>@__PyUnicodeWriter_WriteChar
+>@__Py_Dealloc
+@_strcmp
+_PyInit__codecs_iso2022
+_PyInit__codecs_iso2022
+_PyCapsule_GetPointer
+_PyCapsule_IsValid
+_PyCapsule_New
+_PyErr_SetString
+_PyExc_LookupError
+_PyExc_TypeError
+_PyExc_ValueError
+_PyImport_ImportModule
+_PyImport_ImportModuleNoBlock
+_PyModuleDef_Init
+_PyObject_CallOneArg
+_PyObject_GetAttrString
+_PyUnicode_AsUTF8
+__PyUnicodeWriter_PrepareInternal
+__PyUnicodeWriter_WriteChar
+__Py_Dealloc
+_strcmp
+dyld_stub_binder
+_getcodec
+_iso2022_codec_init
+_iso2022_encode
+_iso2022_encode_init
+_iso2022_encode_reset
+_iso2022_decode
+_iso2022_decode_init
+_iso2022_decode_reset
+_ksx1001_init
+_ksx1001_decoder
+_ksx1001_encoder
+_importmap
+_jisx0208_init
+_jisx0208_decoder
+_jisx0208_encoder
+_jisx0201_r_decoder
+_jisx0201_r_encoder
+_jisx0212_init
+_jisx0212_decoder
+_jisx0212_encoder
+_gb2312_init
+_gb2312_decoder
+_gb2312_encoder
+_dummy_decoder
+_dummy_encoder
+_jisx0213_init
+_jisx0213_2004_1_decoder
+_jisx0213_2004_1_encoder_paironly
+_jisx0213_2004_1_encoder
+_jisx0213_2004_2_decoder
+_jisx0213_2004_2_encoder
+_jisx0213_encoder
+_jisx0213_2000_1_decoder
+_jisx0213_2000_1_encoder_paironly
+_jisx0213_2000_1_encoder
+_jisx0213_2000_2_decoder
+_jisx0213_2000_2_encoder
+_jisx0201_k_decoder
+_jisx0201_k_encoder
+__cjk_exec
+__codec_list
+_iso2022_kr_config
+_iso2022_jp_config
+_iso2022_jp_1_config
+_iso2022_jp_2_config
+_iso2022_jp_2004_config
+_iso2022_jp_3_config
+_iso2022_jp_ext_config
+_iso2022_kr_designations
+_iso2022_jp_designations
+_iso2022_jp_1_designations
+_iso2022_jp_2_designations
+_iso2022_jp_2004_designations
+_iso2022_jp_3_designations
+_iso2022_jp_ext_designations
+__dyld_private
+__cjk_module
+__cjk_methods
+__cjk_slots
+__MergedGlobals
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/cjkcodecs/
+_codecs_iso2022.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/cjkcodecs/_codecs_iso2022.o
+_PyInit__codecs_iso2022
+_getcodec
+_iso2022_codec_init
+_iso2022_encode
+_iso2022_encode_init
+_iso2022_encode_reset
+_iso2022_decode
+_iso2022_decode_init
+_iso2022_decode_reset
+_ksx1001_init
+_ksx1001_decoder
+_ksx1001_encoder
+_importmap
+_jisx0208_init
+_jisx0208_decoder
+_jisx0208_encoder
+_jisx0201_r_decoder
+_jisx0201_r_encoder
+_jisx0212_init
+_jisx0212_decoder
+_jisx0212_encoder
+_gb2312_init
+_gb2312_decoder
+_gb2312_encoder
+_dummy_decoder
+_dummy_encoder
+_jisx0213_init
+_jisx0213_2004_1_decoder
+_jisx0213_2004_1_encoder_paironly
+_jisx0213_2004_1_encoder
+_jisx0213_2004_2_decoder
+_jisx0213_2004_2_encoder
+_jisx0213_encoder
+_jisx0213_2000_1_decoder
+_jisx0213_2000_1_encoder_paironly
+_jisx0213_2000_1_encoder
+_jisx0213_2000_2_decoder
+_jisx0213_2000_2_encoder
+_jisx0201_k_decoder
+_jisx0201_k_encoder
+__cjk_exec
+__codec_list
+_iso2022_kr_config
+_iso2022_jp_config
+_iso2022_jp_1_config
+_iso2022_jp_2_config
+_iso2022_jp_2004_config
+_iso2022_jp_3_config
+_iso2022_jp_ext_config
+_iso2022_kr_designations
+_iso2022_jp_designations
+_iso2022_jp_1_designations
+_iso2022_jp_2_designations
+_iso2022_jp_2004_designations
+_iso2022_jp_3_designations
+_iso2022_jp_ext_designations
+__cjk_module
+__cjk_methods
+__cjk_slots
+__MergedGlobals
+com.aojoy.ascript.ios.-codecs-iso2022
+WJ34MKGGVD
+%com.aojoy.ascript.ios.-codecs-iso2022
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.-codecs-iso2022
+WJ34MKGGVD
+X,y;;LP
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		XjEzL5s+LwaWlPz6ib08CAkBLis=
+		</data>
+		<data>
+		85CIUiJKrkqLVI7iaaT0SK5UlgM=
+		</data>
+	</array>
+</dict>
+</plist>
+W=_r'te

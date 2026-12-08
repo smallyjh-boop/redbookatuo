@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="Webpixels">
+    <title>AScript-Tools</title>
+    <!-- Preloader -->
+    <style>
+        @keyframes hidePreloader {
+            0% {
+                width: 100%;
+                height: 100%;
+            }
+
+            100% {
+                width: 0;
+                height: 0;
+            }
+        }
+
+        body>div.preloader {
+            position: fixed;
+            background: white;
+            width: 100%;
+            height: 100%;
+            z-index: 1071;
+            opacity: 0;
+            transition: opacity .5s ease;
+            overflow: hidden;
+            pointer-events: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        body:not(.loaded)>div.preloader {
+            opacity: 1;
+        }
+
+        body:not(.loaded) {
+            overflow: hidden;
+        }
+
+        body.loaded>div.preloader {
+            animation: hidePreloader .5s linear .5s forwards;
+        }
+
+        .image_item {
+            background-color: white;
+            margin: 0px;
+            list-style-type: none;
+            padding: 7px;
+            font-size: 13px;
+            cursor: pointer;
+        }
+
+        .image_item:hover {
+            background-color: gainsboro;
+            margin: 0px;
+            list-style-type: none;
+            padding: 7px;
+            font-size: 13px;
+            cursor: pointer;
+        }
+    </style>
+    <script>
+        window.addEventListener("load", function () {
+            setTimeout(function () {
+                document.querySelector('body').classList.add('loaded');
+            }, 300);
+        });
+    </script>
+    <!-- Favicon -->
+    <link rel="icon" href="../assets/img/brand/favicon.png" type="image/png"><!-- Font Awesome -->
+    <!-- <link rel="stylesheet" href="../assets/libs/@fortawesome/fontawesome-free/css/all.min.css"> -->
+    <!-- Quick CSS -->
+    <link rel="stylesheet" href="static/libs/quickwebsite/quick-website.css">
+</head>
+
+<body class="bg-section-secondary">
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="spinner-border text-primary" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+
+    <div style="display:none">
+        <!-- 文件上传 -->
+        <input type="file" id="fileupload" accept-charset="utf-8" name="avatar" hidden>
+
+    </div>
+
+    <div style="display: none;">
+        <li id="module_item" class="image_item border-bottom"> <span class="image_item_des"></span></li>
+    </div>
+
+
+
+    <div class="modal fade" id="choose_application" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="model_input_title">请选择工程</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <ul id="label_menu" style="height: 60vh; overflow: scroll;">
+
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">取消</button>
+                    <button type="button" id="btn_create_model_mksure" class="btn btn-primary">确定</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- alert -->
+    <!-- <div class="alert alert-success hide" role="alert">
+        <strong id="alertmsg">Heads up!</strong> This is a info alert with <a href="#" class="alert-link">an example
+            link</a> — check it out!
+    </div> -->
+
+    <!-- item dom -->
+
+
+    <!-- 创建dialog -->
+
+
+    <!-- model_warning -->
+
+
+    <!-- Main content -->
+    <section class="slice slice-lg pt-lg-6 pb-0 pb-lg-6 bg-section-secondary">
+        <div class="container">
+            <!-- Title -->
+            <!-- Section title -->
+            <div class="row mb-3 justify-content-center text-center">
+                <div class="col-lg-6">
+
+                    <img src="static/img/ico/favicon.png" class="w-15">
+
+                    <h2 class=" mt-4">AScript 开发工具集</h2>
+                    <div class="mt-2">
+                        <p class="lead lh-180">好用的工具,我们来创造</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Card -->
+
+            <span>编程相关</span>
+
+            <div class="row mt-3" id="models">
+                <div class="col-md-4" id="model_item">
+                    <div class="card shadow-none hover-shadow-lg">
+                        <div class="p-3 d-flex">
+                            <div id="model_ico" class="icon icon-shape  text-white">
+                                <img id="module_ico" src="static/img/ico/ico_vtree.png" class="img-fluid shadow rounded">
+                            </div>
+
+                            <div class="ml-4">
+                                <span class="h6">控件检索 </span>
+                                <p class="text-sm text-muted mb-0">
+                                    <a href="./vtree.html" class="badge badge-info badge-md">控件规则生成器</a>
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4" id="model_item">
+                    <div class="card shadow-none hover-shadow-lg">
+                        <div class="p-3 d-flex">
+                            <div id="model_ico" class="icon icon-shape  text-white">
+                                <img id="module_ico" src="static/img/ico/ico_color.png" class="img-fluid shadow rounded">
+                            </div>
+
+                            <div class="ml-4">
+                                <span class="h6">图色检索</span>
+                                <p class="text-sm text-muted mb-0">
+                                    <a href="./screen.html">工具入口</a>
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4" id="model_item">
+                    <div class="card shadow-none hover-shadow-lg">
+                        <div class="p-3 d-flex">
+                            <div id="model_ico" class="icon icon-shape  text-white">
+                                <img id="module_ico" src="static/img/ico/ico_yolo.jpg" class="img-fluid shadow rounded">
+                            </div>
+
+                            <div class="ml-4">
+                                <span class="h6">yolo目标检测</span>
+                                <p class="text-sm text-muted mb-0">
+                                    <a href="./label.html" class="badge badge-info">标注工具</a>
+                                    <a href="http://www.ascript.cn/docs/ios/api/screen/yolo/traing#本地训练"
+                                        class="badge badge-info">训练</a>
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!--  -->
+
+            <div class="row" id="models">
+
+
+                <div class="col-md-4" id="model_item">
+                    <div class="card shadow-none hover-shadow-lg">
+                        <div class="p-3 d-flex">
+                            <div id="model_ico" class="icon icon-shape  text-white">
+                                <img id="module_ico" src="static/img/ico/ico_mysql.png" class="img-fluid shadow rounded">
+                            </div>
+
+                            <div class="ml-4">
+                                <span class="h6">Mysql云数据库</span>
+                                <p class="text-sm text-muted mb-0">
+                                    <a href="https://as.airscript.cn/admin/db/list" class="badge badge-info">账号管理</a>
+                                    <a href="http://mysql.nspirit.cn" class="badge badge-info">数据库管理后台</a>
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4" id="model_item">
+                    <div class="card shadow-none hover-shadow-lg">
+                        <div class="p-3 d-flex">
+                            <div id="model_ico" class="icon icon-shape  text-white">
+                                <img id="module_ico" src="static/img/ico/ico_pypi.png" class="img-fluid shadow rounded">
+                            </div>
+
+                            <div class="ml-4">
+                                <span class="h6">Pip python包拓展</span>
+                                <p class="text-sm text-muted mb-0">
+                                    <a href="http://www.airscript.cn/aspip.html" class="badge badge-info">拓展包市场</a>
+                                    <a href="https://as.airscript.cn/admin/pip/list/create"
+                                        class="badge badge-info">添加拓展并编译</a>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4" id="model_item">
+                    <div class="card shadow-none hover-shadow-lg">
+                        <div class="p-3 d-flex">
+                            <div id="model_ico" class="icon icon-shape  text-white">
+                                <img id="module_ico" src="static/img/ico/ico_control.png" class="img-fluid shadow rounded">
+                            </div>
+
+                            <div class="ml-4">
+                                <span class="h6">云通讯</span>
+                                <p class="text-sm text-muted mb-0">
+                                    <a href="http://control.ascript.cn:8088" class="badge badge-info">通讯终端</a>
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!--  -->
+
+            <span>工程相关<span> <a href="#" id="moudle_choose">请选择工程</span>
+
+            <div class="row mt-3" id="models">
+
+                <div class="col-md-4" id="model_item">
+                    <div class="card shadow-none hover-shadow-lg">
+                        <div class="p-3 d-flex">
+                            <div id="model_ico" class="icon icon-shape  text-white">
+                                <img id="module_ico" src="static/img/ico/ico_modules.png"
+                                    class="img-fluid shadow rounded">
+                            </div>
+
+                            <div class="ml-4">
+                                <span class="h6">工程管理 </span>
+                                <p class="text-sm text-muted mb-0">
+                                    <a href="./modules.html" class="badge badge-info">工程管理</a>
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4" id="model_item">
+                    <div class="card shadow-none hover-shadow-lg">
+                        <div class="p-3 d-flex">
+                            <div id="model_ico" class="icon icon-shape  text-white">
+                                <img id="module_ico" src="static/img/ico/ioc_ios.png"
+                                    class="img-fluid shadow rounded">
+                            </div>
+
+                            <div class="ml-4">
+                                <span class="h6">小程序分发</span>
+                                <p class="text-sm text-muted mb-0">
+                                    <a href="#" id="btn_export_module" class="badge badge-info">导出工程包</a>
+                                    <a href="https://as.airscript.cn/admin/apply/list/create"
+                                        class="badge badge-info">上传市场</a>
+                                    <a href="https://as.airscript.cn/admin/apply/list"
+                                        class="badge badge-info">打包独立程序</a>
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4" id="model_item">
+                    <div class="card shadow-none hover-shadow-lg">
+                        <div class="p-3 d-flex">
+                            <div id="model_ico" class="icon icon-shape  text-white">
+                                <img id="module_ico" src="static/img/ico/ico_windows.png" class="img-fluid shadow rounded">
+                            </div>
+
+                            <div class="ml-4">
+                                <span class="h6">UI</span>
+                                <p class="text-sm text-muted mb-0">
+                                    <a href="http://ui.ascript.cn" class="badge badge-info">UI生成器</a>
+                                    <a href="http://doc.airscript.cn/resource" class="badge badge-info">UI模版库</a>
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+            </div>
+
+
+
+        </div>
+    </section>
+
+    <script src="static/js/base/baseurl.js"></script>
+    <!-- Core JS  -->
+    <script src="static/js/base/baseurl.js"></script>
+    <script src="static/libs/jquery/jquery.min.js"></script>
+    <script src="static/libs/jquery-menu/jquery.contextMenu.js"></script>
+    <script src="static/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="static/libs/feather-icons/dist/feather.min.js"></script>
+    <!-- Quick JS -->
+    <script src="static/libs/quickwebsite/quick-website.js"></script>
+    <script src="static/js/tools/tools.js"></script>
+    <!-- Feather Icons -->
+    <script>
+        feather.replace({
+            'width': '1em',
+            'height': '1em'
+        })
+    </script>
+    <script src="../js/utils/upload.js"></script>
+    <script>
+        $(document).ready(function () {
+            tools = []
+
+            obj = {
+
+            }
+
+        });
+    </script>
+</body>
+
+</html>

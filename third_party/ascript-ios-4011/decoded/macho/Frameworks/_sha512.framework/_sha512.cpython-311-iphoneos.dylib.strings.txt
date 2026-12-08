@@ -1,0 +1,259 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__const
+__TEXT
+__cstring
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__const
+__DATA
+__data
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.11/_sha512.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+RKi(8@
+sha512($module, /, string=b'', *, usedforsecurity=True)
+Return a new SHA-512 hash object; optionally initialized with a string.
+sha384($module, /, string=b'', *, usedforsecurity=True)
+Return a new SHA-384 hash object; optionally initialized with a string.
+copy($self, /)
+Return a copy of the hash object.
+digest($self, /)
+Return the digest value as a bytes object.
+hexdigest($self, /)
+Return the digest value as a string of hexadecimal digits.
+update($self, obj, /)
+Update this hash object's state with the provided string.
+_sha512
+sha512
+sha384
+string
+usedforsecurity
+Strings must be encoded before hashing
+object supporting the buffer API required
+Buffer must be single dimension
+SHA384Type
+_sha512.sha384
+digest
+hexdigest
+update
+copy() takes no arguments
+digest_size
+block_size
+_sha512.sha512
+WASAp(p
+RASASASAp pHRCRI
+>@_PyExc_BufferError
+@_PyExc_TypeError
+@__Py_NoneStruct
+@___stack_chk_guard
+@dyld_stub_binder
+q(>@_PyBuffer_Release
+q0>@_PyBytes_FromStringAndSize
+q8>@_PyErr_Occurred
+q@>@_PyErr_SetString
+qH>@_PyLong_FromLong
+qP>@_PyModuleDef_Init
+qX>@_PyModule_AddObject
+q`>@_PyModule_GetState
+qh>@_PyObject_CheckBuffer
+qp>@_PyObject_GC_Del
+qx>@_PyObject_GC_Track
+>@_PyObject_GC_UnTrack
+>@_PyObject_GetBuffer
+>@_PyObject_IsTrue
+>@_PyType_FromModuleAndSpec
+>@_PyType_GetModuleState
+>@_PyUnicode_FromStringAndSize
+>@__PyArg_UnpackKeywords
+>@__PyObject_GC_New
+>@__Py_Dealloc
+>@__Py_strhex
+@___stack_chk_fail
+@_bzero
+@_memcpy
+_PyInit__sha512
+_PyInit__sha512
+_PyBuffer_Release
+_PyBytes_FromStringAndSize
+_PyErr_Occurred
+_PyErr_SetString
+_PyExc_BufferError
+_PyExc_TypeError
+_PyLong_FromLong
+_PyModuleDef_Init
+_PyModule_AddObject
+_PyModule_GetState
+_PyObject_CheckBuffer
+_PyObject_GC_Del
+_PyObject_GC_Track
+_PyObject_GC_UnTrack
+_PyObject_GetBuffer
+_PyObject_IsTrue
+_PyType_FromModuleAndSpec
+_PyType_GetModuleState
+_PyUnicode_FromStringAndSize
+__PyArg_UnpackKeywords
+__PyObject_GC_New
+__Py_Dealloc
+__Py_NoneStruct
+__Py_strhex
+___stack_chk_fail
+___stack_chk_guard
+_bzero
+_memcpy
+dyld_stub_binder
+__sha512_traverse
+__sha512_clear
+__sha512_free
+__sha512_sha512
+__sha512_sha384
+_sha512_update
+_sha512_transform
+__sha512_exec
+_SHA512_dealloc
+_SHA_traverse
+_SHA512Type_copy
+_SHA512Type_digest
+_SHA512Type_hexdigest
+_SHA512Type_update
+_sha512_final
+_SHA512_get_block_size
+_SHA512_get_name
+__sha512_sha512__doc__
+__sha512_sha384__doc__
+_SHA512Type_copy__doc__
+_SHA512Type_digest__doc__
+_SHA512Type_hexdigest__doc__
+_SHA512Type_update__doc__
+__sha512_sha512._keywords
+__sha512_sha384._keywords
+__dyld_private
+__sha512module
+_SHA_functions
+__sha512_slots
+__sha512_sha512._parser
+__sha512_sha384._parser
+_sha512_sha384_type_slots
+_SHA_methods
+_SHA_members
+_SHA_getseters
+_sha512_sha512_type_slots
+__MergedGlobals
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/
+sha512module.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/sha512module.o
+_PyInit__sha512
+__sha512_traverse
+__sha512_clear
+__sha512_free
+__sha512_sha512
+__sha512_sha384
+_sha512_update
+_sha512_transform
+__sha512_exec
+_SHA512_dealloc
+_SHA_traverse
+_SHA512Type_copy
+_SHA512Type_digest
+_SHA512Type_hexdigest
+_SHA512Type_update
+_sha512_final
+_SHA512_get_block_size
+_SHA512_get_name
+__sha512_sha512__doc__
+__sha512_sha384__doc__
+_SHA512Type_copy__doc__
+_SHA512Type_digest__doc__
+_SHA512Type_hexdigest__doc__
+_SHA512Type_update__doc__
+__sha512_sha512._keywords
+__sha512_sha384._keywords
+__sha512module
+_SHA_functions
+__sha512_slots
+__sha512_sha512._parser
+__sha512_sha384._parser
+_sha512_sha384_type_slots
+_SHA_methods
+_SHA_members
+_SHA_getseters
+_sha512_sha512_type_slots
+__MergedGlobals
+com.aojoy.ascript.ios.-sha512
+WJ34MKGGVD
+com.aojoy.ascript.ios.-sha512
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.-sha512
+WJ34MKGGVD
+BV>=\<
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+T"&ptP
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		sxEbEdL2n7YiVeZlrhtV4vrupXc=
+		</data>
+		<data>
+		sA9y49EcpsTcTPjb7SSDL9BDoqU=
+		</data>
+	</array>
+</dict>
+</plist>
+\+k-R'e8J45[

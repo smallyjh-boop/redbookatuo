@@ -1,0 +1,158 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__cstring
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__data
+__DATA
+__DATA
+__LINKEDIT
+numpy/core/_struct_ufunc_tests.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+numpy.core.multiarray failed to import
+numpy.core.umath failed to import
+add_triplet
+add_triplet_docstring
+[(s, s), (s, s), (s, s)]
+_struct_ufunc_tests
+register_fail
+numpy.core._multiarray_umath
+_ARRAY_API
+_ARRAY_API not found
+_ARRAY_API is not PyCapsule object
+_ARRAY_API is NULL pointer
+module compiled against ABI version 0x%x but this version of numpy is 0x%x
+module compiled against API version 0x%x but this version of numpy is 0x%x . Check the section C-API incompatibility at the Troubleshooting ImportError section at https://numpy.org/devdocs/user/troubleshooting-importerror.html#c-api-incompatibility for indications on how to solve this problem .
+FATAL: module compiled as unknown endian
+FATAL: module compiled as little endian, but detected different endianness at runtime
+numpy.core._multiarray_umath failed to import
+_UFUNC_API
+_UFUNC_API not found
+_UFUNC_API is not PyCapsule object
+_UFUNC_API is NULL pointer
+>@_PyCapsule_Type
+@_PyExc_AttributeError
+@_PyExc_ImportError
+@_PyExc_RuntimeError
+@__Py_NoneStruct
+@___stack_chk_guard
+@dyld_stub_binder
+q8>@_PyCapsule_GetPointer
+q@>@_PyDict_SetItemString
+qH>@_PyErr_Format
+qP>@_PyErr_Print
+qX>@_PyErr_SetString
+q`>@_PyImport_ImportModule
+qh>@_PyModule_Create2
+qp>@_PyModule_GetDict
+qx>@_PyObject_GetAttrString
+>@__Py_BuildValue_SizeT
+>@__Py_Dealloc
+@___stack_chk_fail
+_PyInit__struct_ufunc_tests
+_PyInit__struct_ufunc_tests
+_PyCapsule_GetPointer
+_PyCapsule_Type
+_PyDict_SetItemString
+_PyErr_Format
+_PyErr_Print
+_PyErr_SetString
+_PyExc_AttributeError
+_PyExc_ImportError
+_PyExc_RuntimeError
+_PyImport_ImportModule
+_PyModule_Create2
+_PyModule_GetDict
+_PyObject_GetAttrString
+__Py_BuildValue_SizeT
+__Py_Dealloc
+__Py_NoneStruct
+___stack_chk_fail
+___stack_chk_guard
+dyld_stub_binder
+_add_uint64_triplet
+_register_fail
+__dyld_private
+_moduledef
+_StructUfuncTestMethods
+__MergedGlobals
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/../../numpy/core/src/umath/
+_struct_ufunc_tests.c
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/core/_struct_ufunc_tests.cpython-311-iphoneos.dylib.p/src_umath__struct_ufunc_tests.c.o
+_add_uint64_triplet
+com.aojoy.ascript.ios.numpy.core.-struct-ufunc-tests
+WJ34MKGGVD
+4com.aojoy.ascript.ios.numpy.core.-struct-ufunc-tests
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.numpy.core.-struct-ufunc-tests
+WJ34MKGGVD
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+h0Ouiy/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		/T79wTOTHMzvTV9j0Te3J59Ys40=
+		</data>
+		<data>
+		d9PwIgRKB/iO47yjdu/t2K64hrs=
+		</data>
+	</array>
+</dict>
+</plist>
+"64)OU
+mVC%{S@}

@@ -1,0 +1,983 @@
+__PAGEZERO
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__objc_stubs
+__TEXT
+__const
+__TEXT
+__objc_methname
+__TEXT
+__cstring
+__TEXT
+__ustring
+__TEXT
+__objc_classname__TEXT
+__objc_methtype
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__mod_init_func
+__DATA
+__const
+__DATA
+__cfstring
+__DATA
+__objc_classlist__DATA
+__objc_imageinfo__DATA
+__objc_const
+__DATA
+__objc_selrefs
+__DATA
+__objc_classrefs__DATA
+__objc_superrefs__DATA
+__objc_ivar
+__DATA
+__objc_data
+__DATA
+__llvm_prf_cnts
+__DATA
+__llvm_prf_data
+__DATA
+__llvm_prf_names__DATA
+__data
+__DATA
+__llvm_prf_bits
+__DATA
+__llvm_prf_vnds
+__DATA
+__llvm_prf_vns
+__DATA
+__llvm_prf_vtab
+__DATA
+__DATA
+__common
+__DATA
+__LLVM_COV
+__llvm_covfun
+__LLVM_COV
+__llvm_covmap
+__LLVM_COV
+__LINKEDIT
+/usr/lib/dyld
+/System/Library/Frameworks/Foundation.framework/Foundation
+/usr/lib/libobjc.A.dylib
+/usr/lib/libSystem.B.dylib
+/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+/System/Library/Frameworks/UIKit.framework/UIKit
+@executable_path/Frameworks
+@executable_path/../../Frameworks
+(h@y)l@y(
+R	l@yI
+NyZ ns
+NYZ nr
+TJ	@9_
+TJ	@9_
+hkv8	kv8(
+TTky8t
+TH{txh
+#))i#@)
+m@ffffff
+CGColor
+JSONObjectWithData:options:error:
+_kbMode
+T@"NSObject<OS_dispatch_queue>",&,N,V_inputQueue
+buildLetterRows
+T@"UILabel",&,N,V_statusLabel
+buttonWithType:
+T@?,C,N,V_returnClick
+manager
+TB,N,V_shiftOn
+onNextKeyboard:
+Tq,N,V_kbMode
+setBorderColor:
+_descLabelAS
+setDescLabelAS:
+_isFullAccess
+setShiftButton:
+_returnClick
+shiftOn
+_shiftButton
+textWillChange:
+_statusLabel
+viewWillAppear:
+addObject:
+.cxx_destruct
+T@"UIStackView",&,N,V_rowsStack
+T@"NSMutableArray",&,N,V_letterButtons
+_showNextButton
+T@"UIButton",&,N,V_shiftButton
+buildNumberRows
+T@"UILabel",W,N,V_descLabelAS
+lowercaseString
+TB,N,V_isFullAccess
+TB,N,V_showNextButton
+requestWithURL:
+URLWithString:
+setBorderWidth:
+_inputQueue
+setReturnClick:
+_letterButtons
+setStatusLabel:
+_rowsStack
+tapReturnClick:
+_shiftOn
+uppercaseString
+activateConstraints:
+willMoveToParentViewController:
+addSubview:
+addTarget:action:forControlEvents:
+adjustTextPositionByCharacterOffset:
+advanceToNextInputMode
+arrayWithObjects:count:
+blackColor
+bottomAnchor
+bottomRowWithModeKeyTitle:
+buildKeyboard
+colorWithRed:green:blue:alpha:
+colorWithWhite:alpha:
+constraintEqualToAnchor:constant:
+constraintEqualToConstant:
+countByEnumeratingWithState:objects:count:
+currentTitle
+deleteBackward
+descLabelAS
+documentContextAfterInput
+documentContextBeforeInput
+grayColor
+hasFullAccess
+heightAnchor
+initWithArrangedSubviews:
+inputQueue
+insertText:
+integerValue
+isFullAccess
+isKindOfClass:
+kbMode
+keyButton:
+keyRow:trackShift:
+leadingAnchor
+length
+letterButtons
+needsInputModeSwitchKey
+objectForKeyedSubscript:
+onDelete:
+onLetter:
+onModeToggle:
+onReturn:
+onShift:
+onSpace:
+rebuildRows
+redColor
+refreshCase
+removeAllObjects
+removeFromSuperview
+returnClick
+rowsStack
+safeAreaLayoutGuide
+sendSynchronousRequest:returningResponse:error:
+setActive:
+setAxis:
+setBackgroundColor:
+setCornerRadius:
+setDistribution:
+setFont:
+setInputQueue:
+setIsFullAccess:
+setKbMode:
+setLetterButtons:
+setPriority:
+setRowsStack:
+setShiftOn:
+setShowNextButton:
+setSpacing:
+setText:
+setTextAlignment:
+setTextColor:
+setTitle:forState:
+setTitleColor:forState:
+setTranslatesAutoresizingMaskIntoConstraints:
+shiftButton
+showNextButton
+specialKey:action:
+statusLabel
+stringWithFormat:
+systemFontOfSize:
+textDidChange:
+textDocumentProxy
+titleLabel
+topAnchor
+trailingAnchor
+viewDidLoad
+whiteColor
+widthAnchor
+com.ascript.ws.input.serialQueue
+http://127.0.0.1:9096/api/inputcontent
+group.com.aojoy.ascript.ios
+LLVM_VP_MAX_NUM_VALS_PER_SITE
+LLVM Profile Warning: Unable to track new values: %s.  Consider using option -mllvm -vp-counters-per-site=<n> to allocate more value profile counters at compile time. 
+Running out of static counters
+LLVM Profile Error: %s
+LLVM Profile Note: Profile data not written to file: %s.
+already written
+LLVM Profile Error: Failed to write file : %s
+Filename not set
+LLVM Profile Error: Runtime and instrumentation version mismatch : expected %d, but get %d
+LLVM Profile Error: Failed to write file "%s": %s
+LLVM Profile Warning: Data may be corrupted during profile merging : %s
+Fail to obtain file lock due to system limit.
+%llu_%d
+%02hhx
+LLVM_PROFILE_FILE
+LLVM_PROFILE_VERBOSE
+LLVM Profile Note: Set profile file path to "%s" via %s.
+LLVM Profile Note: Override old profile path "%s" via %s to "%s" via %s.
+default.profraw
+LLVM Profile Warning: Unable to get pid for filename pattern %s. Using the default name.
+LLVM Profile Warning: Unable to get hostname for filename pattern %s. Using the default name.
+TMPDIR
+LLVM Profile Warning: Unable to get the TMPDIR environment variable, referenced in %s. Using the default path.
+LLVM Profile Warning: Unable to get binary ID for filename pattern %s. Using the default name.
+LLVM Profile Warning: %%c specifier can only be specified once in %s.
+LLVM Profile Warning: %%x specifier has been specified too many times in %s.
+LLVM Profile Warning: %%m specifier can only be specified once in %s.
+default setting
+command line
+environment variable
+runtime API
+Unknown
+__LLVM_PROFILE_RT_INIT_ONCE
+LLVM Profile Error: Continuous counter sync mode is enabled, but raw profile is notpage-aligned. CurrentFileOffset = %llu, pagesz = %u.
+LLVM Profile Error: Profile Merging of file %s failed: %s
+Invalid profile data to merge
+LLVM Profile Error: Unable to merge profile data, unable to get size: %s
+LLVM Profile Error: Unable to merge profile data, unable to rewind: %s
+LLVM Profile Warning: Unable to merge profile data: %s
+source profile file is too small.
+LLVM_VP_BUFFER_SIZE
+LLVM Profile Error: Unable to merge profile data: %s
+reading file failed
+source profile file is not compatible.
+LLVM Profile Error: Counters section not page-aligned (start = %p, pagesz = %u).
+LLVM Profile Error: Bitmap section not page-aligned (start = %p, pagesz = %u).
+LLVM Profile Error: Data section not page-aligned (start = %p, pagesz = %u).
+LLVM Profile Error: Continuous counter sync mode is enabled, but mmap() failed (%s).
+  - CountersBegin: %p
+  - PageAlignedCountersLength: %llu
+  - Fileno: %d
+  - FileOffsetToCounters: %llu
+LLVM Profile Error: Continuous counter sync mode is enabled, but mmap() failed (%s).
+  - BitmapBegin: %p
+  - PageAlignedBitmapLength: %llu
+  - Fileno: %d
+  - FileOffsetToBitmap: %llu
+Temporal profiles do not support profile merging at runtime. Instead, merge raw profiles using the llvm-profdata tool.
+LLVM Profile Error: %s: mmap failed: %s
+lprofGetFileContentBuffer
+LLVM Profile Note: %s
+could not use mmap; using fread instead
+LLVM Profile Error: %s: malloc failed: %s
+LLVM Profile Error: %s: expecting ftell to return zero
+LLVM Profile Error: %s: fread failed%s
+: end of file reached
+LLVM Profile Error: %s: Buffer has invalid state: %d
+lprofReleaseBuffer
+LLVM Profile Warning: Unable to install an exit signal handler for %d (errno = %d).
+LLVM_PROFILE_NO_MMAP
+KeyboardViewController
+ASKeyboardView
+ASInputNotificationUtils
+@16@0:8
+v16@0:8
+@24@0:8@16
+@28@0:8@16B24
+@32@0:8@16:24
+v24@0:8@16
+v20@0:8B16
+B16@0:8
+q16@0:8
+v24@0:8q16
+@"UILabel"
+@"UIButton"
+@"NSMutableArray"
+@"UIStackView"
+@?16@0:8
+v24@0:8@?16
+@"NSObject<OS_dispatch_queue>"
+rHBwr 
+1/;r}	
+-21>-Z
+151519191=I
+"8`@Bp
+RBSATB
+SDp0`uASASASASASASASASB`
+ASASBTBSASASCREYASBRBSAp
+`mHp0p0p
+p p RCRCp p
+@_OBJC_CLASS_$_NSJSONSerialization
+@_OBJC_CLASS_$_NSLayoutConstraint
+@_OBJC_CLASS_$_NSString
+@_OBJC_CLASS_$_NSURLConnection
+@_OBJC_CLASS_$_NSURLRequest
+@_OBJC_CLASS_$_NSObject
+@_OBJC_METACLASS_$_NSObject
+@__objc_empty_cache
+@_objc_msgSend
+@__NSConcreteGlobalBlock
+@__NSConcreteStackBlock
+@___stack_chk_guard
+@___stderrp
+@__dispatch_main_q
+@_free
+@dyld_stub_binder
+@_OBJC_CLASS_$_NSArray
+@_OBJC_CLASS_$_NSDictionary
+@_OBJC_CLASS_$_NSMutableArray
+@_OBJC_CLASS_$_NSURL
+@___CFConstantStringClassReference
+@_OBJC_CLASS_$_UIButton
+@_OBJC_CLASS_$_UIColor
+@_OBJC_CLASS_$_UIFont
+@_OBJC_CLASS_$_UIInputViewController
+@_OBJC_CLASS_$_UILabel
+@_OBJC_CLASS_$_UIStackView
+@_OBJC_CLASS_$_UIView
+@_OBJC_METACLASS_$_UIInputViewController
+@_OBJC_METACLASS_$_UIView
+@_CFNotificationCenterAddObserver
+@_CFNotificationCenterGetDarwinNotifyCenter
+@_CFNotificationCenterRemoveObserver
+@_NSExtensionMain
+@___error
+@___stack_chk_fail
+@_atexit
+@_atoi
+@_bzero
+@_calloc
+@_dispatch_async
+@_dispatch_once
+@_dispatch_queue_create
+@_exit
+@_fclose
+@_fcntl
+@_fdopen
+@_feof
+@_fflush
+@_fileno
+@_fopen
+@_fprintf
+@_fread
+@_free
+@_fseek
+@_ftell
+@_ftruncate
+@_fwrite
+@_getenv
+@_getpagesize
+@_getpid
+@_malloc
+@_memcpy
+@_mkdir
+@_mmap
+@_munmap
+@_objc_alloc
+@_objc_alloc_init
+@_objc_autoreleasePoolPop
+@_objc_autoreleasePoolPush
+@_objc_autoreleaseReturnValue
+@_objc_destroyWeak
+@_objc_enumerationMutation
+@_objc_loadWeakRetained
+@_objc_msgSendSuper2
+@_objc_release
+@_objc_retain
+@_objc_retainAutorelease
+@_objc_retainAutoreleasedReturnValue
+@_objc_setProperty_nonatomic_copy
+@_objc_storeStrong
+@_objc_storeWeak
+@_open
+@_setenv
+@_sigaction
+@_snprintf
+@_strchr
+@_strcmp
+@_strdup
+@_strerror
+@_strlen
+@_strncpy
+@_uname
+InputNotificationUtils
+	KeyboardView
+KeyboardViewController
+InputNotificationUtils
+aKeyboardView
+mKeyboardViewController
+CLASS_$_
+CMETACLASS_$_
+_mh_execute_header
+notificationCallback
+removeNotificationObserver
+setupNotificationObserver
+_OBJC_CLASS_$_ASInputNotificationUtils
+_OBJC_CLASS_$_ASKeyboardView
+_OBJC_CLASS_$_KeyboardViewController
+_OBJC_METACLASS_$_ASInputNotificationUtils
+_OBJC_METACLASS_$_ASKeyboardView
+_OBJC_METACLASS_$_KeyboardViewController
+__mh_execute_header
+_notificationCallback
+_removeNotificationObserver
+_setupNotificationObserver
+_CFNotificationCenterAddObserver
+_CFNotificationCenterGetDarwinNotifyCenter
+_CFNotificationCenterRemoveObserver
+_NSExtensionMain
+_OBJC_CLASS_$_NSArray
+_OBJC_CLASS_$_NSDictionary
+_OBJC_CLASS_$_NSJSONSerialization
+_OBJC_CLASS_$_NSLayoutConstraint
+_OBJC_CLASS_$_NSMutableArray
+_OBJC_CLASS_$_NSObject
+_OBJC_CLASS_$_NSString
+_OBJC_CLASS_$_NSURL
+_OBJC_CLASS_$_NSURLConnection
+_OBJC_CLASS_$_NSURLRequest
+_OBJC_CLASS_$_UIButton
+_OBJC_CLASS_$_UIColor
+_OBJC_CLASS_$_UIFont
+_OBJC_CLASS_$_UIInputViewController
+_OBJC_CLASS_$_UILabel
+_OBJC_CLASS_$_UIStackView
+_OBJC_CLASS_$_UIView
+_OBJC_METACLASS_$_NSObject
+_OBJC_METACLASS_$_UIInputViewController
+_OBJC_METACLASS_$_UIView
+__NSConcreteGlobalBlock
+__NSConcreteStackBlock
+___CFConstantStringClassReference
+___error
+___stack_chk_fail
+___stack_chk_guard
+___stderrp
+__dispatch_main_q
+__objc_empty_cache
+_atexit
+_bzero
+_calloc
+_dispatch_async
+_dispatch_once
+_dispatch_queue_create
+_fclose
+_fcntl
+_fdopen
+_fflush
+_fileno
+_fopen
+_fprintf
+_fread
+_fseek
+_ftell
+_ftruncate
+_fwrite
+_getenv
+_getpagesize
+_getpid
+_malloc
+_memcpy
+_mkdir
+_munmap
+_objc_alloc
+_objc_alloc_init
+_objc_autoreleasePoolPop
+_objc_autoreleasePoolPush
+_objc_autoreleaseReturnValue
+_objc_destroyWeak
+_objc_enumerationMutation
+_objc_loadWeakRetained
+_objc_msgSend
+_objc_msgSendSuper2
+_objc_release
+_objc_retain
+_objc_retainAutorelease
+_objc_retainAutoreleasedReturnValue
+_objc_setProperty_nonatomic_copy
+_objc_storeStrong
+_objc_storeWeak
+_setenv
+_sigaction
+_snprintf
+_strchr
+_strcmp
+_strdup
+_strerror
+_strlen
+_strncpy
+_uname
+dyld_stub_binder
+-[KeyboardViewController init]
+-[KeyboardViewController viewDidLoad]
+-[KeyboardViewController buildKeyboard]
+-[KeyboardViewController rebuildRows]
+-[KeyboardViewController buildLetterRows]
+-[KeyboardViewController buildNumberRows]
+-[KeyboardViewController bottomRowWithModeKeyTitle:]
+-[KeyboardViewController keyRow:trackShift:]
+-[KeyboardViewController keyButton:]
+-[KeyboardViewController specialKey:action:]
+-[KeyboardViewController onLetter:]
+-[KeyboardViewController onShift:]
+-[KeyboardViewController refreshCase]
+-[KeyboardViewController onModeToggle:]
+-[KeyboardViewController onDelete:]
+-[KeyboardViewController onSpace:]
+-[KeyboardViewController onReturn:]
+-[KeyboardViewController onNextKeyboard:]
+-[KeyboardViewController viewWillAppear:]
+-[KeyboardViewController willMoveToParentViewController:]
+-[KeyboardViewController textWillChange:]
+-[KeyboardViewController textDidChange:]
+-[KeyboardViewController showNextButton]
+-[KeyboardViewController setShowNextButton:]
+-[KeyboardViewController isFullAccess]
+-[KeyboardViewController setIsFullAccess:]
+-[KeyboardViewController shiftOn]
+-[KeyboardViewController setShiftOn:]
+-[KeyboardViewController statusLabel]
+-[KeyboardViewController setStatusLabel:]
+-[KeyboardViewController shiftButton]
+-[KeyboardViewController setShiftButton:]
+-[KeyboardViewController letterButtons]
+-[KeyboardViewController setLetterButtons:]
+-[KeyboardViewController kbMode]
+-[KeyboardViewController setKbMode:]
+-[KeyboardViewController rowsStack]
+-[KeyboardViewController setRowsStack:]
+-[KeyboardViewController .cxx_destruct]
+-[ASKeyboardView tapReturnClick:]
+-[ASKeyboardView returnClick]
+-[ASKeyboardView setReturnClick:]
+-[ASKeyboardView descLabelAS]
+-[ASKeyboardView setDescLabelAS:]
+-[ASKeyboardView .cxx_destruct]
++[ASInputNotificationUtils manager]
+___35+[ASInputNotificationUtils manager]_block_invoke
+-[ASInputNotificationUtils inputQueue]
+-[ASInputNotificationUtils setInputQueue:]
+-[ASInputNotificationUtils .cxx_destruct]
+___notificationCallback_block_invoke
+___notificationCallback_block_invoke_2
+___copy_helper_block_e8_32s
+___destroy_helper_block_e8_32s
+___llvm_profile_get_magic
+___llvm_profile_get_num_padding_bytes
+___llvm_profile_get_version
+_lprofProfileDumped
+_getValueProfRecordHeaderSize
+_getValueProfRecordValueData
+_getValueProfRecordNext
+_getFirstValueProfRecord
+_lprofSetupValueProfiler
+___llvm_profile_instrument_target_value
+_lprofGetVPDataReader
+_initializeValueProfRuntimeRecord
+_getNumValueDataForSiteWrapper
+_getValueProfDataSizeWrapper
+_getNextNValueData
+_getNumValueSitesRT
+_getNumValueDataRT
+___llvm_profile_is_continuous_mode_enabled
+___llvm_profile_enable_continuous_mode
+___llvm_profile_disable_continuous_mode
+___llvm_profile_set_page_size
+___llvm_profile_get_size_for_buffer
+___llvm_profile_get_size_for_buffer_internal
+___llvm_profile_get_num_data
+___llvm_profile_get_data_size
+___llvm_profile_get_num_vtable
+___llvm_profile_get_num_bitmap_bytes
+___llvm_profile_get_name_size
+___llvm_profile_get_vtable_section_size
+___llvm_profile_counter_entry_size
+___llvm_profile_get_num_counters
+___llvm_profile_get_counters_size
+___llvm_profile_get_padding_sizes_for_counters
+_initBufferWriter
+_getCurFilenameLength
+_getCurFilename
+_parseAndSetFilename
+___llvm_profile_initialize
+___llvm_profile_write_file
+_writeFile
+_writeFileWithoutReturn
+_getProfileFileSizeForMerging
+_mmapForContinuousMode
+_fileWriter
+_binaryIdsStringWriter
+_truncateCurrentFile
+_initializeProfileForContinuousMode
+_createProfileDir
+_exitSignalHandler
+_lprofGetLoadModuleSignature
+___llvm_profile_check_compatibility
+___llvm_profile_merge_from_buffer
+_lprofMergeValueProfData
+_lprofBufferWriter
+_lprofBufferIOWrite
+_lprofWriteData
+_lprofWriteDataImpl
+_createHeader
+_writeValueProfData
+_writeOneValueProfData
+___llvm_profile_begin_data
+___llvm_profile_end_data
+___llvm_profile_begin_names
+___llvm_profile_end_names
+___llvm_profile_begin_counters
+___llvm_profile_end_counters
+___llvm_profile_begin_bitmap
+___llvm_profile_end_bitmap
+___llvm_profile_begin_vtables
+___llvm_profile_end_vtables
+___llvm_profile_begin_vtabnames
+___llvm_profile_end_vtabnames
+___llvm_profile_begin_vnodes
+___llvm_profile_end_vnodes
+_lprofSuspendSigKill
+___llvm_write_binary_ids
+__GLOBAL__sub_I_InstrProfilingRuntime.cpp
+___llvm_profile_recursive_mkdir
+_lprofGetHostName
+_lprofLockFileHandle
+_lprofUnlockFileHandle
+_lprofOpenFileEx
+_lprofGetFileContentBuffer
+_lprofReleaseBuffer
+_lprofFindFirstDirSeparator
+_lprofInstallSignalHandler
+_lprofRestoreSigKill
+_lprofAtExit
++[ASInputNotificationUtils manager].cold.1
+_objc_msgSend$CGColor
+_objc_msgSend$JSONObjectWithData:options:error:
+_objc_msgSend$URLWithString:
+_objc_msgSend$activateConstraints:
+_objc_msgSend$addObject:
+_objc_msgSend$addSubview:
+_objc_msgSend$addTarget:action:forControlEvents:
+_objc_msgSend$adjustTextPositionByCharacterOffset:
+_objc_msgSend$advanceToNextInputMode
+_objc_msgSend$array
+_objc_msgSend$arrayWithObjects:count:
+_objc_msgSend$blackColor
+_objc_msgSend$bottomAnchor
+_objc_msgSend$bottomRowWithModeKeyTitle:
+_objc_msgSend$buildKeyboard
+_objc_msgSend$buildLetterRows
+_objc_msgSend$buildNumberRows
+_objc_msgSend$buttonWithType:
+_objc_msgSend$class
+_objc_msgSend$colorWithRed:green:blue:alpha:
+_objc_msgSend$colorWithWhite:alpha:
+_objc_msgSend$constraintEqualToAnchor:constant:
+_objc_msgSend$constraintEqualToConstant:
+_objc_msgSend$countByEnumeratingWithState:objects:count:
+_objc_msgSend$currentTitle
+_objc_msgSend$deleteBackward
+_objc_msgSend$documentContextAfterInput
+_objc_msgSend$documentContextBeforeInput
+_objc_msgSend$grayColor
+_objc_msgSend$hasFullAccess
+_objc_msgSend$heightAnchor
+_objc_msgSend$initWithArrangedSubviews:
+_objc_msgSend$inputQueue
+_objc_msgSend$insertText:
+_objc_msgSend$integerValue
+_objc_msgSend$isKindOfClass:
+_objc_msgSend$kbMode
+_objc_msgSend$keyButton:
+_objc_msgSend$keyRow:trackShift:
+_objc_msgSend$layer
+_objc_msgSend$leadingAnchor
+_objc_msgSend$length
+_objc_msgSend$letterButtons
+_objc_msgSend$lowercaseString
+_objc_msgSend$manager
+_objc_msgSend$needsInputModeSwitchKey
+_objc_msgSend$new
+_objc_msgSend$objectForKeyedSubscript:
+_objc_msgSend$rebuildRows
+_objc_msgSend$redColor
+_objc_msgSend$refreshCase
+_objc_msgSend$removeAllObjects
+_objc_msgSend$removeFromSuperview
+_objc_msgSend$requestWithURL:
+_objc_msgSend$returnClick
+_objc_msgSend$rowsStack
+_objc_msgSend$safeAreaLayoutGuide
+_objc_msgSend$sendSynchronousRequest:returningResponse:error:
+_objc_msgSend$setActive:
+_objc_msgSend$setAxis:
+_objc_msgSend$setBackgroundColor:
+_objc_msgSend$setBorderColor:
+_objc_msgSend$setBorderWidth:
+_objc_msgSend$setCornerRadius:
+_objc_msgSend$setDistribution:
+_objc_msgSend$setFont:
+_objc_msgSend$setInputQueue:
+_objc_msgSend$setIsFullAccess:
+_objc_msgSend$setKbMode:
+_objc_msgSend$setLetterButtons:
+_objc_msgSend$setPriority:
+_objc_msgSend$setRowsStack:
+_objc_msgSend$setShiftButton:
+_objc_msgSend$setShiftOn:
+_objc_msgSend$setShowNextButton:
+_objc_msgSend$setSpacing:
+_objc_msgSend$setStatusLabel:
+_objc_msgSend$setText:
+_objc_msgSend$setTextAlignment:
+_objc_msgSend$setTextColor:
+_objc_msgSend$setTitle:forState:
+_objc_msgSend$setTitleColor:forState:
+_objc_msgSend$setTranslatesAutoresizingMaskIntoConstraints:
+_objc_msgSend$shiftButton
+_objc_msgSend$shiftOn
+_objc_msgSend$showNextButton
+_objc_msgSend$specialKey:action:
+_objc_msgSend$statusLabel
+_objc_msgSend$stringWithFormat:
+_objc_msgSend$systemFontOfSize:
+_objc_msgSend$textDocumentProxy
+_objc_msgSend$titleLabel
+_objc_msgSend$topAnchor
+_objc_msgSend$trailingAnchor
+_objc_msgSend$uppercaseString
+_objc_msgSend$view
+_objc_msgSend$whiteColor
+_objc_msgSend$widthAnchor
+___block_descriptor_32_e5_v8
+___block_literal_global
+___block_descriptor_40_e8_32s_e5_v8
+__OBJC_METACLASS_RO_$_KeyboardViewController
+__OBJC_$_INSTANCE_METHODS_KeyboardViewController
+__OBJC_$_INSTANCE_VARIABLES_KeyboardViewController
+__OBJC_$_PROP_LIST_KeyboardViewController
+__OBJC_CLASS_RO_$_KeyboardViewController
+__OBJC_METACLASS_RO_$_ASKeyboardView
+__OBJC_$_INSTANCE_METHODS_ASKeyboardView
+__OBJC_$_INSTANCE_VARIABLES_ASKeyboardView
+__OBJC_$_PROP_LIST_ASKeyboardView
+__OBJC_CLASS_RO_$_ASKeyboardView
+__OBJC_$_CLASS_METHODS_ASInputNotificationUtils
+__OBJC_METACLASS_RO_$_ASInputNotificationUtils
+__OBJC_$_INSTANCE_METHODS_ASInputNotificationUtils
+__OBJC_$_INSTANCE_VARIABLES_ASInputNotificationUtils
+__OBJC_$_PROP_LIST_ASInputNotificationUtils
+__OBJC_CLASS_RO_$_ASInputNotificationUtils
+_OBJC_IVAR_$_KeyboardViewController._showNextButton
+_OBJC_IVAR_$_KeyboardViewController._isFullAccess
+_OBJC_IVAR_$_KeyboardViewController._shiftOn
+_OBJC_IVAR_$_KeyboardViewController._statusLabel
+_OBJC_IVAR_$_KeyboardViewController._shiftButton
+_OBJC_IVAR_$_KeyboardViewController._letterButtons
+_OBJC_IVAR_$_KeyboardViewController._kbMode
+_OBJC_IVAR_$_KeyboardViewController._rowsStack
+_OBJC_IVAR_$_ASKeyboardView._returnClick
+_OBJC_IVAR_$_ASKeyboardView._descLabelAS
+_OBJC_IVAR_$_ASInputNotificationUtils._inputQueue
+_VPMaxNumValsPerSite
+_TheVPDataReader
+___llvm_profile_filename
+___llvm_profile_raw_version
+_CurrentVNode
+_EndVNode
+_lprofDirMode
+__dyld_private
+_manager.inputNotificationUtils
+_manager.onceToken
+_ProfileDumped
+_RTRecord
+__MergedGlobals
+__MergedGlobals
+___llvm_profile_register_write_file_atexit.HasBeenRegistered
+__MergedGlobals
+_BufferIOBuffer
+__MergedGlobals
+_FreeHook
+_DynamicBufferIOBuffer
+_VPBufferSize
+___llvm_profile_runtime
+_VPMergeHook
+___covrec_181F832483A77290u
+___covrec_715C418589A0AD5Du
+___covrec_2DA148B76E44BA36u
+___covrec_1A00506A6C2AF14u
+___covrec_68B05128E4749036u
+___covrec_1C4F3F2CB9AD512Au
+___covrec_A45395E60F88F830u
+___covrec_27120F182906D96u
+___covrec_740221CA0095CC0Cu
+___covrec_5F7900D49B907956u
+___covrec_143EB15DF1CF9F92u
+___covrec_B97577D911B28DE9u
+___covrec_F7CE1A587806BC41u
+___covrec_13A9E81E82A3C0Fu
+___covrec_DAC85ADF4FB38F33u
+___covrec_D613D6E26F12370Bu
+___covrec_E22C23EEA47FD6AFu
+___covrec_4F73E6D310B0959u
+___covrec_33AB64E584DCBD0Au
+___covrec_699A2027E197BD08u
+___covrec_AB11C3F9A61CC1A6u
+___covrec_86B614F0B833D3C1u
+___covrec_E9A78ACBC2F4552u
+___covrec_243B4618AFD0214u
+___covrec_7D723B2F31AE3234u
+___covrec_8EE849611D5604F5u
+___covrec_BBDCD1F4202BB36Eu
+___covrec_D89FA726AB50957Cu
+___covrec_8766E0A1DD387EB9u
+___covrec_9897CC4D7284976Au
+___covrec_A7F1B5BBFC18734Cu
+/tmp/ascript-release-4011/source/ASKeyboardViewController/
+KeyboardViewController.m
+/tmp/ascript-release-4011/derived/Build/Intermediates.noindex/AScriptServer.build/Release-iphoneos/ASKeyboardViewController.build/Objects-normal/arm64/KeyboardViewController.o
+-[KeyboardViewController init]
+/tmp/ascript-release-4011/source/ASKeyboardViewController/
+ASKeyboardView.m
+/tmp/ascript-release-4011/derived/Build/Intermediates.noindex/AScriptServer.build/Release-iphoneos/ASKeyboardViewController.build/Objects-normal/arm64/ASKeyboardView.o
+/tmp/ascript-release-4011/source/ASKeyboardViewController/
+ASInputNotificationUtils.m
+/tmp/ascript-release-4011/derived/Build/Intermediates.noindex/AScriptServer.build/Release-iphoneos/ASKeyboardViewController.build/Objects-normal/arm64/ASInputNotificationUtils.o
+/AppleInternal/Library/BuildRoots/4~CQHLugCT8LLpsvVwycED1RsXuO6umlnGyirvZdM/Library/Caches/com.apple.xbs/TemporaryDirectory.SGtlAl/Sources/clang_compiler_rt/compiler-rt/lib/profile/
+InstrProfiling.c
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.profile_ios.a(InstrProfiling.c.o)
+/AppleInternal/Library/BuildRoots/4~CQHLugCT8LLpsvVwycED1RsXuO6umlnGyirvZdM/Library/Caches/com.apple.xbs/TemporaryDirectory.SGtlAl/Sources/clang_compiler_rt/compiler-rt/lib/profile/
+InstrProfilingInternal.c
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.profile_ios.a(InstrProfilingInternal.c.o)
+/AppleInternal/Library/BuildRoots/4~CQHLugCT8LLpsvVwycED1RsXuO6umlnGyirvZdM/Library/Caches/com.apple.xbs/TemporaryDirectory.SGtlAl/Sources/clang_compiler_rt/compiler-rt/lib/profile/
+InstrProfilingValue.c
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.profile_ios.a(InstrProfilingValue.c.o)
+/AppleInternal/Library/BuildRoots/4~CQHLugCT8LLpsvVwycED1RsXuO6umlnGyirvZdM/Library/Caches/com.apple.xbs/TemporaryDirectory.SGtlAl/Sources/clang_compiler_rt/compiler-rt/lib/profile/
+InstrProfilingBuffer.c
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.profile_ios.a(InstrProfilingBuffer.c.o)
+/AppleInternal/Library/BuildRoots/4~CQHLugCT8LLpsvVwycED1RsXuO6umlnGyirvZdM/Library/Caches/com.apple.xbs/TemporaryDirectory.SGtlAl/Sources/clang_compiler_rt/compiler-rt/lib/profile/
+InstrProfilingFile.c
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.profile_ios.a(InstrProfilingFile.c.o)
+/AppleInternal/Library/BuildRoots/4~CQHLugCT8LLpsvVwycED1RsXuO6umlnGyirvZdM/Library/Caches/com.apple.xbs/TemporaryDirectory.SGtlAl/Sources/clang_compiler_rt/compiler-rt/lib/profile/
+InstrProfilingMerge.c
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.profile_ios.a(InstrProfilingMerge.c.o)
+/AppleInternal/Library/BuildRoots/4~CQHLugCT8LLpsvVwycED1RsXuO6umlnGyirvZdM/Library/Caches/com.apple.xbs/TemporaryDirectory.SGtlAl/Sources/clang_compiler_rt/compiler-rt/lib/profile/
+InstrProfilingMergeFile.c
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.profile_ios.a(InstrProfilingMergeFile.c.o)
+/AppleInternal/Library/BuildRoots/4~CQHLugCT8LLpsvVwycED1RsXuO6umlnGyirvZdM/Library/Caches/com.apple.xbs/TemporaryDirectory.SGtlAl/Sources/clang_compiler_rt/compiler-rt/lib/profile/
+InstrProfilingWriter.c
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.profile_ios.a(InstrProfilingWriter.c.o)
+/AppleInternal/Library/BuildRoots/4~CQHLugCT8LLpsvVwycED1RsXuO6umlnGyirvZdM/Library/Caches/com.apple.xbs/TemporaryDirectory.SGtlAl/Sources/clang_compiler_rt/compiler-rt/lib/profile/
+InstrProfilingPlatformDarwin.c
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.profile_ios.a(InstrProfilingPlatformDarwin.c.o)
+/AppleInternal/Library/BuildRoots/4~CQHLugCT8LLpsvVwycED1RsXuO6umlnGyirvZdM/Library/Caches/com.apple.xbs/TemporaryDirectory.SGtlAl/Sources/clang_compiler_rt/compiler-rt/lib/profile/
+InstrProfilingRuntime.cpp
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.profile_ios.a(InstrProfilingRuntime.cpp.o)
+/AppleInternal/Library/BuildRoots/4~CQHLugCT8LLpsvVwycED1RsXuO6umlnGyirvZdM/Library/Caches/com.apple.xbs/TemporaryDirectory.SGtlAl/Sources/clang_compiler_rt/compiler-rt/lib/profile/
+InstrProfilingUtil.c
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.profile_ios.a(InstrProfilingUtil.c.o)
+com.aojoy.ascript.ios.ASKeyboardViewController
+WJ34MKGGVD
+5)'^~)7
+.com.aojoy.ascript.ios.ASKeyboardViewController
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+C<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>application-identifier</key>
+	<string>WJ34MKGGVD.com.nonghyup.nheconomy.mdm</string>
+	<key>aps-environment</key>
+	<string>production</string>
+	<key>com.apple.developer.team-identifier</key>
+	<string>WJ34MKGGVD</string>
+	<key>get-task-allow</key>
+	<false/>
+	<key>keychain-access-groups</key>
+	<array>
+		<string>WJ34MKGGVD.*</string>
+		<string>com.apple.token</string>
+	</array>
+</dict>
+</plist>
+application-identifier
+%WJ34MKGGVD.com.nonghyup.nheconomy.mdm0
+aps-environment
+production01
+#com.apple.developer.team-identifier
+WJ34MKGGVD0
+get-task-allow
+keychain-access-groups0
+WJ34MKGGVD.*
+com.apple.token
+com.aojoy.ascript.ios.ASKeyboardViewController
+WJ34MKGGVD
+F,h-Cv
+f7(bju}8
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		UwnrUZJGR45oZVPFAUbW/0xRvco=
+		</data>
+		<data>
+		jFk4gStYIWhQjGkXvZXdX/Mh2Sw=
+		</data>
+	</array>
+</dict>
+</plist>

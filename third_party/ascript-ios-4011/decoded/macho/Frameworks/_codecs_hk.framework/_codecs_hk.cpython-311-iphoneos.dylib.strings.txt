@@ -1,0 +1,281 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__cstring
+__TEXT
+__const
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__const
+__DATA
+__data
+__DATA
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.11/_codecs_hk.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+TZ'@9?
+Ttht8!
+Tk%@9?
+Jik8)	
+Jik8)	
+Jik8)	
+_codecs_hk
+getcodec
+encoding name must be a string.
+no such codec is supported.
+multibytecodec.__map_*
+_multibytecodec
+__create_codec
+big5hkscs
+_codecs_tw
+__map_big5
+map data must be a Capsule.
+big5hkscs_bmp
+big5hkscs_nonbmp
+ExEgrwM
+;6GDGGL@L
+F#k%rTZc
+Y2Y4Yf[
+S#Tm5r5
+zw8,4:
+N>5#\Q_
+8Lb5ezk5l:llp+r,N
+fQi]Sd
+QY50]"a2
+Mp$S~ 
+kgvB=W
+wLx9J4
+A>]H]V]
+] 888B^
+hr;q;{;	iCi\rdi
+;ejtjqj
+n$o4oF=A?
+=PpTpop
+!aZan~
+6}1Z5{
+;uqQ=0
+Ieq1>\U
+>BO.PlP
+~``(+&
+qdeFj+):"+P4
+,;dkeri
+nGX$mBx;q
+MX?Uusv
+ab\aH{
+]U=xTx
+DWmO~gp
+?S?Bumuru
+@Cw9@agE@
+wj@o@^\
+@9xGxQxfxH
+A!Nb{l{{{
+|`BzB{|
+#*'q(O)
+UFTnTRk
+s4?U2v^U
+W?I]XfP
+fjN4IV
+-j_6id!
+y4j[k,]
+{f}zAC{~y	
+0e-VJ\
+^uY@=p
+ciUC+r
+R:e$ts
+g 7.c%}
+Osp|!\
+^Vv1UD
+kb`$a$b$c$d$e$f$g$h$i$t$u$v$w$x$y$z${$|$}$p!q!r!s!t!u!v!w!x!y!6N?N
+P_a_4e
+='A0B0C0D0E0F0G0H0I0J0K0L0M0N0O0P0Q0R0S0T0U0V0W0X0Y0Z0[0\0]0^0_0`0a0b0c0d0e0f0g0h0i0j0k0l0m0n0o0p0q0r0s0t0u0v0w0x0y0z0{0|0}0~0
+ZT%f%W%`%l%c%Z%i%]%R%d%U%^%j%a%X%g%[%S%e%V%_%k%b%Y%h%\%Q%P%m%n%p%o%
+>i-7{_
+Typ+UWf[mmTSkt
+:@RE5D
+]_=PRj
+f::dW:Me
+eme_e~0
+D"hPn<
+iY6*!Ej
+@7!TZ;
+HQkZl&
+Do\oN=top
+QVAWA@A
+qwB+qEq
+\eCOqb
+B,qZD'J"J
+V.r@rtI
+hUrWrU>D0
+lt07tt
+MuJugunu
+v,vQvOvovvv
+SARAp@p
+RCRAp(Q
+>@_PyExc_LookupError
+@_PyExc_TypeError
+@_PyExc_ValueError
+@___stack_chk_guard
+@dyld_stub_binder
+q(>@_PyCapsule_GetPointer
+q0>@_PyCapsule_IsValid
+q8>@_PyCapsule_New
+q@>@_PyErr_SetString
+qH>@_PyImport_ImportModule
+qP>@_PyImport_ImportModuleNoBlock
+qX>@_PyModuleDef_Init
+q`>@_PyModule_AddObject
+qh>@_PyObject_CallOneArg
+qp>@_PyObject_GetAttrString
+qx>@_PyUnicode_AsUTF8
+>@__PyUnicodeWriter_PrepareInternal
+>@__PyUnicodeWriter_WriteChar
+>@__Py_Dealloc
+@___stack_chk_fail
+@_strcmp
+_PyInit__codecs_hk
+_PyInit__codecs_hk
+_PyCapsule_GetPointer
+_PyCapsule_IsValid
+_PyCapsule_New
+_PyErr_SetString
+_PyExc_LookupError
+_PyExc_TypeError
+_PyExc_ValueError
+_PyImport_ImportModule
+_PyImport_ImportModuleNoBlock
+_PyModuleDef_Init
+_PyModule_AddObject
+_PyObject_CallOneArg
+_PyObject_GetAttrString
+_PyUnicode_AsUTF8
+__PyUnicodeWriter_PrepareInternal
+__PyUnicodeWriter_WriteChar
+__Py_Dealloc
+___stack_chk_fail
+___stack_chk_guard
+_strcmp
+dyld_stub_binder
+_getcodec
+_big5hkscs_codec_init
+_big5hkscs_encode
+_big5hkscs_decode
+__cjk_exec
+_big5hkscs_pairenc_table
+___big5hkscs_bmp_encmap
+___big5hkscs_nonbmp_encmap
+_big5hkscs_phint_0
+_big5hkscs_phint_21924
+___big5hkscs_decmap
+_big5hkscs_phint_12130
+__codec_list
+_big5hkscs_bmp_encmap
+_big5hkscs_nonbmp_encmap
+_big5hkscs_decmap
+__mapping_list
+__dyld_private
+__cjk_module
+__cjk_methods
+__cjk_slots
+__MergedGlobals
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/cjkcodecs/
+_codecs_hk.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/cjkcodecs/_codecs_hk.o
+_PyInit__codecs_hk
+_getcodec
+_big5hkscs_codec_init
+_big5hkscs_encode
+_big5hkscs_decode
+__cjk_exec
+_big5hkscs_pairenc_table
+___big5hkscs_bmp_encmap
+___big5hkscs_nonbmp_encmap
+_big5hkscs_phint_0
+_big5hkscs_phint_21924
+___big5hkscs_decmap
+_big5hkscs_phint_12130
+__codec_list
+_big5hkscs_bmp_encmap
+_big5hkscs_nonbmp_encmap
+_big5hkscs_decmap
+__mapping_list
+__cjk_module
+__cjk_methods
+__cjk_slots
+__MergedGlobals
+com.aojoy.ascript.ios.-codecs-hk
+WJ34MKGGVD
+)ksvD1w
+ykCnUb
+SBn!&M
+ com.aojoy.ascript.ios.-codecs-hk
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.-codecs-hk
+WJ34MKGGVD
+5Ne(Yo
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		kCVihVwONfDncNgtu6SGykY8nYg=
+		</data>
+		<data>
+		symakX3QVXxOkS8NjwlyhoyF7U0=
+		</data>
+	</array>
+</dict>
+</plist>

@@ -25,7 +25,20 @@
 | `DEPENDENCIES.md` / `requirements-bundled.txt` | 依赖分析,以及包内附带的第三方库版本清单 |
 | `native/` | 4 个原生二进制(主程序 + 3 个扩展)的链接库、Objective-C 类名和方法名、URL 和接口路径 | `AScriptServer.objc_methods.txt`、`AScriptServer.urls_and_api_paths.txt` |
 
-## 没有提取的内容
+## 完整文件与解码数据(仓库改为私有后补充)
+
+| 路径 | 内容 |
+| --- | --- |
+| `/ipa/AScript-4011-yq.ipa` | 原始安装包,安装说明见 `/ipa/INSTALL.md` |
+| `raw/AScriptServer.app/` | 安装包解压后的**完整** `.app` 目录(7,951 个文件,原样保留,包括 `.pyc`、模型、Frameworks、`.idea`) |
+| `decoded/plists/` | 159 个 plist(包括二进制 plist)转成的 JSON |
+| `decoded/macho/` | 149 个 Mach-O(主程序、扩展、所有 dylib)的链接库、符号表(`llvm-nm`)、可打印字符串 |
+| `decoded/inventory.tsv` | 每个文件的 SHA-256、大小、类型 |
+| `decoded/stats.json` | 解码统计。21 个 `NIBArchive` 格式的 nib 没有解码,可以在 Mac 上用 Xcode 或 `ibtool` 查看 |
+
+用 `python3 -I tools/decode_app_bundle.py raw/AScriptServer.app decoded` 可以重新生成。
+
+## 没有提取的内容(仅指 python/、web/、meta/、native/ 这几个精选目录)
 
 - 原生 Mach-O 二进制本身(主程序约 58 MB)。只导出了文本信息;需要的话,用原始安装包配合 IDA、Ghidra 或 Hopper 分析。
 - `.pyc` 文件、IDE 配置(`.idea/`,里面可能有开发者的本地信息)、Python 标准库、`app_packages` 里的第三方库(只保留了文件清单)、OCR 和 YOLO 模型、`websites/static/libs` 下的第三方前端库。

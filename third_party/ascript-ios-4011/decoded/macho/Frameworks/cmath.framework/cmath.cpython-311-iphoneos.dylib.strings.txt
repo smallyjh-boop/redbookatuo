@@ -1,0 +1,359 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__const
+__TEXT
+__cstring
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__const
+__DATA
+__data
+__DATA
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.11/cmath.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+7'{O^B
+This module provides access to mathematical functions for complex
+numbers.
+acos($module, z, /)
+Return the arc cosine of z.
+acosh($module, z, /)
+Return the inverse hyperbolic cosine of z.
+asin($module, z, /)
+Return the arc sine of z.
+asinh($module, z, /)
+Return the inverse hyperbolic sine of z.
+atan($module, z, /)
+Return the arc tangent of z.
+atanh($module, z, /)
+Return the inverse hyperbolic tangent of z.
+cos($module, z, /)
+Return the cosine of z.
+cosh($module, z, /)
+Return the hyperbolic cosine of z.
+exp($module, z, /)
+Return the exponential value e**z.
+isclose($module, /, a, b, *, rel_tol=1e-09, abs_tol=0.0)
+Determine whether two complex numbers are close in value.
+  rel_tol
+    maximum difference for being considered "close", relative to the
+    magnitude of the input values
+  abs_tol
+    maximum difference for being considered "close", regardless of the
+    magnitude of the input values
+Return True if a is close in value to b, and False otherwise.
+For the values to be considered close, the difference between them must be
+smaller than at least one of the tolerances.
+-inf, inf and NaN behave similarly to the IEEE 754 Standard. That is, NaN is
+not close to anything, even itself. inf and -inf are only close to themselves.
+isfinite($module, z, /)
+Return True if both the real and imaginary parts of z are finite, else False.
+isinf($module, z, /)
+Checks if the real or imaginary part of z is infinite.
+isnan($module, z, /)
+Checks if the real or imaginary part of z not a number (NaN).
+log($module, z, base=<unrepresentable>, /)
+log(z[, base]) -> the logarithm of z to the given base.
+If the base is not specified, returns the natural logarithm (base e) of z.
+log10($module, z, /)
+Return the base-10 logarithm of z.
+phase($module, z, /)
+Return argument, also known as the phase angle, of a complex.
+polar($module, z, /)
+Convert a complex from rectangular coordinates to polar coordinates.
+r is the distance from 0 and phi the phase angle.
+rect($module, r, phi, /)
+Convert from polar coordinates to rectangular coordinates.
+sin($module, z, /)
+Return the sine of z.
+sinh($module, z, /)
+Return the hyperbolic sine of z.
+sqrt($module, z, /)
+Return the square root of z.
+tan($module, z, /)
+Return the tangent of z.
+tanh($module, z, /)
+Return the hyperbolic tangent of z.
+isclose
+isfinite
+math domain error
+math range error
+rel_tol
+abs_tol
+tolerances must be non-negative
+!(`'GRARCRASASASASASASASASASASASASASASASASASASASASASASAp(p
+>@_PyExc_OverflowError
+@_PyExc_ValueError
+@_PyFloat_Type
+@___stack_chk_guard
+@dyld_stub_binder
+q(>@_PyBool_FromLong
+q0>@_PyComplex_AsCComplex
+q8>@_PyComplex_FromCComplex
+q@>@_PyErr_Occurred
+qH>@_PyErr_SetFromErrno
+qP>@_PyErr_SetString
+qX>@_PyFloat_AsDouble
+q`>@_PyFloat_FromDouble
+qh>@_PyModuleDef_Init
+qp>@_Py_BuildValue
+qx>@__PyArg_CheckPositional
+>@__PyArg_UnpackKeywords
+>@__PyModule_Add
+>@__Py_c_abs
+>@__Py_c_diff
+>@__Py_c_neg
+>@__Py_c_quot
+>@__Py_dg_infinity
+>@__Py_dg_stdnan
+@___error
+@___sincos_stret
+@___stack_chk_fail
+@_asinh
+@_atan2
+@_cosh
+@_hypot
+@_ldexp
+@_log1p
+@_sinh
+@_tanh
+_PyInit_cmath
+_PyInit_cmath
+_PyBool_FromLong
+_PyComplex_AsCComplex
+_PyComplex_FromCComplex
+_PyErr_Occurred
+_PyErr_SetFromErrno
+_PyErr_SetString
+_PyExc_OverflowError
+_PyExc_ValueError
+_PyFloat_AsDouble
+_PyFloat_FromDouble
+_PyFloat_Type
+_PyModuleDef_Init
+_Py_BuildValue
+__PyArg_CheckPositional
+__PyArg_UnpackKeywords
+__PyModule_Add
+__Py_c_abs
+__Py_c_diff
+__Py_c_neg
+__Py_c_quot
+__Py_dg_infinity
+__Py_dg_stdnan
+___error
+___sincos_stret
+___stack_chk_fail
+___stack_chk_guard
+_asinh
+_atan2
+_hypot
+_ldexp
+_log1p
+dyld_stub_binder
+_cmath_acos
+_cmath_acosh
+_cmath_asin
+_cmath_asinh
+_cmath_atan
+_cmath_atanh
+_cmath_cos
+_cmath_cosh
+_cmath_exp
+_cmath_isclose
+_cmath_isfinite
+_cmath_isinf
+_cmath_isnan
+_cmath_log
+_cmath_log10
+_cmath_phase
+_cmath_polar
+_cmath_rect
+_cmath_sin
+_cmath_sinh
+_cmath_sqrt
+_cmath_tan
+_cmath_tanh
+_cmath_sqrt_impl
+_cmath_asinh_impl
+_cmath_atanh_impl
+_cmath_cosh_impl
+_c_log
+_cmath_sinh_impl
+_cmath_tanh_impl
+_cmath_exec
+_module_doc
+_cmath_acos__doc__
+_cmath_acosh__doc__
+_cmath_asin__doc__
+_cmath_asinh__doc__
+_cmath_atan__doc__
+_cmath_atanh__doc__
+_cmath_cos__doc__
+_cmath_cosh__doc__
+_cmath_exp__doc__
+_cmath_isclose__doc__
+_cmath_isfinite__doc__
+_cmath_isinf__doc__
+_cmath_isnan__doc__
+_cmath_log__doc__
+_cmath_log10__doc__
+_cmath_phase__doc__
+_cmath_polar__doc__
+_cmath_rect__doc__
+_cmath_sin__doc__
+_cmath_sinh__doc__
+_cmath_sqrt__doc__
+_cmath_tan__doc__
+_cmath_tanh__doc__
+_cmath_isclose._keywords
+__dyld_private
+_cmathmodule
+_cmath_methods
+_cmath_slots
+_cmath_isclose._parser
+_tanh_special_values
+__MergedGlobals
+__MergedGlobals.43
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/
+cmathmodule.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/cmathmodule.o
+_PyInit_cmath
+_cmath_acos
+_cmath_acosh
+_cmath_asin
+_cmath_asinh
+_cmath_atan
+_cmath_atanh
+_cmath_cos
+_cmath_cosh
+_cmath_exp
+_cmath_isclose
+_cmath_isfinite
+_cmath_isinf
+_cmath_isnan
+_cmath_log
+_cmath_log10
+_cmath_phase
+_cmath_polar
+_cmath_rect
+_cmath_sin
+_cmath_sinh
+_cmath_sqrt
+_cmath_tan
+_cmath_tanh
+_cmath_sqrt_impl
+_cmath_asinh_impl
+_cmath_atanh_impl
+_cmath_cosh_impl
+_c_log
+_cmath_sinh_impl
+_cmath_tanh_impl
+_cmath_exec
+_module_doc
+_cmath_acos__doc__
+_cmath_acosh__doc__
+_cmath_asin__doc__
+_cmath_asinh__doc__
+_cmath_atan__doc__
+_cmath_atanh__doc__
+_cmath_cos__doc__
+_cmath_cosh__doc__
+_cmath_exp__doc__
+_cmath_isclose__doc__
+_cmath_isfinite__doc__
+_cmath_isinf__doc__
+_cmath_isnan__doc__
+_cmath_log__doc__
+_cmath_log10__doc__
+_cmath_phase__doc__
+_cmath_polar__doc__
+_cmath_rect__doc__
+_cmath_sin__doc__
+_cmath_sinh__doc__
+_cmath_sqrt__doc__
+_cmath_tan__doc__
+_cmath_tanh__doc__
+_cmath_isclose._keywords
+_cmathmodule
+_cmath_methods
+_cmath_slots
+_cmath_isclose._parser
+_tanh_special_values
+__MergedGlobals
+__MergedGlobals.43
+com.aojoy.ascript.ios.cmath
+WJ34MKGGVD
+com.aojoy.ascript.ios.cmath
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.cmath
+WJ34MKGGVD
+7W2Di${
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		jIi5UU3NxBlzN1SE2xIdeVcriQI=
+		</data>
+		<data>
+		snyXooOF0wB6NTBgzgBVIRXEvX0=
+		</data>
+	</array>
+</dict>
+</plist>

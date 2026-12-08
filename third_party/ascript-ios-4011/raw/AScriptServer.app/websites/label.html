@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <title>标注工具 | AScript</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <!-- 防闪烁 -->
+  <script>
+    (function() {
+      var s = localStorage.getItem('screen_theme');
+      var t = (s === 'light' || s === 'dark') ? s : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="icon" href="/static/img/ico/favicon.png" type="image/png">
+  <link rel="stylesheet" href="/static/libs/quickwebsite/quick-website.css">
+  <link rel="stylesheet" href="/static/libs/bootstrap-icons/font/bootstrap-icons.css">
+  <link href="/static/css/label/colors.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+
+  <!-- 创建标注集弹窗 -->
+  <div class="modal fade" id="create_labels_dialog" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="model_input_title">创建新的标注集</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <div class="form-group">
+            <input id="input_model_name" type="text" class="form-control" placeholder="标注集名称">
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-dismiss="modal">取消</button>
+          <button type="button" id="btn_create_model_mksure" class="btn btn-primary">确定</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 隐藏模板 -->
+  <div style="display:none;">
+    <li id="module_item" class="label-list-item"><i class="bi bi-x image_item_del"></i><span class="image_item_des"></span></li>
+    <li id="image_item" class="label-list-item"><i class="bi bi-x image_item_del"></i><span class="image_item_des"></span></li>
+    <li id="image_label_item" class="label-list-item"><i class="bi bi-x image_item_del"></i><span class="image_item_des"></span></li>
+    <div id="image_lable_mark" class="label-mark"><span class="label-mark-text"></span></div>
+    <li id="tag_item" class="label-list-item"></li>
+  </div>
+
+  <canvas id="preview_img_canvas" crossOrigin="anonymous" style="display:none;"></canvas>
+  <input type="file" id="fileupload" accept-charset="utf-8" name="avatar" hidden multiple>
+  <input type="file" id="folderupload" hidden webkitdirectory directory multiple>
+
+  <!-- ===== 主布局 ===== -->
+  <div class="label-app">
+
+    <!-- 顶部导航 -->
+    <div class="label-navbar">
+      <!-- 左侧：新建 + 上传 + 导出 -->
+      <div class="label-navbar-left">
+        <img src="/static/img/ico/favicon.png" class="label-navbar-logo">
+        <span class="label-navbar-title">标注工具</span>
+        <span class="label-navbar-sep"></span>
+        <button id="lables_create_new" class="label-navbar-btn" title="新建标注集"><i class="bi bi-plus-lg"></i> 新建</button>
+        <button id="lable_cnp_upload" class="label-navbar-btn" title="上传已导出的标注集(.zip)"><i class="bi bi-upload"></i> 上传标注集</button>
+        <input type="file" id="zip_upload_input" hidden accept=".zip">
+        <span class="label-navbar-sep"></span>
+        <div class="label-navbar-dropdown">
+          <button class="label-navbar-btn" data-toggle="dropdown">
+            <i class="bi bi-box-arrow-up"></i> 导出
+            <i class="bi bi-chevron-down" style="font-size:10px; margin-left:4px;"></i>
+          </button>
+          <ul class="dropdown-menu">
+            <li id="module_export_cnp_local" class="dropdown-item">导出标注集 (.zip)</li>
+            <li id="module_export_train_local" class="dropdown-item">训练文档</li>
+          </ul>
+        </div>
+      </div>
+      <!-- 中间：标注集下拉 -->
+      <div class="label-navbar-center">
+        <div class="label-navbar-dropdown" style="width:100%;">
+          <div class="label-navbar-module-row">
+            <div class="label-navbar-dropdown" style="flex:1; min-width:0;">
+              <button class="label-navbar-module-btn" data-toggle="dropdown">
+                <span id="clabelmodule_name">选择标注集</span>
+                <span id="clabelmodule_count" class="label-module-count"></span>
+                <i class="bi bi-chevron-down" style="font-size:10px; margin-left:auto;"></i>
+              </button>
+              <ul id="label_menu" class="dropdown-menu" style="width:100%;"></ul>
+            </div>
+            <div id="btn_rename_module" class="label-navbar-rename" title="重命名标注集"><i class="bi bi-pencil"></i></div>
+            <div id="btn_delete_module" class="label-navbar-rename label-navbar-del" title="删除标注集"><i class="bi bi-trash3"></i></div>
+          </div>
+        </div>
+      </div>
+      <!-- 右侧 -->
+      <div class="label-navbar-right">
+        <button id="btn_tag_manager" class="label-navbar-btn" title="标签管理"><i class="bi bi-tags"></i> 标签管理</button>
+        <span class="label-navbar-sep"></span>
+        <button id="theme_toggle" class="label-navbar-btn" title="切换主题"><i class="bi bi-circle-half"></i></button>
+      </div>
+    </div>
+
+    <!-- 主内容区 -->
+    <div class="label-main">
+
+      <!-- 左侧：图片查看器 -->
+      <div class="label-viewer">
+        <div id="viewer_container" class="label-viewer-canvas">
+          <!-- 加载转圈 -->
+          <div id="image_loading" class="viewer-loading" style="display:none;">
+            <div class="spinner-border text-info" style="width:28px; height:28px;" role="status"></div>
+          </div>
+          <!-- 悬浮功能栏 -->
+          <!-- 快捷键帮助 -->
+          <div class="label-help-wrap">
+            <div class="label-help-btn"><i class="bi bi-question-circle"></i></div>
+            <div class="label-help-panel">
+              <div class="label-help-title">快捷键</div>
+              <div class="label-help-row"><kbd>←</kbd> <kbd>A</kbd> <span>上一张图片</span></div>
+              <div class="label-help-row"><kbd>→</kbd> <kbd>D</kbd> <span>下一张图片</span></div>
+              <div class="label-help-row"><kbd>滚轮</kbd> <span>缩放图片</span></div>
+              <div class="label-help-row"><kbd>双击</kbd> <span>放大 / 还原</span></div>
+              <div class="label-help-row"><kbd>右键拖拽</kbd> <span>平移图片</span></div>
+              <div class="label-help-row"><kbd>左键拖拽</kbd> <span>绘制标注框</span></div>
+              <div class="label-help-row"><kbd>Delete</kbd> <span>删除选中标注</span></div>
+              <div class="label-help-row"><kbd>Esc</kbd> <span>取消选区 / 关闭面板</span></div>
+              <div class="label-help-row"><kbd>↑</kbd> <kbd>↓</kbd> <span>类别列表切换</span></div>
+              <div class="label-help-row"><kbd>Enter</kbd> <span>确认选择类别</span></div>
+            </div>
+          </div>
+          <div class="viewer-float-bar">
+            <div id="toolbar_prev" class="vfb-btn" title="上一张"><i class="bi bi-chevron-left"></i></div>
+            <div id="toolbar_img_capture" class="vfb-btn vfb-primary" title="截图"><i class="bi bi-camera"></i></div>
+            <div id="toolbar_auto_capture" class="vfb-btn" title="自动截图"><i class="bi bi-clock-history"></i></div>
+            <div id="toolbar_auto_label" class="vfb-btn" title="自动标注"><i class="bi bi-magic"></i></div>
+            <div id="toolbar_float_upload" class="vfb-btn vfb-primary" title="上传图片"><i class="bi bi-upload"></i></div>
+            <div id="toolbar_zoom_fit" class="vfb-btn" title="适应窗口"><i class="bi bi-aspect-ratio"></i></div>
+            <div id="toolbar_locate" class="vfb-btn" title="定位当前图片"><i class="bi bi-crosshair"></i></div>
+            <div id="toolbar_next" class="vfb-btn" title="下一张"><i class="bi bi-chevron-right"></i></div>
+          </div>
+          <!-- 空状态引导 -->
+          <div id="viewer_empty" class="viewer-empty">
+            <i class="bi bi-images" style="font-size:48px; opacity:0.3;"></i>
+            <div style="font-size:14px; opacity:0.5; margin:16px 0 24px;">还没有图片，从设备截图或上传开始</div>
+            <div class="viewer-empty-btns">
+              <button id="empty_capture" class="viewer-empty-btn primary"><i class="bi bi-camera"></i> 截图</button>
+              <button id="empty_upload" class="viewer-empty-btn"><i class="bi bi-folder2-open"></i> 选择文件夹导入图片</button>
+            </div>
+            <div id="device_storage_info" class="viewer-storage-info"></div>
+          </div>
+          <img id="img_preview" crossOrigin="anonymous" src="" draggable="false">
+          <div id="part_box">
+            <div class="box-handle box-handle-nw" data-dir="nw"></div>
+            <div class="box-handle box-handle-ne" data-dir="ne"></div>
+            <div class="box-handle box-handle-sw" data-dir="sw"></div>
+            <div class="box-handle box-handle-se" data-dir="se"></div>
+          </div>
+          <div id="img_labels"></div>
+        </div>
+        <!-- 底部信息栏 -->
+        <div class="label-viewer-info">
+          <span class="label-info-item"><i class="bi bi-aspect-ratio"></i> <span id="header_pixels">-</span></span>
+          <span class="label-info-item">
+            <i class="bi bi-cursor"></i>
+            <span id="header_cur_colrshow" class="label-color-preview"></span>
+            <span id="header_cur_rgb">-</span>
+            <span id="header_cur_xy">-</span>
+          </span>
+          <span class="label-info-item"><i class="bi bi-bounding-box"></i> <span id="header_rect">-</span></span>
+        </div>
+      </div>
+
+      <!-- 右侧面板 -->
+      <div class="label-panel">
+        <!-- 图片列表 -->
+        <div class="label-panel-section" style="flex:1;">
+          <div class="label-panel-header">
+            <span>图片</span>
+            <div class="label-panel-actions">
+              <div id="imagelist_loading" style="display:none;">
+                <div class="spinner-border text-info" style="width:12px; height:12px;" role="status"></div>
+              </div>
+              <div id="toolbar_img_del_unlabeled" class="label-panel-btn" title="删除未标注的图片"><i class="bi bi-funnel"></i></div>
+              <div id="toolbar_img_delall" class="label-panel-btn" title="删除全部"><i class="bi bi-trash3"></i></div>
+            </div>
+          </div>
+          <div class="label-filter-bar">
+            <div class="label-filter-item active" data-filter="all">全部 <span id="filter_count_all">0</span></div>
+            <div class="label-filter-item" data-filter="unlabeled">未标注 <span id="filter_count_unlabeled">0</span></div>
+            <div class="label-filter-item" data-filter="labeled">已标注 <span id="filter_count_labeled">0</span></div>
+          </div>
+          <ul id="images_list" class="label-list"></ul>
+        </div>
+        <!-- 标注列表 -->
+        <div class="label-panel-section" style="flex:1;">
+          <div class="label-panel-header">
+            <span>标注</span>
+            <div class="label-panel-actions">
+              <div id="toolbar_label_clean" class="label-panel-btn" title="删除未引用的标签"><i class="bi bi-funnel"></i></div>
+              <div id="toolbar_label_delall" class="label-panel-btn" title="删除当前图片全部标注"><i class="bi bi-trash3"></i></div>
+            </div>
+          </div>
+          <ul id="image_label_list" class="label-list"></ul>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- 自动标注面板 -->
+  <div id="auto_label_panel" class="auto-label-panel" style="display:none;">
+    <div class="auto-capture-header">
+      <span>自动标注</span>
+      <button id="auto_label_close" class="label-tag-panel-close">&times;</button>
+    </div>
+    <div class="auto-capture-body">
+      <div class="al-hint">通过已训练的 NCNN YOLOv11 模型完成自动标注</div>
+      <div class="al-file-row">
+        <span class="al-file-label">.param</span>
+        <span id="al_param_name" class="al-file-name">未选择</span>
+        <button id="al_param_btn" class="al-file-btn">选择</button>
+      </div>
+      <div class="al-file-row">
+        <span class="al-file-label">.bin</span>
+        <span id="al_bin_name" class="al-file-name">未选择</span>
+        <button id="al_bin_btn" class="al-file-btn">选择</button>
+      </div>
+      <div class="al-file-row">
+        <span class="al-file-label">.yaml</span>
+        <span id="al_yaml_name" class="al-file-name">未选择</span>
+        <button id="al_yaml_btn" class="al-file-btn">选择</button>
+      </div>
+      <input type="file" id="al_file_input" hidden>
+      <div class="al-scope-label">标注范围</div>
+      <div class="al-scope">
+        <label class="al-scope-btn active"><input type="radio" name="al_scope" value="current" checked><span>当前图片</span></label>
+        <label class="al-scope-btn"><input type="radio" name="al_scope" value="unlabeled"><span>所有未标注</span></label>
+        <label class="al-scope-btn"><input type="radio" name="al_scope" value="all"><span>所有图片</span></label>
+      </div>
+      <div class="auto-capture-progress">
+        <div class="auto-capture-bar"><div class="auto-capture-bar-fill" id="al_bar_fill"></div></div>
+        <span id="al_progress_text"></span>
+      </div>
+      <div class="auto-capture-btns">
+        <button id="al_start" class="ac-btn-start"><i class="bi bi-play-fill"></i> 开始标注</button>
+        <button id="al_stop" class="ac-btn-stop" style="display:none;"><i class="bi bi-stop-fill"></i> 停止</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 标签管理面板 -->
+  <div id="tag_manager_panel" class="tag-manager-panel" style="display:none;">
+    <div class="tag-manager-header">
+      <span>标签管理</span>
+      <button id="tag_manager_close" class="label-tag-panel-close">&times;</button>
+    </div>
+    <div class="tag-manager-actions">
+      <button id="tag_mgr_clean" class="tag-mgr-btn"><i class="bi bi-funnel"></i> 清理未引用</button>
+      <button id="tag_mgr_delall" class="tag-mgr-btn danger"><i class="bi bi-trash3"></i> 删除全部</button>
+    </div>
+    <ul id="tag_manager_list" class="tag-manager-list"></ul>
+    <div class="tag-manager-footer">
+      <span id="tag_mgr_count" class="tag-mgr-count">0 个标签</span>
+    </div>
+  </div>
+
+  <!-- 自动截图面板 -->
+  <div id="auto_capture_panel" class="auto-capture-panel" style="display:none;">
+    <div class="auto-capture-header">
+      <span>自动截图</span>
+      <button id="auto_capture_close" class="label-tag-panel-close">&times;</button>
+    </div>
+    <div class="auto-capture-body">
+      <div class="auto-capture-row">
+        <label>间隔</label>
+        <input id="ac_interval" type="number" value="1" min="1"> <span>秒</span>
+      </div>
+      <div class="auto-capture-row">
+        <label>次数</label>
+        <input id="ac_count" type="number" value="10" min="1"> <span>张</span>
+      </div>
+      <div class="auto-capture-progress">
+        <div class="auto-capture-bar"><div class="auto-capture-bar-fill" id="ac_bar_fill"></div></div>
+        <span id="ac_progress_text">0 / 10 (~30s)</span>
+      </div>
+      <div class="auto-capture-btns">
+        <button id="ac_start" class="ac-btn-start"><i class="bi bi-play-fill"></i> 开始</button>
+        <button id="ac_stop" class="ac-btn-stop" style="display:none;"><i class="bi bi-stop-fill"></i> 停止</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 标注面板（浮动） -->
+  <div id="label_pannel" class="label-tag-panel" style="display:none;">
+    <div class="label-tag-panel-header">
+      <span>选择类别</span>
+      <button id="lable_pannel_close" class="label-tag-panel-close">&times;</button>
+    </div>
+    <div class="label-tag-panel-input">
+      <input id="pannel_label_input" type="text" placeholder="输入类别名称...">
+      <button id="pannel_label_add" title="添加类别"><i class="bi bi-plus-lg"></i></button>
+    </div>
+    <ul id="module_tags" class="label-tag-list"></ul>
+  </div>
+
+  <script src="/static/js/editor/editor_theme.js"></script>
+  <script src="/static/js/base/baseurl.js"></script>
+  <script src="/static/js/utils/night_tip.js"></script>
+  <script src="/static/js/utils/upload.js"></script>
+  <script src="/static/js/utils/map.js"></script>
+  <script src="/static/libs/jquery/jquery.min.js"></script>
+  <script src="/static/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="/static/libs/feather-icons/dist/feather.min.js"></script>
+  <script src="/static/libs/quickwebsite/quick-website.js"></script>
+  <script src="/static/js/label/colors.js" crossorigin="anonymous"></script>
+  <script src="/static/js/label/colors_findimage.js"></script>
+  <script>
+    feather.replace({ 'width': '1em', 'height': '1em' });
+
+    // 主题切换
+    $('#theme_toggle').click(function() {
+      var mode = localStorage.getItem('screen_theme') || 'auto';
+      var order = ['auto', 'light', 'dark'];
+      var next = order[(order.indexOf(mode) + 1) % order.length];
+      if (typeof change_editor_theme === 'function') change_editor_theme(next);
+    });
+
+    nightTip();
+  </script>
+</body>
+
+</html>

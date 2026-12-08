@@ -1,0 +1,338 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__const
+__TEXT
+__cstring
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__const
+__DATA
+__data
+__DATA
+__common
+__DATA
+__DATA
+__LINKEDIT
+numpy/core/_rational_tests.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+Lii8k	
+numpy.core.multiarray failed to import
+numpy.core.umath failed to import
+ufunc %s takes %d arguments, our loop takes %lu
+subtract
+multiply
+divide
+remainder
+true_divide
+floor_divide
+minimum
+maximum
+not_equal
+greater
+less_equal
+greater_equal
+negative
+absolute
+square
+reciprocal
+rational
+matrix_multiply
+return result of multiplying two matrices of rationals
+(m,n),(n,p)->(m,p)
+test_add
+add two matrices of int64 and return rational matrix
+test_add_rationals
+add two matrices of rationals and return rational matrix
+numerator
+rational number numerator
+denominator
+rational number denominator
+greatest common denominator of two integers
+least common multiple of two integers
+cannot load _rational_tests module.
+numpy.core._rational_tests.rational
+Fixed precision rational numbers
+rational(%ld,%ld)
+rational(%ld)
+%ld/%ld
+constructor takes no keyword arguments
+expected rational or numerator and optional denominator
+invalid rational literal '%s'
+expected integer %s, got %s
+zero divide in rational arithmetic
+overflow in rational arithmetic
+numpy.core._multiarray_umath
+_ARRAY_API
+_ARRAY_API not found
+_ARRAY_API is not PyCapsule object
+_ARRAY_API is NULL pointer
+module compiled against ABI version 0x%x but this version of numpy is 0x%x
+module compiled against API version 0x%x but this version of numpy is 0x%x . Check the section C-API incompatibility at the Troubleshooting ImportError section at https://numpy.org/devdocs/user/troubleshooting-importerror.html#c-api-incompatibility for indications on how to solve this problem .
+FATAL: module compiled as unknown endian
+FATAL: module compiled as little endian, but detected different endianness at runtime
+numpy.core._multiarray_umath failed to import
+_UFUNC_API
+_UFUNC_API not found
+_UFUNC_API is not PyCapsule object
+_UFUNC_API is NULL pointer
+expected rational, got %s
+_rational_tests
+!h`$Cp(p
+pPRERAp
+p8p8RBp
+>@_PyCapsule_Type
+@_PyExc_AssertionError
+@_PyExc_AttributeError
+@_PyExc_ImportError
+@_PyExc_OverflowError
+@_PyExc_RuntimeError
+@_PyExc_TypeError
+@_PyExc_ValueError
+@_PyExc_ZeroDivisionError
+@__Py_NotImplementedStruct
+@__DefaultRuneLocale
+@___stack_chk_guard
+@dyld_stub_binder
+qh>@_PyBool_FromLong
+qp>@_PyCapsule_GetPointer
+qx>@_PyDict_SetItemString
+>@_PyDict_Size
+>@_PyErr_Clear
+>@_PyErr_ExceptionMatches
+>@_PyErr_Format
+>@_PyErr_Occurred
+>@_PyErr_Print
+>@_PyErr_SetString
+>@_PyFloat_FromDouble
+>@_PyImport_Import
+>@_PyImport_ImportModule
+>@_PyLong_AsLong
+>@_PyLong_AsLongLong
+>@_PyLong_FromLong
+>@_PyLong_FromLongLong
+>@_PyModule_AddObject
+>@_PyModule_Create2
+>@_PyObject_GetAttrString
+>@_PyObject_IsInstance
+>@_PyObject_RichCompareBool
+>@_PyType_Ready
+>@_PyUnicode_FromFormat
+>@_PyUnicode_FromString
+>@__Py_Dealloc
+@___maskrune
+@___stack_chk_fail
+@_btowc
+@_memcpy
+@_sscanf
+_PyInit__rational_tests
+ttPPtttt
+_PyInit__rational_tests
+_PyBool_FromLong
+_PyCapsule_GetPointer
+_PyCapsule_Type
+_PyDict_SetItemString
+_PyDict_Size
+_PyErr_Clear
+_PyErr_ExceptionMatches
+_PyErr_Format
+_PyErr_Occurred
+_PyErr_Print
+_PyErr_SetString
+_PyExc_AssertionError
+_PyExc_AttributeError
+_PyExc_ImportError
+_PyExc_OverflowError
+_PyExc_RuntimeError
+_PyExc_TypeError
+_PyExc_ValueError
+_PyExc_ZeroDivisionError
+_PyFloat_FromDouble
+_PyImport_Import
+_PyImport_ImportModule
+_PyLong_AsLong
+_PyLong_AsLongLong
+_PyLong_FromLong
+_PyLong_FromLongLong
+_PyModule_AddObject
+_PyModule_Create2
+_PyObject_GetAttrString
+_PyObject_IsInstance
+_PyObject_RichCompareBool
+_PyType_Ready
+_PyUnicode_FromFormat
+_PyUnicode_FromString
+__DefaultRuneLocale
+__Py_Dealloc
+__Py_NotImplementedStruct
+___maskrune
+___stack_chk_fail
+___stack_chk_guard
+_btowc
+_memcpy
+_sscanf
+dyld_stub_binder
+_rational_ufunc_add
+_rational_ufunc_subtract
+_rational_ufunc_multiply
+_rational_ufunc_divide
+_rational_ufunc_remainder
+_rational_remainder
+_rational_ufunc_floor_divide
+_rational_ufunc_minimum
+_rational_ufunc_maximum
+_rational_ufunc_equal
+_rational_ufunc_not_equal
+_rational_ufunc_less
+_rational_ufunc_greater
+_rational_ufunc_less_equal
+_rational_ufunc_greater_equal
+_gcd_ufunc
+_lcm_ufunc
+_rational_ufunc_negative
+_rational_ufunc_absolute
+_rational_ufunc_floor
+_rational_ufunc_ceil
+_rational_ufunc_trunc
+_rational_ufunc_square
+_rational_ufunc_rint
+_rational_ufunc_sign
+_rational_ufunc_reciprocal
+_rational_ufunc_numerator
+_rational_ufunc_denominator
+_npyrational_getitem
+_npyrational_setitem
+_npyrational_copyswapn
+_npyrational_copyswap
+_npyrational_compare
+_npyrational_argmin
+_npyrational_argmax
+_npyrational_dot
+_npyrational_nonzero
+_npyrational_fill
+_npyrational_fillwithscalar
+_npycast_npy_int8_rational
+_npycast_rational_npy_int8
+_npycast_npy_int16_rational
+_npycast_rational_npy_int16
+_npycast_npy_int32_rational
+_npycast_rational_npy_int32
+_npycast_npy_int64_rational
+_npycast_rational_npy_int64
+_npycast_rational_float
+_npycast_rational_double
+_npycast_npy_bool_rational
+_npycast_rational_npy_bool
+_rational_gufunc_matrix_multiply
+_rational_ufunc_test_add
+_rational_ufunc_test_add_rationals
+_pyrational_repr
+_pyrational_hash
+_pyrational_str
+_pyrational_richcompare
+_pyrational_new
+_pyrational_add
+_pyrational_subtract
+_pyrational_multiply
+_pyrational_remainder
+_pyrational_negative
+_pyrational_positive
+_pyrational_absolute
+_pyrational_nonzero
+_pyrational_int
+_pyrational_float
+_pyrational_floor_divide
+_pyrational_divide
+_pyrational_n
+_pyrational_d
+_make_rational_slow
+_make_rational_fast
+_PyInit__rational_tests.types
+_PyInit__rational_tests.types.44
+_PyInit__rational_tests.func
+_PyInit__rational_tests.func.43
+__dyld_private
+_npyrational_descr
+_rational_ufunc_true_divide
+_pyrational_as_number
+_pyrational_getset
+__MergedGlobals
+_module_methods
+__MergedGlobals.86
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/../../numpy/core/src/umath/
+_rational_tests.c
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/core/_rational_tests.cpython-311-iphoneos.dylib.p/src_umath__rational_tests.c.o
+_rational_ufunc_add
+com.aojoy.ascript.ios.numpy.core.-rational-tests
+WJ34MKGGVD
+0com.aojoy.ascript.ios.numpy.core.-rational-tests
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.numpy.core.-rational-tests
+WJ34MKGGVD
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		f79Q0TjFOQZuMKyy/w9qVwDtuY0=
+		</data>
+		<data>
+		bJQfhxe0MlDONX7gIZRIMhirYdo=
+		</data>
+	</array>
+</dict>
+</plist>
+I%>R<xe

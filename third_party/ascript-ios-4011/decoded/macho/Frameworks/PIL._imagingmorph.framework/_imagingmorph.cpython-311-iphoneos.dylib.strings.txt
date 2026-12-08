@@ -1,0 +1,134 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__cstring
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__data
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-cpython-311/PIL/_imagingmorph.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+@9k	@9
+_imagingmorph
+A module for doing image morphology
+get_on_pixels
+Argument parsing problem
+The morphology LUT is not a bytes object
+The morphology LUT has the wrong size
+Unsupported image type
+__version
+\FRAp RBRBR
+>@_PyExc_RuntimeError
+@dyld_stub_binder
+>@_PyArg_ParseTuple
+>@_PyBytes_AsString
+q >@_PyBytes_Size
+q(>@_PyDict_SetItemString
+q0>@_PyErr_SetString
+q8>@_PyList_Append
+q@>@_PyList_New
+qH>@_PyModule_Create2
+qP>@_PyModule_GetDict
+qX>@_PyUnicode_FromString
+q`>@_Py_BuildValue
+@_bzero
+_PyInit__imagingmorph
+_PyInit__imagingmorph
+_PyArg_ParseTuple
+_PyBytes_AsString
+_PyBytes_Size
+_PyDict_SetItemString
+_PyErr_SetString
+_PyExc_RuntimeError
+_PyList_Append
+_PyList_New
+_PyModule_Create2
+_PyModule_GetDict
+_PyUnicode_FromString
+_Py_BuildValue
+_bzero
+dyld_stub_binder
+_apply
+_get_on_pixels
+_match
+__dyld_private
+_PyInit__imagingmorph.module_def
+_functions
+/Users/rkm/beeware/mobile-forge/build/cp311/Pillow/9.4.0/src/
+_imagingmorph.c
+/Users/rkm/beeware/mobile-forge/build/cp311/Pillow/9.4.0/build/temp.ios-12.0-iphoneos-arm64-cpython-311/src/_imagingmorph.o
+_apply
+com.aojoy.ascript.ios.PIL.-imagingmorph
+WJ34MKGGVD
+'com.aojoy.ascript.ios.PIL.-imagingmorph
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.PIL.-imagingmorph
+WJ34MKGGVD
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+T^oHm.
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		S4bV/v0KhBbVie0wUP5wEtGre+U=
+		</data>
+		<data>
+		UMHulE++lFtUVXytw/GikzClrtQ=
+		</data>
+	</array>
+</dict>
+</plist>

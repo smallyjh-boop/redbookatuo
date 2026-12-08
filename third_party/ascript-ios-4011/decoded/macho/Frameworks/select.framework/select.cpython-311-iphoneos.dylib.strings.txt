@@ -1,0 +1,520 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__const
+__TEXT
+__cstring
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__data
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.11/select.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+Lii8k	
+!register($self, fd,
+         eventmask=select.POLLIN | select.POLLPRI | select.POLLOUT, /)
+Register a file descriptor with the polling object.
+    either an integer, or an object with a fileno() method returning an int
+  eventmask
+    an optional bitmask describing the type of events to check for
+modify($self, fd, eventmask, /)
+Modify an already registered file descriptor.
+    either an integer, or an object with a fileno() method returning
+    an int
+  eventmask
+    a bitmask describing the type of events to check for
+unregister($self, fd, /)
+Remove a file descriptor being tracked by the polling object.
+poll($self, timeout=None, /)
+Polls the set of registered file descriptors.
+  timeout
+    The maximum time to wait in milliseconds, or else None (or a negative
+    value) to wait indefinitely.
+Returns a list containing any descriptors that have events or errors to
+report, as a list of (fd, event) 2-tuples.
+kevent(ident, filter=KQ_FILTER_READ, flags=KQ_EV_ADD, fflags=0, data=0, udata=0)
+This object is the equivalent of the struct kevent for the C API.
+See the kqueue manpage for more detailed information about the meaning
+of the arguments.
+One minor note: while you might hope that udata could store a
+reference to a python object, it cannot, because it is impossible to
+keep a proper reference count of the object once it's passed into the
+kernel. Therefore, I have restricted it to only storing an integer.  I
+recommend ignoring it and simply using the 'ident' field to key off
+of. You could also set up a dictionary on the python side to store a
+udata->object mapping.
+O|hHILK:kevent
+kqueue()
+Kqueue syscall wrapper.
+For example, to start watching a socket for input:
+>>> kq = kqueue()
+>>> sock = socket()
+>>> sock.connect((host, port))
+>>> kq.control([kevent(sock, KQ_FILTER_WRITE, KQ_EV_ADD)], 0)
+To wait one second for it to become writeable:
+>>> kq.control(None, 1, 1000)
+To stop listening:
+>>> kq.control([kevent(sock, KQ_FILTER_WRITE, KQ_EV_DELETE)], 0)
+fromfd($type, fd, /)
+Create a kqueue object from a given control fd.
+close($self, /)
+Close the kqueue control file descriptor.
+Further operations on the kqueue object will raise an exception.
+fileno($self, /)
+Return the kqueue control file descriptor.
+control($self, changelist, maxevents, timeout=None, /)
+Calls the kernel kevent function.
+  changelist
+    Must be an iterable of kevent objects describing the changes to be made
+    to the kernel's watch list or None.
+  maxevents
+    The maximum number of events that the kernel will return.
+  timeout
+    The maximum time to wait in seconds, or else None to wait forever.
+    This accepts floats for smaller timeouts, too.
+This module supports asynchronous I/O on multiple file descriptors.
+*** IMPORTANT NOTICE ***
+On Windows, only sockets are supported; on Unix, all file descriptors.
+select($module, rlist, wlist, xlist, timeout=None, /)
+Wait until one or more file descriptors are ready for some kind of I/O.
+The first three arguments are iterables of file descriptors to be waited for:
+rlist -- wait until ready for reading
+wlist -- wait until ready for writing
+xlist -- wait for an "exceptional condition"
+If only one kind of condition is required, pass [] for the other lists.
+A file descriptor is either a socket or file object, or a small integer
+gotten from a fileno() method call on one of those.
+The optional 4th argument specifies a timeout in seconds; it may be
+a floating point number to specify fractions of seconds.  If it is absent
+or None, the call will never time out.
+The return value is a tuple of three lists corresponding to the first three
+arguments; each contains the subset of the corresponding file descriptors
+that are ready.
+*** IMPORTANT NOTICE ***
+On Windows, only sockets are supported; on Unix, all file
+descriptors can be used.
+poll($module, /)
+Returns a polling object.
+This object supports registering and unregistering file descriptors, and then
+polling them for I/O events.
+PIPE_BUF
+POLLIN
+POLLPRI
+POLLOUT
+POLLERR
+POLLHUP
+POLLNVAL
+POLLRDNORM
+POLLRDBAND
+POLLWRNORM
+POLLWRBAND
+KQ_FILTER_READ
+KQ_FILTER_WRITE
+KQ_FILTER_AIO
+KQ_FILTER_VNODE
+KQ_FILTER_PROC
+KQ_FILTER_SIGNAL
+KQ_FILTER_TIMER
+KQ_EV_ADD
+KQ_EV_DELETE
+KQ_EV_ENABLE
+KQ_EV_DISABLE
+KQ_EV_ONESHOT
+KQ_EV_CLEAR
+KQ_EV_SYSFLAGS
+KQ_EV_FLAG1
+KQ_EV_EOF
+KQ_EV_ERROR
+KQ_NOTE_LOWAT
+KQ_NOTE_DELETE
+KQ_NOTE_WRITE
+KQ_NOTE_EXTEND
+KQ_NOTE_ATTRIB
+KQ_NOTE_LINK
+KQ_NOTE_RENAME
+KQ_NOTE_REVOKE
+KQ_NOTE_EXIT
+KQ_NOTE_FORK
+KQ_NOTE_EXEC
+KQ_NOTE_PCTRLMASK
+KQ_NOTE_PDATAMASK
+KQ_NOTE_TRACK
+KQ_NOTE_CHILD
+KQ_NOTE_TRACKERR
+select.poll
+register
+modify
+unregister
+timeout must be an integer or None
+timeout is too large
+concurrent poll() invocation
+select.kevent
+filter
+fflags
+<select.kevent ident=%zu filter=%d flags=0x%x fflags=0x%x data=0x%llx udata=%p>
+select.kqueue
+closed
+True if the kqueue handler is closed
+fromfd
+fileno
+control
+I/O operation on closed kqueue object
+Length of eventlist must be 0 or positive, got %d
+timeout argument must be a number or None, got %.200s
+timeout must be positive or None
+changelist is not iterable
+changelist is too long
+changelist must be an iterable of select.kevent objects
+kqueue
+select
+timeout must be a float or None
+timeout must be non-negative
+arguments 1-3 must be sequences
+filedescriptor out of range in select()
+too many file descriptors in select()
+!``EFRAUAp
+RASASASAp(p
+RAp0RASASASAp RASAp(p
+>@_PyExc_OSError
+@_PyExc_OverflowError
+@_PyExc_RuntimeError
+@_PyExc_TypeError
+@_PyExc_ValueError
+@_PyType_GenericNew
+@__Py_FalseStruct
+@__Py_NoneStruct
+@__Py_NotImplementedStruct
+@__Py_TrueStruct
+A___darwin_check_fd_set_overflow
+@___stack_chk_guard
+@dyld_stub_binder
+q`>@_PyArg_ParseTupleAndKeywords
+qh>@_PyDict_Contains
+qp>@_PyDict_DelItem
+qx>@_PyDict_New
+>@_PyDict_Next
+>@_PyDict_SetItem
+>@_PyErr_CheckSignals
+>@_PyErr_Clear
+>@_PyErr_ExceptionMatches
+>@_PyErr_Format
+>@_PyErr_NoMemory
+>@_PyErr_Occurred
+>@_PyErr_SetFromErrno
+>@_PyErr_SetString
+>@_PyEval_RestoreThread
+>@_PyEval_SaveThread
+>@_PyList_New
+>@_PyList_SetItem
+>@_PyLong_AsLong
+>@_PyLong_AsSize_t
+>@_PyLong_FromLong
+>@_PyMem_Free
+>@_PyMem_Malloc
+>@_PyMem_Realloc
+>@_PyModuleDef_Init
+>@_PyModule_AddIntConstant
+>@_PyModule_AddObjectRef
+>@_PyModule_AddType
+>@_PyModule_GetState
+>@_PyOS_snprintf
+>@_PyObject_AsFileDescriptor
+>@_PyObject_Free
+>@_PyObject_SetAttrString
+>@_PySequence_Fast
+>@_PyTuple_New
+>@_PyTuple_Pack
+>@_PyType_FromModuleAndSpec
+>@_PyType_GetModule
+>@_PyType_GetSlot
+>@_PyType_IsSubtype
+>@_PyUnicode_FromString
+>@_PyUnicode_InternFromString
+>@__PyArg_CheckPositional
+>@__PyArg_NoKeywords
+>@__PyArg_NoPositional
+>@__PyDeadline_Get
+>@__PyDeadline_Init
+>@__PyLong_AsInt
+>@__PyLong_FileDescriptor_Converter
+>@__PyLong_UnsignedShort_Converter
+>@__PyObject_New
+>@__PyTime_AsMilliseconds
+>@__PyTime_AsTimespec
+>@__PyTime_AsTimeval
+>@__PyTime_AsTimeval_clamp
+>@__PyTime_FromMillisecondsObject
+>@__PyTime_FromSecondsObject
+>@__PyType_Name
+>@__Py_Dealloc
+>@__Py_set_inheritable
+A___darwin_check_fd_set_overflow
+@___error
+@___stack_chk_fail
+@_close
+@_kevent
+@_kqueue
+@_pipe
+@_poll
+@_select$DARWIN_EXTSN
+_PyInit_select
+_PyInit_select
+_PyArg_ParseTupleAndKeywords
+_PyDict_Contains
+_PyDict_DelItem
+_PyDict_New
+_PyDict_Next
+_PyDict_SetItem
+_PyErr_CheckSignals
+_PyErr_Clear
+_PyErr_ExceptionMatches
+_PyErr_Format
+_PyErr_NoMemory
+_PyErr_Occurred
+_PyErr_SetFromErrno
+_PyErr_SetString
+_PyEval_RestoreThread
+_PyEval_SaveThread
+_PyExc_OSError
+_PyExc_OverflowError
+_PyExc_RuntimeError
+_PyExc_TypeError
+_PyExc_ValueError
+_PyList_New
+_PyList_SetItem
+_PyLong_AsLong
+_PyLong_AsSize_t
+_PyLong_FromLong
+_PyMem_Free
+_PyMem_Malloc
+_PyMem_Realloc
+_PyModuleDef_Init
+_PyModule_AddIntConstant
+_PyModule_AddObjectRef
+_PyModule_AddType
+_PyModule_GetState
+_PyOS_snprintf
+_PyObject_AsFileDescriptor
+_PyObject_Free
+_PyObject_SetAttrString
+_PySequence_Fast
+_PyTuple_New
+_PyTuple_Pack
+_PyType_FromModuleAndSpec
+_PyType_GenericNew
+_PyType_GetModule
+_PyType_GetSlot
+_PyType_IsSubtype
+_PyUnicode_FromString
+_PyUnicode_InternFromString
+__PyArg_CheckPositional
+__PyArg_NoKeywords
+__PyArg_NoPositional
+__PyDeadline_Get
+__PyDeadline_Init
+__PyLong_AsInt
+__PyLong_FileDescriptor_Converter
+__PyLong_UnsignedShort_Converter
+__PyObject_New
+__PyTime_AsMilliseconds
+__PyTime_AsTimespec
+__PyTime_AsTimeval
+__PyTime_AsTimeval_clamp
+__PyTime_FromMillisecondsObject
+__PyTime_FromSecondsObject
+__PyType_Name
+__Py_Dealloc
+__Py_FalseStruct
+__Py_NoneStruct
+__Py_NotImplementedStruct
+__Py_TrueStruct
+__Py_set_inheritable
+___darwin_check_fd_set_overflow
+___error
+___stack_chk_fail
+___stack_chk_guard
+_close
+_kevent
+_kqueue
+_select$DARWIN_EXTSN
+dyld_stub_binder
+__select_exec
+_poll_dealloc
+_select_poll_register
+_select_poll_modify
+_select_poll_unregister
+_select_poll_poll
+_kqueue_event_init
+_kqueue_event_repr
+_kqueue_event_richcompare
+_kqueue_queue_dealloc
+_select_kqueue
+_kqueue_queue_get_closed
+_select_kqueue_fromfd
+_select_kqueue_close
+_select_kqueue_fileno
+_select_kqueue_control
+_newKqueue_Object
+__select_traverse
+__select_clear
+__select_free
+_select_select
+_select_poll
+_seq2set
+_set2list
+_select_poll_register__doc__
+_select_poll_modify__doc__
+_select_poll_unregister__doc__
+_select_poll_poll__doc__
+_kqueue_event_doc
+_kqueue_event_init.fmt
+_select_kqueue__doc__
+_select_kqueue_fromfd__doc__
+_select_kqueue_close__doc__
+_select_kqueue_fileno__doc__
+_select_kqueue_control__doc__
+_module_doc
+_select_select__doc__
+_select_poll__doc__
+__dyld_private
+_selectmodule
+_poll_Type_slots
+_poll_methods
+_kqueue_event_Type_slots
+_kqueue_event_members
+_kqueue_event_init.kwlist
+_kqueue_queue_Type_slots
+_kqueue_queue_getsetlist
+_kqueue_queue_methods
+_select_methods
+__select_slots
+__MergedGlobals
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/
+selectmodule.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/selectmodule.o
+__select_exec
+_PyInit_select
+_poll_dealloc
+_select_poll_register
+_select_poll_modify
+_select_poll_unregister
+_select_poll_poll
+_kqueue_event_init
+_kqueue_event_repr
+_kqueue_event_richcompare
+_kqueue_queue_dealloc
+_select_kqueue
+_kqueue_queue_get_closed
+_select_kqueue_fromfd
+_select_kqueue_close
+_select_kqueue_fileno
+_select_kqueue_control
+_newKqueue_Object
+__select_traverse
+__select_clear
+__select_free
+_select_select
+_select_poll
+_seq2set
+_set2list
+_select_poll_register__doc__
+_select_poll_modify__doc__
+_select_poll_unregister__doc__
+_select_poll_poll__doc__
+_kqueue_event_doc
+_kqueue_event_init.fmt
+_select_kqueue__doc__
+_select_kqueue_fromfd__doc__
+_select_kqueue_close__doc__
+_select_kqueue_fileno__doc__
+_select_kqueue_control__doc__
+_module_doc
+_select_select__doc__
+_select_poll__doc__
+_selectmodule
+_poll_Type_slots
+_poll_methods
+_kqueue_event_Type_slots
+_kqueue_event_members
+_kqueue_event_init.kwlist
+_kqueue_queue_Type_slots
+_kqueue_queue_getsetlist
+_kqueue_queue_methods
+_select_methods
+__select_slots
+__MergedGlobals
+com.aojoy.ascript.ios.select
+WJ34MKGGVD
+com.aojoy.ascript.ios.select
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.select
+WJ34MKGGVD
+R$>Y_G
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		lFjFU0d9Lk69OCWwuaxxdKrtv5s=
+		</data>
+		<data>
+		flvTj58k0xu7IT1tz4xpCKY8IwI=
+		</data>
+	</array>
+</dict>
+</plist>
++D[Y"&

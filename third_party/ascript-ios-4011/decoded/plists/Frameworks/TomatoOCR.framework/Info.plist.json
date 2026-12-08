@@ -1,0 +1,33 @@
+{
+ "BuildMachineOSBuild": "24F74",
+ "CFBundleDevelopmentRegion": "en",
+ "CFBundleExecutable": "TomatoOCR",
+ "CFBundleIdentifier": "com.tomato.ocr.TomatoOCR",
+ "CFBundleInfoDictionaryVersion": "6.0",
+ "CFBundleName": "TomatoOCR",
+ "CFBundlePackageType": "FMWK",
+ "CFBundleShortVersionString": "1.0",
+ "CFBundleSupportedPlatforms": [
+  "iPhoneOS"
+ ],
+ "CFBundleVersion": "1",
+ "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+ "DTPlatformBuild": "22F76",
+ "DTPlatformName": "iphoneos",
+ "DTPlatformVersion": "18.5",
+ "DTSDKBuild": "22F76",
+ "DTSDKName": "iphoneos18.5",
+ "DTXcode": "1640",
+ "DTXcodeBuild": "16F6",
+ "MinimumOSVersion": "14.0",
+ "NSAppTransportSecurity": {
+  "NSAllowsArbitraryLoads": true
+ },
+ "UIDeviceFamily": [
+  1,
+  2
+ ],
+ "UIRequiredDeviceCapabilities": [
+  "arm64"
+ ]
+}

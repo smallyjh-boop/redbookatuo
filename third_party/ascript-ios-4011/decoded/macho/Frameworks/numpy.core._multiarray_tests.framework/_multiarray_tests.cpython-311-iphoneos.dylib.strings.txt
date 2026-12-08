@@ -1,0 +1,1020 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__const
+__TEXT
+__cstring
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__data
+__DATA
+__DATA
+__LINKEDIT
+numpy/core/_multiarray_tests.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+Rj'D)+
++ih8J	
++ih8J	
++ih8J	
++ih8J	
++ih8J	
+?argument must be an array or void scalar
+buffer was already exported, this test doesn't support that
+numpy.core.multiarray failed to import
+cannot load _multiarray_tests module.
+_multiarray_tests
+argparse_example_function
+IsPythonScalar
+test_neighborhood_iterator
+test_neighborhood_iterator_oob
+test_pydatamem_seteventhook_start
+test_pydatamem_seteventhook_end
+test_inplace_increment
+fromstring_null_term_c_api
+create_custom_field_dtype
+corrupt_or_fix_bufferinfo
+incref_elide
+incref_elide_l
+npy_char_deprecation
+npy_pyarrayas1d_deprecation
+npy_pyarrayas2d_deprecation
+npy_create_writebackifcopy
+npy_abuse_writebackifcopy
+npy_resolve
+npy_discard
+npy_ensurenocopy
+get_buffer_info
+get_c_wrapping_array
+get_all_cast_information
+Return a list with info on all available casts. Some of the infomay differ for an actual cast if it uses value-based casting (flexible types).
+identityhash_tester
+array_indexing
+test_as_c_array
+test_nditer_too_large
+solve_diophantine
+internal_overlap
+extint_safe_binop
+extint_to_128
+extint_to_64
+extint_mul_64_64
+extint_add_128
+extint_sub_128
+extint_neg_128
+extint_shl_128
+extint_shr_128
+extint_gt_128
+extint_divmod_128_64
+extint_floordiv_128_64
+extint_ceildiv_128_64
+get_fpu_mode
+getset_numericops
+npy_cabsf
+npy_cabs
+npy_cabsl
+npy_cargf
+npy_carg
+npy_cargl
+npy_log10f
+npy_log10
+npy_log10l
+npy_coshf
+npy_cosh
+npy_coshl
+npy_sinhf
+npy_sinh
+npy_sinhl
+npy_tanf
+npy_tan
+npy_tanl
+npy_tanhf
+npy_tanh
+npy_tanhl
+format_float_OSprintf_g
+get_struct_alignments
+run_byteorder_converter
+run_sortkind_converter
+run_selectkind_converter
+run_searchside_converter
+run_order_converter
+run_clipmode_converter
+run_casting_converter
+run_scalar_intp_converter
+run_scalar_intp_from_sequence
+run_intp_converter
+OOOi|n
+bounds sequence size not compatible with x input
+bound is invalid
+start index not compatible with x input
+Type not supported
+bounds sequence 1 size not compatible with x input
+bounds sequence 2 size not compatible with x input
+hook/data was not the expected test hook
+malloc count is zero after test
+free count is zero after test
+needs an ndarray as first argument
+input/output array
+0-d arrays can't be indexed.
+unsupported type for a
+Bad dtype passed to test function, must be an object containing void with a single field.
+invalid error argument to test function.
+test needs ndarray input
+SIMPLE
+WRITABLE
+STRIDES
+C_CONTIGUOUS
+F_CONTIGUOUS
+ANY_CONTIGUOUS
+INDIRECT
+FORMAT
+STRIDED
+STRIDED_RO
+RECORDS
+RECORDS_RO
+FULL_RO
+CONTIG
+CONTIG_RO
+invalid flag used.
+__subclasses__
+{sOsOsisisisisiss}
+legacy
+legacy_
+casting
+requires_pyapi
+supports_unaligned
+no_floatingpoint_errors
+key_len
+sequence
+|replace
+must have 1 to max-args keys.
+converting sequence.
+bad key-value pair.
+bad key tuple.
+invalid mode. 0: item 1: assign
+O!l|ll
+error converting 1D array
+error converting 2D array
+error converting 3D array
+array.ndim not in [1, 3]
+tuple required as first argument
+tuple must be smaller then maxargs
+require base class ndarray
+max_work
+simplify
+require_ub_nontrivial
+O!O!n|nii
+too many terms in equation
+A, U must be tuples of equal length
+Invalid arguments
+Integer overflow
+Too much work done
+Unknown error
+Invalid value for max_work
+Integer overflow in computing overlap
+Exceeded max_work
+Error in computing overlap
+invalid op
+Oi:format_float_OSprintf_g
+precision must be non-negative
+NPY_BIG
+NPY_LITTLE
+NPY_NATIVE
+NPY_SWAP
+NPY_IGNORE
+NPY_QUICKSORT
+NPY_HEAPSORT
+NPY_STABLESORT
+NPY_INTROSELECT
+NPY_SEARCHLEFT
+NPY_SEARCHRIGHT
+NPY_ANYORDER
+NPY_CORDER
+NPY_FORTRANORDER
+NPY_KEEPORDER
+NPY_CLIP
+NPY_WRAP
+NPY_RAISE
+NPY_NO_CASTING
+NPY_EQUIV_CASTING
+NPY_SAFE_CASTING
+NPY_SAME_KIND_CASTING
+NPY_UNSAFE_CASTING
+numpy.core._multiarray_umath
+_ARRAY_API
+_ARRAY_API not found
+_ARRAY_API is not PyCapsule object
+_ARRAY_API is NULL pointer
+module compiled against ABI version 0x%x but this version of numpy is 0x%x
+module compiled against API version 0x%x but this version of numpy is 0x%x . Check the section C-API incompatibility at the Troubleshooting ImportError section at https://numpy.org/devdocs/user/troubleshooting-importerror.html#c-api-incompatibility for indications on how to solve this problem .
+FATAL: module compiled as unknown endian
+FATAL: module compiled as little endian, but detected different endianness at runtime
+integer argument expected, got float
+Python int too large to convert to C int
+%s() got an unexpected keyword argument '%S'
+argument for %s() given by name ('%S') and position (position %zd)
+converter cleanup of parameter %d to %s() not supported.
+NumPy internal error: name is NULL in %s() at argument %d.
+NumPy internal error: data is NULL in %s() at argument %d.
+NumPy internal error: positional argument `|` after keyword only `$` one to %s() at argument %d.
+NumPy internal error: non-required argument after required | or $ one to %s() at argument %d.
+NumPy internal error: non-kwarg marked with | or $ to %s() at argument %d.
+NumPy internal error: function %s() has %d arguments, but the maximum is currently limited to %d for easier parsing; it can be increased by modifying `_NPY_MAX_KWARGS`.
+%s() takes %d positional arguments but %zd were given
+%s() takes from %d to %d positional arguments but %zd were given
+%s() missing required positional argument %d
+%s() missing required argument '%S' (pos %d)
+Identity cache already includes the item.
+get_fpu_mode()
+Get the current FPU control word, in a platform-dependent format.
+Returns None if not implemented on current platform.
+p RBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRASBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRASBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBR0
+>@_PyBool_Type
+@_PyCapsule_Type
+@_PyComplex_Type
+@_PyDict_Type
+@_PyExc_AttributeError
+@_PyExc_ImportError
+@_PyExc_IndexError
+@_PyExc_OverflowError
+@_PyExc_RuntimeError
+@_PyExc_SystemError
+@_PyExc_TypeError
+@_PyExc_ValueError
+@_PyFloat_Type
+@_PyLong_Type
+@_PyTuple_Type
+@_PyType_Type
+@__Py_FalseStruct
+@__Py_NoneStruct
+@__Py_TrueStruct
+@___stack_chk_guard
+@dyld_stub_binder
+>@_PyBuffer_Release
+>@_PyBytes_AsString
+>@_PyCapsule_GetPointer
+>@_PyDict_Next
+>@_PyErr_Clear
+>@_PyErr_Format
+>@_PyErr_NoMemory
+>@_PyErr_Occurred
+>@_PyErr_Print
+>@_PyErr_SetString
+>@_PyEval_RestoreThread
+>@_PyEval_SaveThread
+>@_PyFloat_AsDouble
+>@_PyImport_ImportModule
+>@_PyList_Append
+>@_PyList_GetItem
+>@_PyList_New
+>@_PyLong_AsLong
+>@_PyLong_AsSsize_t
+>@_PyLong_AsUnsignedLongLong
+>@_PyLong_FromLong
+>@_PyLong_FromLongLong
+>@_PyLong_FromSsize_t
+>@_PyLong_FromUnsignedLongLong
+>@_PyMem_Calloc
+>@_PyMem_Free
+>@_PyMem_Malloc
+>@_PyMem_RawFree
+>@_PyModule_Create2
+>@_PyNumber_Add
+>@_PyNumber_And
+>@_PyNumber_Lshift
+>@_PyNumber_Negative
+>@_PyNumber_Or
+>@_PyNumber_Rshift
+>@_PyOS_snprintf
+>@_PyObject_GetAttrString
+>@_PyObject_GetBuffer
+>@_PyObject_IsTrue
+>@_PyObject_RichCompareBool
+>@_PySequence_Check
+>@_PySequence_Fast
+>@_PySequence_GetItem
+>@_PySequence_SetItem
+>@_PySequence_Size
+>@_PyTuple_New
+>@_PyTuple_Pack
+>@_PyTuple_Size
+>@_PyType_IsSubtype
+>@_PyUnicode_FromString
+>@_PyUnicode_InternFromString
+>@__PyArg_ParseTupleAndKeywords_SizeT
+>@__PyArg_ParseTuple_SizeT
+>@__PyObject_CallFunction_SizeT
+>@__PyObject_CallMethod_SizeT
+>@__Py_BuildValue_SizeT
+>@__Py_Dealloc
+@___stack_chk_fail
+@_atan2
+@_atan2f
+@_bzero
+@_cabs
+@_cabsf
+@_cabsl
+@_cacos
+@_cacosf
+@_cacosh
+@_cacoshf
+@_cacoshl
+@_cacosl
+@_carg
+@_cargf
+@_cargl
+@_casin
+@_casinf
+@_casinh
+@_casinhf
+@_casinhl
+@_casinl
+@_catan
+@_catanf
+@_catanh
+@_catanhf
+@_catanhl
+@_catanl
+@_ccos
+@_ccosf
+@_ccosh
+@_ccoshf
+@_ccoshl
+@_ccosl
+@_cexp
+@_cexpf
+@_cexpl
+@_clog
+@_clogf
+@_clogl
+@_cosf
+@_cosh
+@_coshf
+@_coshl
+@_cpow
+@_cpowf
+@_cpowl
+@_csin
+@_csinf
+@_csinh
+@_csinhf
+@_csinhl
+@_csinl
+@_csqrt
+@_csqrtf
+@_csqrtl
+@_ctan
+@_ctanf
+@_ctanh
+@_ctanhf
+@_ctanhl
+@_ctanl
+@_exp2
+@_exp2f
+@_expf
+@_expm1
+@_expm1f
+@_expm1l
+@_feclearexcept
+@_feraiseexcept
+@_fetestexcept
+@_fmod
+@_fmodf
+@_free
+@_hypot
+@_hypotf
+@_log10
+@_log10f
+@_log1p
+@_log1pf
+@_log1pl
+@_log2
+@_log2f
+@_malloc
+@_memcmp
+@_memcpy
+@_modf
+@_modff
+@_powf
+@_qsort
+@_sinf
+@_sinh
+@_sinhf
+@_sinhl
+@_strncmp
+@_tanf
+@_tanh
+@_tanhf
+@_tanhl
+rintFloat_Printf_g
+	yInit__multiarray_tests
+_barrier
+ear_floatstatus
+_to_half
+bits_to_halfbits
+eg2rad
+_to_half
+bits_to_halfbits
+or_divide
+_barrier
+et_floatstatus
+_nonan
+finite
+_nonan
+_nonan
+xtafter
+ignbit
+pacing
+double
+	copysign
+divmod
+doublebits
+floatbits
+bits_to_
+eaviside
+addexp
+_parallel
+pcount
+ad2deg
+emainder
+divbyzero
+invalid
+overflow
+underflow
+et_floatstatus_
+pacing
+addition_funcs
+Dcorrupt_or_fix_bufferinfo
+Jforward_pointer
+type_numbers
+HH@pp@pp
+(@(@(@444PPP
+_PrintFloat_Printf_g
+_PyInit__multiarray_tests
+_addition_funcs
+_corrupt_or_fix_bufferinfo
+_forward_pointer
+_npy_atan2
+_npy_atan2f
+_npy_atan2l
+_npy_cabs
+_npy_cabsf
+_npy_cabsl
+_npy_cacos
+_npy_cacosf
+_npy_cacosh
+_npy_cacoshf
+_npy_cacoshl
+_npy_cacosl
+_npy_carg
+_npy_cargf
+_npy_cargl
+_npy_casin
+_npy_casinf
+_npy_casinh
+_npy_casinhf
+_npy_casinhl
+_npy_casinl
+_npy_catan
+_npy_catanf
+_npy_catanh
+_npy_catanhf
+_npy_catanhl
+_npy_catanl
+_npy_ccos
+_npy_ccosf
+_npy_ccosh
+_npy_ccoshf
+_npy_ccoshl
+_npy_ccosl
+_npy_cexp
+_npy_cexpf
+_npy_cexpl
+_npy_clear_floatstatus
+_npy_clear_floatstatus_barrier
+_npy_clog
+_npy_clogf
+_npy_clogl
+_npy_cos
+_npy_cosf
+_npy_cosl
+_npy_cpow
+_npy_cpowf
+_npy_cpowl
+_npy_csin
+_npy_csinf
+_npy_csinh
+_npy_csinhf
+_npy_csinhl
+_npy_csinl
+_npy_csqrt
+_npy_csqrtf
+_npy_csqrtl
+_npy_ctan
+_npy_ctanf
+_npy_ctanh
+_npy_ctanhf
+_npy_ctanhl
+_npy_ctanl
+_npy_deg2rad
+_npy_deg2radf
+_npy_deg2radl
+_npy_divmod
+_npy_divmodf
+_npy_divmodl
+_npy_double_to_half
+_npy_doublebits_to_halfbits
+_npy_exp2_m1
+_npy_exp2_m1f
+_npy_exp2_m1l
+_npy_expf
+_npy_expl
+_npy_float_to_half
+_npy_floatbits_to_halfbits
+_npy_floor_divide
+_npy_floor_dividef
+_npy_floor_dividel
+_npy_gcd
+_npy_gcdl
+_npy_gcdll
+_npy_gcdu
+_npy_gcdul
+_npy_gcdull
+_npy_get_floatstatus
+_npy_get_floatstatus_barrier
+_npy_half_copysign
+_npy_half_divmod
+_npy_half_eq
+_npy_half_eq_nonan
+_npy_half_ge
+_npy_half_gt
+_npy_half_isfinite
+_npy_half_isinf
+_npy_half_isnan
+_npy_half_iszero
+_npy_half_le
+_npy_half_le_nonan
+_npy_half_lt
+_npy_half_lt_nonan
+_npy_half_ne
+_npy_half_nextafter
+_npy_half_signbit
+_npy_half_spacing
+_npy_half_to_double
+_npy_half_to_float
+_npy_halfbits_to_doublebits
+_npy_halfbits_to_floatbits
+_npy_heaviside
+_npy_heavisidef
+_npy_heavisidel
+_npy_hypot
+_npy_hypotf
+_npy_hypotl
+_npy_lcm
+_npy_lcml
+_npy_lcmll
+_npy_lcmu
+_npy_lcmul
+_npy_lcmull
+_npy_log2
+_npy_log2_1p
+_npy_log2_1pf
+_npy_log2_1pl
+_npy_log2f
+_npy_log2l
+_npy_logaddexp
+_npy_logaddexp2
+_npy_logaddexp2f
+_npy_logaddexp2l
+_npy_logaddexpf
+_npy_logaddexpl
+_npy_lshift
+_npy_lshifth
+_npy_lshifthh
+_npy_lshiftl
+_npy_lshiftll
+_npy_lshiftu
+_npy_lshiftuh
+_npy_lshiftuhh
+_npy_lshiftul
+_npy_lshiftull
+_npy_modff
+_npy_modfl
+_npy_popcount
+_npy_popcount_parallel
+_npy_popcount_parallelh
+_npy_popcount_parallelhh
+_npy_popcount_parallell
+_npy_popcount_parallelll
+_npy_popcounth
+_npy_popcounthh
+_npy_popcountl
+_npy_popcountll
+_npy_popcountu
+_npy_popcountuh
+_npy_popcountuhh
+_npy_popcountul
+_npy_popcountull
+_npy_powf
+_npy_powl
+_npy_rad2deg
+_npy_rad2degf
+_npy_rad2degl
+_npy_remainder
+_npy_remainderf
+_npy_remainderl
+_npy_rshift
+_npy_rshifth
+_npy_rshifthh
+_npy_rshiftl
+_npy_rshiftll
+_npy_rshiftu
+_npy_rshiftuh
+_npy_rshiftuhh
+_npy_rshiftul
+_npy_rshiftull
+_npy_set_floatstatus_divbyzero
+_npy_set_floatstatus_invalid
+_npy_set_floatstatus_overflow
+_npy_set_floatstatus_underflow
+_npy_sin
+_npy_sinf
+_npy_sinl
+_npy_spacing
+_npy_spacingf
+_npy_spacingl
+_npy_sqrtf
+_npy_sqrtl
+_npy_tan
+_npy_tanf
+_npy_tanl
+_type_numbers
+_PyBool_Type
+_PyBuffer_Release
+_PyBytes_AsString
+_PyCapsule_GetPointer
+_PyCapsule_Type
+_PyComplex_Type
+_PyDict_Next
+_PyDict_Type
+_PyErr_Clear
+_PyErr_Format
+_PyErr_NoMemory
+_PyErr_Occurred
+_PyErr_Print
+_PyErr_SetString
+_PyEval_RestoreThread
+_PyEval_SaveThread
+_PyExc_AttributeError
+_PyExc_ImportError
+_PyExc_IndexError
+_PyExc_OverflowError
+_PyExc_RuntimeError
+_PyExc_SystemError
+_PyExc_TypeError
+_PyExc_ValueError
+_PyFloat_AsDouble
+_PyFloat_Type
+_PyImport_ImportModule
+_PyList_Append
+_PyList_GetItem
+_PyList_New
+_PyLong_AsLong
+_PyLong_AsSsize_t
+_PyLong_AsUnsignedLongLong
+_PyLong_FromLong
+_PyLong_FromLongLong
+_PyLong_FromSsize_t
+_PyLong_FromUnsignedLongLong
+_PyLong_Type
+_PyMem_Calloc
+_PyMem_Free
+_PyMem_Malloc
+_PyMem_RawFree
+_PyModule_Create2
+_PyNumber_Add
+_PyNumber_And
+_PyNumber_Lshift
+_PyNumber_Negative
+_PyNumber_Or
+_PyNumber_Rshift
+_PyOS_snprintf
+_PyObject_GetAttrString
+_PyObject_GetBuffer
+_PyObject_IsTrue
+_PyObject_RichCompareBool
+_PySequence_Check
+_PySequence_Fast
+_PySequence_GetItem
+_PySequence_SetItem
+_PySequence_Size
+_PyTuple_New
+_PyTuple_Pack
+_PyTuple_Size
+_PyTuple_Type
+_PyType_IsSubtype
+_PyType_Type
+_PyUnicode_FromString
+_PyUnicode_InternFromString
+__PyArg_ParseTupleAndKeywords_SizeT
+__PyArg_ParseTuple_SizeT
+__PyObject_CallFunction_SizeT
+__PyObject_CallMethod_SizeT
+__Py_BuildValue_SizeT
+__Py_Dealloc
+__Py_FalseStruct
+__Py_NoneStruct
+__Py_TrueStruct
+___stack_chk_fail
+___stack_chk_guard
+_atan2
+_atan2f
+_bzero
+_cabsf
+_cabsl
+_cacos
+_cacosf
+_cacosh
+_cacoshf
+_cacoshl
+_cacosl
+_cargf
+_cargl
+_casin
+_casinf
+_casinh
+_casinhf
+_casinhl
+_casinl
+_catan
+_catanf
+_catanh
+_catanhf
+_catanhl
+_catanl
+_ccosf
+_ccosh
+_ccoshf
+_ccoshl
+_ccosl
+_cexpf
+_cexpl
+_clogf
+_clogl
+_coshf
+_coshl
+_cpowf
+_cpowl
+_csinf
+_csinh
+_csinhf
+_csinhl
+_csinl
+_csqrt
+_csqrtf
+_csqrtl
+_ctanf
+_ctanh
+_ctanhf
+_ctanhl
+_ctanl
+_exp2f
+_expm1
+_expm1f
+_expm1l
+_feclearexcept
+_feraiseexcept
+_fetestexcept
+_fmodf
+_hypot
+_hypotf
+_log10
+_log10f
+_log1p
+_log1pf
+_log1pl
+_log2f
+_malloc
+_memcmp
+_memcpy
+_modff
+_qsort
+_sinhf
+_sinhl
+_strncmp
+_tanhf
+_tanhl
+dyld_stub_binder
+_npy_float64_inplace_add
+_test_not_exported
+_argparse_example_function
+_IsPythonScalar
+_test_neighborhood_iterator
+_test_neighborhood_iterator_oob
+_test_pydatamem_seteventhook_start
+_test_pydatamem_seteventhook_end
+_inplace_increment
+_fromstring_null_term_c_api
+_create_custom_field_dtype
+_incref_elide
+_incref_elide_l
+_npy_char_deprecation
+_npy_pyarrayas1d_deprecation
+_npy_pyarrayas2d_deprecation
+_npy_create_writebackifcopy
+_npy_abuse_writebackifcopy
+_npy_resolve
+_npy_discard
+_npy_ensurenocopy
+_get_buffer_info
+_get_c_wrapping_array
+_get_all_cast_information
+_identityhash_tester
+_array_indexing
+_test_as_c_array
+_test_nditer_too_large
+_array_solve_diophantine
+_array_internal_overlap
+_extint_safe_binop
+_extint_to_128
+_extint_to_64
+_extint_mul_64_64
+_extint_add_128
+_extint_sub_128
+_extint_neg_128
+_extint_shl_128
+_extint_shr_128
+_extint_gt_128
+_extint_divmod_128_64
+_extint_floordiv_128_64
+_extint_ceildiv_128_64
+_get_fpu_mode
+_getset_numericops
+_call_npy_cabsf
+_call_npy_cabs
+_call_npy_cabsl
+_call_npy_cargf
+_call_npy_carg
+_call_npy_cargl
+_call_npy_log10f
+_call_npy_log10
+_call_npy_log10l
+_call_npy_coshf
+_call_npy_cosh
+_call_npy_coshl
+_call_npy_sinhf
+_call_npy_sinh
+_call_npy_sinhl
+_call_npy_tanf
+_call_npy_tan
+_call_npy_tanl
+_call_npy_tanhf
+_call_npy_tanh
+_call_npy_tanhl
+_printf_float_g
+_get_struct_alignments
+_run_byteorder_converter
+_run_sortkind_converter
+_run_selectkind_converter
+_run_searchside_converter
+_run_order_converter
+_run_clipmode_converter
+_run_casting_converter
+_run_scalar_intp_converter
+_run_scalar_intp_from_sequence
+_run_intp_converter
+_copy_object
+_copy_int
+_copy_double
+_copy_double_double
+_test_hook
+_pylong_from_int128
+_int128_from_pylong
+_divmod_128_64
+_solve_diophantine
+_diophantine_dfs
+_diophantine_simplify
+_diophantine_sort_A
+_offset_bounds_from_strides
+_solve_may_share_memory
+_solve_may_have_internal_overlap
+_divmod_128_64
+_PyArray_PythonPyIntFromInt
+__npy_parse_arguments
+_initialize_keywords
+_raise_incorrect_number_of_positional_args
+_raise_missing_argument
+_PyArrayIdentityHash_New
+_PyArrayIdentityHash_Dealloc
+_PyArrayIdentityHash_SetItem
+_PyArrayIdentityHash_GetItem
+_cdivf
+_cdivl
+__ZN2np12half_private13FromFloatBitsILb1ELb1ELb1EEEtj
+__ZN2np12half_private14FromDoubleBitsILb1ELb1ELb1EEEty
+__dyld_private
+_moduledef
+_Multiarray_TestsMethods
+_get_fpu_mode_doc
+_argparse_example_function.__argparse_cache
+_identityhash_tester.__argparse_cache
+_array_solve_diophantine.kwlist
+_array_internal_overlap.kwlist
+__MergedGlobals
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/core/_multiarray_tests.cpython-311-iphoneos.dylib.p/
+_multiarray_tests.c
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/core/_multiarray_tests.cpython-311-iphoneos.dylib.p/meson-generated__multiarray_tests.c.o
+_npy_float64_inplace_add
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/../../numpy/core/src/common/
+mem_overlap.c
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/core/_multiarray_tests.cpython-311-iphoneos.dylib.p/src_common_mem_overlap.c.o
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/../../numpy/core/src/common/
+npy_argparse.c
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/core/_multiarray_tests.cpython-311-iphoneos.dylib.p/src_common_npy_argparse.c.o
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/../../numpy/core/src/common/
+npy_hashtable.c
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/core/_multiarray_tests.cpython-311-iphoneos.dylib.p/src_common_npy_hashtable.c.o
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/core/libnpymath.a.p/
+ieee754.c
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/core/libnpymath.a(meson-generated_ieee754.c.o)
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/core/libnpymath.a.p/
+npy_math_complex.c
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/core/libnpymath.a(meson-generated_npy_math_complex.c.o)
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/../../numpy/core/src/npymath/
+npy_math.c
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/core/libnpymath.a(src_npymath_npy_math.c.o)
+com.aojoy.ascript.ios.numpy.core.-multiarray-tests
+WJ34MKGGVD
+$-ZeoO
+]sVa)e
+2com.aojoy.ascript.ios.numpy.core.-multiarray-tests
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.numpy.core.-multiarray-tests
+WJ34MKGGVD
+*nYp!Y[
+$"Q(mf
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		aX/KlloO8hMSfO2RnUE9ZPmQOQM=
+		</data>
+		<data>
+		vJkSewfrvA50XD4p0G0Legv2HRY=
+		</data>
+	</array>
+</dict>
+</plist>
+esXwSv

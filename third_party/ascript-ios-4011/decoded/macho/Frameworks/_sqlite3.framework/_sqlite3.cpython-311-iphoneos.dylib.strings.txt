@@ -1,0 +1,1566 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__cstring
+__TEXT
+__const
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__const
+__DATA
+__data
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.11/_sqlite3.cpython-311-iphoneos.dylib
+/usr/lib/libsqlite3.dylib
+/usr/lib/libSystem.B.dylib
+jih8)	
+@9+kk8L
+@9,kl8
++ih8J	
+sqlite3.Blob
+__enter__
+__exit__
+Cannot operate on a closed blob.
+'origin' should be os.SEEK_SET, os.SEEK_CUR, or os.SEEK_END
+offset out of blob range
+seek offset results in overflow
+argument
+contiguous buffer
+data longer than blob length
+__weaklistoffset__
+Blob indices must be integers
+Blob index out of range
+Blob doesn't support item deletion
+'%s' object cannot be interpreted as an integer
+byte must be in range(0, 256)
+Blob doesn't support slice deletion
+Blob slice assignment is wrong size
+Base Connection.__init__ not called.
+Cannot operate on a closed database.
+SQLite objects created in a thread can only be used in that same thread. The object was created in thread id %lu and this is thread id %lu.
+sqlite3.Connection
+backup
+commit
+create_aggregate
+create_collation
+create_function
+cursor
+executemany
+executescript
+execute
+interrupt
+iterdump
+rollback
+set_authorizer
+set_progress_handler
+set_trace_callback
+setlimit
+getlimit
+serialize
+deserialize
+create_window_function
+blobopen
+target
+progress
+argument 'target'
+argument 'name'
+embedded null character
+target cannot be the same connection instance
+progress argument must be a callable
+COMMIT
+aggregate_class
+Error creating aggregate
+user-defined aggregate's '__init__' method raised error
+user-defined aggregate's 'step' method not defined
+user-defined aggregate's 'step' method raised error
+user-defined aggregate's 'finalize' method not defined
+user-defined aggregate's 'finalize' method raised error
+string is longer than INT_MAX bytes
+BLOB longer than INT_MAX bytes
+User-defined functions cannot return '%s' values to SQLite
+argument 1
+parameter must be callable
+deterministic
+deterministic=True requires SQLite 3.8.3 or higher
+Error creating function
+user-defined function raised exception
+factory
+factory must return a cursor, not %.100s
+ROLLBACK
+sqlite3.dump
+_iterdump
+Failed to obtain _iterdump() reference
+authorizer_callback
+Error setting authorizer callback
+progress_handler
+trace_callback
+Expanded SQL string exceeds the maximum string length
+'category' is out of bounds
+unable to serialize '%s'
+create_window_function() requires SQLite 3.25.0 or higher
+user-defined aggregate's 'value' method not defined
+user-defined aggregate's 'value' method raised error
+unable to set result from user-defined aggregate's 'value' method
+user-defined aggregate's 'inverse' method not defined
+unable to build arguments for user-defined aggregate's 'inverse' method
+user-defined aggregate's 'inverse' method raised error
+readonly
+argument 2
+expected 'int'
+Warning
+InterfaceError
+DatabaseError
+DataError
+OperationalError
+IntegrityError
+InternalError
+ProgrammingError
+NotSupportedError
+row_factory
+text_factory
+isolation_level
+total_changes
+in_transaction
+cannot delete attribute
+isolation_level must be str or None
+DEFERRED
+IMMEDIATE
+EXCLUSIVE
+isolation_level string must be '', 'DEFERRED', 'IMMEDIATE', or 'EXCLUSIVE'
+database
+timeout
+detect_types
+check_same_thread
+cached_statements
+Connection
+sqlite3.connect
+sqlite3.connect/handle
+executemany() can only execute DML statements.
+Error while building row_cast_map
+Base Cursor.__init__ not called.
+Cannot operate on a closed cursor.
+Recursive use of cursors not allowed.
+Incorrect number of bindings supplied. The current statement uses %d, and there are %zd supplied.
+Binding %d has no name, but you supplied a dictionary (which has only names).
+You did not supply a value for binding parameter :%s.
+parameters are of unsupported type
+string longer than INT_MAX bytes
+Error binding parameter %d: type '%s' is not supported
+sqlite3.Cursor
+Could not decode to UTF-8 column '%s' with text '%s'
+replace
+Could not decode to UTF-8
+fetchall
+fetchmany
+fetchone
+setinputsizes
+setoutputsize
+query string is too large
+connection
+description
+arraysize
+lastrowid
+rowcount
+Cursor
+adapters
+can't adapt
+_sqlite3
+SQLITE_ABORT
+SQLITE_AUTH
+SQLITE_BUSY
+SQLITE_CANTOPEN
+SQLITE_CONSTRAINT
+SQLITE_CORRUPT
+SQLITE_DONE
+SQLITE_EMPTY
+SQLITE_ERROR
+SQLITE_FORMAT
+SQLITE_FULL
+SQLITE_INTERNAL
+SQLITE_INTERRUPT
+SQLITE_IOERR
+SQLITE_LOCKED
+SQLITE_MISMATCH
+SQLITE_MISUSE
+SQLITE_NOLFS
+SQLITE_NOMEM
+SQLITE_NOTADB
+SQLITE_NOTFOUND
+SQLITE_OK
+SQLITE_PERM
+SQLITE_PROTOCOL
+SQLITE_RANGE
+SQLITE_READONLY
+SQLITE_ROW
+SQLITE_SCHEMA
+SQLITE_TOOBIG
+SQLITE_NOTICE
+SQLITE_WARNING
+SQLITE_ABORT_ROLLBACK
+SQLITE_BUSY_RECOVERY
+SQLITE_CANTOPEN_FULLPATH
+SQLITE_CANTOPEN_ISDIR
+SQLITE_CANTOPEN_NOTEMPDIR
+SQLITE_CORRUPT_VTAB
+SQLITE_IOERR_ACCESS
+SQLITE_IOERR_BLOCKED
+SQLITE_IOERR_CHECKRESERVEDLOCK
+SQLITE_IOERR_CLOSE
+SQLITE_IOERR_DELETE
+SQLITE_IOERR_DELETE_NOENT
+SQLITE_IOERR_DIR_CLOSE
+SQLITE_IOERR_DIR_FSYNC
+SQLITE_IOERR_FSTAT
+SQLITE_IOERR_FSYNC
+SQLITE_IOERR_LOCK
+SQLITE_IOERR_NOMEM
+SQLITE_IOERR_RDLOCK
+SQLITE_IOERR_READ
+SQLITE_IOERR_SEEK
+SQLITE_IOERR_SHMLOCK
+SQLITE_IOERR_SHMMAP
+SQLITE_IOERR_SHMOPEN
+SQLITE_IOERR_SHMSIZE
+SQLITE_IOERR_SHORT_READ
+SQLITE_IOERR_TRUNCATE
+SQLITE_IOERR_UNLOCK
+SQLITE_IOERR_WRITE
+SQLITE_LOCKED_SHAREDCACHE
+SQLITE_READONLY_CANTLOCK
+SQLITE_READONLY_RECOVERY
+SQLITE_CONSTRAINT_CHECK
+SQLITE_CONSTRAINT_COMMITHOOK
+SQLITE_CONSTRAINT_FOREIGNKEY
+SQLITE_CONSTRAINT_FUNCTION
+SQLITE_CONSTRAINT_NOTNULL
+SQLITE_CONSTRAINT_PRIMARYKEY
+SQLITE_CONSTRAINT_TRIGGER
+SQLITE_CONSTRAINT_UNIQUE
+SQLITE_CONSTRAINT_VTAB
+SQLITE_READONLY_ROLLBACK
+SQLITE_IOERR_MMAP
+SQLITE_NOTICE_RECOVER_ROLLBACK
+SQLITE_NOTICE_RECOVER_WAL
+SQLITE_BUSY_SNAPSHOT
+SQLITE_IOERR_GETTEMPPATH
+SQLITE_WARNING_AUTOINDEX
+SQLITE_CANTOPEN_CONVPATH
+SQLITE_IOERR_CONVPATH
+SQLITE_CONSTRAINT_ROWID
+SQLITE_READONLY_DBMOVED
+SQLITE_AUTH_USER
+SQLITE_IOERR_VNODE
+SQLITE_IOERR_AUTH
+SQLITE_OK_LOAD_PERMANENTLY
+SQLITE_IOERR_BEGIN_ATOMIC
+SQLITE_IOERR_COMMIT_ATOMIC
+SQLITE_IOERR_ROLLBACK_ATOMIC
+SQLITE_ERROR_MISSING_COLLSEQ
+SQLITE_ERROR_RETRY
+SQLITE_READONLY_CANTINIT
+SQLITE_READONLY_DIRECTORY
+SQLITE_CORRUPT_SEQUENCE
+SQLITE_LOCKED_VTAB
+SQLITE_CANTOPEN_DIRTYWAL
+SQLITE_ERROR_SNAPSHOT
+SQLITE_CANTOPEN_SYMLINK
+SQLITE_CONSTRAINT_PINNED
+SQLITE_OK_SYMLINK
+SQLITE_BUSY_TIMEOUT
+SQLITE_CORRUPT_INDEX
+SQLITE_IOERR_DATA
+SQLITE_IOERR_CORRUPTFS
+complete_statement
+connect
+enable_callback_tracebacks
+enable_shared_cache
+register_adapter
+register_converter
+statement
+argument 'statement'
+do_enable
+Changing the shared_cache flag failed
+sqlite3: SQLite 3.7.15 or higher required
+sqlite3.Error
+sqlite3.Warning
+sqlite3.InterfaceError
+sqlite3.DatabaseError
+sqlite3.InternalError
+sqlite3.OperationalError
+sqlite3.ProgrammingError
+sqlite3.IntegrityError
+sqlite3.DataError
+sqlite3.NotSupportedError
+__adapt__
+__conform__
+finalize
+inverse
+version
+sqlite_version
+threadsafety
+PARSE_DECLTYPES
+PARSE_COLNAMES
+SQLITE_DENY
+SQLITE_IGNORE
+SQLITE_CREATE_INDEX
+SQLITE_CREATE_TABLE
+SQLITE_CREATE_TEMP_INDEX
+SQLITE_CREATE_TEMP_TABLE
+SQLITE_CREATE_TEMP_TRIGGER
+SQLITE_CREATE_TEMP_VIEW
+SQLITE_CREATE_TRIGGER
+SQLITE_CREATE_VIEW
+SQLITE_DELETE
+SQLITE_DROP_INDEX
+SQLITE_DROP_TABLE
+SQLITE_DROP_TEMP_INDEX
+SQLITE_DROP_TEMP_TABLE
+SQLITE_DROP_TEMP_TRIGGER
+SQLITE_DROP_TEMP_VIEW
+SQLITE_DROP_TRIGGER
+SQLITE_DROP_VIEW
+SQLITE_INSERT
+SQLITE_PRAGMA
+SQLITE_READ
+SQLITE_SELECT
+SQLITE_TRANSACTION
+SQLITE_UPDATE
+SQLITE_ATTACH
+SQLITE_DETACH
+SQLITE_ALTER_TABLE
+SQLITE_REINDEX
+SQLITE_ANALYZE
+SQLITE_CREATE_VTABLE
+SQLITE_DROP_VTABLE
+SQLITE_FUNCTION
+SQLITE_SAVEPOINT
+SQLITE_RECURSIVE
+SQLITE_LIMIT_LENGTH
+SQLITE_LIMIT_SQL_LENGTH
+SQLITE_LIMIT_COLUMN
+SQLITE_LIMIT_EXPR_DEPTH
+SQLITE_LIMIT_COMPOUND_SELECT
+SQLITE_LIMIT_VDBE_OP
+SQLITE_LIMIT_FUNCTION_ARG
+SQLITE_LIMIT_ATTACHED
+SQLITE_LIMIT_LIKE_PATTERN_LENGTH
+SQLITE_LIMIT_VARIABLE_NUMBER
+SQLITE_LIMIT_TRIGGER_DEPTH
+SQLITE_LIMIT_WORKER_THREADS
+Unable to interpret SQLite threadsafety mode. Got %d, expected 0, 1, or 2
+converters
+functools
+lru_cache
+sqlite3.PrepareProtocol
+sqlite3.Row
+No item with that key
+Index must be int or string
+the query contains a null character
+You can only execute one statement at a time.
+insert
+update
+delete
+sqlite3.Statement
+Python int too large to convert to SQLite INTEGER
+sqlite_errorcode
+unknown
+sqlite_errorname
+close($self, /)
+Close the blob.
+__enter__($self, /)
+Blob context manager enter.
+__exit__($self, type, val, tb, /)
+Blob context manager exit.
+read($self, length=-1, /)
+Read data at the current offset position.
+  length
+    Read length in bytes.
+If the end of the blob is reached, the data up to end of file will be returned.
+When length is not specified, or is negative, Blob.read() will read until the
+end of the blob.
+seek($self, offset, origin=0, /)
+Set the current access position to offset.
+The origin argument defaults to os.SEEK_SET (absolute blob positioning).
+Other values for origin are os.SEEK_CUR (seek relative to the current position)
+and os.SEEK_END (seek relative to the blob's end).
+tell($self, /)
+Return the current access position for the blob.
+write($self, data, /)
+Write data at the current offset.
+This function cannot change the blob length.  Writing beyond the end of the
+blob will result in an exception being raised.
+!2SQLite database connection object.
+backup($self, /, target, *, pages=-1, progress=None, name='main',
+       sleep=0.25)
+Makes a backup of the database.
+close($self, /)
+Close the database connection.
+Any pending transaction is not committed implicitly.
+commit($self, /)
+Commit any pending transaction to the database.
+If there is no open transaction, this method is a no-op.
+create_aggregate($self, /, name, n_arg, aggregate_class)
+Creates a new aggregate.
+create_collation($self, name, callback, /)
+Creates a collation function.
+create_function($self, /, name, narg, func, *, deterministic=False)
+Creates a new function.
+cursor($self, /, factory=<unrepresentable>)
+Return a cursor for the connection.
+__enter__($self, /)
+Called when the connection is used as a context manager.
+Returns itself as a convenience to the caller.
+executemany($self, sql, parameters, /)
+Repeatedly executes an SQL statement.
+executescript($self, sql_script, /)
+Executes multiple SQL statements at once.
+execute($self, sql, parameters=<unrepresentable>, /)
+Executes an SQL statement.
+__exit__($self, type, value, traceback, /)
+Called when the connection is used as a context manager.
+If there was any exception, a rollback takes place; otherwise we commit.
+interrupt($self, /)
+Abort any pending database operation.
+iterdump($self, /)
+Returns iterator to the dump of the database in an SQL text format.
+rollback($self, /)
+Roll back to the start of any pending transaction.
+If there is no open transaction, this method is a no-op.
+set_authorizer($self, /, authorizer_callback)
+Sets authorizer callback.
+set_progress_handler($self, /, progress_handler, n)
+Sets progress handler callback.
+set_trace_callback($self, /, trace_callback)
+Sets a trace callback called for each SQL statement (passed as unicode).
+setlimit($self, category, limit, /)
+Set connection run-time limits.
+  category
+    The limit category to be set.
+  limit
+    The new limit. If the new limit is a negative number, the limit is
+    unchanged.
+Attempts to increase a limit above its hard upper bound are silently truncated
+to the hard upper bound. Regardless of whether or not the limit was changed,
+the prior value of the limit is returned.
+getlimit($self, category, /)
+Get connection run-time limits.
+  category
+    The limit category to be queried.
+serialize($self, /, *, name='main')
+Serialize a database into a byte string.
+  name
+    Which database to serialize.
+For an ordinary on-disk database file, the serialization is just a copy of the
+disk file. For an in-memory database or a "temp" database, the serialization is
+the same sequence of bytes which would be written to disk if that database
+were backed up to disk.
+deserialize($self, data, /, *, name='main')
+Load a serialized database.
+  data
+    The serialized database content.
+  name
+    Which database to reopen with the deserialization.
+The deserialize interface causes the database connection to disconnect from the
+target database, and then reopen it as an in-memory database based on the given
+serialized data.
+The deserialize interface will fail with SQLITE_BUSY if the database is
+currently in a read transaction or is involved in a backup operation.
+create_window_function($self, name, num_params, aggregate_class, /)
+Creates or redefines an aggregate window function. Non-standard.
+  name
+    The name of the SQL aggregate window function to be created or
+    redefined.
+  num_params
+    The number of arguments the step and inverse methods takes.
+  aggregate_class
+    A class with step(), finalize(), value(), and inverse() methods.
+    Set to None to clear the window function.
+blobopen($self, table, column, row, /, *, readonly=False, name='main')
+Open and return a BLOB object.
+  table
+    Table name.
+  column
+    Column name.
+    Row index.
+  readonly
+    Open the BLOB without write permissions.
+  name
+    Database name.
+SQLite database cursor class.
+close($self, /)
+Closes the cursor.
+executemany($self, sql, seq_of_parameters, /)
+Repeatedly executes an SQL statement.
+executescript($self, sql_script, /)
+Executes multiple SQL statements at once.
+execute($self, sql, parameters=(), /)
+Executes an SQL statement.
+fetchall($self, /)
+Fetches all rows from the resultset.
+fetchmany($self, /, size=1)
+Fetches several rows from the resultset.
+  size
+    The default value is set by the Cursor.arraysize attribute.
+fetchone($self, /)
+Fetches one row from the resultset.
+setinputsizes($self, sizes, /)
+Required by DB-API. Does nothing in sqlite3.
+setoutputsize($self, size, column=None, /)
+Required by DB-API. Does nothing in sqlite3.
+BEGIN 
+adapt($module, obj, proto=PrepareProtocolType, alt=<unrepresentable>, /)
+Adapt given object to given protocol.
+complete_statement($module, /, statement)
+Checks if a string contains a complete SQL statement.
+connect($module, /, database, timeout=5.0, detect_types=0,
+        isolation_level='', check_same_thread=True,
+        factory=ConnectionType, cached_statements=128, uri=False)
+Opens a connection to the SQLite database file database.
+You can use ":memory:" to open a database connection to a database that resides
+in RAM instead of on disk.
+enable_callback_tracebacks($module, enable, /)
+Enable or disable callback functions throwing errors to stderr.
+enable_shared_cache($module, /, do_enable)
+Enable or disable shared cache mode for the calling thread.
+This method is deprecated and will be removed in Python 3.12.
+Shared cache is strongly discouraged by the SQLite 3 documentation.
+If shared cache must be used, open the database in URI mode using
+the cache=shared query parameter.
+register_adapter($module, type, adapter, /)
+Register a function to adapt Python objects to SQLite values.
+register_converter($module, typename, converter, /)
+Register a function to convert SQLite values to Python objects.
+PEP 246 style object adaption protocol type.
+keys($self, /)
+Returns the keys of the row.
+=1135553
+ASARATAp
+RASAUAXA
+RASASASASASASAp pHp
+RASASASASASASASASASASASASASASASASASASASASASASASA
+ pHSBRCRIRFRFRFRFRFRFRFRFRFRFRFRFREp
+RASASASASASASASASA
+ pPRERASASASASASASAp(p8p
+UARFREp
+>@_PyByteArray_Type
+@_PyBytes_Type
+@_PyDict_Type
+@_PyExc_AttributeError
+@_PyExc_Exception
+@_PyExc_ImportError
+@_PyExc_IndexError
+@_PyExc_LookupError
+@_PyExc_MemoryError
+@_PyExc_OverflowError
+@_PyExc_TypeError
+@_PyExc_UnicodeDecodeError
+@_PyExc_ValueError
+@_PyFloat_Type
+@_PyList_Type
+@_PyLong_Type
+@_PyObject_SelfIter
+@_PySlice_Type
+@_PyTuple_Type
+@_PyUnicode_Type
+@__Py_FalseStruct
+@__Py_NoneStruct
+@__Py_NotImplementedStruct
+@__Py_TrueStruct
+@__Py_ctype_tolower
+@___stack_chk_guard
+@dyld_stub_binder
+>@_PyBool_FromLong
+>@_PyBuffer_FillInfo
+>@_PyBuffer_IsContiguous
+>@_PyBuffer_Release
+>@_PyByteArray_FromStringAndSize
+>@_PyBytes_FromStringAndSize
+>@_PyCallable_Check
+>@_PyDict_GetItemWithError
+>@_PyDict_New
+>@_PyDict_SetItem
+>@_PyErr_Clear
+>@_PyErr_ExceptionMatches
+>@_PyErr_Fetch
+>@_PyErr_Format
+>@_PyErr_NewException
+>@_PyErr_NoMemory
+>@_PyErr_Occurred
+>@_PyErr_Print
+>@_PyErr_Restore
+>@_PyErr_SetObject
+>@_PyErr_SetString
+>@_PyErr_WriteUnraisable
+>@_PyEval_RestoreThread
+>@_PyEval_SaveThread
+>@_PyFloat_AsDouble
+>@_PyFloat_FromDouble
+>@_PyGILState_Ensure
+>@_PyGILState_Release
+>@_PyImport_ImportModule
+>@_PyIndex_Check
+>@_PyIter_Check
+>@_PyIter_Next
+>@_PyList_Append
+>@_PyList_GetItem
+>@_PyList_New
+>@_PyList_Size
+>@_PyLong_AsLong
+>@_PyLong_AsLongAndOverflow
+>@_PyLong_AsLongLongAndOverflow
+>@_PyLong_FromLong
+>@_PyLong_FromLongLong
+>@_PyLong_FromUnsignedLong
+>@_PyMem_Free
+>@_PyMem_Malloc
+>@_PyModuleDef_Init
+>@_PyModule_AddIntConstant
+>@_PyModule_AddObjectRef
+>@_PyModule_AddStringConstant
+>@_PyModule_AddType
+>@_PyModule_GetDict
+>@_PyModule_GetState
+>@_PyNumber_AsSsize_t
+>@_PyOS_mystrnicmp
+>@_PyOS_snprintf
+>@_PyObject_CallMethodObjArgs
+>@_PyObject_CallNoArgs
+>@_PyObject_CallObject
+>@_PyObject_CallOneArg
+>@_PyObject_CheckBuffer
+>@_PyObject_ClearWeakRefs
+>@_PyObject_GC_Track
+>@_PyObject_GC_UnTrack
+>@_PyObject_GetAttr
+>@_PyObject_GetAttrString
+>@_PyObject_GetBuffer
+>@_PyObject_GetItem
+>@_PyObject_GetIter
+>@_PyObject_Hash
+>@_PyObject_IsTrue
+>@_PyObject_RichCompare
+>@_PyObject_RichCompareBool
+>@_PyObject_SetAttrString
+>@_PyObject_Vectorcall
+>@_PyObject_VectorcallMethod
+>@_PySequence_Check
+>@_PySequence_GetItem
+>@_PySequence_Size
+>@_PySlice_AdjustIndices
+>@_PySlice_Unpack
+>@_PySys_Audit
+>@_PyThread_get_thread_ident
+>@_PyTuple_GetItem
+>@_PyTuple_New
+>@_PyTuple_Pack
+>@_PyTuple_Size
+>@_PyType_FromModuleAndSpec
+>@_PyType_GetModule
+>@_PyType_GetModuleByDef
+>@_PyType_IsSubtype
+>@_PyUnicode_AsUTF8AndSize
+>@_PyUnicode_CompareWithASCIIString
+>@_PyUnicode_Decode
+>@_PyUnicode_FSConverter
+>@_PyUnicode_FromString
+>@_PyUnicode_FromStringAndSize
+>@_PyUnicode_InternFromString
+>@_PyWeakref_GetObject
+>@_PyWeakref_NewRef
+>@_Py_BuildValue
+>@__PyArg_BadArgument
+>@__PyArg_CheckPositional
+>@__PyArg_NoKeywords
+>@__PyArg_ParseTuple_SizeT
+>@__PyArg_UnpackKeywords
+>@__PyErr_ChainExceptions
+>@__PyErr_FormatFromCause
+>@__PyLong_AsInt
+>@__PyObject_CallFunction_SizeT
+>@__PyObject_GC_New
+>@__PyObject_LookupAttr
+>@__PyUnicode_Ready
+>@__Py_BuildValue_SizeT
+>@__Py_Dealloc
+@___stack_chk_fail
+@___strcat_chk
+@_memcpy
+@_sqlite3_aggregate_context
+@_sqlite3_backup_finish
+@_sqlite3_backup_init
+@_sqlite3_backup_pagecount
+@_sqlite3_backup_remaining
+@_sqlite3_backup_step
+@_sqlite3_bind_blob
+@_sqlite3_bind_double
+@_sqlite3_bind_int64
+@_sqlite3_bind_null
+@_sqlite3_bind_parameter_count
+@_sqlite3_bind_parameter_name
+@_sqlite3_bind_text
+@_sqlite3_blob_bytes
+@_sqlite3_blob_close
+@_sqlite3_blob_open
+@_sqlite3_blob_read
+@_sqlite3_blob_write
+@_sqlite3_busy_timeout
+@_sqlite3_changes
+@_sqlite3_close
+@_sqlite3_close_v2
+@_sqlite3_column_blob
+@_sqlite3_column_bytes
+@_sqlite3_column_count
+@_sqlite3_column_decltype
+@_sqlite3_column_double
+@_sqlite3_column_int64
+@_sqlite3_column_name
+@_sqlite3_column_text
+@_sqlite3_column_type
+@_sqlite3_complete
+@_sqlite3_context_db_handle
+@_sqlite3_create_collation_v2
+@_sqlite3_create_function_v2
+A_sqlite3_create_window_function
+@_sqlite3_data_count
+@_sqlite3_db_handle
+@_sqlite3_deserialize
+@_sqlite3_enable_shared_cache
+@_sqlite3_errcode
+@_sqlite3_errmsg
+@_sqlite3_errstr
+@_sqlite3_exec
+@_sqlite3_expanded_sql
+@_sqlite3_extended_errcode
+@_sqlite3_finalize
+@_sqlite3_free
+@_sqlite3_get_autocommit
+@_sqlite3_initialize
+@_sqlite3_interrupt
+@_sqlite3_last_insert_rowid
+@_sqlite3_libversion
+@_sqlite3_libversion_number
+@_sqlite3_limit
+@_sqlite3_malloc64
+@_sqlite3_open_v2
+@_sqlite3_prepare_v2
+@_sqlite3_progress_handler
+@_sqlite3_reset
+@_sqlite3_result_blob
+@_sqlite3_result_double
+@_sqlite3_result_error
+@_sqlite3_result_error_nomem
+@_sqlite3_result_error_toobig
+@_sqlite3_result_int64
+@_sqlite3_result_null
+@_sqlite3_result_text
+@_sqlite3_serialize
+@_sqlite3_set_authorizer
+@_sqlite3_shutdown
+@_sqlite3_sleep
+@_sqlite3_step
+@_sqlite3_stmt_readonly
+@_sqlite3_stricmp
+@_sqlite3_threadsafe
+@_sqlite3_total_changes
+@_sqlite3_trace_v2
+@_sqlite3_user_data
+@_sqlite3_value_blob
+@_sqlite3_value_bytes
+@_sqlite3_value_double
+@_sqlite3_value_int64
+@_sqlite3_value_text
+@_sqlite3_value_type
+@_strlen
+_PyInit__sqlite3
+_PyInit__sqlite3
+_PyBool_FromLong
+_PyBuffer_FillInfo
+_PyBuffer_IsContiguous
+_PyBuffer_Release
+_PyByteArray_FromStringAndSize
+_PyByteArray_Type
+_PyBytes_FromStringAndSize
+_PyBytes_Type
+_PyCallable_Check
+_PyDict_GetItemWithError
+_PyDict_New
+_PyDict_SetItem
+_PyDict_Type
+_PyErr_Clear
+_PyErr_ExceptionMatches
+_PyErr_Fetch
+_PyErr_Format
+_PyErr_NewException
+_PyErr_NoMemory
+_PyErr_Occurred
+_PyErr_Print
+_PyErr_Restore
+_PyErr_SetObject
+_PyErr_SetString
+_PyErr_WriteUnraisable
+_PyEval_RestoreThread
+_PyEval_SaveThread
+_PyExc_AttributeError
+_PyExc_Exception
+_PyExc_ImportError
+_PyExc_IndexError
+_PyExc_LookupError
+_PyExc_MemoryError
+_PyExc_OverflowError
+_PyExc_TypeError
+_PyExc_UnicodeDecodeError
+_PyExc_ValueError
+_PyFloat_AsDouble
+_PyFloat_FromDouble
+_PyFloat_Type
+_PyGILState_Ensure
+_PyGILState_Release
+_PyImport_ImportModule
+_PyIndex_Check
+_PyIter_Check
+_PyIter_Next
+_PyList_Append
+_PyList_GetItem
+_PyList_New
+_PyList_Size
+_PyList_Type
+_PyLong_AsLong
+_PyLong_AsLongAndOverflow
+_PyLong_AsLongLongAndOverflow
+_PyLong_FromLong
+_PyLong_FromLongLong
+_PyLong_FromUnsignedLong
+_PyLong_Type
+_PyMem_Free
+_PyMem_Malloc
+_PyModuleDef_Init
+_PyModule_AddIntConstant
+_PyModule_AddObjectRef
+_PyModule_AddStringConstant
+_PyModule_AddType
+_PyModule_GetDict
+_PyModule_GetState
+_PyNumber_AsSsize_t
+_PyOS_mystrnicmp
+_PyOS_snprintf
+_PyObject_CallMethodObjArgs
+_PyObject_CallNoArgs
+_PyObject_CallObject
+_PyObject_CallOneArg
+_PyObject_CheckBuffer
+_PyObject_ClearWeakRefs
+_PyObject_GC_Track
+_PyObject_GC_UnTrack
+_PyObject_GetAttr
+_PyObject_GetAttrString
+_PyObject_GetBuffer
+_PyObject_GetItem
+_PyObject_GetIter
+_PyObject_Hash
+_PyObject_IsTrue
+_PyObject_RichCompare
+_PyObject_RichCompareBool
+_PyObject_SelfIter
+_PyObject_SetAttrString
+_PyObject_Vectorcall
+_PyObject_VectorcallMethod
+_PySequence_Check
+_PySequence_GetItem
+_PySequence_Size
+_PySlice_AdjustIndices
+_PySlice_Type
+_PySlice_Unpack
+_PySys_Audit
+_PyThread_get_thread_ident
+_PyTuple_GetItem
+_PyTuple_New
+_PyTuple_Pack
+_PyTuple_Size
+_PyTuple_Type
+_PyType_FromModuleAndSpec
+_PyType_GetModule
+_PyType_GetModuleByDef
+_PyType_IsSubtype
+_PyUnicode_AsUTF8AndSize
+_PyUnicode_CompareWithASCIIString
+_PyUnicode_Decode
+_PyUnicode_FSConverter
+_PyUnicode_FromString
+_PyUnicode_FromStringAndSize
+_PyUnicode_InternFromString
+_PyUnicode_Type
+_PyWeakref_GetObject
+_PyWeakref_NewRef
+_Py_BuildValue
+__PyArg_BadArgument
+__PyArg_CheckPositional
+__PyArg_NoKeywords
+__PyArg_ParseTuple_SizeT
+__PyArg_UnpackKeywords
+__PyErr_ChainExceptions
+__PyErr_FormatFromCause
+__PyLong_AsInt
+__PyObject_CallFunction_SizeT
+__PyObject_GC_New
+__PyObject_LookupAttr
+__PyUnicode_Ready
+__Py_BuildValue_SizeT
+__Py_Dealloc
+__Py_FalseStruct
+__Py_NoneStruct
+__Py_NotImplementedStruct
+__Py_TrueStruct
+__Py_ctype_tolower
+___stack_chk_fail
+___stack_chk_guard
+___strcat_chk
+_memcpy
+_sqlite3_aggregate_context
+_sqlite3_backup_finish
+_sqlite3_backup_init
+_sqlite3_backup_pagecount
+_sqlite3_backup_remaining
+_sqlite3_backup_step
+_sqlite3_bind_blob
+_sqlite3_bind_double
+_sqlite3_bind_int64
+_sqlite3_bind_null
+_sqlite3_bind_parameter_count
+_sqlite3_bind_parameter_name
+_sqlite3_bind_text
+_sqlite3_blob_bytes
+_sqlite3_blob_close
+_sqlite3_blob_open
+_sqlite3_blob_read
+_sqlite3_blob_write
+_sqlite3_busy_timeout
+_sqlite3_changes
+_sqlite3_close
+_sqlite3_close_v2
+_sqlite3_column_blob
+_sqlite3_column_bytes
+_sqlite3_column_count
+_sqlite3_column_decltype
+_sqlite3_column_double
+_sqlite3_column_int64
+_sqlite3_column_name
+_sqlite3_column_text
+_sqlite3_column_type
+_sqlite3_complete
+_sqlite3_context_db_handle
+_sqlite3_create_collation_v2
+_sqlite3_create_function_v2
+_sqlite3_create_window_function
+_sqlite3_data_count
+_sqlite3_db_handle
+_sqlite3_deserialize
+_sqlite3_enable_shared_cache
+_sqlite3_errcode
+_sqlite3_errmsg
+_sqlite3_errstr
+_sqlite3_exec
+_sqlite3_expanded_sql
+_sqlite3_extended_errcode
+_sqlite3_finalize
+_sqlite3_free
+_sqlite3_get_autocommit
+_sqlite3_initialize
+_sqlite3_interrupt
+_sqlite3_last_insert_rowid
+_sqlite3_libversion
+_sqlite3_libversion_number
+_sqlite3_limit
+_sqlite3_malloc64
+_sqlite3_open_v2
+_sqlite3_prepare_v2
+_sqlite3_progress_handler
+_sqlite3_reset
+_sqlite3_result_blob
+_sqlite3_result_double
+_sqlite3_result_error
+_sqlite3_result_error_nomem
+_sqlite3_result_error_toobig
+_sqlite3_result_int64
+_sqlite3_result_null
+_sqlite3_result_text
+_sqlite3_serialize
+_sqlite3_set_authorizer
+_sqlite3_shutdown
+_sqlite3_sleep
+_sqlite3_step
+_sqlite3_stmt_readonly
+_sqlite3_stricmp
+_sqlite3_threadsafe
+_sqlite3_total_changes
+_sqlite3_trace_v2
+_sqlite3_user_data
+_sqlite3_value_blob
+_sqlite3_value_bytes
+_sqlite3_value_double
+_sqlite3_value_int64
+_sqlite3_value_text
+_sqlite3_value_type
+_strlen
+dyld_stub_binder
+_pysqlite_close_all_blobs
+_pysqlite_blob_setup_types
+_blob_dealloc
+_blob_traverse
+_blob_clear
+_blob_length
+_blob_subscript
+_blob_ass_subscript
+_blob_close
+_blob_enter
+_blob_exit
+_blob_read
+_blob_seek
+_blob_tell
+_blob_write
+_read_multiple
+_pysqlite_check_connection
+_pysqlite_check_thread
+_pysqlite_connection_setup_types
+_connection_dealloc
+_pysqlite_connection_init
+_pysqlite_connection_call
+_connection_traverse
+_connection_clear
+_connection_close
+_pysqlite_connection_backup
+_pysqlite_connection_close
+_pysqlite_connection_commit
+_pysqlite_connection_create_aggregate
+_pysqlite_connection_create_collation
+_pysqlite_connection_create_function
+_pysqlite_connection_cursor
+_pysqlite_connection_enter
+_pysqlite_connection_executemany
+_pysqlite_connection_executescript
+_pysqlite_connection_execute
+_pysqlite_connection_exit
+_pysqlite_connection_interrupt
+_pysqlite_connection_iterdump
+_pysqlite_connection_rollback
+_pysqlite_connection_set_authorizer
+_pysqlite_connection_set_progress_handler
+_pysqlite_connection_set_trace_callback
+_setlimit
+_getlimit
+_serialize
+_deserialize
+_create_window_function
+_blobopen
+_pysqlite_connection_commit_impl
+_pysqlite_connection_create_aggregate_impl
+_step_callback
+_final_callback
+_destructor_callback
+__pysqlite_build_py_params
+__pysqlite_set_result
+_collation_callback
+_func_callback
+_pysqlite_connection_cursor_impl
+_pysqlite_connection_rollback_impl
+_authorizer_callback
+_pysqlite_connection_set_progress_handler_impl
+_progress_callback
+_trace_callback
+_create_window_function_impl
+_value_callback
+_inverse_callback
+_pysqlite_connection_get_isolation_level
+_pysqlite_connection_set_isolation_level
+_pysqlite_connection_get_total_changes
+_pysqlite_connection_get_in_transaction
+_isolation_level_converter
+__pysqlite_query_execute
+_check_cursor
+_pysqlite_cursor_setup_types
+_bind_param
+_cursor_dealloc
+_pysqlite_cursor_iternext
+_pysqlite_cursor_init
+_cursor_traverse
+_cursor_clear
+_pysqlite_cursor_close
+_pysqlite_cursor_executemany
+_pysqlite_cursor_executescript
+_pysqlite_cursor_execute
+_pysqlite_cursor_fetchall
+_pysqlite_cursor_fetchmany
+_pysqlite_cursor_fetchone
+_pysqlite_cursor_setinputsizes
+_pysqlite_cursor_setoutputsize
+_pysqlite_microprotocols_init
+_pysqlite_microprotocols_add
+_pysqlite_microprotocols_adapt
+_pysqlite_error_name
+_module_traverse
+_module_clear
+_module_free
+_pysqlite_adapt
+_pysqlite_complete_statement
+_module_connect
+_pysqlite_enable_callback_trace
+_pysqlite_enable_shared_cache
+_pysqlite_register_adapter
+_pysqlite_register_converter
+_module_exec
+_pysqlite_prepare_protocol_setup_types
+_pysqlite_prepare_protocol_dealloc
+_pysqlite_prepare_protocol_init
+_pysqlite_prepare_protocol_traverse
+_pysqlite_row_item
+_pysqlite_row_setup_types
+_pysqlite_row_dealloc
+_pysqlite_row_hash
+_pysqlite_row_richcompare
+_pysqlite_iter
+_pysqlite_row_length
+_pysqlite_row_subscript
+_pysqlite_row_new
+_row_traverse
+_row_clear
+_pysqlite_row_keys
+_pysqlite_statement_create
+_pysqlite_statement_setup_types
+_stmt_dealloc
+_stmt_traverse
+__pysqlite_seterror
+__pysqlite_long_as_int64
+_blob_close__doc__
+_blob_enter__doc__
+_blob_exit__doc__
+_blob_read__doc__
+_blob_seek__doc__
+_blob_tell__doc__
+_blob_write__doc__
+_connection_doc
+_pysqlite_connection_backup__doc__
+_pysqlite_connection_close__doc__
+_pysqlite_connection_commit__doc__
+_pysqlite_connection_create_aggregate__doc__
+_pysqlite_connection_create_collation__doc__
+_pysqlite_connection_create_function__doc__
+_pysqlite_connection_cursor__doc__
+_pysqlite_connection_enter__doc__
+_pysqlite_connection_executemany__doc__
+_pysqlite_connection_executescript__doc__
+_pysqlite_connection_execute__doc__
+_pysqlite_connection_exit__doc__
+_pysqlite_connection_interrupt__doc__
+_pysqlite_connection_iterdump__doc__
+_pysqlite_connection_rollback__doc__
+_pysqlite_connection_set_authorizer__doc__
+_pysqlite_connection_set_progress_handler__doc__
+_pysqlite_connection_set_trace_callback__doc__
+_setlimit__doc__
+_getlimit__doc__
+_serialize__doc__
+_deserialize__doc__
+_create_window_function__doc__
+_blobopen__doc__
+_cursor_doc
+_pysqlite_cursor_close__doc__
+_pysqlite_cursor_executemany__doc__
+_pysqlite_cursor_executescript__doc__
+_pysqlite_cursor_execute__doc__
+_pysqlite_cursor_fetchall__doc__
+_pysqlite_cursor_fetchmany__doc__
+_pysqlite_cursor_fetchone__doc__
+_pysqlite_cursor_setinputsizes__doc__
+_pysqlite_cursor_setoutputsize__doc__
+_pysqlite_adapt__doc__
+_pysqlite_complete_statement__doc__
+_module_connect_doc
+_pysqlite_enable_callback_trace__doc__
+_pysqlite_enable_shared_cache__doc__
+_pysqlite_register_adapter__doc__
+_pysqlite_register_converter__doc__
+_pysqlite_row_keys__doc__
+_pysqlite_connection_backup._keywords
+_pysqlite_connection_create_aggregate._keywords
+_pysqlite_connection_create_collation._keywords
+_pysqlite_connection_create_function._keywords
+_pysqlite_connection_cursor._keywords
+_pysqlite_connection_set_authorizer._keywords
+_pysqlite_connection_set_progress_handler._keywords
+_pysqlite_connection_set_trace_callback._keywords
+_serialize._keywords
+_deserialize._keywords
+_create_window_function._keywords
+_blobopen._keywords
+_pysqlite_connection_init._keywords
+_pysqlite_cursor_fetchmany._keywords
+_error_codes
+_pysqlite_complete_statement._keywords
+_pysqlite_enable_shared_cache._keywords
+__dyld_private
+_blob_spec
+_blob_slots
+_blob_methods
+_blob_members
+_connection_spec
+_connection_slots
+_connection_methods
+_connection_members
+_connection_getset
+_pysqlite_connection_backup._parser
+_pysqlite_connection_create_aggregate._parser
+_pysqlite_connection_create_collation._parser
+_pysqlite_connection_create_function._parser
+_pysqlite_connection_cursor._parser
+_pysqlite_connection_set_authorizer._parser
+_pysqlite_connection_set_progress_handler._parser
+_pysqlite_connection_set_trace_callback._parser
+_serialize._parser
+_deserialize._parser
+_create_window_function._parser
+_blobopen._parser
+_pysqlite_connection_init._parser
+_cursor_spec
+_cursor_slots
+_cursor_methods
+_cursor_members
+_pysqlite_cursor_fetchmany._parser
+_module_methods
+_module_slots
+__sqlite3module
+_pysqlite_complete_statement._parser
+_pysqlite_enable_shared_cache._parser
+_type_spec
+_type_slots
+_row_spec
+_row_slots
+_row_methods
+_stmt_spec
+_stmt_slots
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_sqlite/
+blob.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_sqlite/blob.o
+_pysqlite_close_all_blobs
+_pysqlite_blob_setup_types
+_blob_dealloc
+_blob_traverse
+_blob_clear
+_blob_length
+_blob_subscript
+_blob_ass_subscript
+_blob_close
+_blob_enter
+_blob_exit
+_blob_read
+_blob_seek
+_blob_tell
+_blob_write
+_read_multiple
+_blob_close__doc__
+_blob_enter__doc__
+_blob_exit__doc__
+_blob_read__doc__
+_blob_seek__doc__
+_blob_tell__doc__
+_blob_write__doc__
+_blob_spec
+_blob_slots
+_blob_methods
+_blob_members
+connection.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_sqlite/connection.o
+_pysqlite_check_connection
+_pysqlite_check_thread
+_pysqlite_connection_setup_types
+_connection_dealloc
+_pysqlite_connection_init
+_pysqlite_connection_call
+_connection_traverse
+_connection_clear
+_connection_close
+_pysqlite_connection_backup
+_pysqlite_connection_close
+_pysqlite_connection_commit
+_pysqlite_connection_create_aggregate
+_pysqlite_connection_create_collation
+_pysqlite_connection_create_function
+_pysqlite_connection_cursor
+_pysqlite_connection_enter
+_pysqlite_connection_executemany
+_pysqlite_connection_executescript
+_pysqlite_connection_execute
+_pysqlite_connection_exit
+_pysqlite_connection_interrupt
+_pysqlite_connection_iterdump
+_pysqlite_connection_rollback
+_pysqlite_connection_set_authorizer
+_pysqlite_connection_set_progress_handler
+_pysqlite_connection_set_trace_callback
+_setlimit
+_getlimit
+_serialize
+_deserialize
+_create_window_function
+_blobopen
+_pysqlite_connection_commit_impl
+_pysqlite_connection_create_aggregate_impl
+_step_callback
+_final_callback
+_destructor_callback
+__pysqlite_build_py_params
+__pysqlite_set_result
+_collation_callback
+_func_callback
+_pysqlite_connection_cursor_impl
+_pysqlite_connection_rollback_impl
+_authorizer_callback
+_pysqlite_connection_set_progress_handler_impl
+_progress_callback
+_trace_callback
+_create_window_function_impl
+_value_callback
+_inverse_callback
+_pysqlite_connection_get_isolation_level
+_pysqlite_connection_set_isolation_level
+_pysqlite_connection_get_total_changes
+_pysqlite_connection_get_in_transaction
+_isolation_level_converter
+_connection_doc
+_pysqlite_connection_backup__doc__
+_pysqlite_connection_close__doc__
+_pysqlite_connection_commit__doc__
+_pysqlite_connection_create_aggregate__doc__
+_pysqlite_connection_create_collation__doc__
+_pysqlite_connection_create_function__doc__
+_pysqlite_connection_cursor__doc__
+_pysqlite_connection_enter__doc__
+_pysqlite_connection_executemany__doc__
+_pysqlite_connection_executescript__doc__
+_pysqlite_connection_execute__doc__
+_pysqlite_connection_exit__doc__
+_pysqlite_connection_interrupt__doc__
+_pysqlite_connection_iterdump__doc__
+_pysqlite_connection_rollback__doc__
+_pysqlite_connection_set_authorizer__doc__
+_pysqlite_connection_set_progress_handler__doc__
+_pysqlite_connection_set_trace_callback__doc__
+_setlimit__doc__
+_getlimit__doc__
+_serialize__doc__
+_deserialize__doc__
+_create_window_function__doc__
+_blobopen__doc__
+_pysqlite_connection_backup._keywords
+_pysqlite_connection_create_aggregate._keywords
+_pysqlite_connection_create_collation._keywords
+_pysqlite_connection_create_function._keywords
+_pysqlite_connection_cursor._keywords
+_pysqlite_connection_set_authorizer._keywords
+_pysqlite_connection_set_progress_handler._keywords
+_pysqlite_connection_set_trace_callback._keywords
+_serialize._keywords
+_deserialize._keywords
+_create_window_function._keywords
+_blobopen._keywords
+_pysqlite_connection_init._keywords
+_connection_spec
+_connection_slots
+_connection_methods
+_connection_members
+_connection_getset
+_pysqlite_connection_backup._parser
+_pysqlite_connection_create_aggregate._parser
+_pysqlite_connection_create_collation._parser
+_pysqlite_connection_create_function._parser
+_pysqlite_connection_cursor._parser
+_pysqlite_connection_set_authorizer._parser
+_pysqlite_connection_set_progress_handler._parser
+_pysqlite_connection_set_trace_callback._parser
+_serialize._parser
+_deserialize._parser
+_create_window_function._parser
+_blobopen._parser
+_pysqlite_connection_init._parser
+cursor.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_sqlite/cursor.o
+__pysqlite_query_execute
+_check_cursor
+_pysqlite_cursor_setup_types
+_bind_param
+_cursor_dealloc
+_pysqlite_cursor_iternext
+_pysqlite_cursor_init
+_cursor_traverse
+_cursor_clear
+_pysqlite_cursor_close
+_pysqlite_cursor_executemany
+_pysqlite_cursor_executescript
+_pysqlite_cursor_execute
+_pysqlite_cursor_fetchall
+_pysqlite_cursor_fetchmany
+_pysqlite_cursor_fetchone
+_pysqlite_cursor_setinputsizes
+_pysqlite_cursor_setoutputsize
+_cursor_doc
+_pysqlite_cursor_close__doc__
+_pysqlite_cursor_executemany__doc__
+_pysqlite_cursor_executescript__doc__
+_pysqlite_cursor_execute__doc__
+_pysqlite_cursor_fetchall__doc__
+_pysqlite_cursor_fetchmany__doc__
+_pysqlite_cursor_fetchone__doc__
+_pysqlite_cursor_setinputsizes__doc__
+_pysqlite_cursor_setoutputsize__doc__
+_pysqlite_cursor_fetchmany._keywords
+_cursor_spec
+_cursor_slots
+_cursor_methods
+_cursor_members
+_pysqlite_cursor_fetchmany._parser
+microprotocols.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_sqlite/microprotocols.o
+_pysqlite_microprotocols_init
+_pysqlite_microprotocols_add
+_pysqlite_microprotocols_adapt
+module.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_sqlite/module.o
+_pysqlite_error_name
+_module_traverse
+_module_clear
+_module_free
+_PyInit__sqlite3
+_pysqlite_adapt
+_pysqlite_complete_statement
+_module_connect
+_pysqlite_enable_callback_trace
+_pysqlite_enable_shared_cache
+_pysqlite_register_adapter
+_pysqlite_register_converter
+_module_exec
+_pysqlite_adapt__doc__
+_pysqlite_complete_statement__doc__
+_module_connect_doc
+_pysqlite_enable_callback_trace__doc__
+_pysqlite_enable_shared_cache__doc__
+_pysqlite_register_adapter__doc__
+_pysqlite_register_converter__doc__
+_error_codes
+_pysqlite_complete_statement._keywords
+_pysqlite_enable_shared_cache._keywords
+_module_methods
+_module_slots
+__sqlite3module
+_pysqlite_complete_statement._parser
+_pysqlite_enable_shared_cache._parser
+prepare_protocol.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_sqlite/prepare_protocol.o
+_pysqlite_prepare_protocol_setup_types
+_pysqlite_prepare_protocol_dealloc
+_pysqlite_prepare_protocol_init
+_pysqlite_prepare_protocol_traverse
+_type_spec
+_type_slots
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_sqlite/row.o
+_pysqlite_row_item
+_pysqlite_row_setup_types
+_pysqlite_row_dealloc
+_pysqlite_row_hash
+_pysqlite_row_richcompare
+_pysqlite_iter
+_pysqlite_row_length
+_pysqlite_row_subscript
+_pysqlite_row_new
+_row_traverse
+_row_clear
+_pysqlite_row_keys
+_pysqlite_row_keys__doc__
+_row_spec
+_row_slots
+_row_methods
+statement.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_sqlite/statement.o
+_pysqlite_statement_create
+_pysqlite_statement_setup_types
+_stmt_dealloc
+_stmt_traverse
+_stmt_spec
+_stmt_slots
+util.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_sqlite/util.o
+__pysqlite_seterror
+__pysqlite_long_as_int64
+com.aojoy.ascript.ios.-sqlite3
+WJ34MKGGVD
+p$)>lp
+com.aojoy.ascript.ios.-sqlite3
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.-sqlite3
+WJ34MKGGVD
+au&b)J
+V>ysi\
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		mYghas8P4GKsQr4f6qtlApD0AyU=
+		</data>
+		<data>
+		DjTdK1bPDHfu0Q8aq1DfVEcvGRQ=
+		</data>
+	</array>
+</dict>
+</plist>

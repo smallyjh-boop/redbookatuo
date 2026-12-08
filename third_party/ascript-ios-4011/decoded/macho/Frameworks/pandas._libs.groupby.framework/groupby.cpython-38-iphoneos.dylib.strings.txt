@@ -1,0 +1,2858 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__const
+__TEXT
+__cstring
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__const
+__DATA
+__data
+__DATA
+__common
+__DATA
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.8/pandas/_libs/groupby.cpython-38-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+h"@9i&@9(
+4h*@9H
++ih8J	
+B9HF 7
+TI#C);y
+I#C)(y
+T	#C)7y
+	#C)(y
+T	 C) y
+	 C)(y
+Lii8k	
+Ti#C)7y
+i#C)(y
+T)#C)8y
+)#C)(y
+Ti"C)6y
+TI#C)7y
+i"C)(y
+I#C)(y
+NcX nF
+NBX nB
+	qA9?M
+kki8J	
+Lkh8k	
++ji8J	
++ih8J	
++ysxJ	
+TI#C)8y
+I#C)(y
+	qA9?M
+T*pA9?
+tA9+tA9_
+T)pA9?!
+Lii8k	
++ysxJ	
+TI#C))y
+Ti#C)7y
+I#C)(y
+i#C)(y
+Lii8k	
++ysxJ	
+Lii8k	
++ysxJ	
+T)#C)(y
+Ti"C)7y
+)#C)(y
+i"C)(y
+Lii8k	
++ysxJ	
+T)#C)(y
+Ti"C)7y
+)#C)(y
+i"C)(y
+B9h. 6
++ysxJ	
+Lii8k	
++is8J	
++ih8J	
+T	 C);y
+	 C)(y
++ih8J	
+T	 C);y
+	 C)(y
++ih8J	
+T	 C);y
+	 C)(y
++ih8J	
+T	 C);y
+	 C)(y
++ih8J	
+T	 C);y
+	 C)(y
+T	#C)6y
+	#C)(y
++ih8J	
+T	 C);y
+	 C)(y
++ih8J	
+T	 C))y
+	 C)(y
++ih8J	
++yhxJ	
++yhxJ	
++yhxJ	
++yhxJ	
+T	 C);y
+	 C)(y
+T	 C);y
+	 C)(y
+T	 C);y
+	 C)(y
+T	 C);y
+	 C)(y
+T	 C)4y
+Ti#C)4y
+	 C)(y
+i#C)(y
+T	 C)4y
+Ti#C)4y
+	 C)(y
+i#C)(y
++ih8J	
+T	 C)4y
+	 C)(y
+T	#C)5y
+	#C)(y
++ih8J	
+T	 C)4y
+	 C)(y
+T	#C)5y
+	#C)(y
++ih8J	
+cX .o<
+T	 C)4y
+	 C)(y
+T	#C)5y
+	#C)(y
++ih8J	
+cNBX nB(
+T	 C)4y
+	 C)(y
+T	#C)5y
+	#C)(y
++yhxJ	
++yhxJ	
++yhxJ	
+Lii8k	
+mkj8K9
++ysxJ	
+T	 C)5y
+Ti"C):y
+	 C)(y
+i"C)(y
+Lii8k	
+mkj8K9
++ysxJ	
+T	 C)5y
+Ti"C):y
+	 C)(y
+i"C)(y
+Lii8k	
++ysxJ	
+T	 C)5y
+T)#C);y
+	 C)(y
+)#C)(y
+Lii8k	
++ysxJ	
+T	 C)5y
+T)#C);y
+	 C)(y
+)#C)(y
++yhxJ	
++yhxJ	
++yhxJ	
+T	#C))y
+	#C)(y
+T	#C))y
+T	#C))y
+T	#C))y
+	#C)(y
+	#C)(y
+	#C)(y
++ih8J	
+T	 C)3y
+	 C)(y
+)!C)4y
+)!C)(y
++ih8J	
+T	 C)3y
+	 C)(y
+T	#C)4y
+TI#C)3y
+	#C)(y
+I#C)(y
++ih8J	
+T	 C)3y
+	 C)(y
+T	#C)4y
+TI#C)3y
+	#C)(y
+I#C)(y
+Lii8k	
++ih8J	
+T	 C)3y
+	 C)(y
+T	#C)3y
+	#C)(y
++ih8J	
+T	 C)3y
+	 C)(y
+)!C)4y
+)!C)(y
++ih8J	
+T	 C)3y
+	 C)(y
+T	#C)4y
+TI#C)3y
+	#C)(y
+I#C)(y
++ih8J	
+T	 C)3y
+	 C)(y
+T	#C)4y
+TI#C)3y
+	#C)(y
+I#C)(y
++ih8J	
+T	 C)3y
+	 C)(y
+T	#C)4y
+TI#C)3y
+	#C)(y
+I#C)(y
++ih8J	
+T	 C)3y
+	 C)(y
+T	#C)4y
+TI#C)3y
+	#C)(y
+I#C)(y
++ih8J	
+T	 C)3y
+	 C)(y
+T	#C)4y
+TI#C)3y
+	#C)(y
+I#C)(y
++ih8J	
+T	 C)3y
+	 C)(y
+T	#C)9y
+Ti#C)4y
+	#C)(y
+i#C)(y
++yhxJ	
++yhxJ	
++yhxJ	
+T	#C))y
+	#C)(y
+T	#C))y
+T	#C))y
+T	#C))y
+	#C)(y
+	#C)(y
+	#C)(y
++ih8J	
++ih8J	
+)!C)4y
+)!C)(y
++ih8J	
++ih8J	
+T	 C)3y
+	 C)(y
++ih8J	
++ih8J	
+T	 C)3y
+	 C)(y
++ih8J	
++ih8J	
++ih8J	
++ih8J	
+)!C)4y
+)!C)(y
++ih8J	
++ih8J	
+T	 C)3y
+	 C)(y
++ih8J	
++ih8J	
+T	 C)3y
+	 C)(y
++ih8J	
++ih8J	
+T	 C)3y
+	 C)(y
++ih8J	
++ih8J	
+T	 C)3y
+	 C)(y
++ih8J	
++ih8J	
+T	 C)3y
+	 C)(y
++ih8J	
++ih8J	
+Ti#C)3y
+i#C)(y
++yhxJ	
++yhxJ	
++yhxJ	
+T	#C))y
+	#C)(y
+T	#C))y
+T	#C))y
+T	#C))y
+	#C)(y
+	#C)(y
+	#C)(y
+Lii8k	
++ysxJ	
++ih8J	
+Lii8k	
++ysxJ	
++ih8J	
+Lii8k	
++ysxJ	
++ih8J	
+Lii8k	
++ysxJ	
++ih8J	
+Lii8k	
++ysxJ	
++ih8J	
+Lii8k	
++ysxJ	
++ih8J	
+Lii8k	
++ysxJ	
++ih8J	
+Lii8k	
++ysxJ	
++ih8J	
+Lii8k	
++ysxJ	
++ih8J	
+Lii8k	
++ysxJ	
++ih8J	
+Lii8k	
++ysxJ	
++ih8J	
+	(7('@
++yhxJ	
++yhxJ	
++yhxJ	
+T)#C))y
+)#C)(y
+T)#C))y
+T)#C))y
+T)#C))y
+)#C)(y
+)#C)(y
+)#C)(y
+Lii8k	
++iu8J	
+T	 C)8y
+	 C)(y
+T	 C)4y
+	 C)(y
+Lii8k	
++iu8J	
+T	 C)8y
+	 C)(y
+T	 C)4y
+	 C)(y
+Lii8k	
++iu8J	
+T	 C)8y
+	 C)(y
+T	 C)4y
+	 C)(y
+Lii8k	
++iu8J	
+T	 C)8y
+	 C)(y
+T	 C)4y
+	 C)(y
+Lii8k	
++iu8J	
+T	 C)8y
+	 C)(y
+T	 C)4y
+	 C)(y
+Lii8k	
++iu8J	
+T	 C)8y
+	 C)(y
+T	 C)4y
+	 C)(y
+Lii8k	
++iu8J	
+T	 C)8y
+	 C)(y
+T	 C)4y
+	 C)(y
+Lii8k	
++iu8J	
+T	 C)8y
+	 C)(y
+T	 C)4y
+	 C)(y
+Lii8k	
++iu8J	
+T	 C)8y
+	 C)(y
+T	 C)4y
+	 C)(y
+Lii8k	
++iu8J	
+T	 C)8y
+	 C)(y
+T	 C)4y
+	 C)(y
+	(7('@
++yhxJ	
++yhxJ	
++yhxJ	
+T)#C))y
+)#C)(y
+T)#C))y
+T)#C))y
+T)#C))y
+)#C)(y
+)#C)(y
+)#C)(y
+Lii8k	
++iu8J	
+T	 C)8y
+	 C)(y
+Lii8k	
++iu8J	
+T	 C)8y
+	 C)(y
+Lii8k	
++iu8J	
+T	 C)8y
+	 C)(y
+Lii8k	
++iu8J	
+T	 C)8y
+	 C)(y
+Lii8k	
++iu8J	
+T	 C)8y
+	 C)(y
+Lii8k	
++iu8J	
+T	 C)8y
+	 C)(y
+Lii8k	
++iu8J	
+T	 C)8y
+	 C)(y
+Lii8k	
++iu8J	
+T	 C)8y
+	 C)(y
+Lii8k	
++iu8J	
+T	 C)8y
+	 C)(y
+Lii8k	
++iu8J	
+T	 C)8y
+	 C)(y
+	(7('@
++yhxJ	
++yhxJ	
++yhxJ	
+T)#C))y
+)#C)(y
+T)#C))y
+T)#C))y
+T)#C))y
+)#C)(y
+)#C)(y
+)#C)(y
+Lii8k	
++iu8J	
+TI#C)4y
+I#C)(y
+Lii8k	
++iu8J	
+TI#C)3y
+Ti#C)7y
+I#C)(y
+i#C)(y
+Lii8k	
++iu8J	
+TI#C)3y
+Ti#C)7y
+I#C)(y
+i#C)(y
+Lii8k	
++iu8J	
+Toim8O
+Toim8O
+Ti"C)7y
+i"C)(y
+Lii8k	
++iu8J	
+il8mij8
+Ti"C)4y
+i"C)(y
+Lii8k	
++iu8J	
+TI#C)3y
+Ti#C)7y
+I#C)(y
+i#C)(y
+Lii8k	
++iu8J	
+TI#C)3y
+Ti#C)7y
+I#C)(y
+i#C)(y
+Lii8k	
++iu8J	
+TI#C)3y
+Ti#C)7y
+I#C)(y
+i#C)(y
+Lii8k	
++iu8J	
+i+8 @ 
+i+8 @ 
+TI#C)3y
+Ti#C)4y
+I#C)(y
+i#C)(y
+Lii8k	
++iu8J	
+i+8 @`
+i+8 @`
+TI#C)3y
+Ti#C)4y
+I#C)(y
+i#C)(y
+	(7('@
++yhxJ	
++yhxJ	
++yhxJ	
+T)#C))y
+)#C)(y
+T)#C))y
+T)#C))y
+T)#C))y
+)#C)(y
+)#C)(y
+)#C)(y
+Lii8k	
++iu8J	
+Lii8k	
++iu8J	
+Lii8k	
++iu8J	
+Lii8k	
++iu8J	
+Lii8k	
++iu8J	
+Lii8k	
++iu8J	
+Lii8k	
++iu8J	
+Lii8k	
++iu8J	
+Lii8k	
++iu8J	
+Lii8k	
++iu8J	
+	(7('@
++yhxJ	
++yhxJ	
++yhxJ	
+T)#C))y
+)#C)(y
+T)#C))y
+T)#C))y
+T)#C))y
+)#C)(y
+)#C)(y
+)#C)(y
+Lii8k	
+!0@PGgg!gg
+ggggggggggg
+pandas._libs.groupby
+pandas/_libs/groupby.pyx
+stringsource
+__reduce__
+__name__
+__dict__
+Argument 'values' must have only one dimension
+AssertionError
+Buffer view does not expose strides
+Can only create a buffer that is contiguous in memory.
+Cannot assign to read-only memoryview
+Cannot create writable memory view from read-only memoryview
+Cannot index with type '%s'
+Each 'q' must be between 0 and 1. Got '
+Ellipsis
+Empty shape tuple for cython.array
+Expected at least %d argument%s, got %d
+Format string allocated too short, see comment in numpy.pxd
+Format string allocated too short.
+Function call with ambiguous argument types
+ImportError
+Incompatible checksums (0x%x vs (0xb068931, 0x82a3537, 0x6ae9995) = (name))
+IndexError
+Indirect dimensions not supported
+Invalid mode, expected 'c' or 'fortran', got %s
+Invalid shape in axis %d: %d.
+MemoryError
+<MemoryView of %r at 0x%x>
+<MemoryView of %r object>
+No matching signature found
+Non-native byte order not supported
+NotImplementedError
+Out of bounds on buffer access (axis %d)
+Output array must have 4 columns
+PickleError
+RuntimeError
+TypeError
+Unable to convert item to object
+ValueError
+View.MemoryView
+allocate_buffer
+asarray
+ascending
+average
+'bool_func' must be either 'any' or 'all'!
+__class__
+cline_in_traceback
+compensation
+<contiguous and direct>
+<contiguous and indirect>
+_counts
+curr_fill_idx
+defaults
+dropna
+dtype_is_object
+empty_like
+encode
+ensure_platform_int
+enumerate
+filled_vals
+first_element_set
+flag_val
+float64
+__getstate__
+got differing extents in dimension %d (got %d and %d)
+groupsort_indexer
+grp_start
+grp_sz
+higher
+idxer_slot
+__import__
+indexer
+' instead
+_int64_max
+inter_methods
+interp
+is_datetimelike
+isna_entry
+isna_prev
+itemsize <= 0 for cython.array
+kwargs
+label_indexer
+label_seen
+len(index) != len(labels)
+len_labels
+len_values
+linear
+__main__
+midpoint
+min_count
+'min_count' only used in sum and prod
+na_val
+nan_val
+ncounts
+ndarray is not C contiguous
+ndarray is not Fortran contiguous
+nearest
+__new__
+next_val
+ngroups
+no default __reduce__ due to non-trivial __cinit__
+non_na_counts
+non_na_sz
+nullable
+numpy.core.multiarray failed to import
+numpy.core.umath failed to import
+object
+offset
+oldmean
+periods
+pickle
+__pyx_PickleError
+__pyx_checksum
+__pyx_fuse_0group_quantile.<locals>.genexpr
+__pyx_fuse_1group_quantile.<locals>.genexpr
+__pyx_fuse_2group_quantile.<locals>.genexpr
+__pyx_fuse_3group_quantile.<locals>.genexpr
+__pyx_fuse_4group_quantile.<locals>.genexpr
+__pyx_fuse_5group_quantile.<locals>.genexpr
+__pyx_fuse_6group_quantile.<locals>.genexpr
+__pyx_fuse_7group_quantile.<locals>.genexpr
+__pyx_fuse_8group_quantile.<locals>.genexpr
+__pyx_fuse_9group_quantile.<locals>.genexpr
+__pyx_getbuffer
+__pyx_result
+__pyx_state
+__pyx_type
+__pyx_vtable__
+rank_1d
+__reduce_ex__
+result
+result_mask
+return
+__setstate__
+signatures
+skipna
+sort_indexer
+<strided and direct>
+<strided and direct or indirect>
+<strided and indirect>
+struct
+sub_mask
+take_2d_axis1_float64_float64
+__test__
+unable to allocate array data.
+unable to allocate shape and strides.
+unknown dtype code in numpy.pxd (%d)
+unpack
+update
+uses_mask
+__reduce_cython__
+__setstate_cython__
+memview
+format
+fortran
+itemsize
+pandas._libs.algos
+group_median_float64
+counts
+values
+labels
+float64_t
+int64_t
+group_cumprod_float64
+group_cumsum
+accum_mask
+uint8_t
+uint64_t
+float32_t
+group_shift_indexer
+group_fillna_indexer
+sorted_labels
+direction
+group_any_all
+val_test
+int8_t
+group_sum
+float complex
+double complex
+group_prod
+group_var
+double
+group_mean
+group_ohlc
+group_quantile
+interpolation
+genexpr
+int16_t
+int32_t
+uint16_t
+uint32_t
+group_last
+group_nth
+group_rank
+ties_method
+na_option
+group_max
+group_min
+group_cummin
+group_cummax
+__pyx_unpickle_Enum
+groupby
+pandas/_libs/groupby.c
+loader
+__loader__
+origin
+__file__
+parent
+__package__
+submodule_search_locations
+__path__
+Interpreter change detected - this module can only be loaded into one interpreter per process.
+Module 'groupby' has already been imported. Re-initialisation is not supported.
+builtins
+cython_runtime
+__builtins__
+getbuffer(obj, view, flags)
+init pandas._libs.groupby
+compiletime version %s of module '%.100s' does not match runtime version %s
+venv3.8-ios_12_0_iphoneos_arm64/build/lib/python3.8/site-packages/Cython/Includes/numpy/__init__.pxd
+_cython_0_29_36
+Shared Cython type %.200s is not a type object
+Shared Cython type %.200s has the wrong size, try recompiling
+cython_function_or_method
+<cyfunction %U at %p>
+unbound method %.200S() needs an argument
+%.200s() takes no arguments (%zd given)
+%.200s() takes exactly one argument (%zd given)
+Bad call flags in __Pyx_CyFunction_Call. METH_OLDARGS is no longer supported!
+%.200s() takes no keyword arguments
+__module__
+func_doc
+__doc__
+func_name
+__qualname__
+__self__
+func_dict
+func_globals
+__globals__
+func_closure
+__closure__
+func_code
+__code__
+func_defaults
+__defaults__
+__kwdefaults__
+__annotations__
+__name__ must be set to a string object
+__qualname__ must be set to a string object
+function's dictionary may not be deleted
+setting function's dictionary to a non-dict
+__defaults__ must be set to a tuple object
+__kwdefaults__ must be set to a dict object
+__annotations__ must be set to a dict object
+fused_cython_function
+Function is not fused
+Need at least one argument, 0 given.
+First argument should be of type %.200s, got %.200s.
+__signatures__
+generator
+generator already executing
+can't send non-None value to a just-started generator
+send(arg) -> send 'arg' into generator,
+return next yielded value or raise StopIteration.
+throw(typ[,val[,tb]]) -> raise exception in generator,
+return next yielded value or raise StopIteration.
+close() -> raise GeneratorExit inside generator.
+'%.50s' object has no attribute '%U'
+ while calling a Python object
+generator ignored GeneratorExit
+raise: arg 3 must be a traceback or None
+instance exception may not have a separate value
+calling %R should have returned an instance of BaseException, not %R
+raise: exception class must be a subclass of BaseException
+gi_running
+gi_yieldfrom
+object being iterated by 'yield from', or None
+gi_code
+name of the generator
+qualified name of the generator
+gi_frame
+Frame of the generator
+pandas._libs.groupby.__pyx_scope_struct____pyx_fuse_0group_quantile
+pandas._libs.groupby.__pyx_scope_struct_1_genexpr
+pandas._libs.groupby.__pyx_scope_struct_2___pyx_fuse_1group_quantile
+pandas._libs.groupby.__pyx_scope_struct_3_genexpr
+pandas._libs.groupby.__pyx_scope_struct_4___pyx_fuse_2group_quantile
+pandas._libs.groupby.__pyx_scope_struct_5_genexpr
+pandas._libs.groupby.__pyx_scope_struct_6___pyx_fuse_3group_quantile
+pandas._libs.groupby.__pyx_scope_struct_7_genexpr
+pandas._libs.groupby.__pyx_scope_struct_8___pyx_fuse_4group_quantile
+pandas._libs.groupby.__pyx_scope_struct_9_genexpr
+pandas._libs.groupby.__pyx_scope_struct_10___pyx_fuse_5group_quantile
+pandas._libs.groupby.__pyx_scope_struct_11_genexpr
+pandas._libs.groupby.__pyx_scope_struct_12___pyx_fuse_6group_quantile
+pandas._libs.groupby.__pyx_scope_struct_13_genexpr
+pandas._libs.groupby.__pyx_scope_struct_14___pyx_fuse_7group_quantile
+pandas._libs.groupby.__pyx_scope_struct_15_genexpr
+pandas._libs.groupby.__pyx_scope_struct_16___pyx_fuse_8group_quantile
+pandas._libs.groupby.__pyx_scope_struct_17_genexpr
+pandas._libs.groupby.__pyx_scope_struct_18___pyx_fuse_9group_quantile
+pandas._libs.groupby.__pyx_scope_struct_19_genexpr
+View.MemoryView.array.get_memview
+pandas._libs.groupby.array
+View.MemoryView.array.__getitem__
+'%.200s' object is not subscriptable
+cannot fit '%.200s' into an index-sized integer
+Subscript deletion not supported by %.200s
+View.MemoryView.array.__setitem__
+View.MemoryView.array.__getattr__
+__getattr__
+View.MemoryView.array.__reduce_cython__
+View.MemoryView.array.__setstate_cython__
+View.MemoryView.array.memview.__get__
+__cinit__
+View.MemoryView.array.__cinit__
+Argument '%.200s' must not be None
+at least
+at most
+exactly
+%.200s() takes %.8s %zd positional argument%.1s (%zd given)
+%.200s() keywords must be strings
+%s() got an unexpected keyword argument '%U'
+%s() got multiple values for keyword argument '%U'
+Missing type object
+Argument '%.200s' has incorrect type (expected %.200s, got %.200s)
+object of type 'NoneType' has no len()
+Expected %.16s, got %.200s
+expected bytes, NoneType found
+integer division or modulo by zero
+value too large to perform division
+Unable to initialize pickling for %s
+pandas._libs.groupby.Enum
+View.MemoryView.Enum.__reduce_cython__
+View.MemoryView.Enum.__setstate_cython__
+'NoneType' object is not subscriptable
+View.MemoryView.__pyx_unpickle_Enum__set_state
+hasattr(): attribute name must be string
+__init__
+View.MemoryView.Enum.__init__
+View.MemoryView.memoryview.get_item_pointer
+View.MemoryView.pybuffer_index
+View.MemoryView.memoryview.is_slice
+View.MemoryView.memoryview.setitem_slice_assignment
+Cannot convert %.200s to %.200s
+View.MemoryView.get_slice_from_memview
+value too large to convert to int
+an integer is required
+__int__ returned non-int (type %.200s).  The ability to return an instance of a strict subclass of int is deprecated, and may be removed in a future version of Python.
+__%.4s__ returned non-%.4s (type %.200s)
+Dimension %d is not direct
+View.MemoryView.memoryview_copy_contents
+View.MemoryView._err_extents
+View.MemoryView._err_dim
+c-string too long to convert to Python
+View.MemoryView.copy_data_to_temp
+View.MemoryView._err
+Cannot transpose memoryview with indirect dimensions
+View.MemoryView.transpose_memslice
+View.MemoryView.memoryview.setitem_slice_assign_scalar
+View.MemoryView.assert_direct_dimensions
+View.MemoryView.memoryview.setitem_indexed
+View.MemoryView.memoryview.convert_item_to_object
+'NoneType' is not iterable
+View.MemoryView.memoryview.assign_item_from_object
+pandas._libs.groupby.memoryview
+View.MemoryView.memoryview.__repr__
+View.MemoryView.memoryview.__getitem__
+View.MemoryView._unellipsify
+too many values to unpack (expected %zd)
+need more than %zd value%.1s to unpack
+'NoneType' object is not iterable
+memviewsliceobj
+View.MemoryView.memview_slice
+Index out of bounds (axis %d)
+Step may not be zero (axis %d)
+All dimensions preceding dimension %d must be indexed and not sliced
+View.MemoryView.slice_memviewslice
+local variable '%s' referenced before assignment
+View.MemoryView.memoryview_fromslice
+Acquisition count is %d (line %d)
+View.MemoryView.memoryview.__setitem__
+View.MemoryView.memoryview.__str__
+is_c_contig
+is_f_contig
+copy_fortran
+View.MemoryView.memoryview.is_c_contig
+View.MemoryView.memoryview.is_f_contig
+View.MemoryView.memoryview.copy
+Cannot copy memoryview slice with indirect dimensions (axis %d)
+View.MemoryView.array_cwrapper
+View.MemoryView.memoryview_cwrapper
+memviewslice is already initialized!
+View.MemoryView.memoryview_copy_from_slice
+View.MemoryView.memoryview.copy_fortran
+View.MemoryView.memoryview.__reduce_cython__
+View.MemoryView.memoryview.__setstate_cython__
+strides
+suboffsets
+nbytes
+View.MemoryView.memoryview.T.__get__
+View.MemoryView.memoryview_copy
+View.MemoryView.memoryview.shape.__get__
+View.MemoryView.memoryview.strides.__get__
+View.MemoryView.memoryview.suboffsets.__get__
+View.MemoryView.memoryview.ndim.__get__
+View.MemoryView.memoryview.itemsize.__get__
+View.MemoryView.memoryview.nbytes.__get__
+View.MemoryView.memoryview.size.__get__
+View.MemoryView.memoryview.__cinit__
+View.MemoryView._memoryviewslice.convert_item_to_object
+View.MemoryView._memoryviewslice.assign_item_from_object
+pandas._libs.groupby._memoryviewslice
+Internal class for passing memoryview slices to Python
+View.MemoryView._memoryviewslice.__reduce_cython__
+View.MemoryView._memoryviewslice.__setstate_cython__
+flatiter
+broadcast
+ndarray
+pandas._libs.missing
+C_NAType
+%.200s.%.200s is not a type object
+%.200s.%.200s size changed, may indicate binary incompatibility. Expected %zd from C header, got %zd from PyObject
+%s.%s size changed, may indicate binary incompatibility. Expected %zd from C header, got %zd from PyObject
+struct __pyx_obj_6pandas_5_libs_7missing_C_NAType *
+__pyx_capi__
+%.200s does not export expected C variable %.200s
+C variable %.200s.%.200s has wrong signature (expected %.500s, got %.500s)
+__pyx_fuse_0kth_smallest_c
+__pyx_t_5numpy_int8_t (__pyx_t_5numpy_int8_t *, Py_ssize_t, Py_ssize_t)
+__pyx_fuse_1kth_smallest_c
+__pyx_t_5numpy_int16_t (__pyx_t_5numpy_int16_t *, Py_ssize_t, Py_ssize_t)
+__pyx_fuse_2kth_smallest_c
+__pyx_t_5numpy_int32_t (__pyx_t_5numpy_int32_t *, Py_ssize_t, Py_ssize_t)
+__pyx_fuse_3kth_smallest_c
+__pyx_t_5numpy_int64_t (__pyx_t_5numpy_int64_t *, Py_ssize_t, Py_ssize_t)
+__pyx_fuse_4kth_smallest_c
+__pyx_t_5numpy_uint8_t (__pyx_t_5numpy_uint8_t *, Py_ssize_t, Py_ssize_t)
+__pyx_fuse_5kth_smallest_c
+__pyx_t_5numpy_uint16_t (__pyx_t_5numpy_uint16_t *, Py_ssize_t, Py_ssize_t)
+__pyx_fuse_6kth_smallest_c
+__pyx_t_5numpy_uint32_t (__pyx_t_5numpy_uint32_t *, Py_ssize_t, Py_ssize_t)
+__pyx_fuse_7kth_smallest_c
+__pyx_t_5numpy_uint64_t (__pyx_t_5numpy_uint64_t *, Py_ssize_t, Py_ssize_t)
+__pyx_fuse_8kth_smallest_c
+__pyx_t_5numpy_float32_t (__pyx_t_5numpy_float32_t *, Py_ssize_t, Py_ssize_t)
+__pyx_fuse_9kth_smallest_c
+__pyx_t_5numpy_float64_t (__pyx_t_5numpy_float64_t *, Py_ssize_t, Py_ssize_t)
+__pyx_fuse_0get_rank_nan_fill_val
+__pyx_t_5numpy_int8_t (int, __pyx_t_5numpy_int8_t, struct __pyx_fuse_0__pyx_opt_args_6pandas_5_libs_5algos_get_rank_nan_fill_val *__pyx_optional_args)
+__pyx_fuse_1get_rank_nan_fill_val
+__pyx_t_5numpy_int16_t (int, __pyx_t_5numpy_int16_t, struct __pyx_fuse_1__pyx_opt_args_6pandas_5_libs_5algos_get_rank_nan_fill_val *__pyx_optional_args)
+__pyx_fuse_2get_rank_nan_fill_val
+__pyx_t_5numpy_int32_t (int, __pyx_t_5numpy_int32_t, struct __pyx_fuse_2__pyx_opt_args_6pandas_5_libs_5algos_get_rank_nan_fill_val *__pyx_optional_args)
+__pyx_fuse_3get_rank_nan_fill_val
+__pyx_t_5numpy_int64_t (int, __pyx_t_5numpy_int64_t, struct __pyx_fuse_3__pyx_opt_args_6pandas_5_libs_5algos_get_rank_nan_fill_val *__pyx_optional_args)
+__pyx_fuse_4get_rank_nan_fill_val
+__pyx_t_5numpy_uint8_t (int, __pyx_t_5numpy_uint8_t, struct __pyx_fuse_4__pyx_opt_args_6pandas_5_libs_5algos_get_rank_nan_fill_val *__pyx_optional_args)
+__pyx_fuse_5get_rank_nan_fill_val
+__pyx_t_5numpy_uint16_t (int, __pyx_t_5numpy_uint16_t, struct __pyx_fuse_5__pyx_opt_args_6pandas_5_libs_5algos_get_rank_nan_fill_val *__pyx_optional_args)
+__pyx_fuse_6get_rank_nan_fill_val
+__pyx_t_5numpy_uint32_t (int, __pyx_t_5numpy_uint32_t, struct __pyx_fuse_6__pyx_opt_args_6pandas_5_libs_5algos_get_rank_nan_fill_val *__pyx_optional_args)
+__pyx_fuse_7get_rank_nan_fill_val
+__pyx_t_5numpy_uint64_t (int, __pyx_t_5numpy_uint64_t, struct __pyx_fuse_7__pyx_opt_args_6pandas_5_libs_5algos_get_rank_nan_fill_val *__pyx_optional_args)
+__pyx_fuse_8get_rank_nan_fill_val
+__pyx_t_5numpy_float32_t (int, __pyx_t_5numpy_float32_t, struct __pyx_fuse_8__pyx_opt_args_6pandas_5_libs_5algos_get_rank_nan_fill_val *__pyx_optional_args)
+__pyx_fuse_9get_rank_nan_fill_val
+__pyx_t_5numpy_float64_t (int, __pyx_t_5numpy_float64_t, struct __pyx_fuse_9__pyx_opt_args_6pandas_5_libs_5algos_get_rank_nan_fill_val *__pyx_optional_args)
+__pyx_fuse_10get_rank_nan_fill_val
+PyObject *(int, PyObject *, struct __pyx_fuse_10__pyx_opt_args_6pandas_5_libs_5algos_get_rank_nan_fill_val *__pyx_optional_args)
+checknull
+int (PyObject *, int __pyx_skip_dispatch, struct __pyx_opt_args_6pandas_5_libs_7missing_checknull *__pyx_optional_args)
+%.200s does not export expected C function %.200s
+C function %.200s.%.200s has wrong signature (expected %.500s, got %.500s)
+collections.abc
+Cython module failed to register with collections.abc module
+backports_abc
+if _cython_generator_type is not None:
+    try: Generator = _module.Generator
+    except AttributeError: pass
+    else: Generator.register(_cython_generator_type)
+if _cython_coroutine_type is not None:
+    try: Coroutine = _module.Coroutine
+    except AttributeError: pass
+    else: Coroutine.register(_cython_coroutine_type)
+_cython_coroutine_type
+_cython_generator_type
+_module
+Cython module failed to patch module with custom type
+numpy.import_array
+numpy.core._multiarray_umath
+_ARRAY_API
+_ARRAY_API not found
+_ARRAY_API is not PyCapsule object
+_ARRAY_API is NULL pointer
+module compiled against ABI version 0x%x but this version of numpy is 0x%x
+module compiled against API version 0x%x but this version of numpy is 0x%x
+FATAL: module compiled as unknown endian
+FATAL: module compiled as little endian, but detected different endianness at runtime
+cannot import name %S
+name '%U' is not defined
+NULL result without error in PyObject_Call
+pandas._libs.groupby.group_median_float64
+Buffer has wrong number of dimensions (expected %d, got %d)
+Item size of buffer (%zd byte%s) does not match size of '%s' (%zd byte%s)
+buffer dtype
+Big-endian buffer not supported on little-endian compiler
+Buffer acquisition: Expected '{' after 'T'
+Buffer dtype mismatch, expected %s%s%s but got %s
+Buffer dtype mismatch, expected '%s' but got %s in '%s.%s'
+'bool'
+'char'
+'signed char'
+'unsigned char'
+'short'
+'unsigned short'
+'unsigned int'
+'long'
+'unsigned long'
+'long long'
+'unsigned long long'
+'complex float'
+'float'
+'complex double'
+'double'
+'complex long double'
+'long double'
+a struct
+Python object
+a pointer
+a string
+unparseable format string
+Expected a dimension of size %zu, got %zu
+Expected %d dimensions, got %d
+Buffer dtype mismatch; next field is at offset %zd but %zd expected
+Python does not define a standard format string size for long double ('g')..
+Unexpected format string character: '%c'
+Cannot handle repeated arrays in format string
+Expected a dimension of size %zu, got %d
+Expected a comma in format string, got '%c'
+Expected %d dimension(s), got %d
+Unexpected end of format string, expected ')'
+Does not understand character buffer dtype format string ('%c')
+intp_t
+Buffer acquisition failed on assignment; and then reacquiring the old buffer failed too!
+pandas._libs.groupby.group_cumprod_float64
+Item size of buffer (%zu byte%s) does not match size of '%s' (%zu byte%s)
+Buffer is not indirectly contiguous in dimension %d.
+Buffer and memoryview are not contiguous in the same dimension.
+C-contiguous buffer is not contiguous in dimension %d
+C-contiguous buffer is not indirect in dimension %d
+Buffer exposes suboffsets but no strides
+Buffer not compatible with direct access in dimension %d.
+Buffer is not indirectly accessible in dimension %d.
+Buffer not C contiguous.
+const float64_t
+const intp_t
+__pyx_fuse_0group_cumsum
+pandas._libs.groupby.group_cumsum
+const uint8_t
+pandas._libs.groupby.__defaults__
+value too large to convert to npy_uint8
+can't convert negative value to npy_uint8
+__pyx_fuse_1group_cumsum
+__pyx_fuse_2group_cumsum
+__pyx_fuse_3group_cumsum
+__pyx_fused_cpdef
+pandas._libs.groupby.__pyx_fused_cpdef
+only single character unicode strings can be converted to Py_UCS4, got length %zd
+ord() expected string of length 1, but %.200s found
+ord() expected a character, but string of length %zd found
+dictionary changed size during iteration
+pandas._libs.groupby.group_shift_indexer
+pandas._libs.groupby.group_fillna_indexer
+pandas._libs.groupby.group_any_all
+const int8_t
+__pyx_fuse_0group_sum
+pandas._libs.groupby.group_sum
+__pyx_fuse_1group_sum
+__pyx_fuse_2group_sum
+__pyx_fuse_3group_sum
+__pyx_fuse_4group_sum
+__pyx_fuse_5group_sum
+can't convert negative value to npy_uint64
+__pyx_fuse_6group_sum
+__pyx_fuse_0group_prod
+pandas._libs.groupby.group_prod
+__pyx_fuse_1group_prod
+__pyx_fuse_2group_prod
+__pyx_fuse_3group_prod
+__pyx_fuse_0group_var
+pandas._libs.groupby.group_var
+__pyx_fuse_1group_var
+__pyx_fuse_0group_mean
+pandas._libs.groupby.group_mean
+__pyx_fuse_1group_mean
+__pyx_fuse_2group_mean
+__pyx_fuse_3group_mean
+__pyx_fuse_0group_ohlc
+pandas._libs.groupby.group_ohlc
+__pyx_fuse_1group_ohlc
+__pyx_fuse_2group_ohlc
+__pyx_fuse_3group_ohlc
+__pyx_fuse_0group_quantile
+pandas._libs.groupby.group_quantile
+pandas._libs.groupby.group_quantile.genexpr
+free variable '%s' referenced before assignment in enclosing scope
+join() result is too long for a Python string
+value too large to convert to enum __pyx_t_6pandas_5_libs_7groupby_InterpolationEnumType
+can't convert negative value to enum __pyx_t_6pandas_5_libs_7groupby_InterpolationEnumType
+__pyx_fuse_1group_quantile
+__pyx_fuse_2group_quantile
+__pyx_fuse_3group_quantile
+__pyx_fuse_4group_quantile
+__pyx_fuse_5group_quantile
+__pyx_fuse_6group_quantile
+__pyx_fuse_7group_quantile
+__pyx_fuse_8group_quantile
+__pyx_fuse_9group_quantile
+__pyx_fuse_0group_last
+pandas._libs.groupby.group_last
+value too large to convert to npy_int8
+__pyx_fuse_1group_last
+value too large to convert to npy_int16
+__pyx_fuse_2group_last
+value too large to convert to npy_int32
+__pyx_fuse_3group_last
+__pyx_fuse_4group_last
+__pyx_fuse_5group_last
+value too large to convert to npy_uint16
+can't convert negative value to npy_uint16
+__pyx_fuse_6group_last
+value too large to convert to npy_uint32
+can't convert negative value to npy_uint32
+__pyx_fuse_7group_last
+__pyx_fuse_8group_last
+__pyx_fuse_9group_last
+__pyx_fuse_10group_last
+__pyx_fuse_0group_nth
+pandas._libs.groupby.group_nth
+__pyx_fuse_1group_nth
+__pyx_fuse_2group_nth
+__pyx_fuse_3group_nth
+__pyx_fuse_4group_nth
+__pyx_fuse_5group_nth
+__pyx_fuse_6group_nth
+__pyx_fuse_7group_nth
+__pyx_fuse_8group_nth
+__pyx_fuse_9group_nth
+__pyx_fuse_10group_nth
+__pyx_fuse_0group_rank
+pandas._libs.groupby.group_rank
+__pyx_fuse_1group_rank
+__pyx_fuse_2group_rank
+__pyx_fuse_3group_rank
+__pyx_fuse_4group_rank
+__pyx_fuse_5group_rank
+__pyx_fuse_6group_rank
+__pyx_fuse_7group_rank
+__pyx_fuse_8group_rank
+__pyx_fuse_9group_rank
+__pyx_fuse_10group_rank
+__pyx_fuse_0group_max
+pandas._libs.groupby.group_max
+pandas._libs.groupby.group_min_max
+__pyx_fuse_1group_max
+__pyx_fuse_2group_max
+__pyx_fuse_3group_max
+__pyx_fuse_4group_max
+__pyx_fuse_5group_max
+__pyx_fuse_6group_max
+__pyx_fuse_7group_max
+__pyx_fuse_8group_max
+__pyx_fuse_9group_max
+__pyx_fuse_0group_min
+pandas._libs.groupby.group_min
+__pyx_fuse_1group_min
+__pyx_fuse_2group_min
+__pyx_fuse_3group_min
+__pyx_fuse_4group_min
+__pyx_fuse_5group_min
+__pyx_fuse_6group_min
+__pyx_fuse_7group_min
+__pyx_fuse_8group_min
+__pyx_fuse_9group_min
+__pyx_fuse_0group_cummin
+pandas._libs.groupby.group_cummin
+seen_na
+pandas._libs.groupby.group_cummin_max
+__pyx_fuse_1group_cummin
+__pyx_fuse_2group_cummin
+__pyx_fuse_3group_cummin
+__pyx_fuse_4group_cummin
+__pyx_fuse_5group_cummin
+__pyx_fuse_6group_cummin
+__pyx_fuse_7group_cummin
+__pyx_fuse_8group_cummin
+__pyx_fuse_9group_cummin
+__pyx_fuse_0group_cummax
+pandas._libs.groupby.group_cummax
+__pyx_fuse_1group_cummax
+__pyx_fuse_2group_cummax
+__pyx_fuse_3group_cummax
+__pyx_fuse_4group_cummax
+__pyx_fuse_5group_cummax
+__pyx_fuse_6group_cummax
+__pyx_fuse_7group_cummax
+__pyx_fuse_8group_cummax
+__pyx_fuse_9group_cummax
+PyObject_GetBuffer: view==NULL argument is obsolete
+View.MemoryView.array.__getbuffer__
+View.MemoryView.memoryview.__getbuffer__
+View.MemoryView.__pyx_unpickle_Enum
+%s (%s:%d)
+    Only aggregates on axis=0
+    Cumulative product of columns of `values`, in row groups `labels`.
+    Parameters
+    ----------
+    out : np.ndarray[np.float64, ndim=2]
+        Array to store cumprod in.
+    values : np.ndarray[np.float64, ndim=2]
+        Values to take cumprod of.
+    labels : np.ndarray[np.intp]
+        Labels to group by.
+    ngroups : int
+        Number of groups, larger than all entries of `labels`.
+    is_datetimelike : bool
+        Always false, `values` is never datetime-like.
+    skipna : bool
+        If true, ignore nans in `values`.
+    Notes
+    -----
+    This method modifies the `out` parameter, rather than returning an object.
+    Cumulative sum of columns of `values`, in row groups `labels`.
+    Parameters
+    ----------
+    out : np.ndarray[ndim=2]
+        Array to store cumsum in.
+    values : np.ndarray[ndim=2]
+        Values to take cumsum of.
+    labels : np.ndarray[np.intp]
+        Labels to group by.
+    ngroups : int
+        Number of groups, larger than all entries of `labels`.
+    is_datetimelike : bool
+        True if `values` contains datetime-like entries.
+    skipna : bool
+        If true, ignore nans in `values`.
+    mask: np.ndarray[uint8], optional
+        Mask of values
+    result_mask: np.ndarray[int8], optional
+        Mask of out array
+    Notes
+    -----
+    This method modifies the `out` parameter, rather than returning an object.
+    Indexes how to fill values forwards or backwards within a group.
+    Parameters
+    ----------
+    out : np.ndarray[np.intp]
+        Values into which this method will write its results.
+    labels : np.ndarray[np.intp]
+        Array containing unique label for each group, with its ordering
+        matching up to the corresponding record in `values`.
+    sorted_labels : np.ndarray[np.intp]
+        obtained by `np.argsort(labels, kind="mergesort")`; reversed if
+        direction == "bfill"
+    values : np.ndarray[np.uint8]
+        Containing the truth value of each element.
+    mask : np.ndarray[np.uint8]
+        Indicating whether a value is na or not.
+    direction : {'ffill', 'bfill'}
+        Direction for fill to be applied (forwards or backwards, respectively)
+    limit : Consecutive values to fill before stopping, or -1 for no limit
+    dropna : Flag to indicate if NaN groups should return all NaN values
+    Notes
+    -----
+    This method modifies the `out` parameter rather than returning an object
+    Aggregated boolean values to show truthfulness of group elements. If the
+    input is a nullable type (nullable=True), the result will be computed
+    using Kleene logic.
+    Parameters
+    ----------
+    out : np.ndarray[np.int8]
+        Values into which this method will write its results.
+    labels : np.ndarray[np.intp]
+        Array containing unique label for each group, with its
+        ordering matching up to the corresponding record in `values`
+    values : np.ndarray[np.int8]
+        Containing the truth value of each element.
+    mask : np.ndarray[np.uint8]
+        Indicating whether a value is na or not.
+    val_test : {'any', 'all'}
+        String object dictating whether to use any or all truth testing
+    skipna : bool
+        Flag to ignore nan values during truth testing
+    nullable : bool
+        Whether or not the input is a nullable type. If True, the
+        result will be computed using Kleene logic
+    Notes
+    -----
+    This method modifies the `out` parameter rather than returning an object.
+    The returned values will either be 0, 1 (False or True, respectively), or
+    -1 to signify a masked position in the case of a nullable input.
+    Only aggregates on axis=0 using Kahan summation
+    Only aggregates on axis=0
+    Compute the mean per label given a label assignment for each value.
+    NaN values are ignored.
+    Parameters
+    ----------
+    out : np.ndarray[floating]
+        Values into which this method will write its results.
+    counts : np.ndarray[int64]
+        A zeroed array of the same shape as labels,
+        populated by group sizes during algorithm.
+    values : np.ndarray[floating]
+        2-d array of the values to find the mean of.
+    labels : np.ndarray[np.intp]
+        Array containing unique label for each group, with its
+        ordering matching up to the corresponding record in `values`.
+    min_count : Py_ssize_t
+        Only used in sum and prod. Always -1.
+    is_datetimelike : bool
+        True if `values` contains datetime-like entries.
+    mask : ndarray[bool, ndim=2], optional
+        Not used.
+    result_mask : ndarray[bool, ndim=2], optional
+        Not used.
+    Notes
+    -----
+    This method modifies the `out` parameter rather than returning an object.
+    `counts` is modified to hold group sizes
+    Only aggregates on axis=0
+    Calculate the quantile per group.
+    Parameters
+    ----------
+    out : np.ndarray[np.float64, ndim=2]
+        Array of aggregated values that will be written to.
+    values : np.ndarray
+        Array containing the values to apply the function against.
+    labels : ndarray[np.intp]
+        Array containing the unique group labels.
+    sort_indexer : ndarray[np.intp]
+        Indices describing sort order by values and labels.
+    qs : ndarray[float64_t]
+        The quantile values to search for.
+    interpolation : {'linear', 'lower', 'highest', 'nearest', 'midpoint'}
+    Notes
+    -----
+    Rather than explicitly returning a value, this function modifies the
+    provided `out` parameter.
+    Only aggregates on axis=0
+    Only aggregates on axis=0
+    Provides the rank of values within each group.
+    Parameters
+    ----------
+    out : np.ndarray[np.float64, ndim=2]
+        Values to which this method will write its results.
+    values : np.ndarray of numeric_object_t values to be ranked
+    labels : np.ndarray[np.intp]
+        Array containing unique label for each group, with its ordering
+        matching up to the corresponding record in `values`
+    ngroups : int
+        This parameter is not used, is needed to match signatures of other
+        groupby functions.
+    is_datetimelike : bool
+        True if `values` contains datetime-like entries.
+    ties_method : {'average', 'min', 'max', 'first', 'dense'}, default 'average'
+        * average: average rank of group
+        * min: lowest rank in group
+        * max: highest rank in group
+        * first: ranks assigned in order they appear in the array
+        * dense: like 'min', but rank always increases by 1 between groups
+    ascending : bool, default True
+        False for ranks by high (1) to low (N)
+        na_option : {'keep', 'top', 'bottom'}, default 'keep'
+    pct : bool, default False
+        Compute percentage rank of data within each group
+    na_option : {'keep', 'top', 'bottom'}, default 'keep'
+        * keep: leave NA values where they are
+        * top: smallest rank if ascending
+        * bottom: smallest rank if descending
+    mask : np.ndarray[bool] or None, default None
+    Notes
+    -----
+    This method modifies the `out` parameter rather than returning an object
+See group_min_max.__doc__
+See group_min_max.__doc__
+See group_cummin_max.__doc__
+See group_cummin_max.__doc__
+ARCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCR0
+RFpHSBSBSBSBSBRCSBSBRCRCRCRCRCRCSBSBSBSHp
+pHRASASAp p p
+RITATARAp0p
+p0TARBRBRFRHUARBRFp
+p0TARBRBRBRBRBRFRCRCRCRCRCRCRCRCRHSARBRFR0
+9RASASASASASASASBRASASASASASASASASASASASASASASASBRBRBRASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASBSATATATATATATATATATATATATATATATAUAVAVAVIWAWAWAWAWAWAWAWAWAWAWAWAWAWAWAWAWAWAWAWAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAXAYAYAYAYAYAYAYAYAYAYAYAZAZAZAZAZAZAZAZAZAZAZA
+p p p0RDSBp
+p0RESAp
+p pXRDp8p
+>@_PyBaseObject_Type
+@_PyByteArray_Type
+@_PyBytes_Type
+@_PyCFunction_Type
+@_PyCapsule_Type
+@_PyComplex_Type
+@_PyCoro_Type
+@_PyExc_AssertionError
+@_PyExc_AttributeError
+@_PyExc_BufferError
+@_PyExc_DeprecationWarning
+@_PyExc_Exception
+@_PyExc_GeneratorExit
+@_PyExc_ImportError
+@_PyExc_IndexError
+@_PyExc_KeyError
+@_PyExc_NameError
+@_PyExc_NotImplementedError
+@_PyExc_OverflowError
+@_PyExc_RuntimeError
+@_PyExc_RuntimeWarning
+@_PyExc_StopIteration
+@_PyExc_SystemError
+@_PyExc_TypeError
+@_PyExc_UnboundLocalError
+@_PyExc_ValueError
+@_PyExc_ZeroDivisionError
+@_PyFloat_Type
+@_PyFrame_Type
+@_PyFunction_Type
+@_PyGen_Type
+@_PyList_Type
+@_PyLong_Type
+@_PyMethodDescr_Type
+@_PyMethod_Type
+@_PyObject_GenericGetAttr
+@_PyObject_SelfIter
+@_PySlice_Type
+@_PyTraceBack_Type
+@_PyTuple_Type
+@_PyType_Type
+@_PyUnicode_Type
+@_Py_OptimizeFlag
+@__Py_CheckRecursionLimit
+@__Py_FalseStruct
+@__Py_NoneStruct
+@__Py_TrueStruct
+@__Py_tracemalloc_config
+@___stack_chk_guard
+@dyld_stub_binder
+>@_PyArg_UnpackTuple
+>@_PyBuffer_Release
+>@_PyBytes_FromString
+>@_PyBytes_FromStringAndSize
+>@_PyCFunction_NewEx
+>@_PyCapsule_GetName
+>@_PyCapsule_GetPointer
+>@_PyCapsule_IsValid
+>@_PyCapsule_New
+>@_PyCode_New
+>@_PyCode_NewEmpty
+>@_PyComplex_AsCComplex
+>@_PyComplex_FromDoubles
+>@_PyDict_Contains
+>@_PyDict_DelItem
+>@_PyDict_GetItemString
+>@_PyDict_GetItemWithError
+>@_PyDict_New
+>@_PyDict_Next
+>@_PyDict_SetItem
+>@_PyDict_SetItemString
+>@_PyDict_Size
+>@_PyErr_Clear
+>@_PyErr_ExceptionMatches
+>@_PyErr_Fetch
+>@_PyErr_Format
+>@_PyErr_GivenExceptionMatches
+>@_PyErr_NoMemory
+>@_PyErr_NormalizeException
+>@_PyErr_Occurred
+>@_PyErr_Restore
+>@_PyErr_SetNone
+>@_PyErr_SetObject
+>@_PyErr_SetString
+>@_PyErr_WarnEx
+>@_PyErr_WarnFormat
+>@_PyErr_WriteUnraisable
+>@_PyEval_EvalCodeEx
+>@_PyEval_EvalFrameEx
+>@_PyEval_RestoreThread
+>@_PyEval_SaveThread
+>@_PyException_SetTraceback
+>@_PyFloat_AsDouble
+>@_PyFloat_FromDouble
+>@_PyFrame_New
+>@_PyGILState_Ensure
+>@_PyGILState_Release
+>@_PyImport_AddModule
+>@_PyImport_GetModuleDict
+>@_PyImport_ImportModule
+>@_PyImport_ImportModuleLevelObject
+>@_PyInterpreterState_GetID
+>@_PyList_Append
+>@_PyList_AsTuple
+>@_PyList_New
+>@_PyLong_AsLong
+>@_PyLong_AsSsize_t
+>@_PyLong_AsUnsignedLong
+>@_PyLong_FromLong
+>@_PyLong_FromSsize_t
+>@_PyLong_FromUnsignedLong
+>@_PyMem_Free
+>@_PyMem_Malloc
+>@_PyMem_Realloc
+>@_PyMethod_New
+>@_PyModuleDef_Init
+>@_PyModule_GetDict
+>@_PyModule_GetName
+>@_PyModule_NewObject
+>@_PyNumber_Add
+>@_PyNumber_InPlaceAdd
+>@_PyNumber_InPlaceMultiply
+>@_PyNumber_Index
+>@_PyNumber_Multiply
+>@_PyNumber_Remainder
+>@_PyOS_snprintf
+>@_PyObject_Call
+>@_PyObject_CallFinalizerFromDealloc
+>@_PyObject_CallFunctionObjArgs
+>@_PyObject_CallObject
+>@_PyObject_ClearWeakRefs
+>@_PyObject_Format
+>@_PyObject_Free
+>@_PyObject_GC_Del
+>@_PyObject_GC_Track
+>@_PyObject_GC_UnTrack
+>@_PyObject_GenericGetAttr
+>@_PyObject_GetAttr
+>@_PyObject_GetAttrString
+>@_PyObject_GetBuffer
+>@_PyObject_GetItem
+>@_PyObject_GetIter
+>@_PyObject_Hash
+>@_PyObject_IsInstance
+	>@_PyObject_IsSubclass
+	>@_PyObject_IsTrue
+	>@_PyObject_Malloc
+	>@_PyObject_Not
+	>@_PyObject_RichCompare
+	>@_PyObject_RichCompareBool
+	>@_PyObject_SetAttr
+	>@_PyObject_SetAttrString
+	>@_PyObject_SetItem
+	>@_PyObject_Size
+	>@_PyObject_Str
+	>@_PyRun_StringFlags
+	>@_PySequence_Contains
+	>@_PySequence_Tuple
+	>@_PySlice_New
+	>@_PyThreadState_Get
+>@_PyThread_allocate_lock
+>@_PyThread_free_lock
+>@_PyTraceBack_Here
+>@_PyTuple_GetItem
+>@_PyTuple_GetSlice
+>@_PyTuple_New
+>@_PyTuple_Pack
+>@_PyType_GetFlags
+>@_PyType_IsSubtype
+>@_PyType_Modified
+>@_PyType_Ready
+>@_PyUnicode_AsUTF8
+>@_PyUnicode_Compare
+>@_PyUnicode_Decode
+>@_PyUnicode_DecodeASCII
+>@_PyUnicode_Format
+>@_PyUnicode_FromFormat
+>@_PyUnicode_FromString
+>@_PyUnicode_FromStringAndSize
+>@_PyUnicode_InternFromString
+>@_PyUnicode_Join
+>@_PyUnicode_New
+>@_Py_FatalError
+>@_Py_GetVersion
+>@__PyDict_GetItem_KnownHash
+>@__PyDict_NewPresized
+>@__PyGen_Send
+>@__PyList_Extend
+>@__PyObject_CallFunction_SizeT
+>@__PyObject_GC_New
+>@__PyObject_GenericGetAttrWithDict
+>@__PyObject_GetDictPtr
+>@__PyThreadState_UncheckedGet
+>@__PyTraceMalloc_NewReference
+>@__PyType_Lookup
+>@__PyUnicode_FastCopyCharacters
+>@__PyUnicode_Ready
+>@__Py_CheckRecursiveCall
+>@__Py_Dealloc
+@___stack_chk_fail
+@_bzero
+@_fmod
+@_free
+@_malloc
+@_memcmp
+@_memcpy
+@_memmove
+@_memset
+@_memset_pattern16
+@_strlen
+@_vsnprintf
+PyInit_groupby
+	__pyx_module_is_main_pandas___libs__groupby
+char_to_string
+_PyInit_groupby
+___pyx_module_is_main_pandas___libs__groupby
+_char_to_string
+_PyArg_UnpackTuple
+_PyBaseObject_Type
+_PyBuffer_Release
+_PyByteArray_Type
+_PyBytes_FromString
+_PyBytes_FromStringAndSize
+_PyBytes_Type
+_PyCFunction_NewEx
+_PyCFunction_Type
+_PyCapsule_GetName
+_PyCapsule_GetPointer
+_PyCapsule_IsValid
+_PyCapsule_New
+_PyCapsule_Type
+_PyCode_New
+_PyCode_NewEmpty
+_PyComplex_AsCComplex
+_PyComplex_FromDoubles
+_PyComplex_Type
+_PyCoro_Type
+_PyDict_Contains
+_PyDict_DelItem
+_PyDict_GetItemString
+_PyDict_GetItemWithError
+_PyDict_New
+_PyDict_Next
+_PyDict_SetItem
+_PyDict_SetItemString
+_PyDict_Size
+_PyErr_Clear
+_PyErr_ExceptionMatches
+_PyErr_Fetch
+_PyErr_Format
+_PyErr_GivenExceptionMatches
+_PyErr_NoMemory
+_PyErr_NormalizeException
+_PyErr_Occurred
+_PyErr_Restore
+_PyErr_SetNone
+_PyErr_SetObject
+_PyErr_SetString
+_PyErr_WarnEx
+_PyErr_WarnFormat
+_PyErr_WriteUnraisable
+_PyEval_EvalCodeEx
+_PyEval_EvalFrameEx
+_PyEval_RestoreThread
+_PyEval_SaveThread
+_PyExc_AssertionError
+_PyExc_AttributeError
+_PyExc_BufferError
+_PyExc_DeprecationWarning
+_PyExc_Exception
+_PyExc_GeneratorExit
+_PyExc_ImportError
+_PyExc_IndexError
+_PyExc_KeyError
+_PyExc_NameError
+_PyExc_NotImplementedError
+_PyExc_OverflowError
+_PyExc_RuntimeError
+_PyExc_RuntimeWarning
+_PyExc_StopIteration
+_PyExc_SystemError
+_PyExc_TypeError
+_PyExc_UnboundLocalError
+_PyExc_ValueError
+_PyExc_ZeroDivisionError
+_PyException_SetTraceback
+_PyFloat_AsDouble
+_PyFloat_FromDouble
+_PyFloat_Type
+_PyFrame_New
+_PyFrame_Type
+_PyFunction_Type
+_PyGILState_Ensure
+_PyGILState_Release
+_PyGen_Type
+_PyImport_AddModule
+_PyImport_GetModuleDict
+_PyImport_ImportModule
+_PyImport_ImportModuleLevelObject
+_PyInterpreterState_GetID
+_PyList_Append
+_PyList_AsTuple
+_PyList_New
+_PyList_Type
+_PyLong_AsLong
+_PyLong_AsSsize_t
+_PyLong_AsUnsignedLong
+_PyLong_FromLong
+_PyLong_FromSsize_t
+_PyLong_FromUnsignedLong
+_PyLong_Type
+_PyMem_Free
+_PyMem_Malloc
+_PyMem_Realloc
+_PyMethodDescr_Type
+_PyMethod_New
+_PyMethod_Type
+_PyModuleDef_Init
+_PyModule_GetDict
+_PyModule_GetName
+_PyModule_NewObject
+_PyNumber_Add
+_PyNumber_InPlaceAdd
+_PyNumber_InPlaceMultiply
+_PyNumber_Index
+_PyNumber_Multiply
+_PyNumber_Remainder
+_PyOS_snprintf
+_PyObject_Call
+_PyObject_CallFinalizerFromDealloc
+_PyObject_CallFunctionObjArgs
+_PyObject_CallObject
+_PyObject_ClearWeakRefs
+_PyObject_Format
+_PyObject_Free
+_PyObject_GC_Del
+_PyObject_GC_Track
+_PyObject_GC_UnTrack
+_PyObject_GenericGetAttr
+_PyObject_GetAttr
+_PyObject_GetAttrString
+_PyObject_GetBuffer
+_PyObject_GetItem
+_PyObject_GetIter
+_PyObject_Hash
+_PyObject_IsInstance
+_PyObject_IsSubclass
+_PyObject_IsTrue
+_PyObject_Malloc
+_PyObject_Not
+_PyObject_RichCompare
+_PyObject_RichCompareBool
+_PyObject_SelfIter
+_PyObject_SetAttr
+_PyObject_SetAttrString
+_PyObject_SetItem
+_PyObject_Size
+_PyObject_Str
+_PyRun_StringFlags
+_PySequence_Contains
+_PySequence_Tuple
+_PySlice_New
+_PySlice_Type
+_PyThreadState_Get
+_PyThread_allocate_lock
+_PyThread_free_lock
+_PyTraceBack_Here
+_PyTraceBack_Type
+_PyTuple_GetItem
+_PyTuple_GetSlice
+_PyTuple_New
+_PyTuple_Pack
+_PyTuple_Type
+_PyType_GetFlags
+_PyType_IsSubtype
+_PyType_Modified
+_PyType_Ready
+_PyType_Type
+_PyUnicode_AsUTF8
+_PyUnicode_Compare
+_PyUnicode_Decode
+_PyUnicode_DecodeASCII
+_PyUnicode_Format
+_PyUnicode_FromFormat
+_PyUnicode_FromString
+_PyUnicode_FromStringAndSize
+_PyUnicode_InternFromString
+_PyUnicode_Join
+_PyUnicode_New
+_PyUnicode_Type
+_Py_FatalError
+_Py_GetVersion
+_Py_OptimizeFlag
+__PyDict_GetItem_KnownHash
+__PyDict_NewPresized
+__PyGen_Send
+__PyList_Extend
+__PyObject_CallFunction_SizeT
+__PyObject_GC_New
+__PyObject_GenericGetAttrWithDict
+__PyObject_GetDictPtr
+__PyThreadState_UncheckedGet
+__PyTraceMalloc_NewReference
+__PyType_Lookup
+__PyUnicode_FastCopyCharacters
+__PyUnicode_Ready
+__Py_CheckRecursionLimit
+__Py_CheckRecursiveCall
+__Py_Dealloc
+__Py_FalseStruct
+__Py_NoneStruct
+__Py_TrueStruct
+__Py_tracemalloc_config
+___stack_chk_fail
+___stack_chk_guard
+_bzero
+_malloc
+_memcmp
+_memcpy
+_memmove
+_memset
+_memset_pattern16
+_strlen
+_vsnprintf
+dyld_stub_binder
+___pyx_pymod_create
+___pyx_pymod_exec_groupby
+___Pyx_InitCachedBuiltins
+___Pyx_InitCachedConstants
+___Pyx_modinit_type_init_code
+___Pyx_modinit_type_import_code
+___Pyx_modinit_variable_import_code
+___Pyx_modinit_function_import_code
+___Pyx_patch_abc
+___Pyx_Import
+___pyx_f_5numpy_import_array
+___Pyx_ImportFrom
+___Pyx_GetBuiltinName
+___Pyx__GetModuleGlobalName
+___Pyx_PyObject_CallOneArg
+___pyx_FusedFunction_New
+___Pyx_CyFunction_InitDefaults
+___pyx_pf_6pandas_5_libs_7groupby_290__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_292__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_294__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_296__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_312__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_314__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_316__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_318__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_320__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_322__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_324__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_334__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_336__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_338__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_340__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_346__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_348__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_358__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_360__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_362__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_364__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_374__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_376__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_378__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_380__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_404__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_406__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_408__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_410__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_412__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_414__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_416__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_418__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_420__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_422__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_424__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_448__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_450__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_452__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_454__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_456__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_458__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_460__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_462__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_464__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_466__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_468__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_492__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_494__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_496__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_498__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_500__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_502__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_504__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_506__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_508__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_510__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_512__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_534__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_536__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_538__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_540__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_542__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_544__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_546__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_548__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_550__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_552__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_574__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_576__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_578__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_580__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_582__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_584__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_586__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_588__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_590__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_592__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_614__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_616__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_618__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_620__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_622__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_624__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_626__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_628__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_630__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_632__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_654__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_656__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_658__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_660__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_662__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_664__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_666__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_668__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_670__defaults__
+___pyx_pf_6pandas_5_libs_7groupby_672__defaults__
+___pyx_array_getbuffer
+___Pyx_PyObject_Call
+___pyx_memoryview_getbuffer
+___Pyx_XDEC_MEMVIEW
+___Pyx_AddTraceback
+___Pyx_FetchCommonType
+___Pyx_CyFunction_dealloc
+___Pyx_CyFunction_repr
+___Pyx_CyFunction_CallAsMethod
+___Pyx_CyFunction_traverse
+___Pyx_CyFunction_clear
+___Pyx_CyFunction_descr_get
+___Pyx_CyFunction_CallMethod
+___Pyx_CyFunction_reduce
+___Pyx_CyFunction_get_doc
+___Pyx_CyFunction_set_doc
+___Pyx_CyFunction_get_name
+___Pyx_CyFunction_set_name
+___Pyx_CyFunction_get_qualname
+___Pyx_CyFunction_set_qualname
+___Pyx_CyFunction_get_self
+___Pyx_CyFunction_get_dict
+___Pyx_CyFunction_set_dict
+___Pyx_CyFunction_get_globals
+___Pyx_CyFunction_get_closure
+___Pyx_CyFunction_get_code
+___Pyx_CyFunction_get_defaults
+___Pyx_CyFunction_set_defaults
+___Pyx_CyFunction_get_kwdefaults
+___Pyx_CyFunction_set_kwdefaults
+___Pyx_CyFunction_get_annotations
+___Pyx_CyFunction_set_annotations
+___Pyx_CyFunction_init_defaults
+___pyx_FusedFunction_dealloc
+___pyx_FusedFunction_call
+___pyx_FusedFunction_traverse
+___pyx_FusedFunction_clear
+___pyx_FusedFunction_descr_get
+___pyx_FusedFunction_getitem
+___Pyx_Coroutine_dealloc
+___Pyx_Coroutine_traverse
+___Pyx_Generator_Next
+___Pyx_Coroutine_del
+___Pyx_Coroutine_clear
+___Pyx_Coroutine_FinishDelegation
+___Pyx_Coroutine_SendEx
+___Pyx_PyErr_GivenExceptionMatches
+___Pyx_ErrRestoreInState
+___Pyx_inner_PyErr_GivenExceptionMatches2
+___Pyx_PyErr_GivenExceptionMatchesTuple
+___Pyx_Coroutine_Send
+___Pyx_Coroutine_Throw
+___Pyx_Coroutine_Close_Method
+___Pyx_PyObject_Call2Args
+___Pyx_PyFunction_FastCallDict
+___Pyx_PyCFunction_FastCall
+___Pyx__Coroutine_Throw
+___Pyx_Coroutine_CloseIter
+___Pyx_Raise
+___Pyx_Coroutine_Close
+___Pyx_Coroutine_get_name
+___Pyx_Coroutine_set_name
+___Pyx_Coroutine_get_qualname
+___Pyx_Coroutine_set_qualname
+___Pyx_Coroutine_get_frame
+___pyx_array_get_memview
+___Pyx_SetVtable
+___Pyx_setup_reduce
+___pyx_memoryview_get_item_pointer
+___pyx_memoryview_is_slice
+___pyx_memoryview_setitem_slice_assignment
+___pyx_memoryview_setitem_slice_assign_scalar
+___pyx_memoryview_setitem_indexed
+___pyx_memoryview_convert_item_to_object
+___pyx_memoryview_assign_item_from_object
+___pyx_memoryviewslice_convert_item_to_object
+___pyx_memoryviewslice_assign_item_from_object
+___pyx_tp_dealloc_6pandas_5_libs_7groupby___pyx_scope_struct____pyx_fuse_0group_quantile
+___pyx_tp_new_6pandas_5_libs_7groupby___pyx_scope_struct____pyx_fuse_0group_quantile
+___pyx_tp_dealloc_6pandas_5_libs_7groupby___pyx_scope_struct_1_genexpr
+___pyx_tp_traverse_6pandas_5_libs_7groupby___pyx_scope_struct_1_genexpr
+___pyx_tp_new_6pandas_5_libs_7groupby___pyx_scope_struct_1_genexpr
+___pyx_tp_dealloc_6pandas_5_libs_7groupby___pyx_scope_struct_2___pyx_fuse_1group_quantile
+___pyx_tp_new_6pandas_5_libs_7groupby___pyx_scope_struct_2___pyx_fuse_1group_quantile
+___pyx_tp_dealloc_6pandas_5_libs_7groupby___pyx_scope_struct_3_genexpr
+___pyx_tp_traverse_6pandas_5_libs_7groupby___pyx_scope_struct_3_genexpr
+___pyx_tp_new_6pandas_5_libs_7groupby___pyx_scope_struct_3_genexpr
+___pyx_tp_dealloc_6pandas_5_libs_7groupby___pyx_scope_struct_4___pyx_fuse_2group_quantile
+___pyx_tp_new_6pandas_5_libs_7groupby___pyx_scope_struct_4___pyx_fuse_2group_quantile
+___pyx_tp_dealloc_6pandas_5_libs_7groupby___pyx_scope_struct_5_genexpr
+___pyx_tp_traverse_6pandas_5_libs_7groupby___pyx_scope_struct_5_genexpr
+___pyx_tp_new_6pandas_5_libs_7groupby___pyx_scope_struct_5_genexpr
+___pyx_tp_dealloc_6pandas_5_libs_7groupby___pyx_scope_struct_6___pyx_fuse_3group_quantile
+___pyx_tp_new_6pandas_5_libs_7groupby___pyx_scope_struct_6___pyx_fuse_3group_quantile
+___pyx_tp_dealloc_6pandas_5_libs_7groupby___pyx_scope_struct_7_genexpr
+___pyx_tp_traverse_6pandas_5_libs_7groupby___pyx_scope_struct_7_genexpr
+___pyx_tp_new_6pandas_5_libs_7groupby___pyx_scope_struct_7_genexpr
+___pyx_tp_dealloc_6pandas_5_libs_7groupby___pyx_scope_struct_8___pyx_fuse_4group_quantile
+___pyx_tp_new_6pandas_5_libs_7groupby___pyx_scope_struct_8___pyx_fuse_4group_quantile
+___pyx_tp_dealloc_6pandas_5_libs_7groupby___pyx_scope_struct_9_genexpr
+___pyx_tp_traverse_6pandas_5_libs_7groupby___pyx_scope_struct_9_genexpr
+___pyx_tp_new_6pandas_5_libs_7groupby___pyx_scope_struct_9_genexpr
+___pyx_tp_dealloc_6pandas_5_libs_7groupby___pyx_scope_struct_10___pyx_fuse_5group_quantile
+___pyx_tp_new_6pandas_5_libs_7groupby___pyx_scope_struct_10___pyx_fuse_5group_quantile
+___pyx_tp_dealloc_6pandas_5_libs_7groupby___pyx_scope_struct_11_genexpr
+___pyx_tp_traverse_6pandas_5_libs_7groupby___pyx_scope_struct_11_genexpr
+___pyx_tp_new_6pandas_5_libs_7groupby___pyx_scope_struct_11_genexpr
+___pyx_tp_dealloc_6pandas_5_libs_7groupby___pyx_scope_struct_12___pyx_fuse_6group_quantile
+___pyx_tp_new_6pandas_5_libs_7groupby___pyx_scope_struct_12___pyx_fuse_6group_quantile
+___pyx_tp_dealloc_6pandas_5_libs_7groupby___pyx_scope_struct_13_genexpr
+___pyx_tp_traverse_6pandas_5_libs_7groupby___pyx_scope_struct_13_genexpr
+___pyx_tp_new_6pandas_5_libs_7groupby___pyx_scope_struct_13_genexpr
+___pyx_tp_dealloc_6pandas_5_libs_7groupby___pyx_scope_struct_14___pyx_fuse_7group_quantile
+___pyx_tp_new_6pandas_5_libs_7groupby___pyx_scope_struct_14___pyx_fuse_7group_quantile
+___pyx_tp_dealloc_6pandas_5_libs_7groupby___pyx_scope_struct_15_genexpr
+___pyx_tp_traverse_6pandas_5_libs_7groupby___pyx_scope_struct_15_genexpr
+___pyx_tp_new_6pandas_5_libs_7groupby___pyx_scope_struct_15_genexpr
+___pyx_tp_dealloc_6pandas_5_libs_7groupby___pyx_scope_struct_16___pyx_fuse_8group_quantile
+___pyx_tp_new_6pandas_5_libs_7groupby___pyx_scope_struct_16___pyx_fuse_8group_quantile
+___pyx_tp_dealloc_6pandas_5_libs_7groupby___pyx_scope_struct_17_genexpr
+___pyx_tp_traverse_6pandas_5_libs_7groupby___pyx_scope_struct_17_genexpr
+___pyx_tp_new_6pandas_5_libs_7groupby___pyx_scope_struct_17_genexpr
+___pyx_tp_dealloc_6pandas_5_libs_7groupby___pyx_scope_struct_18___pyx_fuse_9group_quantile
+___pyx_tp_new_6pandas_5_libs_7groupby___pyx_scope_struct_18___pyx_fuse_9group_quantile
+___pyx_tp_dealloc_6pandas_5_libs_7groupby___pyx_scope_struct_19_genexpr
+___pyx_tp_traverse_6pandas_5_libs_7groupby___pyx_scope_struct_19_genexpr
+___pyx_tp_new_6pandas_5_libs_7groupby___pyx_scope_struct_19_genexpr
+___pyx_tp_dealloc_array
+___pyx_tp_getattro_array
+___pyx_tp_new_array
+___pyx_memoryview_refcount_objects_in_slice
+___pyx_array___len__
+___pyx_sq_item_array
+___pyx_array___getitem__
+___pyx_mp_ass_subscript_array
+___Pyx_PyObject_GetIndex
+___Pyx_PyIndex_AsSsize_t
+___Pyx_GetItemInt_Fast
+___Pyx_GetItemInt_Generic
+___pyx_array___getattr__
+___pyx_pw___pyx_array_1__reduce_cython__
+___pyx_pw___pyx_array_3__setstate_cython__
+___pyx_getprop___pyx_array_memview
+___Pyx_ParseOptionalKeywords
+___Pyx__ArgTypeTest
+___Pyx_PyUnicode_Equals
+___Pyx_PyObject_GetAttrStr_ClearAttributeError
+___Pyx_PyErr_ExceptionMatchesInState
+___Pyx_PyErr_ExceptionMatchesTuple
+___pyx_tp_dealloc_Enum
+___pyx_MemviewEnum___repr__
+___pyx_tp_traverse_Enum
+___pyx_tp_clear_Enum
+___pyx_MemviewEnum___init__
+___pyx_tp_new_Enum
+___pyx_pw___pyx_MemviewEnum_1__reduce_cython__
+___pyx_pw___pyx_MemviewEnum_3__setstate_cython__
+___pyx_unpickle_Enum__set_state
+___Pyx__GetException
+___Pyx__ExceptionReset
+___pyx_memoryview_get_slice_from_memoryview
+___Pyx_PyInt_As_int
+___pyx_memoryview_copy_contents
+___Pyx_PyNumber_IntOrLong
+___Pyx_PyNumber_IntOrLongWrongResultType
+___pyx_memoryview_err_dim
+___pyx_memslice_transpose
+___Pyx_decode_c_string
+___pyx_memoryview_err
+__copy_strided_to_strided
+___pyx_memoryview__slice_assign_scalar
+___pyx_tp_dealloc_memoryview
+___pyx_memoryview___repr__
+___pyx_memoryview___str__
+___pyx_tp_traverse_memoryview
+___pyx_tp_clear_memoryview
+___pyx_tp_new_memoryview
+___pyx_memoryview___len__
+___pyx_sq_item_memoryview
+___pyx_memoryview___getitem__
+___pyx_mp_ass_subscript_memoryview
+__unellipsify
+___pyx_memoryview_fromslice
+___pyx_fatalerror
+___pyx_memoryview_is_c_contig
+___pyx_memoryview_is_f_contig
+___pyx_memoryview_copy
+___pyx_memoryview_copy_fortran
+___pyx_pw___pyx_memoryview_1__reduce_cython__
+___pyx_pw___pyx_memoryview_3__setstate_cython__
+___pyx_memoryview_copy_new_contig
+___pyx_memoryview_new
+___Pyx_init_memviewslice
+___pyx_getprop___pyx_memoryview_T
+___pyx_getprop___pyx_memoryview_base
+___pyx_getprop___pyx_memoryview_shape
+___pyx_getprop___pyx_memoryview_strides
+___pyx_getprop___pyx_memoryview_suboffsets
+___pyx_getprop___pyx_memoryview_ndim
+___pyx_getprop___pyx_memoryview_itemsize
+___pyx_getprop___pyx_memoryview_nbytes
+___pyx_getprop___pyx_memoryview_size
+___Pyx_ListComp_Append
+___pyx_tp_dealloc__memoryviewslice
+___pyx_tp_traverse__memoryviewslice
+___pyx_tp_clear__memoryviewslice
+___pyx_tp_new__memoryviewslice
+___pyx_pw___pyx_memoryviewslice_1__reduce_cython__
+___pyx_pw___pyx_memoryviewslice_3__setstate_cython__
+___pyx_getprop___pyx_memoryviewslice_base
+___Pyx_ImportType_0_29_36
+___Pyx_ImportFunction_0_29_36
+___Pyx_patch_abc_module
+___Pyx__PyObject_CallOneArg
+___pyx_pw_6pandas_5_libs_7groupby_1group_median_float64
+___Pyx__GetBufferAndValidate
+___Pyx_IternextUnpackEndCheck
+___Pyx_IterFinish
+___Pyx_BufFmt_CheckString
+___Pyx_BufFmt_RaiseExpected
+___Pyx_BufFmt_ProcessTypeChunk
+___Pyx_BufFmt_DescribeTypeChar
+___pyx_pw_6pandas_5_libs_7groupby_3group_cumprod_float64
+___Pyx_PyObject_to_MemoryviewSlice_d_dc_nn___pyx_t_5numpy_float64_t
+___Pyx_ValidateAndInit_memviewslice
+___pyx_typeinfo_cmp
+___pyx_memview_get_nn___pyx_t_5numpy_float64_t__const__
+___pyx_fuse_0__pyx_pw_6pandas_5_libs_7groupby_39group_cumsum
+___Pyx_RaiseUnboundMemoryviewSliceNogil
+___pyx_memview_get_nn___pyx_t_5numpy_uint8_t__const__
+___pyx_memview_get_nn___pyx_t_5numpy_uint8_t
+___pyx_memview_set_nn___pyx_t_5numpy_uint8_t
+___Pyx_PyInt_As_npy_uint8
+___pyx_fuse_1__pyx_pw_6pandas_5_libs_7groupby_41group_cumsum
+___Pyx_PyObject_to_MemoryviewSlice_d_dc_nn___pyx_t_5numpy_uint64_t
+___pyx_fuse_2__pyx_pw_6pandas_5_libs_7groupby_43group_cumsum
+___Pyx_PyObject_to_MemoryviewSlice_d_dc_nn___pyx_t_5numpy_float32_t
+___pyx_fuse_3__pyx_pw_6pandas_5_libs_7groupby_45group_cumsum
+___pyx_pw_6pandas_5_libs_7groupby_5group_cumsum
+___Pyx_PyDict_GetItem
+___Pyx__PyObject_Ord
+___Pyx__ImportNumPyArray
+___pyx_pw_6pandas_5_libs_7groupby_7group_shift_indexer
+___Pyx_PyObject_to_MemoryviewSlice_dc_nn___pyx_t_5numpy_int64_t
+___pyx_memview_get_nn___pyx_t_5numpy_intp_t__const__
+___pyx_pw_6pandas_5_libs_7groupby_9group_fillna_indexer
+___Pyx_PyInt_As_npy_int64
+___pyx_pw_6pandas_5_libs_7groupby_11group_any_all
+___pyx_fuse_0__pyx_pw_6pandas_5_libs_7groupby_49group_sum
+___pyx_memview_get_nn___pyx_t_5numpy_float64_t
+___pyx_memview_set_nn___pyx_t_5numpy_float64_t
+___pyx_fuse_1__pyx_pw_6pandas_5_libs_7groupby_51group_sum
+___pyx_memview_get_nn___pyx_t_5numpy_float32_t
+___pyx_memview_set_nn___pyx_t_5numpy_float32_t
+___pyx_fuse_2__pyx_pw_6pandas_5_libs_7groupby_53group_sum
+___pyx_memview_get___pyx_t_float_complex
+___pyx_memview_set___pyx_t_float_complex
+___pyx_fuse_3__pyx_pw_6pandas_5_libs_7groupby_55group_sum
+___pyx_memview_get___pyx_t_double_complex
+___pyx_memview_set___pyx_t_double_complex
+___pyx_fuse_4__pyx_pw_6pandas_5_libs_7groupby_57group_sum
+___pyx_memview_get_nn___pyx_t_5numpy_int64_t
+___pyx_memview_set_nn___pyx_t_5numpy_int64_t
+___pyx_fuse_5__pyx_pw_6pandas_5_libs_7groupby_59group_sum
+___pyx_memview_get_nn___pyx_t_5numpy_uint64_t
+___pyx_memview_set_nn___pyx_t_5numpy_uint64_t
+___Pyx_PyInt_As_npy_uint64
+___pyx_fuse_6__pyx_pw_6pandas_5_libs_7groupby_61group_sum
+___Pyx_PyObject_to_MemoryviewSlice_d_dc_object
+___pyx_memview_get_object
+___pyx_memview_set_object
+___pyx_pw_6pandas_5_libs_7groupby_13group_sum
+___pyx_fuse_0__pyx_pw_6pandas_5_libs_7groupby_65group_prod
+___pyx_fuse_1__pyx_pw_6pandas_5_libs_7groupby_67group_prod
+___pyx_fuse_2__pyx_pw_6pandas_5_libs_7groupby_69group_prod
+___pyx_fuse_3__pyx_pw_6pandas_5_libs_7groupby_71group_prod
+___pyx_pw_6pandas_5_libs_7groupby_15group_prod
+___pyx_fuse_0__pyx_pw_6pandas_5_libs_7groupby_75group_var
+___pyx_memview_get_float
+___pyx_memview_set_float
+___pyx_fuse_1__pyx_pw_6pandas_5_libs_7groupby_77group_var
+___pyx_memview_get_double
+___pyx_memview_set_double
+___pyx_pw_6pandas_5_libs_7groupby_17group_var
+___pyx_fuse_0__pyx_pw_6pandas_5_libs_7groupby_81group_mean
+___pyx_fuse_1__pyx_pw_6pandas_5_libs_7groupby_83group_mean
+___pyx_fuse_2__pyx_pw_6pandas_5_libs_7groupby_85group_mean
+___pyx_fuse_3__pyx_pw_6pandas_5_libs_7groupby_87group_mean
+___pyx_pw_6pandas_5_libs_7groupby_19group_mean
+___pyx_fuse_0__pyx_pw_6pandas_5_libs_7groupby_91group_ohlc
+___pyx_fuse_1__pyx_pw_6pandas_5_libs_7groupby_93group_ohlc
+___pyx_fuse_2__pyx_pw_6pandas_5_libs_7groupby_95group_ohlc
+___pyx_fuse_3__pyx_pw_6pandas_5_libs_7groupby_97group_ohlc
+___pyx_pw_6pandas_5_libs_7groupby_21group_ohlc
+___pyx_fuse_0__pyx_pw_6pandas_5_libs_7groupby_101group_quantile
+___Pyx_PyUnicode_Join
+___Pyx_PyInt_As_enum____pyx_t_6pandas_5_libs_7groupby_InterpolationEnumType
+___pyx_gb_6pandas_5_libs_7groupby_14group_quantile_2generator
+___pyx_fuse_1__pyx_pw_6pandas_5_libs_7groupby_103group_quantile
+___pyx_gb_6pandas_5_libs_7groupby_14group_quantile_5generator1
+___pyx_fuse_2__pyx_pw_6pandas_5_libs_7groupby_105group_quantile
+___pyx_gb_6pandas_5_libs_7groupby_14group_quantile_8generator2
+___pyx_fuse_3__pyx_pw_6pandas_5_libs_7groupby_107group_quantile
+___pyx_gb_6pandas_5_libs_7groupby_14group_quantile_11generator3
+___pyx_fuse_4__pyx_pw_6pandas_5_libs_7groupby_109group_quantile
+___pyx_gb_6pandas_5_libs_7groupby_14group_quantile_14generator4
+___pyx_fuse_5__pyx_pw_6pandas_5_libs_7groupby_111group_quantile
+___pyx_gb_6pandas_5_libs_7groupby_14group_quantile_17generator5
+___pyx_fuse_6__pyx_pw_6pandas_5_libs_7groupby_113group_quantile
+___pyx_gb_6pandas_5_libs_7groupby_14group_quantile_20generator6
+___pyx_fuse_7__pyx_pw_6pandas_5_libs_7groupby_115group_quantile
+___pyx_gb_6pandas_5_libs_7groupby_14group_quantile_23generator7
+___pyx_fuse_8__pyx_pw_6pandas_5_libs_7groupby_117group_quantile
+___pyx_gb_6pandas_5_libs_7groupby_14group_quantile_26generator8
+___pyx_fuse_9__pyx_pw_6pandas_5_libs_7groupby_119group_quantile
+___pyx_gb_6pandas_5_libs_7groupby_14group_quantile_29generator9
+___pyx_pw_6pandas_5_libs_7groupby_23group_quantile
+___Pyx_PyObject_to_MemoryviewSlice_ds_nn___pyx_t_5numpy_uint32_t
+___Pyx_PyObject_to_MemoryviewSlice_ds_nn___pyx_t_5numpy_uint64_t
+___Pyx_PyObject_to_MemoryviewSlice_ds_nn___pyx_t_5numpy_float32_t
+___Pyx_PyObject_to_MemoryviewSlice_ds_nn___pyx_t_5numpy_float64_t
+___pyx_fuse_0__pyx_pw_6pandas_5_libs_7groupby_123group_last
+___pyx_memview_get_nn___pyx_t_5numpy_int8_t
+___pyx_memview_set_nn___pyx_t_5numpy_int8_t
+___Pyx_PyInt_As_npy_int8
+___pyx_fuse_1__pyx_pw_6pandas_5_libs_7groupby_125group_last
+___pyx_memview_get_nn___pyx_t_5numpy_int16_t
+___pyx_memview_set_nn___pyx_t_5numpy_int16_t
+___Pyx_PyInt_As_npy_int16
+___pyx_fuse_2__pyx_pw_6pandas_5_libs_7groupby_127group_last
+___pyx_memview_get_nn___pyx_t_5numpy_int32_t
+___pyx_memview_set_nn___pyx_t_5numpy_int32_t
+___Pyx_PyInt_As_npy_int32
+___pyx_fuse_3__pyx_pw_6pandas_5_libs_7groupby_129group_last
+___pyx_fuse_4__pyx_pw_6pandas_5_libs_7groupby_131group_last
+___pyx_fuse_5__pyx_pw_6pandas_5_libs_7groupby_133group_last
+___pyx_memview_get_nn___pyx_t_5numpy_uint16_t
+___pyx_memview_set_nn___pyx_t_5numpy_uint16_t
+___Pyx_PyInt_As_npy_uint16
+___pyx_fuse_6__pyx_pw_6pandas_5_libs_7groupby_135group_last
+___Pyx_PyObject_to_MemoryviewSlice_d_dc_nn___pyx_t_5numpy_uint32_t
+___pyx_memview_get_nn___pyx_t_5numpy_uint32_t
+___pyx_memview_set_nn___pyx_t_5numpy_uint32_t
+___Pyx_PyInt_As_npy_uint32
+___pyx_fuse_7__pyx_pw_6pandas_5_libs_7groupby_137group_last
+___pyx_fuse_8__pyx_pw_6pandas_5_libs_7groupby_139group_last
+___pyx_fuse_9__pyx_pw_6pandas_5_libs_7groupby_141group_last
+___pyx_fuse_10__pyx_pw_6pandas_5_libs_7groupby_143group_last
+___pyx_pw_6pandas_5_libs_7groupby_25group_last
+___pyx_fuse_0__pyx_pw_6pandas_5_libs_7groupby_147group_nth
+___pyx_fuse_1__pyx_pw_6pandas_5_libs_7groupby_149group_nth
+___pyx_fuse_2__pyx_pw_6pandas_5_libs_7groupby_151group_nth
+___pyx_fuse_3__pyx_pw_6pandas_5_libs_7groupby_153group_nth
+___pyx_fuse_4__pyx_pw_6pandas_5_libs_7groupby_155group_nth
+___pyx_fuse_5__pyx_pw_6pandas_5_libs_7groupby_157group_nth
+___pyx_fuse_6__pyx_pw_6pandas_5_libs_7groupby_159group_nth
+___pyx_fuse_7__pyx_pw_6pandas_5_libs_7groupby_161group_nth
+___pyx_fuse_8__pyx_pw_6pandas_5_libs_7groupby_163group_nth
+___pyx_fuse_9__pyx_pw_6pandas_5_libs_7groupby_165group_nth
+___pyx_fuse_10__pyx_pw_6pandas_5_libs_7groupby_167group_nth
+___pyx_pw_6pandas_5_libs_7groupby_27group_nth
+___pyx_fuse_0__pyx_pw_6pandas_5_libs_7groupby_171group_rank
+___pyx_fuse_1__pyx_pw_6pandas_5_libs_7groupby_173group_rank
+___pyx_fuse_2__pyx_pw_6pandas_5_libs_7groupby_175group_rank
+___pyx_fuse_3__pyx_pw_6pandas_5_libs_7groupby_177group_rank
+___pyx_fuse_4__pyx_pw_6pandas_5_libs_7groupby_179group_rank
+___pyx_fuse_5__pyx_pw_6pandas_5_libs_7groupby_181group_rank
+___pyx_fuse_6__pyx_pw_6pandas_5_libs_7groupby_183group_rank
+___pyx_fuse_7__pyx_pw_6pandas_5_libs_7groupby_185group_rank
+___pyx_fuse_8__pyx_pw_6pandas_5_libs_7groupby_187group_rank
+___pyx_fuse_9__pyx_pw_6pandas_5_libs_7groupby_189group_rank
+___pyx_fuse_10__pyx_pw_6pandas_5_libs_7groupby_191group_rank
+___pyx_pw_6pandas_5_libs_7groupby_29group_rank
+___Pyx_PyObject_to_MemoryviewSlice_dsds_nn___pyx_t_5numpy_uint32_t
+___Pyx_PyObject_to_MemoryviewSlice_dsds_nn___pyx_t_5numpy_uint64_t
+___Pyx_PyObject_to_MemoryviewSlice_dsds_nn___pyx_t_5numpy_float32_t
+___Pyx_PyObject_to_MemoryviewSlice_dsds_nn___pyx_t_5numpy_float64_t
+___Pyx_PyObject_to_MemoryviewSlice_dsds_object
+___pyx_fuse_0__pyx_pw_6pandas_5_libs_7groupby_195group_max
+___pyx_fuse_0__pyx_f_6pandas_5_libs_7groupby_group_min_max
+___pyx_fuse_1__pyx_pw_6pandas_5_libs_7groupby_197group_max
+___pyx_fuse_1__pyx_f_6pandas_5_libs_7groupby_group_min_max
+___pyx_fuse_2__pyx_pw_6pandas_5_libs_7groupby_199group_max
+___pyx_fuse_2__pyx_f_6pandas_5_libs_7groupby_group_min_max
+___pyx_fuse_3__pyx_pw_6pandas_5_libs_7groupby_201group_max
+___pyx_fuse_3__pyx_f_6pandas_5_libs_7groupby_group_min_max
+___pyx_fuse_4__pyx_pw_6pandas_5_libs_7groupby_203group_max
+___pyx_fuse_4__pyx_f_6pandas_5_libs_7groupby_group_min_max
+___pyx_fuse_5__pyx_pw_6pandas_5_libs_7groupby_205group_max
+___pyx_fuse_5__pyx_f_6pandas_5_libs_7groupby_group_min_max
+___pyx_fuse_6__pyx_pw_6pandas_5_libs_7groupby_207group_max
+___pyx_fuse_6__pyx_f_6pandas_5_libs_7groupby_group_min_max
+___pyx_fuse_7__pyx_pw_6pandas_5_libs_7groupby_209group_max
+___pyx_fuse_7__pyx_f_6pandas_5_libs_7groupby_group_min_max
+___pyx_fuse_8__pyx_pw_6pandas_5_libs_7groupby_211group_max
+___pyx_fuse_8__pyx_f_6pandas_5_libs_7groupby_group_min_max
+___pyx_fuse_9__pyx_pw_6pandas_5_libs_7groupby_213group_max
+___pyx_fuse_9__pyx_f_6pandas_5_libs_7groupby_group_min_max
+___pyx_pw_6pandas_5_libs_7groupby_31group_max
+___pyx_fuse_0__pyx_pw_6pandas_5_libs_7groupby_217group_min
+___pyx_fuse_1__pyx_pw_6pandas_5_libs_7groupby_219group_min
+___pyx_fuse_2__pyx_pw_6pandas_5_libs_7groupby_221group_min
+___pyx_fuse_3__pyx_pw_6pandas_5_libs_7groupby_223group_min
+___pyx_fuse_4__pyx_pw_6pandas_5_libs_7groupby_225group_min
+___pyx_fuse_5__pyx_pw_6pandas_5_libs_7groupby_227group_min
+___pyx_fuse_6__pyx_pw_6pandas_5_libs_7groupby_229group_min
+___pyx_fuse_7__pyx_pw_6pandas_5_libs_7groupby_231group_min
+___pyx_fuse_8__pyx_pw_6pandas_5_libs_7groupby_233group_min
+___pyx_fuse_9__pyx_pw_6pandas_5_libs_7groupby_235group_min
+___pyx_pw_6pandas_5_libs_7groupby_33group_min
+___pyx_fuse_0__pyx_pw_6pandas_5_libs_7groupby_239group_cummin
+___pyx_fuse_0__pyx_f_6pandas_5_libs_7groupby_group_cummin_max
+___pyx_fuse_1__pyx_pw_6pandas_5_libs_7groupby_241group_cummin
+___pyx_fuse_1__pyx_f_6pandas_5_libs_7groupby_group_cummin_max
+___pyx_fuse_2__pyx_pw_6pandas_5_libs_7groupby_243group_cummin
+___pyx_fuse_2__pyx_f_6pandas_5_libs_7groupby_group_cummin_max
+___pyx_fuse_3__pyx_pw_6pandas_5_libs_7groupby_245group_cummin
+___pyx_fuse_3__pyx_f_6pandas_5_libs_7groupby_group_cummin_max
+___pyx_fuse_4__pyx_pw_6pandas_5_libs_7groupby_247group_cummin
+___pyx_fuse_4__pyx_f_6pandas_5_libs_7groupby_group_cummin_max
+___pyx_fuse_5__pyx_pw_6pandas_5_libs_7groupby_249group_cummin
+___pyx_fuse_5__pyx_f_6pandas_5_libs_7groupby_group_cummin_max
+___pyx_fuse_6__pyx_pw_6pandas_5_libs_7groupby_251group_cummin
+___pyx_fuse_6__pyx_f_6pandas_5_libs_7groupby_group_cummin_max
+___pyx_fuse_7__pyx_pw_6pandas_5_libs_7groupby_253group_cummin
+___pyx_fuse_7__pyx_f_6pandas_5_libs_7groupby_group_cummin_max
+___pyx_fuse_8__pyx_pw_6pandas_5_libs_7groupby_255group_cummin
+___pyx_fuse_8__pyx_f_6pandas_5_libs_7groupby_group_cummin_max
+___pyx_fuse_9__pyx_pw_6pandas_5_libs_7groupby_257group_cummin
+___pyx_fuse_9__pyx_f_6pandas_5_libs_7groupby_group_cummin_max
+___pyx_pw_6pandas_5_libs_7groupby_35group_cummin
+___pyx_fuse_0__pyx_pw_6pandas_5_libs_7groupby_261group_cummax
+___pyx_fuse_1__pyx_pw_6pandas_5_libs_7groupby_263group_cummax
+___pyx_fuse_2__pyx_pw_6pandas_5_libs_7groupby_265group_cummax
+___pyx_fuse_3__pyx_pw_6pandas_5_libs_7groupby_267group_cummax
+___pyx_fuse_4__pyx_pw_6pandas_5_libs_7groupby_269group_cummax
+___pyx_fuse_5__pyx_pw_6pandas_5_libs_7groupby_271group_cummax
+___pyx_fuse_6__pyx_pw_6pandas_5_libs_7groupby_273group_cummax
+___pyx_fuse_7__pyx_pw_6pandas_5_libs_7groupby_275group_cummax
+___pyx_fuse_8__pyx_pw_6pandas_5_libs_7groupby_277group_cummax
+___pyx_fuse_9__pyx_pw_6pandas_5_libs_7groupby_279group_cummax
+___pyx_pw_6pandas_5_libs_7groupby_37group_cummax
+___pyx_pw_15View_dot_MemoryView_1__pyx_unpickle_Enum
+___Pyx_PyInt_As_long
+___pyx_k_ASCII
+___pyx_k_Argument_values_must_have_only_o
+___pyx_k_AssertionError
+___pyx_k_Buffer_view_does_not_expose_stri
+___pyx_k_Can_only_create_a_buffer_that_is
+___pyx_k_Cannot_assign_to_read_only_memor
+___pyx_k_Cannot_create_writable_memory_vi
+___pyx_k_Cannot_index_with_type_s
+___pyx_k_Each_q_must_be_between_0_and_1_G
+___pyx_k_Ellipsis
+___pyx_k_Empty_shape_tuple_for_cython_arr
+___pyx_k_Expected_at_least_d_argument_s_g
+___pyx_k_Format_string_allocated_too_shor
+___pyx_k_Format_string_allocated_too_shor_2
+___pyx_k_Function_call_with_ambiguous_arg
+___pyx_k_ImportError
+___pyx_k_Incompatible_checksums_0x_x_vs_0
+___pyx_k_IndexError
+___pyx_k_Indirect_dimensions_not_supporte
+___pyx_k_Invalid_mode_expected_c_or_fortr
+___pyx_k_Invalid_shape_in_axis_d_d
+___pyx_k_K
+___pyx_k_MemoryError
+___pyx_k_MemoryView_of_r_at_0x_x
+___pyx_k_MemoryView_of_r_object
+___pyx_k_N
+___pyx_k_NaN
+___pyx_k_No_matching_signature_found
+___pyx_k_Non_native_byte_order_not_suppor
+___pyx_k_NotImplementedError
+___pyx_k_O
+___pyx_k_Out_of_bounds_on_buffer_access_a
+___pyx_k_Output_array_must_have_4_columns
+___pyx_k_PickleError
+___pyx_k_RuntimeError
+___pyx_k_TypeError
+___pyx_k_Unable_to_convert_item_to_object
+___pyx_k_ValueError
+___pyx_k_View_MemoryView
+___pyx_k__3
+___pyx_k_accum
+___pyx_k_all
+___pyx_k_allocate_buffer
+___pyx_k_any
+___pyx_k_args
+___pyx_k_asarray
+___pyx_k_ascending
+___pyx_k_average
+___pyx_k_bool_func_must_be_either_any_or
+___pyx_k_class
+___pyx_k_cline_in_traceback
+___pyx_k_compensation
+___pyx_k_contiguous_and_direct
+___pyx_k_contiguous_and_indirect
+___pyx_k_count
+___pyx_k_counts_2
+___pyx_k_ct
+___pyx_k_curr_fill_idx
+___pyx_k_data
+___pyx_k_ddof
+___pyx_k_defaults
+___pyx_k_dropna
+___pyx_k_dtype_is_object
+___pyx_k_empty
+___pyx_k_empty_like
+___pyx_k_encode
+___pyx_k_ensure_platform_int
+___pyx_k_enumerate
+___pyx_k_error
+___pyx_k_filled_vals
+___pyx_k_first_element_set
+___pyx_k_flag_val
+___pyx_k_flags
+___pyx_k_float64
+___pyx_k_frac
+___pyx_k_getstate
+___pyx_k_got_differing_extents_in_dimensi
+___pyx_k_groupsort_indexer
+___pyx_k_grp_start
+___pyx_k_grp_sz
+___pyx_k_higher
+___pyx_k_i
+___pyx_k_id
+___pyx_k_idx
+___pyx_k_idxer
+___pyx_k_idxer_slot
+___pyx_k_ii
+___pyx_k_iinfo
+___pyx_k_import
+___pyx_k_indexer
+___pyx_k_instead
+___pyx_k_int64
+___pyx_k_int64_max
+___pyx_k_inter_methods
+___pyx_k_interp
+___pyx_k_is_datetimelike
+___pyx_k_isna_entry
+___pyx_k_isna_prev
+___pyx_k_itemsize_0_for_cython_array
+___pyx_k_j
+___pyx_k_k
+___pyx_k_keep
+___pyx_k_kind
+___pyx_k_kwargs
+___pyx_k_lab
+___pyx_k_label_indexer
+___pyx_k_label_seen
+___pyx_k_len_index_len_labels
+___pyx_k_len_labels
+___pyx_k_len_values
+___pyx_k_limit
+___pyx_k_linear
+___pyx_k_lower
+___pyx_k_main
+___pyx_k_max
+___pyx_k_mean
+___pyx_k_midpoint
+___pyx_k_min_count
+___pyx_k_min_count_only_used_in_sum_and
+___pyx_k_mode
+___pyx_k_na_val
+___pyx_k_nan
+___pyx_k_nan_val
+___pyx_k_ncounts
+___pyx_k_ndarray_is_not_C_contiguous
+___pyx_k_ndarray_is_not_Fortran_contiguou
+___pyx_k_nearest
+___pyx_k_new
+___pyx_k_next_val
+___pyx_k_ngroups
+___pyx_k_no_default___reduce___due_to_non
+___pyx_k_nobs
+___pyx_k_non_na_counts
+___pyx_k_non_na_sz
+___pyx_k_np
+___pyx_k_nqs
+___pyx_k_nullable
+___pyx_k_numpy_core_multiarray_failed_to
+___pyx_k_numpy_core_umath_failed_to_impor
+___pyx_k_obj
+___pyx_k_object
+___pyx_k_offset
+___pyx_k_oldmean
+___pyx_k_ones
+___pyx_k_pack
+___pyx_k_pct
+___pyx_k_periods
+___pyx_k_pickle
+___pyx_k_prodx
+___pyx_k_ptr
+___pyx_k_pyx_PickleError
+___pyx_k_pyx_checksum
+___pyx_k_pyx_fuse_0group_quantile_local
+___pyx_k_pyx_fuse_1group_quantile_local
+___pyx_k_pyx_fuse_2group_quantile_local
+___pyx_k_pyx_fuse_3group_quantile_local
+___pyx_k_pyx_fuse_4group_quantile_local
+___pyx_k_pyx_fuse_5group_quantile_local
+___pyx_k_pyx_fuse_6group_quantile_local
+___pyx_k_pyx_fuse_7group_quantile_local
+___pyx_k_pyx_fuse_8group_quantile_local
+___pyx_k_pyx_fuse_9group_quantile_local
+___pyx_k_pyx_getbuffer
+___pyx_k_pyx_result
+___pyx_k_pyx_state
+___pyx_k_pyx_type
+___pyx_k_pyx_vtable
+___pyx_k_q_idx
+___pyx_k_q_val
+___pyx_k_range
+___pyx_k_rank
+___pyx_k_rank_1d
+___pyx_k_reduce_ex
+___pyx_k_result
+___pyx_k_result_mask
+___pyx_k_resx
+___pyx_k_return
+___pyx_k_setstate
+___pyx_k_sign
+___pyx_k_signatures
+___pyx_k_skipna
+___pyx_k_sort_indexer
+___pyx_k_split
+___pyx_k_start
+___pyx_k_step
+___pyx_k_stop
+___pyx_k_strided_and_direct
+___pyx_k_strided_and_direct_or_indirect
+___pyx_k_strided_and_indirect
+___pyx_k_strip
+___pyx_k_struct
+___pyx_k_sub_mask
+___pyx_k_sumx
+___pyx_k_t
+___pyx_k_take_2d_axis1_float64_float64
+___pyx_k_test
+___pyx_k_uint8
+___pyx_k_unable_to_allocate_array_data
+___pyx_k_unable_to_allocate_shape_and_str
+___pyx_k_unknown_dtype_code_in_numpy_pxd
+___pyx_k_unpack
+___pyx_k_update
+___pyx_k_uses_mask
+___pyx_k_val
+___pyx_k_wrong
+___pyx_k_x
+___pyx_k_y
+___pyx_k_zeros
+___pyx_string_tab
+__dyld_private
+___pyx_moduledef
+___pyx_moduledef_slots
+___Pyx_check_single_interpreter.main_interpreter_id
+___pyx_CyFunction_methods
+___pyx_CyFunction_members
+___pyx_CyFunction_getsets
+___pyx_FusedFunction_mapping_methods
+___pyx_FusedFunction_members
+___pyx_Generator_methods
+___pyx_Generator_memberlist
+___pyx_Generator_getsets
+___pyx_tp_as_sequence_array
+___pyx_tp_as_mapping_array
+___pyx_tp_as_buffer_array
+___pyx_methods_array
+___pyx_getsets_array
+___pyx_array___cinit__.__pyx_pyargnames
+___pyx_methods_Enum
+___pyx_MemviewEnum___init__.__pyx_pyargnames
+___pyx_tp_as_sequence_memoryview
+___pyx_tp_as_mapping_memoryview
+___pyx_tp_as_buffer_memoryview
+___pyx_methods_memoryview
+___pyx_getsets_memoryview
+___pyx_memoryview___cinit__.__pyx_pyargnames
+___pyx_methods__memoryviewslice
+___pyx_getsets__memoryviewslice
+___pyx_doc_6pandas_5_libs_7groupby_group_median_float64
+___pyx_doc_6pandas_5_libs_7groupby_2group_cumprod_float64
+___pyx_doc_6pandas_5_libs_7groupby_4group_cumsum
+___pyx_doc_6pandas_5_libs_7groupby_8group_fillna_indexer
+___pyx_doc_6pandas_5_libs_7groupby_10group_any_all
+___pyx_doc_6pandas_5_libs_7groupby_12group_sum
+___pyx_doc_6pandas_5_libs_7groupby_14group_prod
+___pyx_doc_6pandas_5_libs_7groupby_18group_mean
+___pyx_doc_6pandas_5_libs_7groupby_20group_ohlc
+___pyx_doc_6pandas_5_libs_7groupby_22group_quantile
+___pyx_doc_6pandas_5_libs_7groupby_24group_last
+___pyx_doc_6pandas_5_libs_7groupby_26group_nth
+___pyx_doc_6pandas_5_libs_7groupby_28group_rank
+___pyx_doc_6pandas_5_libs_7groupby_30group_max
+___pyx_doc_6pandas_5_libs_7groupby_32group_min
+___pyx_doc_6pandas_5_libs_7groupby_34group_cummin
+___pyx_doc_6pandas_5_libs_7groupby_36group_cummax
+__MergedGlobals
+__MergedGlobals.1167
+__MergedGlobals.1168
+__MergedGlobals.1169
+__MergedGlobals.1170
+__MergedGlobals.1171
+__MergedGlobals.1172
+___pyx_methods
+___pyx_n_s_import
+___pyx_n_s_memview
+___pyx_n_s_name
+___pyx_n_s_pyx_vtable
+___pyx_kp_u_unknown_dtype_code_in_numpy_pxd
+___pyx_vp_6pandas_5_libs_7missing_C_NA
+___Pyx_patch_abc.abc_patched
+__MergedGlobals.1173
+__MergedGlobals.1174
+__MergedGlobals.1175
+__MergedGlobals.1176
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/pandas/_libs/
+groupby.c
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/build/temp.ios-12.0-iphoneos-arm64-3.8/pandas/_libs/groupby.o
+___pyx_pymod_create
+com.aojoy.ascript.ios.pandas.-libs.groupby
+WJ34MKGGVD
+66M_T<}
+Mj7I"#n
+6cT5SWp"
+$/(SN=J
+v8T]zf
+-[,g>-ZP
+x:~=H 
+P<~kc3
+q`!3#;
+dS]Bs`
+|QMYV4\P
+jD:#Bi
+"&Ug.4
+mg%c"c
+*com.aojoy.ascript.ios.pandas.-libs.groupby
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.pandas.-libs.groupby
+WJ34MKGGVD
+!/SB-H
+m>Y~LEv
+rY> 5]
+t'i%[i
+G2>?Aun
+)&_lTL
+[/zqm(
+yOAsji
+~=?r	`8
+Bu%:+"
+	k]_rM
+nKY~ndje[
+pSr}Q(I
+kfQ35fJC,3
+8-s-d-|
+42*xHeDz
+agXnw=
+{V<Is[
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		lnZ9iYitt7RUv60WluSiuaLu12c=
+		</data>
+		<data>
+		jup8Hl7R/8B/HWOu29X7bj+WQwM=
+		</data>
+	</array>
+</dict>
+</plist>

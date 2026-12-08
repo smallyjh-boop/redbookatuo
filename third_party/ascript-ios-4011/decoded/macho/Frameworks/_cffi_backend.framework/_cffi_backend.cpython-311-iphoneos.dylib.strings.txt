@@ -1,0 +1,1700 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__const
+__TEXT
+__cstring
+__TEXT
+__unwind_info
+__TEXT
+__eh_frame
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__const
+__DATA
+__data
+__DATA
+__thread_vars
+__DATA
+__thread_bss
+__DATA
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-cpython-311/_cffi_backend.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+Lii8k	
+Lii8k	
++ih8J	
++yhxJ	
++ih8J	
++%@xK%
+V8,-87iQ@
+*AA9_	
++ih8J	
+B9h	 6
+07(	87
+ThFA9h
+Lii8k	
+Lii8k	
+Lii8k	
+TiBA99
+Jkj8_=
+ N040n141n
+"Nr42ns43n
+Lyixk	
++ih8J	
++ih8J	
++yhxJ	
+	 @9)	}
++ih8J	
+	A@9?}
+RhJA9H
++ih8J	
+pE@-rMA-!
+pE@-r	@
+pE@mrMAm
+pE@mr	@
+Bg:ggg<
+G"GGG(
+!p&ppp+
+!!!!!(-2
+N[[cg[[ko
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+$*06=CIOU[agmsy
+ffi.buffer(cdata[, byte_size]):
+Return a read-write buffer object that references the raw C data
+pointed to by the given 'cdata'.  The 'cdata' must be a pointer or an
+array.  Can be passed to functions expecting a buffer, or directly
+manipulated with:
+    buf[:]          get a copy of it in a regular string, or
+    buf[idx]        as a single character
+    buf[:] = ...
+    buf[idx] = ...  change the content
+Limited equivalent to the '&' operator in C:
+1. ffi.addressof(<cdata 'struct-or-union'>) returns a cdata that is a
+pointer to this struct or union.
+2. ffi.addressof(<cdata>, field-or-index...) returns the address of a
+field or array item inside the given structure or array, recursively
+in case of nested structures or arrays.
+3. ffi.addressof(<library>, "name") returns the address of the named
+function or global variable.
+Return the natural alignment size in bytes of the argument.
+It can be a string naming a C type, or a 'cdata' instance.
+A decorator.  Attaches the decorated Python function to the C code
+generated for the 'extern "Python"' function of the same name.
+Calling the C function will then invoke the Python function.
+Optional arguments: 'name' is the name of the C function, if
+different from the Python function; and 'error' and 'onerror'
+handle what occurs if the Python function raises an exception
+(see the docs for details).
+Return a callback object or a decorator making such a callback object.
+'cdecl' must name a C function pointer type.  The callback invokes the
+specified 'python_callable' (which may be provided either directly or
+via a decorator).  Important: the callback object must be manually
+kept alive for as long as the callback may be invoked from the C code.
+Similar to a C cast: returns an instance of the named C
+type initialized with the given 'source'.  The source is
+casted between integers or pointers of any type.
+Close a library obtained with ffi.dlopen().  After this call, access to
+functions or variables from the library will fail (possibly with a
+segmentation fault).
+Load and return a dynamic library identified by 'name'.  The standard
+C library can be loaded by passing None.
+Note that functions and types declared with 'ffi.cdef()' are not
+linked to a particular library, just like C headers.  In the library
+we only look for the actual (untyped) symbols at the time of their
+first access.
+Return a <cdata 'char[]'> that points to the data of the given Python
+object, which must support the buffer interface.  Note that this is
+not meant to be used on the built-in types str or unicode
+(you can build 'char[]' arrays explicitly) but only on objects
+containing large quantities of raw data in some other format, like
+'array.array' or numpy arrays.
+Cast a 'void *' back to a Python object.  Must be used *only* on the
+pointers returned by new_handle(), and *only* as long as the exact
+cdata object returned by new_handle() is still alive (somewhere else
+in the program).  Failure to follow these rules will crash.
+Return a new cdata object that points to the same data.
+Later, when this new cdata object is garbage-collected,
+'destructor(old_cdata_object)' will be called.
+The optional 'size' gives an estimate of the size, used to
+trigger the garbage collection more eagerly.  So far only used
+on PyPy.  It tells the GC that the returned object keeps alive
+roughly 'size' bytes of external memory.
+Return a string giving the C type 'cdecl', which may be itself a
+string or a <ctype> object.  If 'replace_with' is given, it gives
+extra text to append (or insert for more complicated C types), like a
+variable name, or '*' to get actually the C type 'pointer-to-cdecl'.
+init_once(function, tag): run function() once.  More precisely,
+'function()' is called the first time we see a given 'tag'.
+The return value of function() is remembered and returned by the current
+and all future init_once() with the same tag.  If init_once() is called
+from multiple threads in parallel, all calls block until the execution
+of function() is done.  If function() raises an exception, it is
+propagated and nothing is cached.
+Get the value of an integer constant.
+'ffi.integer_const("xxx")' is equivalent to 'lib.xxx' if xxx names an
+integer constant.  The point of this function is limited to use cases
+where you have an 'ffi' object but not any associated 'lib' object.
+Returns the user type names known to this FFI instance.
+This returns a tuple containing three lists of names:
+(typedef_names, names_of_structs, names_of_unions)
+ffi.memmove(dest, src, n) copies n bytes of memory from src to dest.
+Like the C function memmove(), the memory areas may overlap;
+apart from that it behaves like the C function memcpy().
+'src' can be any cdata ptr or array, or any Python buffer object.
+'dest' can be any cdata ptr or array, or a writable Python buffer
+object.  The size to copy, 'n', is always measured in bytes.
+Unlike other methods, this one supports all Python buffer including
+byte strings and bytearrays---but it still does not support
+non-contiguous buffers.
+Allocate an instance according to the specified C type and return a
+pointer to it.  The specified C type must be either a pointer or an
+array: ``new('X *')`` allocates an X and returns a pointer to it,
+whereas ``new('X[n]')`` allocates an array of n X'es and returns an
+array referencing it (which works mostly like a pointer, like in C).
+You can also use ``new('X[]', n)`` to allocate an array of a
+non-constant length n.
+The memory is initialized following the rules of declaring a global
+variable in C: by default it is zero-initialized, but an explicit
+initializer can be given which can be used to fill all or part of the
+memory.
+When the returned <cdata> object goes out of scope, the memory is
+freed.  In other words the returned <cdata> object has ownership of
+the value of type 'cdecl' that it points to.  This means that the raw
+data can be used as long as this object is kept alive, but must not be
+used for a longer time.  Be careful about that when copying the
+pointer to the memory somewhere else, e.g. into another structure.
+Return a new allocator, i.e. a function that behaves like ffi.new()
+but uses the provided low-level 'alloc' and 'free' functions.
+'alloc' is called with the size as argument.  If it returns NULL, a
+MemoryError is raised.  'free' is called with the result of 'alloc'
+as argument.  Both can be either Python functions or directly C
+functions.  If 'free' is None, then no free function is called.
+If both 'alloc' and 'free' are None, the default is used.
+If 'should_clear_after_alloc' is set to False, then the memory
+returned by 'alloc' is assumed to be already cleared (or you are
+fine with garbage); otherwise CFFI will clear it.
+Return a non-NULL cdata of type 'void *' that contains an opaque
+reference to the argument, which can be any Python object.  To cast it
+back to the original object, use from_handle().  You must keep alive
+the cdata object returned by new_handle()!
+Return the offset of the named field inside the given structure or
+array, which must be given as a C type name.  You can give several
+field names in case of nested structures.  You can also give numeric
+values which correspond to array items, in case of an array type.
+Release now the resources held by a 'cdata' object from ffi.new(),
+ffi.gc() or ffi.from_buffer().  The cdata object must not be used
+afterwards.
+'ffi.release(cdata)' is equivalent to 'cdata.__exit__()'.
+Note that on CPython this method has no effect (so far) on objects
+returned by ffi.new(), because the memory is allocated inline with the
+cdata object and cannot be freed independently.  It might be fixed in
+future releases of cffi.
+Return the size in bytes of the argument.
+It can be a string naming a C type, or a 'cdata' instance.
+Return a Python string (or unicode string) from the 'cdata'.  If
+'cdata' is a pointer or array of characters or bytes, returns the
+null-terminated string.  The returned string extends until the first
+null character, or at most 'maxlen' characters.  If 'cdata' is an
+array then 'maxlen' defaults to its length.
+If 'cdata' is a pointer or array of wchar_t, returns a unicode string
+following the same rules.
+If 'cdata' is a single character or byte or a wchar_t, returns it as a
+string or unicode string.
+If 'cdata' is an enum, returns the value of the enumerator as a
+string, or 'NUMBER' if the value is out of range.
+Parse the C type given as a string and return the
+corresponding <ctype> object.
+It can also be used on 'cdata' instance to get its C type.
+Unpack an array of C data of the given length,
+returning a Python string/unicode/list.
+If 'cdata' is a pointer to 'char', returns a byte string.
+It does not stop at the first null.  This is equivalent to:
+ffi.buffer(cdata, length)[:]
+If 'cdata' is a pointer to 'wchar_t', returns a unicode string.
+'length' is measured in wchar_t's; it is not the size in bytes.
+If 'cdata' is a pointer to anything else, returns a list of
+'length' items.  This is a faster equivalent to:
+[cdata[i] for i in range(length)]
+struct _IO_FILE
+the value of 'errno' from/to the C calls
+version
+3.11.5
+this module was compiled for Python %c%c%c
+_cffi_backend.
+'%s' is an ill-formed type name
+_cffi_backend
+__module__
+<cdata>
+__name__
+_C_API
+1.15.1
+__version__
+FFI_DEFAULT_ABI
+FFI_CDECL
+_cffi_backend.CLibrary
+<clibrary '%s'>
+load_function
+read_variable
+write_variable
+close_lib
+O!s:load_function
+function or pointer or array cdata expected, got '%s'
+function/symbol '%s' not found in library '%s': %s
+library '%s' has already been closed
+O!s:read_variable
+variable '%s' not found in library '%s': %s
+cdata '%s' is opaque
+got a _Bool of value %d, expected 0 or 1
+convert_to_object: '%s'
+read_raw_signed_data
+read_raw_signed_data: bad integer size
+read_raw_unsigned_data
+read_raw_unsigned_data: bad integer size
+read_raw_float_data
+read_raw_float_data: bad float size
+read_raw_complex_data
+read_raw_complex_data: bad complex size
+O!sO:write_variable
+cdata pointer
+pointer or array
+implicit cast to 'char *' from a different pointer type: will be forbidden in the future (check that the types are as you expect; use an explicit ffi.cast() if they are correct)
+implicit cast from 'char *' to a different pointer type: will be forbidden in the future (check that the types are as you expect; use an explicit ffi.cast() if they are correct)
+pointer to same type
+convert_from_object: '%s'
+too many initializers for '%s' (got %zd)
+bytes or list or tuple
+initializer bytes is too long for '%s' (got %zd characters)
+unicode or list or tuple
+initializer unicode is too long for '%s' (got %zd characters)
+list or tuple
+an array of _Bool can only contain \x00 or \x01
+unicode character out of range for conversion to char16_t: 0x%x
+an integer is required
+integer conversion failed
+write_raw_integer_data
+write_raw_integer_data: bad integer size
+can't convert negative number to unsigned
+write_raw_float_data
+write_raw_float_data: bad float size
+initializer for ctype 'char' must be a bytes of length 1, not %.200s
+initializer for ctype 'char16_t' must be a unicode string of length 1, not %.200s
+unicode string of length %zd
+larger-than-0xFFFF character
+initializer for ctype 'char32_t' must be a unicode string of length 1, not %.200s
+'%s' is opaque
+list or tuple or dict or struct-cdata
+list or tuple or dict
+do_realize_lazy_struct
+lost a struct/union!
+field op=%d
+wrong size for field '
+(sOin)
+(OOOnii)
+struct 
+union 
+type-building recursion too deep or infinite.  This is known to occur e.g. in ``struct s { void(*callable)(struct s); }''.  Please report if you get this error and really need support for your case.
+(sOOO)
+abi number %d not supported
+signed char
+unsigned char
+unsigned short
+unsigned int
+unsigned long
+long long
+unsigned long long
+double
+long double
+wchar_t
+int8_t
+uint8_t
+int16_t
+uint16_t
+int32_t
+uint32_t
+int64_t
+uint64_t
+intptr_t
+uintptr_t
+ptrdiff_t
+size_t
+ssize_t
+int_least8_t
+uint_least8_t
+int_least16_t
+uint_least16_t
+int_least32_t
+uint_least32_t
+int_least64_t
+uint_least64_t
+int_fast8_t
+uint_fast8_t
+int_fast16_t
+uint_fast16_t
+int_fast32_t
+uint_fast32_t
+int_fast64_t
+uint_fast64_t
+intmax_t
+uintmax_t
+float _Complex
+double _Complex
+char16_t
+char32_t
+primitive integer type with an unexpected size (or not an integer type at all)
+primitive floating-point type with an unexpected size (or not a float type at all)
+primitive floating-point type is 'long double', not supported for now with the syntax 'typedef double... xxx;'
+prim=%d
+primitive type '%s' has size %d; the supported sizes are 1, 2, 4, 8
+first arg must be a pointer ctype
+array item of unknown size: '%s'
+[%llu]
+array size would overflow a Py_ssize_t
+struct _IO_FILE
+'%s %.200s' should come from ffi.include() but was not found
+struct
+'%s %.200s' is opaque in the ffi.include(), but no longer in the ffi doing the include (workaround: don't use ffi.include() but duplicate the declarations of everything using %s %.200s)
+recursion overflow in ffi.include() delegations
+%llu (0x%llx)
+the C compiler says '%.200s' is equal to %s, but the cdef disagrees
+sO!O!O!:new_enum_type
+tuple args must have the same size
+expected a primitive signed or unsigned base type
+enumerators must be a list of strings
+result type '%s' is opaque
+invalid result type: '%s'
+expected a tuple of ctypes
+libffi failed to build this function type
+return value
+argument
+ctype '%s' has incomplete type
+ctype '%s' has size 0
+It is a struct declared with "...;", but the C calling convention may depend on the missing fields; or, it contains anonymous struct/unions
+It is a 'packed' structure, with a different layout than expected by libffi
+It is a struct with bit fields, which libffi does not support
+It is a struct with a zero-length array, which libffi does not support
+ctype '%s' not supported as %s by libffi.  Unions are only supported as %s if the function is 'API mode' and non-variadic (i.e. declared inside ffibuilder.cdef()+ffibuilder.set_source() and not taking a final '...' argument)
+ (the support for complex types inside libffi is mostly missing at this point, so CFFI only supports complex types as arguments or return value in API-mode functions)
+ctype '%s' (size %zd) not supported as %s%s
+ctype '%s' not supported as %s.  %s.  Such structs are only supported as %s if the function is 'API mode' and non-variadic (i.e. declared inside ffibuilder.cdef()+ffibuilder.set_source() and not taking a final '...' argument)
+the type '%s%s' is a function type, not a pointer-to-function type
+%s: %s%s%s (cdef says %zd, but C compiler says %zd). fix it or use "...;" as the last field in the cdef for %s to make it flexible
+O!O!|Oniii:complete_struct_or_union
+first arg must be a non-initialized struct or union ctype
+O!O!|in:list item
+field '%s.%s' has ctype '%s' of unknown size
+wrong offset for field '
+field '%s.%s' is a bitfield, but a fixed offset is specified
+field '%s.%s' declared as '%s' cannot be a bit field
+bit field '%s.%s' is declared '%s:%d', which exceeds the width of the type
+field '%s.%s' is declared with :0
+with 'packed', gcc would compile field '%s.%s' to reuse some bits in the previous field
+wrong total size
+%s cannot be of size %zd: there are fields at least up to %zd
+wrong total alignment
+ctype '%s' is of unknown alignment
+found for ctype '%s' bogus alignment '%d'
+duplicate field name '%s'
+get_field_name
+_cffi_backend: get_field_name()
+expected new array length or list/tuple/str, not %.200s
+negative array length
+value %s outside the range allowed by the bit field width: %s <= x <= %s
+write_raw_complex_data
+write_raw_complex_data: bad complex size
+integer %s does not fit '%s'
+initializer for ctype '%s' must be a %s, not cdata '%s'
+initializer for ctype '%s' appears indeed to be '%s', but the types are different (check that you are not e.g. mixing up different ffi instances)
+initializer for ctype '%s' is correct, but we get an internal mismatch--please report a bug
+initializer for ctype '%s' must be a %s, not %.200s
+_cffi_backend.CType
+<ctype '%s'>
+__dir__
+C name
+pointer to, or array of
+length
+array length or None
+fields
+struct or union fields
+function argument types
+result
+function result type
+ellipsis
+function has '...'
+function ABI
+elements
+enum elements
+relements
+enum elements, reverse
+primitive
+pointer
+function
+_cffi_backend.CField
+offset
+bitshift
+bitsize
+_cffi_backend._CDataBase
+The internal base type for CData objects.  Use FFI.CData to access it.  Always check with isinstance(): subtypes are sometimes returned on CPython, for performance reasons.
+sliced length %zd
+<cdata '%s%s' %s>
+%s: %s
+cannot add a cdata '%s' and a number
+ctype '%s' points to items of unknown size
+cannot subtract cdata '%s' and cdata '%s'
+pointer subtraction: the distance between the two pointers is not a multiple of the item size
+int() not supported on cdata '%s'
+float() not supported on cdata '%s'
+cdata of type '%s' has no len()
+slice start must be specified
+slice stop must be specified
+slice with step not supported
+slice start > stop
+negative index
+index too large (expected %zd <= %zd)
+cdata of type '%s' cannot be indexed
+cdata '%s' can only be indexed by 0
+cannot dereference null pointer from cdata '%s'
+index too large for cdata '%s' (expected %zd < %zd)
+'del x[n]' not supported for cdata objects
+need a string of length %zd, got %zd
+need %zd values to unpack, got %zd
+got more than %zd values to unpack
+cdata '%s' is not callable
+cannot call null pointer pointer from cdata '%s'
+a cdata function cannot be called with keyword arguments
+'%s' expects %zd arguments, got %zd
+'%s' expects at least %zd arguments, got %zd
+argument %zd passed in the variadic part needs to be a cdata object (got %.200s)
+__cffi_FILE
+return type is an opaque structure or union
+return type is a struct/union with a varsize array member
+cdata '%s' has no attribute '%s'
+cdata '%s' has no field '%s'
+cdata '%s' points to an opaque type: cannot read fields
+cannot delete struct field
+cdata '%s' points to an opaque type: cannot write fields
+cannot use <cdata '%s'> in a comparison
+cdata '%s' does not support iteration
+__complex__
+__enter__
+__exit__
+complex() not supported on cdata '%s'
+only 'cdata' object from ffi.new(), ffi.gc(), ffi.from_buffer() or ffi.new_allocator()() can be used with the 'with' keyword or ffi.release()
+From callback for ffi.gc 
+%c%s%R%s
+%c%s%s
+_cffi_backend.__CDataOwn
+This is an internal subtype of _CDataBase for performance only on CPython.  Check with isinstance(x, ffi.CData).
+<cdata '%s' owning %zd bytes>
+_cffi_backend.__CDataOwnGC
+cdataowninggc_dealloc
+cdata CDataOwningGC_Type with unexpected type flags
+handle to
+calling
+<cdata '%s' %s %s>
+_cffi_backend.__CDataFromBuf
+<cdata '%s' buffer RELEASED>
+<cdata '%s' buffer len %zd from '%.200s' object>
+<cdata '%s' buffer from '%.200s' object>
+_cffi_backend.__CDataGCP
+_cffi_backend.__CData_iterator
+_cffi_backend.buffer
+buffer index out of range
+buffer assignment index out of range
+must assign a bytes of length 1, not %.200s
+right operand length must match slice length
+expected a pointer or array ctype, got '%s'
+contiguous buffer expected
+buffer doesn't support slicing with step != 1
+buffer indices must be integers, not %.200s
+O!|n:buffer
+expected a pointer or array cdata, got '%s'
+don't know the size pointed to by '%s'
+ffi.buffer(cdata, bytes): creating a buffer of %llu bytes over a cdata that owns only %llu bytes.  This will crash if you access the extra memory
+_cffi_backend.FFI
+addressof
+alignof
+def_extern
+callback
+dlclose
+dlopen
+from_buffer
+from_handle
+getctype
+init_once
+integer_const
+list_types
+memmove
+new_allocator
+new_handle
+offsetof
+release
+sizeof
+string
+typeof
+unpack
+addressof() expects at least 1 argument
+expected a cdata struct/union/array object
+expected a cdata struct/union/array/pointer object
+cannot take the address of the constant '%.200s'
+cffi library '%.200s' has no function, constant or global variable named '%.200s'
+constant '%s' is of type '%s', whose size is not known
+global variable '%.200s' should be %zd bytes according to the cdef, but is actually %zd
+in lib_build_attr: op=%d
+function, global variable or non-integer constant '%.200s' must be fetched from its original 'lib' object
+CFFI C function from %s.lib
+library '%s' has been closed
+symbol '%s' not found in library '%s': %s
+global variable '%s' is at address NULL
+ctype object
+cdata object
+expected a %s%s%s%s%s, got '%.200s'
+unexpected symbol
+__cdecl
+__stdcall
+_Complex
+signed
+unsigned
+volatile
+'short' after another 'short' or 'long'
+'long' after 'short'
+'long long long' is too long
+multiple 'signed' or 'unsigned'
+invalid combination of types
+internal error, please report!
+undefined type name
+struct or union name expected
+_IO_FILE
+undefined struct/union name
+wrong kind of tag: struct vs union
+enum name expected
+undefined enum name
+identifier expected
+_Complex type combination unsupported
+uint16
+char16
+uint32
+char32
+uint64
+intmax
+int_fast8
+int_fast16
+int_fast32
+int_fast64
+ptrdiff
+int_least8
+int_least16
+int_least32
+int_least64
+uintmax
+uintptr
+intptr
+uint_least16
+uint_fast32
+uint_least32
+uint_fast64
+uint_least64
+uint_fast16
+uint_least8
+uint_fast8
+expected ')'
+expected '('
+invalid number
+number too large
+integer constant too large
+disagreement about this constant's value
+expected a positive integer constant
+expected ']'
+internal type complexity limit reached
+with a field name argument, expected a struct or union ctype
+struct/union is opaque
+not supported for bitfields
+field name or array index expected
+with an integer argument, expected an array ctype or a pointer to non-opaque
+array offset would overflow a Py_ssize_t
+def_extern_decorator
+onerror
+(OOOO)
+ffi.def_extern('%s'): no 'extern "Python"' function with this name
+expected a function ctype, got '%s'
+expected a callable object, not %.200s
+expected a callable object for 'onerror', not %.200s
+callback with the return type 'void' must return None
+__cffi_backend_extern_py
+python_callable
+callback_decorator
+O!O|OO:callback
+Cannot allocate write+execute memory for ffi.callback(). You might be running on a system that prevents this. For more information, see https://cffi.readthedocs.io/en/latest/using.html#callbacks
+%s: callback with unsupported argument or return type or with '...'
+libffi failed to build this callback
+ffi_prep_closure(): bad user_data (it seems that the version of the libffi library seen at runtime is different from the 'ffi.h' file seen at compile-time)
+cffi.thread.canary
+thread_canary_free_zombies
+cffi: invalid ThreadCanaryObj->tstate
+_cffi_backend.thread_canary
+, trying to convert the result back to C
+From cffi callback 
+during handling of the above exception by 'onerror'
+OO:cast
+cannot cast to ctype '%s'
+cannot cast ctype '%s' to ctype '%s'
+cannot cast %.200s object to ctype '%s'
+cannot cast %s to ctype '%s'
+integer/float expected
+integer/float conversion failed
+closing library '%s': %s
+|Oi:load_library
+<None>
+O|i:load_library
+dlopen() takes a file name or 'void *' handle, not '%s'
+cannot call dlopen(NULL)
+et|i:load_library
+cannot load library '%s': %s
+python_buffer
+require_writable
+O|Oi:from_buffer
+from_buffer() cannot return the address of a unicode object
+from_buffer('%s', ..): the actual length of the array cannot be computed
+buffer is too small (%zd bytes) for '%s' (%zd bytes)
+expected a 'cdata' object
+expected a 'cdata' object with a 'void *' out of new_handle(), got '%s'
+cannot use from_handle() on NULL pointer
+b_from_handle
+ffi.from_handle() detected that the address passed points to garbage. If it is really the result of ffi.new_handle(), then the Python object has already been garbage collected
+destructor
+O!O|n:gc
+Can remove destructor only on a object previously returned by ffi.gc()
+replace_with
+O|s:getctype
+cffi_init_once_lock
+setdefault
+integer constant '%.200s' not found
+negative size
+O|O:new
+cannot instantiate ctype '%s' of unknown size
+alloc() must return a cdata object (got %.200s)
+alloc() must return a cdata pointer, not '%s'
+alloc() returned NULL
+should_clear_after_alloc
+|OOi:new_allocator
+cannot pass 'free' without 'alloc'
+allocator
+offsetof() expects at least 2 arguments
+don't know the size of ctype '%s'
+maxlen
+O!|n:string
+cannot use string() on %s
+string(): unexpected cdata '%s' argument
+O!n:unpack
+expected a pointer or array, got '%s'
+'length' cannot be negative
+cannot use unpack() on %s
+'%s' points to items of unknown size
+errno value too large
+module_name
+_version
+_types
+_globals
+_struct_unions
+_enums
+_typenames
+_includes
+|sns#O!O!O!O!O!:FFI
+cannot call FFI.__init__() more than once
+cffi out-of-line Python module '%s' has unknown version %p
+_cffi_backend.Lib
+<Lib object for '%.200s'>
+__all__
+__dict__
+__class__
+%s.lib
+__loader__
+__spec__
+C attribute cannot be deleted
+cannot write to function or constant '%.200s'
+_cffi_backend.__FFIGlobSupport
+load_library
+new_primitive_type
+new_pointer_type
+new_array_type
+new_void_type
+new_struct_type
+new_union_type
+complete_struct_or_union
+new_function_type
+new_enum_type
+typeoffsetof
+rawaddressof
+getcname
+get_errno
+set_errno
+newp_handle
+_get_types
+_get_common_types
+_testfunc
+_testbuff
+_init_cffi_1_0_external_module
+s:new_primitive_type
+O!:new_pointer_type
+O!O:new_array_type
+s:new_struct_type
+s:new_union_type
+O!O!|ii:new_function_type
+O!|O:newp
+O!O:cast
+expected a 'ctype' object
+ctype '%s' is of unknown size
+expected a 'cdata' or 'ctype' object
+O!O|i:typeoffsetof
+O!O!n:rawaddressof
+expected a pointer ctype
+O!s:getcname
+needs 'void *', got '%s'
+i:_testfunc
+O!i|_testbuff
+cffi extension module '%s' uses an unknown version tag %p. This module might need a more recent version of cffi than the one currently installed, which is %s
+modules
+while loading %.200s: failed to import ffi, lib from %.200s
+8-bit int
+8-bit unsigned int
+16-bit int
+16-bit unsigned int
+32-bit int
+32-bit unsigned int
+no code was attached to it yet with @ffi.def_extern()
+got internal exception (out of memory?)
+@ffi.def_extern() was not called in the current subinterpreter
+got internal exception (shutdown issue?)
+extern "Python": function %s() called, but %s.  Returning 0.
+RTLD_LAZY
+RTLD_NOW
+RTLD_GLOBAL
+RTLD_LOCAL
+RTLD_NODELETE
+RTLD_NOLOAD
+pthread_key_create() failed
+thread_canary_make_zombie
+cffi: ThreadCanaryObj is already a zombie
+can't allocate cffi_zombie_lock
+ffi.error
+buffer
+_IOBase
+RBRBRBRFRFRAp
+ pHRGp0p
+UBRBRBRFTBTCTARASASASASASASASASASASASASASASASASASASASASASASASAp TIp
+SARARAp
+SARAXARFRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRGRARARARBSARBSASARBTFp
+p pXRDp
+p RASARBp
+p pPSGp
+p pPSGp
+p p0RCp(p
+>@_PyBool_Type
+@_PyByteArray_Type
+@_PyCFunction_Type
+@_PyExc_AttributeError
+@_PyExc_ImportError
+@_PyExc_IndexError
+@_PyExc_KeyError
+@_PyExc_MemoryError
+@_PyExc_NotImplementedError
+@_PyExc_OSError
+@_PyExc_OverflowError
+@_PyExc_RuntimeError
+@_PyExc_SystemError
+@_PyExc_TypeError
+@_PyExc_UserWarning
+@_PyExc_ValueError
+@_PyExc_ZeroDivisionError
+@_PyFloat_Type
+@_PyList_Type
+@_PyModule_Type
+@_PyObject_Free
+@_PyObject_GC_Del
+@_PyObject_GenericGetAttr
+@_PyObject_SelfIter
+@_PySlice_Type
+@_PyTuple_Type
+@_PyType_Type
+@_PyUnicode_Type
+@_Py_FileSystemDefaultEncoding
+@__PyByteArray_empty_string
+@__Py_FalseStruct
+@__Py_NoneStruct
+@__Py_NotImplementedStruct
+@__Py_TrueStruct
+@__DefaultRuneLocale
+@___stack_chk_guard
+@___stderrp
+@__tlv_bootstrap
+@_free
+@dyld_stub_binder
+>@_PyBool_FromLong
+>@_PyBuffer_FillInfo
+>@_PyBuffer_IsContiguous
+>@_PyBuffer_Release
+>@_PyBytes_FromStringAndSize
+>@_PyCMethod_New
+>@_PyCallable_Check
+>@_PyCapsule_GetPointer
+>@_PyCapsule_New
+>@_PyComplex_AsCComplex
+>@_PyComplex_FromCComplex
+>@_PyDict_Clear
+>@_PyDict_Copy
+>@_PyDict_DelItem
+>@_PyDict_GetItem
+>@_PyDict_Keys
+>@_PyDict_New
+>@_PyDict_Next
+>@_PyDict_SetItem
+>@_PyDict_SetItemString
+>@_PyDict_Size
+>@_PyErr_Clear
+>@_PyErr_ExceptionMatches
+>@_PyErr_Fetch
+>@_PyErr_Format
+>@_PyErr_NewException
+>@_PyErr_NoMemory
+>@_PyErr_NormalizeException
+>@_PyErr_Occurred
+>@_PyErr_Restore
+>@_PyErr_SetFromErrno
+>@_PyErr_SetNone
+>@_PyErr_SetObject
+>@_PyErr_SetString
+>@_PyErr_WarnEx
+>@_PyErr_WriteUnraisable
+>@_PyEval_RestoreThread
+>@_PyEval_SaveThread
+>@_PyFloat_AsDouble
+>@_PyFloat_FromDouble
+>@_PyGILState_Ensure
+>@_PyGILState_GetThisThreadState
+>@_PyGILState_Release
+>@_PyImport_ImportModule
+>@_PyIndex_Check
+>@_PyInterpreterState_GetDict
+>@_PyList_Append
+>@_PyList_New
+>@_PyList_SetSlice
+>@_PyLong_AsLong
+>@_PyLong_AsLongLong
+>@_PyLong_AsSsize_t
+>@_PyLong_AsUnsignedLongLong
+>@_PyLong_AsUnsignedLongLongMask
+>@_PyLong_AsVoidPtr
+>@_PyLong_FromLong
+>@_PyLong_FromLongLong
+>@_PyLong_FromSsize_t
+>@_PyLong_FromUnsignedLong
+>@_PyLong_FromUnsignedLongLong
+>@_PyLong_FromVoidPtr
+>@_PyMem_Free
+>@_PyMem_Malloc
+>@_PyModule_AddIntConstant
+>@_PyModule_AddObject
+>@_PyModule_Create2
+>@_PyNumber_AsSsize_t
+>@_PyNumber_Long
+>@_PyObject_AsFileDescriptor
+>@_PyObject_Call
+>@_PyObject_CallFunctionObjArgs
+>@_PyObject_ClearWeakRefs
+>@_PyObject_Free
+>@_PyObject_GC_Del
+>@_PyObject_GC_Track
+>@_PyObject_GC_UnTrack
+>@_PyObject_GenericGetAttr
+>@_PyObject_GenericSetAttr
+>@_PyObject_GetAttrString
+>@_PyObject_GetBuffer
+>@_PyObject_GetIter
+>@_PyObject_Hash
+>@_PyObject_Init
+>@_PyObject_IsInstance
+>@_PyObject_Malloc
+>@_PyObject_Repr
+>@_PyObject_RichCompare
+>@_PyObject_RichCompareBool
+>@_PyObject_SetAttrString
+>@_PyObject_Str
+>@_PySlice_AdjustIndices
+>@_PySlice_Unpack
+>@_PySys_GetObject
+>@_PyThreadState_Clear
+>@_PyThreadState_Delete
+>@_PyThreadState_Get
+>@_PyThreadState_GetDict
+>@_PyThread_acquire_lock
+>@_PyThread_allocate_lock
+>@_PyThread_free_lock
+>@_PyThread_release_lock
+>@_PyTuple_GetItem
+>@_PyTuple_GetSlice
+>@_PyTuple_New
+>@_PyTuple_Pack
+>@_PyTuple_Size
+>@_PyType_GenericAlloc
+>@_PyType_IsSubtype
+>@_PyType_Ready
+>@_PyUnicode_AsUCS4
+	>@_PyUnicode_AsUTF8
+	>@_PyUnicode_DecodeLatin1
+	>@_PyUnicode_FromFormat
+	>@_PyUnicode_FromKindAndData
+	>@_PyUnicode_FromString
+	>@_PyUnicode_FromStringAndSize
+	>@_PyUnicode_GetLength
+	>@_PyUnicode_InternFromString
+	>@_PyUnicode_InternInPlace
+	>@_PyUnicode_New
+	>@__PyArg_ParseTupleAndKeywords_SizeT
+	>@__PyArg_ParseTuple_SizeT
+	>@__PyErr_WriteUnraisableMsg
+	>@__PyLong_Sign
+	>@__PyObject_CallFunction_SizeT
+	>@__PyObject_CallMethod_SizeT
+>@__PyObject_GC_New
+>@__PyObject_GC_NewVar
+>@__PyObject_New
+>@__PyThreadState_UncheckedGet
+>@__Py_BuildValue_SizeT
+>@__Py_Dealloc
+>@__Py_FatalErrorFunc
+>@__Py_HashPointer
+@___error
+@___maskrune
+@___memcpy_chk
+@___sprintf_chk
+@___stack_chk_fail
+@_abort
+@_btowc
+@_bzero
+@_calloc
+@_close
+@_dlclose
+@_dlerror
+@_dlopen
+@_dlsym
+@_fclose
+@_fdopen$DARWIN_EXTSN
+@_fprintf
+@_free
+@_malloc
+@_memchr
+@_memcmp
+@_memcpy
+@_memmove
+@_memset
+@_mmap
+@_pthread_getspecific
+@_pthread_key_create
+@_pthread_setspecific
+@_setbuf
+@_sprintf
+@_strcat
+@_strcmp
+@_strcpy
+@_strdup
+@_strlen
+@_strncmp
+@_strtoul
+@_sysconf
+'losure
+double
+Sfloat
+complex_
+_double
+pfloat
+vpointer
+get_struct_offsets
+prep_c
+Etype_
+PyInit__cffi_backend
+	_cffi_memcpy
+HXdXPPHh
+hhH0p4D
+_PyInit__cffi_backend
+__cffi_memcpy
+_ffi_call
+_ffi_get_struct_offsets
+_ffi_prep_cif
+_ffi_prep_cif_var
+_ffi_prep_closure
+_ffi_prep_closure_loc
+_ffi_type_complex_double
+_ffi_type_complex_float
+_ffi_type_double
+_ffi_type_float
+_ffi_type_pointer
+_ffi_type_sint16
+_ffi_type_sint32
+_ffi_type_sint64
+_ffi_type_sint8
+_ffi_type_uint16
+_ffi_type_uint32
+_ffi_type_uint64
+_ffi_type_uint8
+_ffi_type_void
+_PyBool_FromLong
+_PyBool_Type
+_PyBuffer_FillInfo
+_PyBuffer_IsContiguous
+_PyBuffer_Release
+_PyByteArray_Type
+_PyBytes_FromStringAndSize
+_PyCFunction_Type
+_PyCMethod_New
+_PyCallable_Check
+_PyCapsule_GetPointer
+_PyCapsule_New
+_PyComplex_AsCComplex
+_PyComplex_FromCComplex
+_PyDict_Clear
+_PyDict_Copy
+_PyDict_DelItem
+_PyDict_GetItem
+_PyDict_Keys
+_PyDict_New
+_PyDict_Next
+_PyDict_SetItem
+_PyDict_SetItemString
+_PyDict_Size
+_PyErr_Clear
+_PyErr_ExceptionMatches
+_PyErr_Fetch
+_PyErr_Format
+_PyErr_NewException
+_PyErr_NoMemory
+_PyErr_NormalizeException
+_PyErr_Occurred
+_PyErr_Restore
+_PyErr_SetFromErrno
+_PyErr_SetNone
+_PyErr_SetObject
+_PyErr_SetString
+_PyErr_WarnEx
+_PyErr_WriteUnraisable
+_PyEval_RestoreThread
+_PyEval_SaveThread
+_PyExc_AttributeError
+_PyExc_ImportError
+_PyExc_IndexError
+_PyExc_KeyError
+_PyExc_MemoryError
+_PyExc_NotImplementedError
+_PyExc_OSError
+_PyExc_OverflowError
+_PyExc_RuntimeError
+_PyExc_SystemError
+_PyExc_TypeError
+_PyExc_UserWarning
+_PyExc_ValueError
+_PyExc_ZeroDivisionError
+_PyFloat_AsDouble
+_PyFloat_FromDouble
+_PyFloat_Type
+_PyGILState_Ensure
+_PyGILState_GetThisThreadState
+_PyGILState_Release
+_PyImport_ImportModule
+_PyIndex_Check
+_PyInterpreterState_GetDict
+_PyList_Append
+_PyList_New
+_PyList_SetSlice
+_PyList_Type
+_PyLong_AsLong
+_PyLong_AsLongLong
+_PyLong_AsSsize_t
+_PyLong_AsUnsignedLongLong
+_PyLong_AsUnsignedLongLongMask
+_PyLong_AsVoidPtr
+_PyLong_FromLong
+_PyLong_FromLongLong
+_PyLong_FromSsize_t
+_PyLong_FromUnsignedLong
+_PyLong_FromUnsignedLongLong
+_PyLong_FromVoidPtr
+_PyMem_Free
+_PyMem_Malloc
+_PyModule_AddIntConstant
+_PyModule_AddObject
+_PyModule_Create2
+_PyModule_Type
+_PyNumber_AsSsize_t
+_PyNumber_Long
+_PyObject_AsFileDescriptor
+_PyObject_Call
+_PyObject_CallFunctionObjArgs
+_PyObject_ClearWeakRefs
+_PyObject_Free
+_PyObject_GC_Del
+_PyObject_GC_Track
+_PyObject_GC_UnTrack
+_PyObject_GenericGetAttr
+_PyObject_GenericSetAttr
+_PyObject_GetAttrString
+_PyObject_GetBuffer
+_PyObject_GetIter
+_PyObject_Hash
+_PyObject_Init
+_PyObject_IsInstance
+_PyObject_Malloc
+_PyObject_Repr
+_PyObject_RichCompare
+_PyObject_RichCompareBool
+_PyObject_SelfIter
+_PyObject_SetAttrString
+_PyObject_Str
+_PySlice_AdjustIndices
+_PySlice_Type
+_PySlice_Unpack
+_PySys_GetObject
+_PyThreadState_Clear
+_PyThreadState_Delete
+_PyThreadState_Get
+_PyThreadState_GetDict
+_PyThread_acquire_lock
+_PyThread_allocate_lock
+_PyThread_free_lock
+_PyThread_release_lock
+_PyTuple_GetItem
+_PyTuple_GetSlice
+_PyTuple_New
+_PyTuple_Pack
+_PyTuple_Size
+_PyTuple_Type
+_PyType_GenericAlloc
+_PyType_IsSubtype
+_PyType_Ready
+_PyType_Type
+_PyUnicode_AsUCS4
+_PyUnicode_AsUTF8
+_PyUnicode_DecodeLatin1
+_PyUnicode_FromFormat
+_PyUnicode_FromKindAndData
+_PyUnicode_FromString
+_PyUnicode_FromStringAndSize
+_PyUnicode_GetLength
+_PyUnicode_InternFromString
+_PyUnicode_InternInPlace
+_PyUnicode_New
+_PyUnicode_Type
+_Py_FileSystemDefaultEncoding
+__DefaultRuneLocale
+__PyArg_ParseTupleAndKeywords_SizeT
+__PyArg_ParseTuple_SizeT
+__PyByteArray_empty_string
+__PyErr_WriteUnraisableMsg
+__PyLong_Sign
+__PyObject_CallFunction_SizeT
+__PyObject_CallMethod_SizeT
+__PyObject_GC_New
+__PyObject_GC_NewVar
+__PyObject_New
+__PyThreadState_UncheckedGet
+__Py_BuildValue_SizeT
+__Py_Dealloc
+__Py_FalseStruct
+__Py_FatalErrorFunc
+__Py_HashPointer
+__Py_NoneStruct
+__Py_NotImplementedStruct
+__Py_TrueStruct
+___error
+___maskrune
+___memcpy_chk
+___sprintf_chk
+___stack_chk_fail
+___stack_chk_guard
+___stderrp
+__tlv_bootstrap
+_abort
+_btowc
+_bzero
+_calloc
+_close
+_dlclose
+_dlerror
+_dlopen
+_dlsym
+_fclose
+_fdopen$DARWIN_EXTSN
+_fprintf
+_malloc
+_memchr
+_memcmp
+_memcpy
+_memmove
+_memset
+_pthread_getspecific
+_pthread_key_create
+_pthread_setspecific
+_setbuf
+_sprintf
+_strcat
+_strcmp
+_strcpy
+_strdup
+_strlen
+_strncmp
+_strtoul
+_sysconf
+dyld_stub_binder
+_init_cffi_tls
+_init_cffi_tls_zombie
+_init_ffi_lib
+_init_file_emulator
+_dl_dealloc
+_dl_repr
+_dl_load_function
+_dl_read_variable
+_dl_write_variable
+_dl_close_lib
+_convert_to_object
+_read_raw_unsigned_data
+__new_casted_primitive
+__my_PyUnicode_FromChar16
+_read_raw_complex_data
+_convert_from_object
+_convert_array_from_object
+__my_PyLong_AsLongLong
+_write_raw_integer_data
+__my_PyLong_AsUnsignedLongLong
+_write_raw_float_data
+__convert_to_char
+__convert_to_char16_t
+__convert_to_char32_t
+_convert_struct_from_object
+_write_raw_complex_data
+__convert_error
+_must_be_array_of_zero_or_one
+__my_PyUnicode_SizeAsChar16
+__my_PyUnicode_AsChar16
+_do_realize_lazy_struct
+_convert_vfield_from_object
+_search_in_struct_unions
+_realize_c_type
+_b_complete_struct_or_union
+_realize_c_type_or_func_now
+_build_primitive_type
+_new_array_type
+__realize_c_struct_or_union
+_realize_global_int
+__realize_name
+_b_new_enum_type
+_new_function_type
+_new_primitive_type
+_get_unique_type
+_ctypedescr_new_on_top
+__fetch_external_struct_or_union
+_fb_prepare_cif
+_fb_build_name
+_fb_build
+_fb_fill_type
+_get_alignment
+__add_field
+_get_new_array_length
+_convert_from_object_bitfield
+_ctypedescr_dealloc
+_ctypedescr_repr
+_ctypedescr_traverse
+_ctypedescr_clear
+_ctypedescr_dir
+_ctypeget_kind
+_ctypeget_cname
+_ctypeget_item
+_ctypeget_length
+_ctypeget_fields
+_ctypeget_args
+_ctypeget_result
+_ctypeget_ellipsis
+_ctypeget_abi
+_ctypeget_elements
+_ctypeget_relements
+_cfield_dealloc
+_cdata_dealloc
+_cdata_repr
+_cdata_hash
+_cdata_call
+_cdata_getattro
+_cdata_setattro
+_cdata_richcompare
+_cdata_iter
+_convert_cdata_to_enum_string
+_cdata_add
+_cdata_sub
+_cdata_nonzero
+_cdata_int
+_cdata_float
+__cdata_add_or_sub
+_cdata_length
+_cdata_subscript
+_cdata_ass_sub
+__cdata_get_indexed_ptr
+__cdata_getslicearg
+__prepare_pointer_call_argument
+_restore_errno_only
+_save_errno_only
+_convert_struct_to_owning_object
+_PyFile_AsFile
+__close_file_capsule
+_cdata_dir
+_cdata_complex
+_cdata_enter
+_cdata_exit
+_cdatagcp_finalize
+_gcp_finalize
+__my_PyErr_WriteUnraisable
+_cdataowning_dealloc
+_cdataowning_repr
+_cdataowning_subscript
+_cdataowninggc_dealloc
+_cdataowninggc_repr
+_cdataowninggc_traverse
+_cdataowninggc_clear
+_cdatafrombuf_dealloc
+_cdatafrombuf_repr
+_cdatafrombuf_traverse
+_cdatafrombuf_clear
+_cdatagcp_dealloc
+_cdatagcp_traverse
+_cdataiter_dealloc
+_cdataiter_next
+_mb_dealloc
+_mb_traverse
+_mb_clear
+_mb_richcompare
+_b_buffer_new
+_mb_length
+_mb_item
+_mb_slice
+_mb_ass_item
+_mb_ass_slice
+__fetch_as_buffer
+_mb_subscript
+_mb_ass_subscript
+_mb_getbuf
+_ffi_dealloc
+_ffi_traverse
+_ffiobj_init
+_ffiobj_new
+_ffi_addressof
+_ffi_alignof
+_ffi_def_extern
+_ffi_callback
+_ffi_cast
+_ffi_dlclose
+_ffi_dlopen
+_ffi_from_buffer
+_b_from_handle
+_b_gcp
+_ffi_getctype
+_ffi_init_once
+_ffi_int_const
+_ffi_list_types
+_b_memmove
+_ffi_new
+_ffi_new_allocator
+_ffi_new_handle
+_ffi_offsetof
+_b_release
+_ffi_sizeof
+_b_string
+_ffi_typeof
+_b_unpack
+__ffi_type
+_direct_typeoffsetof
+_lib_build_and_cache_attr
+__cpyextfunc_type
+_ffi_fetch_int_constant
+_lib_build_cpython_func
+_cdlopen_fetch
+_make_global_var
+__ffi_bad_type
+_parse_c_type_from
+_next_token
+_parse_complete
+_search_in_typenames
+_search_standard_typename
+_get_common_type
+_search_in_enums
+_parse_sequel
+__ffi_def_extern_decorator
+_prepare_callback_info_tuple
+__get_interpstate_dict
+_convert_from_object_fficallback
+_b_callback
+__ffi_callback_decorator
+_invoke_callback
+_gil_ensure
+_general_invoke_callback
+_thread_canary_dealloc
+_do_cast
+_check_bytes_for_float_compatible
+__my_PyObject_AsBool
+_b_do_dlopen
+_lib_internal_new
+_direct_from_buffer
+__free_init_once_lock
+_direct_newp
+_allocate_with_allocator
+__ffi_new_with_allocator
+_ffi_get_errno
+_ffi_set_errno
+_b_get_errno
+_b_set_errno
+__cdl_realize_global_int
+_lib_dealloc
+_lib_repr
+_lib_getattr
+_lib_setattr
+_lib_traverse
+_lib_dir
+_glob_support_dealloc
+_b_load_library
+_b_new_primitive_type
+_b_new_pointer_type
+_b_new_array_type
+_b_new_void_type
+_b_new_struct_type
+_b_new_union_type
+_b_new_function_type
+_b_newp
+_b_cast
+_b_alignof
+_b_sizeof
+_b_typeof
+_b_typeoffsetof
+_b_rawaddressof
+_b_getcname
+_b_newp_handle
+_b_from_buffer
+_b__get_types
+_b__get_common_types
+_b__testfunc
+_b__testbuff
+_b_init_cffi_1_0_external_module
+__testfunc0
+__testfunc1
+__testfunc2
+__testfunc3
+__testfunc4
+__testfunc5
+__testfunc6
+__testfunc7
+__testfunc9
+__testfunc10
+__testfunc11
+__testfunc12
+__testfunc13
+__testfunc14
+__testfunc15
+__testfunc16
+__testfunc17
+__testfunc18
+__testfunc19
+__testfunc20
+__testfunc21
+__testfunc22
+__testfunc23
+__test_getbuf
+__test_getbuf_ro
+__cffi_to_c_i8
+__cffi_to_c_u8
+__cffi_to_c_i16
+__cffi_to_c_u16
+__cffi_to_c_i32
+__cffi_to_c_u32
+__cffi_to_c_i64
+__cffi_to_c_u64
+__cffi_from_c_pointer
+__cffi_to_c_pointer
+__cffi_get_struct_layout
+__cffi_from_c_char
+__cffi_to_c_wchar_t
+__cffi_from_c_wchar_t
+__cffi_to_c_long_double
+__cffi_to_c__Bool
+_cffi_call_python
+__cffi_to_c_wchar3216_t
+__cffi_from_c_wchar3216_t
+_cffi_thread_shutdown
+_ffi_prep_cif_core
+_initialize_aggregate
+_ffi_prep_cif_machdep
+_is_vfp_type
+_ffi_prep_cif_machdep_var
+_ffi_call_int
+_ffi_closure_SYSV_inner
+_arg_init
+_allocate_int_to_reg_or_stack
+_compress_hfa_type
+_allocate_to_stack
+_is_hfa0
+_is_hfa1
+_extend_integer_type
+_extend_hfa_type
+_allocate_and_copy_struct_to_stack
+_ffi_call_SYSV
+_ffi_closure_SYSV_V
+_ffi_closure_SYSV
+_ffi_closure_trampoline_table_page
+_ffi_buffer_doc
+_ffi_addressof_doc
+_ffi_alignof_doc
+_ffi_def_extern_doc
+_ffi_callback_doc
+_ffi_cast_doc
+_ffi_dlclose_doc
+_ffi_dlopen_doc
+_ffi_from_buffer_doc
+_ffi_from_handle_doc
+_ffi_gc_doc
+_ffi_getctype_doc
+_ffi_init_once_doc
+_ffi_int_const_doc
+_ffi_list_types_doc
+_ffi_memmove_doc
+_ffi_new_doc
+_ffi_new_allocator_doc
+_ffi_new_handle_doc
+_ffi_offsetof_doc
+_ffi_release_doc
+_ffi_sizeof_doc
+_ffi_string_doc
+_ffi_typeof_doc
+_ffi_unpack_doc
+_default_allocator
+_ffi_errno_doc
+_PyInit__cffi_backend.all_types
+_build_primitive_type.primitive_name
+_new_primitive_type.types
+_common_simple_types
+_cffi_call_python.msg
+__dyld_private
+_CField_Type
+_CDataIter_Type
+_dl_methods
+_ctypedescr_methods
+_ctypedescr_getsets
+_cfield_members
+_CData_as_number
+_CData_as_mapping
+_cdata_methods
+_CDataOwn_as_mapping
+_mb_as_sequence
+_mb_as_mapping
+_mb_as_buffer
+_ffi_methods
+_ffi_getsets
+_ThreadCanary_Type
+_ffi_from_buffer.keywords
+_ffi_getctype.keywords
+_ffi_init_once.keywords
+_ffi_int_const.keywords
+_b_memmove.keywords
+__ffi_new.keywords
+_ffiobj_init.keywords
+_lib_methods
+_FFIBackendMethods
+__test_getbuf.buf
+__test_getbuf_ro.buf
+__MergedGlobals
+__MergedGlobals.675
+_ffi_elements_complex_float
+_ffi_elements_complex_double
+_cffi_saved_errno
+_cffi_saved_errno$tlv$init
+__get_ct_int.ct_int
+_PyIOBase_TypeObj
+__get_interpstate_dict.attr_name
+_ffi_internal_new.internal_output
+__testfunc6.y
+__MergedGlobals.676
+/Users/rkm/beeware/mobile-forge/build/cp311/cffi/1.15.1/c/
+_cffi_backend.c
+/Users/rkm/beeware/mobile-forge/build/cp311/cffi/1.15.1/build/temp.ios-12.0-iphoneos-arm64-cpython-311/c/_cffi_backend.o
+_init_cffi_tls
+com.aojoy.ascript.ios.-cffi-backend
+WJ34MKGGVD
+nt/Q	o
+Rs6!nv
+\*M0t(
+qu!V@f]G
+#com.aojoy.ascript.ios.-cffi-backend
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.-cffi-backend
+WJ34MKGGVD
+#|2h1g
+a]S4w@5'
+P	 t_kp
+^D)X'R
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+ p	&lz
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		drb0kgFwehmWa1VavFsTZWrGwsg=
+		</data>
+		<data>
+		63V8C7DIy/mYkkiGcPf36p9/IMs=
+		</data>
+	</array>
+</dict>
+</plist>

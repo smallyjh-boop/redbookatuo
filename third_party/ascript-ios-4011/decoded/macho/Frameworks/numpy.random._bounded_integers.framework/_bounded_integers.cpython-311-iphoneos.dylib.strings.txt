@@ -1,0 +1,800 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__cstring
+__TEXT
+__const
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__data
+__DATA
+__common
+__DATA
+__DATA
+__LINKEDIT
+numpy/random/_bounded_integers.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+T	 C)(y
+	 C)(y
+T	 C)(y
+	 C) y
+T	 C)(y
+	 C) y
+_bounded_integers
+loader
+__loader__
+origin
+__file__
+parent
+__package__
+submodule_search_locations
+__path__
+Interpreter change detected - this module can only be loaded into one interpreter per process.
+Module '_bounded_integers' has already been imported. Re-initialisation is not supported.
+builtins
+cython_runtime
+__builtins__
+numpy.random._bounded_integers
+init numpy.random._bounded_integers
+numpy/random/_bounded_integers.pyx
+numpy/__init__.cython-30.pxd
+compile time Python version %d.%d of module '%.100s' %s runtime version %d.%d
+does not match
+2147483647
+2147483648
+4294967295
+4294967296
+0x7fffffffffffffff
+0xffffffffffffffff
+-32768
+-2147483648
+-9223372036854775808
+name '%U' is not defined
+_rand_uint64
+PyObject *(PyObject *, PyObject *, PyObject *, int, int, bitgen_t *, PyObject *)
+_rand_uint32
+_rand_uint16
+_rand_uint8
+_rand_bool
+_rand_int64
+_rand_int32
+_rand_int16
+_rand_int8
+__pyx_capi__
+numpy.random._bounded_integers._rand_uint64
+ while calling a Python object
+NULL result without error in PyObject_Call
+calling %R should have returned an instance of BaseException, not %R
+raise: exception class must be a subclass of BaseException
+numpy.random._bounded_integers.format_bounds_error
+join() result is too long for a Python string
+can't convert negative value to uint64_t
+an integer is required
+__int__ returned non-int (type %.200s).  The ability to return an instance of a strict subclass of int is deprecated, and may be removed in a future version of Python.
+__%.4s__ returned non-%.4s (type %.200s)
+numpy.random._bounded_integers._rand_uint64_broadcast
+Missing type object
+Cannot convert %.200s to %.200s
+numpy.PyArray_MultiIterNew2
+numpy.PyArray_MultiIterNew3
+numpy.random._bounded_integers._rand_uint32
+value too large to convert to uint32_t
+can't convert negative value to uint32_t
+numpy.random._bounded_integers._rand_uint32_broadcast
+numpy.random._bounded_integers._rand_uint16
+value too large to convert to uint16_t
+can't convert negative value to uint16_t
+numpy.random._bounded_integers._rand_uint16_broadcast
+numpy.random._bounded_integers._rand_uint8
+value too large to convert to uint8_t
+can't convert negative value to uint8_t
+numpy.random._bounded_integers._rand_uint8_broadcast
+numpy.random._bounded_integers._rand_bool
+value too large to convert to npy_bool
+can't convert negative value to npy_bool
+numpy.random._bounded_integers._rand_bool_broadcast
+numpy.random._bounded_integers._rand_int64
+numpy.random._bounded_integers._rand_int64_broadcast
+numpy.random._bounded_integers._rand_int32
+value too large to convert to int32_t
+numpy.random._bounded_integers._rand_int32_broadcast
+numpy.random._bounded_integers._rand_int16
+value too large to convert to int16_t
+numpy.random._bounded_integers._rand_int16_broadcast
+numpy.random._bounded_integers._rand_int8
+value too large to convert to int8_t
+numpy.random._bounded_integers._rand_int8_broadcast
+flatiter
+broadcast
+ndarray
+generic
+number
+integer
+signedinteger
+unsignedinteger
+inexact
+floating
+complexfloating
+flexible
+character
+numpy.random.bit_generator
+BitGenerator
+SeedSequence
+SeedlessSequence
+%.200s.%.200s is not a type object
+%.200s.%.200s size changed, may indicate binary incompatibility. Expected %zd from C header, got %zd from PyObject
+%s.%s size changed, may indicate binary incompatibility. Expected %zd from C header, got %zd from PyObject
+invalid vtable found for imported type
+numpy.import_array
+numpy.core._multiarray_umath
+_ARRAY_API
+_ARRAY_API not found
+_ARRAY_API is not PyCapsule object
+_ARRAY_API is NULL pointer
+module compiled against ABI version 0x%x but this version of numpy is 0x%x
+module compiled against API version 0x%x but this version of numpy is 0x%x . Check the section C-API incompatibility at the Troubleshooting ImportError section at https://numpy.org/devdocs/user/troubleshooting-importerror.html#c-api-incompatibility for indications on how to solve this problem .
+FATAL: module compiled as unknown endian
+FATAL: module compiled as little endian, but detected different endianness at runtime
+%s (%s:%d)
+numpy/random/_bounded_integers.cpython-311-iphoneos.dylib.p/numpy/random/_bounded_integers.pyx.c
+ImportError
+ValueError
+__all__
+can_cast
+cline_in_traceback
+empty_like
+__enter__
+__exit__
+greater
+greater_equal
+high is out of bounds for bool
+high is out of bounds for int16
+high is out of bounds for int32
+high is out of bounds for int64
+high is out of bounds for int8
+high is out of bounds for uint16
+high is out of bounds for uint32
+high is out of bounds for uint64
+high is out of bounds for uint8
+__import__
+_initializing
+low is out of bounds for bool
+low is out of bounds for int16
+low is out of bounds for int32
+low is out of bounds for int64
+low is out of bounds for int8
+low is out of bounds for uint16
+low is out of bounds for uint32
+low is out of bounds for uint64
+low is out of bounds for uint8
+__main__
+__name__
+numpy.core.multiarray failed to import
+numpy.core.umath failed to import
+__pyx_vtable__
+__spec__
+__test__
+uint16
+uint32
+uint64
+X`<+M[I
+<f/z |
+<*DugxV
+z63oN>3
+/4'P14
+24):44
+54&)74
+D4B(F4
+J4rTL4
+M4GuO4
+U4EiW4
+\r4}"t4Y
+X{46.}4 
+s/5;S55
+Nv5QHq
+<trtZ/
+<'jDQI
+<;.`HdU
+?LJisk
+?5nl+,&
+`3{am3A
+%4Mr&4
+P'4_-(4p
+74@y84sT94
+=4hz>4
+V?4=3@4
+D4udE4-CF4K"G4
+K4\fL4
+S4crT4
+va4alb40cc47[d4~Te4
+Jg42Hh4
+Kl4MPm4
+^o48hp4
+2{40S|4
+`?Zw^?*+\?
+C?(`A?j
+:?0O9?
+4?993?
+1?%I0?C
+.?Mi-?!
+Qp>#^m>
+Y>=3V>
+4>=22>T
+,>m+*>m
+$>N?">,
+p=xIh=
+x<i$]< 
+?)vEW(
+?__rTE>
+QW}?6H
+s?C@Wi=
+?/*p?3
+B?Qt??u+<?
+&?XS$?
+r>b<o>
+Y>z)W>
+T>P	R>
+L>5~J>3
+@>VK>>
+Q=TvL=
+>@_PyBaseObject_Type
+@_PyCFunction_Type
+@_PyCapsule_Type
+@_PyExc_AttributeError
+@_PyExc_DeprecationWarning
+@_PyExc_Exception
+@_PyExc_ImportError
+@_PyExc_NameError
+@_PyExc_OverflowError
+@_PyExc_RuntimeError
+@_PyExc_SystemError
+@_PyExc_TypeError
+@_PyExc_ValueError
+@_PyFloat_Type
+@_PyList_Type
+@_PyLong_Type
+@_PyMethod_Type
+@_PyObject_GenericGetAttr
+@_PyTuple_Type
+@_Py_Version
+@__Py_FalseStruct
+@__Py_NoneStruct
+@__Py_TrueStruct
+@___stack_chk_guard
+@dyld_stub_binder
+>@_PyBytes_FromStringAndSize
+>@_PyCapsule_GetPointer
+>@_PyCapsule_New
+>@_PyCode_NewEmpty
+>@_PyDict_GetItemString
+>@_PyDict_New
+>@_PyDict_SetItem
+>@_PyDict_SetItemString
+>@_PyErr_Clear
+>@_PyErr_ExceptionMatches
+>@_PyErr_Format
+>@_PyErr_GivenExceptionMatches
+>@_PyErr_NormalizeException
+>@_PyErr_Occurred
+>@_PyErr_SetObject
+>@_PyErr_SetString
+>@_PyErr_WarnEx
+>@_PyErr_WarnFormat
+>@_PyEval_RestoreThread
+>@_PyEval_SaveThread
+>@_PyException_GetTraceback
+>@_PyException_SetTraceback
+>@_PyFloat_FromDouble
+>@_PyFrame_New
+>@_PyGILState_Ensure
+>@_PyGILState_Release
+>@_PyImport_AddModule
+>@_PyImport_GetModule
+>@_PyImport_GetModuleDict
+>@_PyImport_ImportModule
+>@_PyImport_ImportModuleLevelObject
+>@_PyInterpreterState_GetID
+>@_PyList_New
+>@_PyLong_AsLong
+>@_PyLong_AsUnsignedLong
+>@_PyLong_FromLong
+>@_PyLong_FromSsize_t
+>@_PyLong_FromString
+>@_PyLong_FromUnsignedLong
+>@_PyMem_Malloc
+>@_PyMem_Realloc
+>@_PyModuleDef_Init
+>@_PyModule_AddObject
+>@_PyModule_GetDict
+>@_PyModule_NewObject
+>@_PyNumber_InPlaceSubtract
+>@_PyNumber_Long
+>@_PyNumber_Subtract
+>@_PyOS_snprintf
+>@_PyObject_Call
+>@_PyObject_GetAttr
+>@_PyObject_GetAttrString
+>@_PyObject_GetItem
+>@_PyObject_Hash
+>@_PyObject_IsTrue
+>@_PyObject_Not
+>@_PyObject_RichCompare
+>@_PyObject_SetAttr
+>@_PyObject_SetAttrString
+>@_PyObject_VectorcallDict
+>@_PyThreadState_Get
+>@_PyTraceBack_Here
+>@_PyTuple_New
+>@_PyTuple_Pack
+>@_PyType_IsSubtype
+>@_PyUnicode_AsUTF8
+>@_PyUnicode_Decode
+>@_PyUnicode_FromFormat
+>@_PyUnicode_FromStringAndSize
+>@_PyUnicode_InternFromString
+>@_PyUnicode_New
+>@_PyVectorcall_Function
+>@_Py_EnterRecursiveCall
+>@_Py_LeaveRecursiveCall
+>@__PyDict_GetItem_KnownHash
+>@__PyObject_GenericGetAttrWithDict
+>@__PyObject_GetDictPtr
+>@__PyThreadState_UncheckedGet
+>@__PyType_Lookup
+>@__PyUnicode_FastCopyCharacters
+>@__PyUnicode_Ready
+>@__Py_Dealloc
+@___stack_chk_fail
+@_acos
+@_expf
+@_expm1
+@_fmod
+@_log1p
+@_log1pf
+@_logf
+@_memcpy
+@_memset
+@_powf
+inversion
+16_fill
+C32_fill
+U8_fill
+bool_fill
+inomial
+4ounded_
+uffered_bounded_
+inversion
+search
+eometric
+normal
+series
+aplace
+chisquare
+ncentral_
+egative_binomial
+sitive_int
+inv_fill
+cauchy
+exponential
+normal
+uniform
+niform
+eibull
+chisquare
+exponential
+interval
+multinomial
+rayleigh
+standard_
+triangular
+vonmises
+PyInit__bounded_integers
+	random_
+_PyInit__bounded_integers
+_random_beta
+_random_binomial
+_random_binomial_btpe
+_random_binomial_inversion
+_random_bounded_bool_fill
+_random_bounded_uint16_fill
+_random_bounded_uint32_fill
+_random_bounded_uint64
+_random_bounded_uint64_fill
+_random_bounded_uint8_fill
+_random_buffered_bounded_bool
+_random_buffered_bounded_uint16
+_random_buffered_bounded_uint32
+_random_buffered_bounded_uint8
+_random_chisquare
+_random_exponential
+_random_f
+_random_gamma
+_random_gamma_f
+_random_geometric
+_random_geometric_inversion
+_random_geometric_search
+_random_gumbel
+_random_interval
+_random_laplace
+_random_loggam
+_random_logistic
+_random_lognormal
+_random_logseries
+_random_multinomial
+_random_negative_binomial
+_random_noncentral_chisquare
+_random_noncentral_f
+_random_normal
+_random_pareto
+_random_poisson
+_random_positive_int
+_random_positive_int32
+_random_positive_int64
+_random_power
+_random_rayleigh
+_random_standard_cauchy
+_random_standard_exponential
+_random_standard_exponential_f
+_random_standard_exponential_fill
+_random_standard_exponential_fill_f
+_random_standard_exponential_inv_fill
+_random_standard_exponential_inv_fill_f
+_random_standard_gamma
+_random_standard_gamma_f
+_random_standard_normal
+_random_standard_normal_f
+_random_standard_normal_fill
+_random_standard_normal_fill_f
+_random_standard_t
+_random_standard_uniform
+_random_standard_uniform_f
+_random_standard_uniform_fill
+_random_standard_uniform_fill_f
+_random_triangular
+_random_uint
+_random_uniform
+_random_vonmises
+_random_wald
+_random_weibull
+_random_zipf
+_PyBaseObject_Type
+_PyBytes_FromStringAndSize
+_PyCFunction_Type
+_PyCapsule_GetPointer
+_PyCapsule_New
+_PyCapsule_Type
+_PyCode_NewEmpty
+_PyDict_GetItemString
+_PyDict_New
+_PyDict_SetItem
+_PyDict_SetItemString
+_PyErr_Clear
+_PyErr_ExceptionMatches
+_PyErr_Format
+_PyErr_GivenExceptionMatches
+_PyErr_NormalizeException
+_PyErr_Occurred
+_PyErr_SetObject
+_PyErr_SetString
+_PyErr_WarnEx
+_PyErr_WarnFormat
+_PyEval_RestoreThread
+_PyEval_SaveThread
+_PyExc_AttributeError
+_PyExc_DeprecationWarning
+_PyExc_Exception
+_PyExc_ImportError
+_PyExc_NameError
+_PyExc_OverflowError
+_PyExc_RuntimeError
+_PyExc_SystemError
+_PyExc_TypeError
+_PyExc_ValueError
+_PyException_GetTraceback
+_PyException_SetTraceback
+_PyFloat_FromDouble
+_PyFloat_Type
+_PyFrame_New
+_PyGILState_Ensure
+_PyGILState_Release
+_PyImport_AddModule
+_PyImport_GetModule
+_PyImport_GetModuleDict
+_PyImport_ImportModule
+_PyImport_ImportModuleLevelObject
+_PyInterpreterState_GetID
+_PyList_New
+_PyList_Type
+_PyLong_AsLong
+_PyLong_AsUnsignedLong
+_PyLong_FromLong
+_PyLong_FromSsize_t
+_PyLong_FromString
+_PyLong_FromUnsignedLong
+_PyLong_Type
+_PyMem_Malloc
+_PyMem_Realloc
+_PyMethod_Type
+_PyModuleDef_Init
+_PyModule_AddObject
+_PyModule_GetDict
+_PyModule_NewObject
+_PyNumber_InPlaceSubtract
+_PyNumber_Long
+_PyNumber_Subtract
+_PyOS_snprintf
+_PyObject_Call
+_PyObject_GenericGetAttr
+_PyObject_GetAttr
+_PyObject_GetAttrString
+_PyObject_GetItem
+_PyObject_Hash
+_PyObject_IsTrue
+_PyObject_Not
+_PyObject_RichCompare
+_PyObject_SetAttr
+_PyObject_SetAttrString
+_PyObject_VectorcallDict
+_PyThreadState_Get
+_PyTraceBack_Here
+_PyTuple_New
+_PyTuple_Pack
+_PyTuple_Type
+_PyType_IsSubtype
+_PyUnicode_AsUTF8
+_PyUnicode_Decode
+_PyUnicode_FromFormat
+_PyUnicode_FromStringAndSize
+_PyUnicode_InternFromString
+_PyUnicode_New
+_PyVectorcall_Function
+_Py_EnterRecursiveCall
+_Py_LeaveRecursiveCall
+_Py_Version
+__PyDict_GetItem_KnownHash
+__PyObject_GenericGetAttrWithDict
+__PyObject_GetDictPtr
+__PyThreadState_UncheckedGet
+__PyType_Lookup
+__PyUnicode_FastCopyCharacters
+__PyUnicode_Ready
+__Py_Dealloc
+__Py_FalseStruct
+__Py_NoneStruct
+__Py_TrueStruct
+___stack_chk_fail
+___stack_chk_guard
+_expm1
+_log1p
+_log1pf
+_memcpy
+_memset
+dyld_stub_binder
+___pyx_pymod_create
+___pyx_pymod_exec__bounded_integers
+___Pyx_modinit_function_export_code
+___Pyx_modinit_type_import_code
+___Pyx_ImportDottedModule
+___pyx_f_5numpy_import_array
+___Pyx_AddTraceback
+___Pyx_GetBuiltinName
+___Pyx_PyObject_GetAttrStrNoError
+___Pyx_PyObject_GetAttrStr_ClearAttributeError
+___Pyx_PyErr_ExceptionMatchesInState
+___Pyx_ErrRestoreInState
+___Pyx_PyErr_ExceptionMatchesTuple
+___Pyx_inner_PyErr_GivenExceptionMatches2
+___Pyx_ExportFunction
+___pyx_f_5numpy_6random_17_bounded_integers__rand_uint64
+___pyx_f_5numpy_6random_17_bounded_integers__rand_uint32
+___pyx_f_5numpy_6random_17_bounded_integers__rand_uint16
+___pyx_f_5numpy_6random_17_bounded_integers__rand_uint8
+___pyx_f_5numpy_6random_17_bounded_integers__rand_bool
+___pyx_f_5numpy_6random_17_bounded_integers__rand_int64
+___pyx_f_5numpy_6random_17_bounded_integers__rand_int32
+___pyx_f_5numpy_6random_17_bounded_integers__rand_int16
+___pyx_f_5numpy_6random_17_bounded_integers__rand_int8
+___Pyx__GetModuleGlobalName
+___Pyx_PyObject_FastCallDict
+___Pyx_PyObject_Call
+___Pyx_PyInt_SubtractObjC
+___Pyx_Raise
+___pyx_f_5numpy_6random_17_bounded_integers_format_bounds_error
+___Pyx_PyInt_As_uint64_t
+___pyx_f_5numpy_6random_17_bounded_integers__rand_uint64_broadcast
+___Pyx_PyObject_IsTrueAndDecref
+___Pyx_PyUnicode_Join
+___Pyx_PyNumber_IntOrLong
+___Pyx_PyNumber_IntOrLongWrongResultType
+___Pyx_GetItemInt_Fast
+___Pyx_TypeTest
+___pyx_f_5numpy_PyArray_MultiIterNew2
+___Pyx__ExceptionSave
+___Pyx__GetException
+___Pyx__ExceptionReset
+___Pyx_PyInt_As_uint32_t
+___Pyx_PyInt_As_uint16_t
+___Pyx_PyInt_As_uint8_t
+___Pyx_PyInt_As_npy_bool
+___Pyx_PyInt_As_int64_t
+___pyx_f_5numpy_6random_17_bounded_integers__rand_int64_broadcast
+___Pyx_PyInt_As_int32_t
+___Pyx_PyInt_As_int16_t
+___Pyx_PyInt_As_int8_t
+___Pyx_ImportType_3_0_4
+___Pyx_GetVtable
+___Pyx_PyDict_GetItemStr
+___pyx_k_0
+___pyx_k_ImportError
+___pyx_k_None
+___pyx_k_ValueError
+___pyx_k__26
+___pyx_k__27
+___pyx_k__3
+___pyx_k__4
+___pyx_k__5
+___pyx_k__6
+___pyx_k_all
+___pyx_k_any
+___pyx_k_array
+___pyx_k_bool
+___pyx_k_can_cast
+___pyx_k_cline_in_traceback
+___pyx_k_copy
+___pyx_k_empty
+___pyx_k_empty_like
+___pyx_k_enter
+___pyx_k_exit
+___pyx_k_flat
+___pyx_k_greater
+___pyx_k_greater_equal
+___pyx_k_high
+___pyx_k_high_2
+___pyx_k_high_is_out_of_bounds_for_bool
+___pyx_k_high_is_out_of_bounds_for_int16
+___pyx_k_high_is_out_of_bounds_for_int32
+___pyx_k_high_is_out_of_bounds_for_int64
+___pyx_k_high_is_out_of_bounds_for_int8
+___pyx_k_high_is_out_of_bounds_for_uint16
+___pyx_k_high_is_out_of_bounds_for_uint32
+___pyx_k_high_is_out_of_bounds_for_uint64
+___pyx_k_high_is_out_of_bounds_for_uint8
+___pyx_k_import
+___pyx_k_initializing
+___pyx_k_int16
+___pyx_k_int32
+___pyx_k_int64
+___pyx_k_int8
+___pyx_k_less
+___pyx_k_low
+___pyx_k_low_is_out_of_bounds_for_bool
+___pyx_k_low_is_out_of_bounds_for_int16
+___pyx_k_low_is_out_of_bounds_for_int32
+___pyx_k_low_is_out_of_bounds_for_int64
+___pyx_k_low_is_out_of_bounds_for_int8
+___pyx_k_low_is_out_of_bounds_for_uint16
+___pyx_k_low_is_out_of_bounds_for_uint32
+___pyx_k_low_is_out_of_bounds_for_uint64
+___pyx_k_low_is_out_of_bounds_for_uint8
+___pyx_k_main
+___pyx_k_name
+___pyx_k_np
+___pyx_k_numpy_core_multiarray_failed_to
+___pyx_k_numpy_core_umath_failed_to_impor
+___pyx_k_prod
+___pyx_k_pyx_vtable
+___pyx_k_range
+___pyx_k_shape
+___pyx_k_spec
+___pyx_k_test
+___pyx_k_uint16
+___pyx_k_uint32
+___pyx_k_uint64
+___pyx_k_uint8
+_we_double
+_ke_double
+_we_float
+_ke_float
+_wi_double
+_ki_double
+_fi_double
+_wi_float
+_ki_float
+_fi_float
+_fe_double
+_fe_float
+__dyld_private
+___pyx_moduledef
+___pyx_moduledef_slots
+___Pyx_check_single_interpreter.main_interpreter_id
+___pyx_module_is_main_numpy__random___bounded_integers
+___pyx_methods
+___pyx_mstate_global_static
+__MergedGlobals
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/random/_bounded_integers.cpython-311-iphoneos.dylib.p/numpy/random/
+_bounded_integers.pyx.c
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/random/_bounded_integers.cpython-311-iphoneos.dylib.p/meson-generated_numpy_random__bounded_integers.pyx.c.o
+___pyx_pymod_create
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/../../numpy/random/src/distributions/
+distributions.c
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/random/libnpyrandom.a(src_distributions_distributions.c.o)
+com.aojoy.ascript.ios.numpy.random.-bounded-integers
+WJ34MKGGVD
+S&D";H$
+T>FMl@
+3gP_dfM
+4com.aojoy.ascript.ios.numpy.random.-bounded-integers
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.numpy.random.-bounded-integers
+WJ34MKGGVD
+DEQ)f)p
+@m?C^oeG0A
+B4cmVm
++Z7ZkCY>
+kFx`tJ
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		WfZwupolLM7Tc91XrFMv/qaPl7U=
+		</data>
+		<data>
+		8SoMFR6Al8mfJNmFgUDWewOTy20=
+		</data>
+	</array>
+</dict>
+</plist>

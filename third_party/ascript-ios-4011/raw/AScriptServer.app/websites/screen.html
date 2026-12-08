@@ -1,0 +1,728 @@
+<!doctype html>
+<html lang="zh-CN">
+
+<head>
+  <!-- 必须的 meta 标签 -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+  <meta name="renderer" content="webkit">
+  <meta name="description" content="">
+  <meta name="author" content="Webpixels">
+
+  <link rel="icon" href="/static/img/ico/favicon.png" type="image/png"><!-- Font Awesome -->
+
+  <!-- Bootstrap 的 CSS 文件 -->
+  <link rel="stylesheet" href="/static/libs/bootstrap/css/bootstrap.min.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="/static/libs/quickwebsite/quick-website.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="/static/css/screen/screen.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="/static/libs/bootstrap-icons/font/bootstrap-icons.css">
+
+  <script src="/static/libs/jquery/jquery.min.js"></script>
+  <script src="/static/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <link href="/static/libs/jquery-menu/jquery.contextMenu.min.css" rel="stylesheet" type="text/css">
+
+  <title>图形处理|AScript</title>
+  <script>
+    // Theme init: prevent flash. Priority: localStorage > system
+    (function () {
+      var saved = localStorage.getItem('screen_theme'); // 'light' | 'dark' | null(=auto)
+      var theme;
+      if (saved === 'light' || saved === 'dark') {
+        theme = saved;
+      } else {
+        theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+</head>
+
+<body class="mycontainer" style="padding: 0px; margin: 0px; overflow: hidden;">
+
+  <canvas id="preview_img_canvas" crossOrigin="anonymous" style="display: none"></canvas>
+  <input type="file" id="fileupload" accept-charset="utf-8" name="avatar" hidden>
+
+  <div id="mouse_hud" class="mouse-hud" style="display: none;">
+    <span class="hud-coords" id="hud_coords">0, 0</span>
+    <span class="hud-divider"></span>
+    <div id="hud_color_swatch" class="hud-swatch"></div>
+    <span class="hud-hex font-monospace" id="hud_hex">#FFFFFF</span>
+  </div>
+
+  <div class="row screen-container">
+
+    <!-- Gallery Panel (covers right side) -->
+    <div id="imageGallery" class="gallery-fullscreen-panel d-none">
+      <div class="gallery-header d-flex align-items-center justify-content-between">
+        <div class="d-flex align-items-center">
+          <span class="gallery-close-btn" onclick="closeGallery()" title="关闭 (Esc)">
+            <kbd style="font-size: 9px; padding: 1px 4px; margin-right: 4px;">ESC</kbd>
+            <i class="bi bi-x-lg" style="font-size: 13px;"></i>
+          </span>
+          <span style="font-size: 12px; color: var(--normal-text-color); margin-left: 8px;">缓存截图</span>
+        </div>
+        <div class="d-flex align-items-center" style="gap: 8px;">
+          <span class="imglist_size" style="font-size: 11px; color: var(--normal-text-color); opacity: 0.6;">-</span>
+          <button id="toolbar_img_delall" class="gallery-del-btn" type="button" title="清空所有">
+            <i class="bi bi-trash3" style="margin-right: 3px;"></i>
+            <span id="delall_text">清空</span>
+            <div id="toolbar_img_delall_loading" style="display: none;"
+              class="spinner-border spinner-border-sm" role="status"
+              style="width: 10px; height: 10px; border-width: 2px;">
+            </div>
+          </button>
+        </div>
+      </div>
+      <div class="screen-img-list">
+      </div>
+    </div>
+
+    <div class="screen-img-bar" style="">
+      <!-- 状态栏 -->
+      <!-- Image 状态栏 -->
+
+      <span id="screen_logo" class="screen-img-bar-item col-auto" style="margin-bottom: 8px; opacity: 0.8;">
+        <img src="/static/img/ico/favicon.png" style="width: 20px;" />
+      </span>
+
+      <span id="toolbar_img_capture" class="screen-img-bar-item col-auto"
+        data-toggle="tooltip" data-placement="right" title="截图">
+        <i id="capture_icon" class="bi bi-camera"></i>
+      </span>
+
+      <span id="toolbar_img_upload" class="screen-img-bar-item col-auto" data-toggle="tooltip" data-placement="right"
+        title="上传图片（也可拖拽多张图片到预览区）">
+        <i class="bi bi-upload"></i>
+      </span>
+
+      <span id="toolbar_enhance" class="screen-img-bar-item col-auto"
+        style="position: relative;">
+        <i class="bi bi-magic"></i>
+        <span id="enhance_dot" style="display:none; position:absolute; top:2px; right:2px; width:6px; height:6px; background:#007acc; border-radius:3px;"></span>
+        <!-- 图片增强浮动面板 -->
+        <div id="enhance_panel" style="display:none; position:absolute; left:100%; top:-10px; margin-left:8px; z-index:500;
+          background:var(--background-color-highlight); border:1px solid var(--divider-color); border-radius:6px;
+          padding:10px 14px; min-width:220px; box-shadow:0 4px 16px rgba(0,0,0,0.3); font-size:12px; white-space:nowrap;
+          color:var(--normal-text-color);">
+          <div style="font-weight:bold; font-size:11px; margin-bottom:8px; display:flex; align-items:center; gap:6px;">
+            <i class="bi bi-magic"></i> 图片增强
+            <span style="flex:1;"></span>
+            <span id="enhance_reset" style="cursor:pointer; color:#f25767; font-size:12px; font-weight:bold; padding:2px 8px; border:1px solid #f25767; border-radius:3px;" title="全部重置">重置</span>
+          </div>
+          <label class="enhance-opt"><input type="checkbox" id="enh_gray"> 去彩色 <span style="opacity:0.3;">灰度化</span></label>
+          <label class="enhance-opt"><input type="checkbox" id="enh_contrast"> 增强对比 <span style="opacity:0.3;">对比度</span>
+            <select id="enh_contrast_v" class="enhance-param" style="display:none;">
+              <option value="1.5">轻 1.5x</option>
+              <option value="2.0" selected>中 2.0x</option>
+              <option value="3.0">强 3.0x</option>
+            </select>
+          </label>
+          <label class="enhance-opt"><input type="checkbox" id="enh_blur"> 去噪点 <span style="opacity:0.3;">模糊</span>
+            <select id="enh_blur_k" class="enhance-param" style="display:none;">
+              <option value="3">轻 3x3</option>
+              <option value="5" selected>中 5x5</option>
+              <option value="7">强 7x7</option>
+            </select>
+          </label>
+          <label class="enhance-opt"><input type="checkbox" id="enh_invert"> 黑白反转 <span style="opacity:0.3;">反色</span></label>
+          <label class="enhance-opt"><input type="checkbox" id="enh_thresh"> 黑白化 <span style="opacity:0.3;">二值化</span>
+            <input type="number" id="enh_thresh_v" class="enhance-param" value="128" min="0" max="255" style="display:none; width:50px;">
+          </label>
+          <label class="enhance-opt"><input type="checkbox" id="enh_erode"> 文字加粗 <span style="opacity:0.3;">腐蚀</span>
+            <select id="enh_erode_n" class="enhance-param" style="display:none;">
+              <option value="1" selected>1次</option>
+              <option value="2">2次</option>
+              <option value="3">3次</option>
+            </select>
+          </label>
+          <label class="enhance-opt"><input type="checkbox" id="enh_dilate"> 文字减细 <span style="opacity:0.3;">膨胀</span>
+            <select id="enh_dilate_n" class="enhance-param" style="display:none;">
+              <option value="1" selected>1次</option>
+              <option value="2">2次</option>
+              <option value="3">3次</option>
+            </select>
+          </label>
+        </div>
+      </span>
+
+      <span id="toolbar_zoom_reset" class="screen-img-bar-item col-auto" onclick="window.resetViewToFit && window.resetViewToFit(10)" data-toggle="tooltip" data-placement="right"
+        title="重置缩放">
+        <i class="bi bi-arrow-repeat"></i>
+      </span>
+
+      <span id="toolbar_mask_clear" class="screen-img-bar-item col-auto" data-toggle="tooltip" data-placement="right"
+        title="清空标注">
+        <i class="bi bi-slash-square"></i>
+      </span>
+
+      <span id="toolbar_theme_toggle" class="screen-img-bar-item col-auto" style="margin-top: auto; margin-bottom: 8px; cursor: pointer;"
+        title="切换主题">
+        <i id="theme_icon" class="bi bi-circle-half"></i>
+      </span>
+
+    </div>
+
+    <div class="screen-img-container" style="width: 35vw; position: relative;">
+      <!-- 拖拽上传遮罩 -->
+      <div id="drop_overlay" style="display:none; position:absolute; top:0; left:0; right:0; bottom:0; z-index:400;
+        background:rgba(0,122,204,0.15); border:3px dashed #007acc; border-radius:6px;
+        pointer-events:none; align-items:center; justify-content:center;">
+        <div style="background:var(--background-color-highlight); padding:12px 24px; border-radius:8px; text-align:center; pointer-events:none;">
+          <i class="bi bi-cloud-upload" style="font-size:32px; color:#007acc;"></i>
+          <div style="font-size:13px; color:#007acc; margin-top:4px;">松开上传图片</div>
+        </div>
+      </div>
+      <!-- 上传进度条 -->
+      <div id="upload_progress" style="display:none; position:absolute; bottom:0; left:0; right:0; z-index:401; padding:6px 10px;
+        background:var(--background-color-highlight); border-top:1px solid var(--divider-color);">
+        <div style="display:flex; align-items:center; gap:8px; font-size:11px;">
+          <span id="upload_progress_text">上传中...</span>
+          <div style="flex:1; height:4px; background:var(--divider-color); border-radius:2px; overflow:hidden;">
+            <div id="upload_progress_bar" style="height:100%; background:#007acc; width:0%; transition:width 0.2s;"></div>
+          </div>
+        </div>
+      </div>
+      <div class="vsc-tab-row">
+        <div class="vsc-tab-bar" id="vsc_tab_bar"></div>
+        <span class="vsc-tab-action" onclick="closeAllTabs()" title="关闭全部标签">
+          <i class="bi bi-x-lg"></i>
+        </span>
+        <span class="vsc-tab-action" onclick="openGallery()" title="缓存截图 (ESC)">
+          <i class="bi bi-images"></i>
+        </span>
+      </div>
+      <div class="screen-img-con">
+        <div id="container_img" class="screen-img-shower col-12"
+          style="position: relative; overflow: hidden; cursor: crosshair;">
+          <div id="transform_container" style="position: absolute; transform-origin: 0 0; will-change: transform;">
+            <img id="img_preview" crossorigin="anonymous"
+              style="image-rendering: pixelated; display: block; user-select: none; -webkit-user-drag: none;">
+          </div>
+
+          <svg id="svg_layer"
+            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none;">
+            <g id="mark_points_layer"></g>
+            <g id="mark_rects_layer"></g>
+
+            <g id="selection_dim_group" style="display: none; pointer-events: none;">
+              <rect id="dim_top" fill="rgba(0,0,0,0.4)"></rect>
+              <rect id="dim_bottom" fill="rgba(0,0,0,0.4)"></rect>
+              <rect id="dim_left" fill="rgba(0,0,0,0.4)"></rect>
+              <rect id="dim_right" fill="rgba(0,0,0,0.4)"></rect>
+            </g>
+            <g id="selection_group" style="visibility: hidden; pointer-events: all;">
+              <rect id="selection_rect" fill="rgba(0,123,255,0.1)" stroke="#007bff"
+                stroke-width="2" style="cursor: move;"></rect>
+              <circle class="handle" id="h_nw" style="cursor: nwse-resize;"></circle>
+              <circle class="handle" id="h_n" style="cursor: ns-resize;"></circle>
+              <circle class="handle" id="h_ne" style="cursor: nesw-resize;"></circle>
+              <circle class="handle" id="h_e" style="cursor: ew-resize;"></circle>
+              <circle class="handle" id="h_se" style="cursor: nwse-resize;"></circle>
+              <circle class="handle" id="h_s" style="cursor: ns-resize;"></circle>
+              <circle class="handle" id="h_sw" style="cursor: nesw-resize;"></circle>
+              <circle class="handle" id="h_w" style="cursor: ew-resize;"></circle>
+            </g>
+          </svg>
+
+          <div class="info-group">
+            <div id="info_selection_box" style="display: none; background: #007acc; border-radius: 6px; padding: 5px 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.2);">
+              <span id="sel_range_text" class="font-monospace fw-bold" style="font-size: 0.8rem; color: #fff; letter-spacing: 0.5px;">[0, 0, 0, 0]</span>
+            </div>
+          </div>
+
+          <!-- 空白引导（无图片时显示） -->
+          <div id="empty_guide" style="position:absolute; top:0; left:0; right:0; bottom:0; display:flex; flex-direction:column;
+            align-items:center; justify-content:center; z-index:10; pointer-events:none; color:var(--normal-text-color);">
+            <i class="bi bi-image" style="font-size:56px; opacity:0.15; margin-bottom:16px;"></i>
+            <div style="font-size:16px; opacity:0.4; margin-bottom:8px;">点击左侧 <i class="bi bi-camera"></i> 截图开始</div>
+            <div style="font-size:14px; opacity:0.25; margin-bottom:24px;">或拖拽图片到此处上传（支持多张）</div>
+            <div style="font-size:13px; opacity:0.25; text-align:left; line-height:2.2;">
+              <div><kbd style="opacity:0.6;">左键拖拽</kbd> 框选区域</div>
+              <div><kbd style="opacity:0.6;">右键拖拽</kbd> 平移画布</div>
+              <div><kbd style="opacity:0.6;">滚轮</kbd> 缩放</div>
+              <div><kbd style="opacity:0.6;">双击选区</kbd> 放大 / 恢复</div>
+              <div><kbd style="opacity:0.6;">数字 1-9</kbd> 取色</div>
+            </div>
+          </div>
+
+          <!-- 帮助按钮（有图片时显示在右上角） -->
+          <div id="help_btn" style="display:none; position:absolute; top:6px; right:6px; z-index:20;">
+            <span style="width:22px; height:22px; border-radius:11px; background:var(--background-color-highlight);
+              border:1px solid var(--divider-color); display:flex; align-items:center; justify-content:center;
+              font-size:12px; opacity:0.4; cursor:pointer; color:var(--normal-text-color);">?</span>
+            <!-- 帮助面板 -->
+            <div id="help_panel" style="display:none; position:absolute; top:28px; right:0; z-index:30;
+              background:var(--background-color-highlight); border:1px solid var(--divider-color); border-radius:6px;
+              padding:10px 14px; box-shadow:0 4px 16px rgba(0,0,0,0.3); font-size:11px; white-space:nowrap;
+              color:var(--normal-text-color); line-height:2.2;">
+              <div style="font-weight:bold; margin-bottom:4px; font-size:12px;"><i class="bi bi-keyboard"></i> 操作指南</div>
+              <div><kbd>左键拖拽</kbd> <span style="opacity:0.5;">框选区域</span></div>
+              <div><kbd>右键拖拽</kbd> <span style="opacity:0.5;">平移画布</span></div>
+              <div><kbd>滚轮</kbd> <span style="opacity:0.5;">缩放</span></div>
+              <div><kbd>双击选区</kbd> <span style="opacity:0.5;">放大到选区 / 恢复全图</span></div>
+              <div><kbd>数字 1-9</kbd> <span style="opacity:0.5;">取色到对应槽位</span></div>
+              <div><kbd>ESC</kbd> <span style="opacity:0.5;">打开/关闭缓存面板</span></div>
+              <div><i class="bi bi-cloud-upload" style="font-size:12px;"></i> <span style="opacity:0.5;">拖拽图片到预览区上传</span></div>
+              <div><i class="bi bi-magic" style="font-size:12px;"></i> <span style="opacity:0.5;">左侧 ✨ 按钮开启图片增强</span></div>
+            </div>
+          </div>
+
+          <div class="interaction-hints d-flex gap-3 px-3 py-2">
+            <div class="hint-item">
+              <i class="bi bi-mouse2"></i> <span>滚轮缩放</span>
+            </div>
+            <div class="hint-item">
+              <i class="bi bi-mouse3-fill"></i> <span>右键平移</span>
+            </div>
+            <div class="hint-item">
+              <kbd>0-9</kbd> <span>快速取色</span>
+            </div>
+          </div>
+
+          <canvas id="color_picker_canvas" style="display:none;"></canvas>
+        </div>
+        <div class="touch_slide"></div>
+      </div>
+    </div>
+
+    <div class="col-2" style="height: 100%; padding:0px;margin: 0px; border-left: 1px solid var(--divider-color);">
+      <div class="col-12 plug-list-con" style="overflow: hidden;">
+        <div class="plug-list-con-header row col-12" style="padding: 0px; margin: 0px;">
+          <span class="col-auto mr-auto align-items-center p-2"> <i class="bi bi-puzzle-fill" style="color: var(--normal-text-color);"></i><b
+              style="color: var(--normal-text-color);"> 工具列表</b>
+            <span id="plug-list-con-header-loading" style="display: none;"
+              class="spinner-border spinner-border-sm text-primary" role="status">
+              <span class="sr-only">Loading...</span>
+            </span>
+          </span>
+
+          <div class="btn-group col-auto mr-1 dropleft">
+            <span class="dropleft text-primary" type="button" data-toggle="dropdown" style="font-size:large;">
+              <i
+                class="bi bi-node-plus-fill" aria-expanded="false" data-toggle="tooltip" data-placement="bottom"
+                title="更多插件"></i></span>
+            <div class="dropdown-menu">
+              <span id="gp_test" class="dropdown-item"><a href="#">调试工程插件</a></span>
+            </div>
+          </div>
+        </div>
+
+        <ul id="group_plug" style="padding: 0px; margin: 0px; border: none; list-style-type: none; width: 100%;" >
+          
+
+        </ul>
+
+
+
+      </div>
+    </div>
+
+    <div class="col control-borad">
+      <div class="col-12 row coder-iframe" style="padding: 0px;margin: 0px; overflow: hidden; flex: 1; min-height: 0;">
+
+        <div class="col-12 pulg_frame" style="padding: 0px; margin: 0px; background-color: var(--background-color);">
+          <iframe id="gpiframe" class="gpiframe" src="" ></iframe>
+        </div>
+      </div>
+      <div class="coder-board" id="coder_board" style="display: none;">
+        <div class="coder-board-header d-flex align-items-center justify-content-between" style="padding: 0 8px;">
+          <div class="d-flex align-items-center" style="gap: 4px;">
+            <i class="bi bi-stars"></i>
+            <span style="font-size: 12px;">图像处理流程</span>
+            <span id="coder-board-reset" class="screen-img-bar-item" data-toggle="tooltip" data-placement="bottom" title="重置" style="color: var(--normal-text-color);">
+              <i class="bi bi-arrow-repeat"></i>
+            </span>
+            <span id="coder-board-result" class="screen-img-bar-item" data-toggle="tooltip" data-placement="bottom" title="执行结果" style="color: var(--normal-text-color);">
+              <i class="bi bi-chat-dots-fill"></i>
+            </span>
+            <span id="coder-board-loading" style="display: none;">
+              <span class="spinner-border spinner-border-sm text-primary" role="status" style="width:14px;height:14px;border-width:2px;"></span>
+            </span>
+          </div>
+          <span id="btn_strack_export" class="screen-img-bar-item text-success" data-toggle="tooltip" data-placement="bottom" title="生成代码并保存文件">
+            <i class="bi bi-file-earmark-code-fill"></i>
+          </span>
+        </div>
+        <div class="coder-board-body" style="overflow-y: auto; max-height: 30vh; background-color: var(--background-color);">
+          <ul id="coder-board-body-list" style="margin: 0; padding: 0;"></ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- VS Code 风格消息提示 -->
+    <div id="as_toast" style="display:none; position:fixed; bottom:40px; left:50%; transform:translateX(-50%); z-index:9999;
+      background:var(--background-color-highlight); color:var(--normal-text-color); border:1px solid var(--divider-color);
+      border-radius:6px; padding:8px 20px; font-size:13px; box-shadow:0 4px 20px rgba(0,0,0,0.35);
+      display:none; align-items:center; gap:8px; max-width:80vw; white-space:nowrap;">
+      <i class="bi bi-info-circle" style="color:#007acc; font-size:14px;"></i>
+      <span id="as_toast_msg"></span>
+    </div>
+
+
+    <!-- 这里是 所有条目的 模版 -->
+
+
+    <div id="hidden_con" style="display: none;">
+
+      <!-- <li id="gp_line_list_item" class="gp_line_list_item row col-12 mt-1 pt-2"
+        style="padding: 0px; margin: 0px; background-color: white;">
+        <div class="row col-12" style=" margin: 0px;">
+          <span class="col-3 text-primary gp_id" style="font-size: large;">id:1.1.1</span>
+          <span class="col-3 "><i class="bi bi-person"></i><span class="gp_author text-black-50"></span></span>
+          <span class="col-3 mr-auto"><i class="bi bi-fire text-danger"></i><span
+              class="text-black-50 gp_hot"></span></span>
+          <span class="col-auto gp_load">
+            <div class="btn-group" role="group" aria-label="Basic example">
+              <button type="button" class="btn btn-secondary gp_info">详情</button>
+              <button type="button" class="btn btn-success gp_add">加载</button>
+            </div>
+          </span>
+        </div>
+        <div class="gp_line_childs" style="margin: 0px; width: 100%;">
+
+        </div>
+      </li> -->
+
+      <li id="gp_line_list_item" class="gp_line_list_item row col-12 mt-1 pt-2"
+        style="padding: 0px; margin: 0px; background-color: white;">
+        <div class="row col-12" style=" margin: 0px;">
+          <span class="col-3 text-primary gp_id" style="font-size: large;">id:1.1.1</span>
+          <span class="col-3 "><i class="bi bi-person"></i><span class="gp_author text-black-50"></span></span>
+          <span class="col-3 mr-auto"><i class="bi bi-fire text-danger"></i><span
+              class="text-black-50 gp_hot"></span></span>
+          <span class="col-auto gp_load">
+            <div class="btn-group" role="group" aria-label="Basic example">
+              <!-- 注意这里的改动：添加了 btn-sm -->
+              <button type="button" class="btn btn-secondary btn-sm gp_info">详情</button>
+              <button type="button" class="btn btn-success btn-sm gp_add">加载</button>
+            </div>
+          </span>
+        </div>
+        <div class="gp_line_childs" style="margin: 0px; width: 100%;">
+          <!-- 子项内容保持不变 -->
+        </div>
+      </li>
+
+      <div id="gp_line_list_item_child" class="gp_line_list_item_child"><span class="gp_line_id text-info">123</span>
+        <span class="gp_line_des ml-2 text-secondary">123</span>
+      </div>
+
+      <!-- image_list_item template removed - gallery uses dynamic DOM -->
+
+      <div id="mark-point-item" class="mark-point-item shadow" style="">
+        <span class="mark-point badge badge-danger shadow" style="border-radius: 20px;">·</span>
+        <span class="badge mark-point-des"><span class="mark-points-number badge badge-pill badge-warning">2</span><span
+            class="mark-points-xy ml-1">23,400</span></span>
+      </div>
+
+      <div id="mark-rect-item" class="mark-rect-item shadow-lg">
+        <span class="badge badge-danger mark-rect-number">1</span>
+      </div>
+
+      <li id="coder-board-body-item" class="row col-12 coder-board-body-item">
+        <span class="row col-4 d-flex align-items-center coder-board-body-item-left">
+          <span class="ml-1 coder-board-body-item-left-ico d-flex align-items-center"><i
+              class="bi bi-arrow-down"></i></span>
+          <span class="ml-3 mr-auto item-name">图片裁剪</span>
+          <span class="mr-3 d-flex align-items-center" style="padding: 0px; margin: 0px;">
+            <span id="coder-board-body-item_fix" class="mr-3 item_action"><i class="bi bi-wrench"></i></span>
+            <span id="coder-board-body-item_delect" class="item_action mr-3"><i class="bi bi-x-circle-fill"></i></span>
+          </span>
+        </span>
+        <span class="row col-8 d-flex align-items-center coder-board-body-item-right">
+          <span class="ml-2 item-code">action.add(<code>GPCrop(1,1,100,100)</code>)</span>
+        </span>
+      </li>
+    </div>
+
+    <!-- <div class="rect_board row col-12">
+        <div class="col-3">
+          <div class="btn-group-vertical">
+            <button type="button" class="btn btn-sm btn-secondary">+</button>
+            <input type="email" value="200" class="form-control form-control-sm" id="exampleInputEmail1" aria-describedby="emailHelp">
+            <button type="button" class="btn btn-sm btn-secondary">-</button>
+          </div>
+        </div>
+        
+        <div class="col-12" style="height: 35px;">
+
+        </div>
+    </div> -->
+
+
+
+
+    
+
+  </div>
+
+  <div class="container_bottombar row">
+      <div class="screen-img-statue-bottom row col-12">
+        <span class="screen-img-statue-item col-auto">
+          <i class="bi bi-layout-text-window mr-1"></i>
+          <span id="header_pixels"></span>
+        </span>
+      </div>
+  </div>
+
+  <div style="position: absolute; padding: 0px; margin: 0px;">
+
+    <!-- 在线插件列表 -->
+    <div id="gp_line_modal" class="modal fade" data-backdrop="static" data-keyboard="false" style="margin: 0px;"
+      aria-labelledby="staticBackdropLabel" aria-hidden="true">
+      <div class="modal-dialog modal-xl">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="staticBackdropLabel">图色插件列表</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body" style="margin: 0px; background-color: aliceblue; padding: 0px;">
+            <ul id="gp_line_list" class="gp_line_list">
+
+            </ul>
+
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-dismiss="modal">取消</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 模态 gp执行失败后 -->
+    <div id="model_gp_error" class="modal fade" id="staticBackdrop" data-backdrop="static" data-keyboard="false"
+      tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+      <div class="modal-dialog modal-xl">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title text-danger" id="staticBackdropLabel">GP处理异常</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body" style="margin: 0px; padding: 0px;">
+            <form class="row col-12" style="padding: 0px; margin: 0px;">
+              <div class="input-group input-group-sm col-6 mt-1">
+                <span class="col-12 text-primary">GP源码</span>
+                <textarea id="gp_run_e_code" class="form-control" id="message-text"
+                  style="min-height: 40vh;"></textarea>
+                </select>
+              </div>
+
+              <div class="input-group input-group-sm col-6 mt-1">
+                <span class="col-12 text-danger">错误信息</span>
+                <textarea id="gp_run_e_msg" class="form-control" id="message-text" style="min-height: 40vh;"></textarea>
+                </select>
+              </div>
+
+            </form>
+          </div>
+          <div class="modal-footer">
+            <span class="text-danger">自动回退至上一步</span>
+            <button type="button" class="btn btn-primary" data-dismiss="modal">知道了</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- 插件工程调试的模态框 -->
+    <div id="gp_test_modal" class="modal fade" id="staticBackdrop" data-backdrop="static" data-keyboard="false"
+      tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="staticBackdropLabel">GP插件调试</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body" style="margin: 0px; background-color: aliceblue;">
+            <form>
+
+              <div class="input-group input-group-sm mt-2">
+                <div class="input-group-prepend">
+                  <span class="input-group-text">插件路径:</span>
+                </div>
+                <input id="gp_test_name" type="text" placeholder="工程名.文件路径.你的插件类" class="form-control"
+                  id="recipient-name">
+
+              </div>
+
+              <div class="input-group input-group-sm mt-2" style="">
+                <span class="small">
+                  插件路径: 如果您的工程中,有类继承GPTask,那么请详细写该类的路径.<br />
+                  工程名.文件路径.你的插件类
+                </span>
+              </div>
+            </form>
+
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-dismiss="modal">取消</button>
+            <button id="gp_test_submit" type="button" class="btn btn-success">调试</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 导出结果的模态框 -->
+    <div id="gp_export" class="modal fade" id="staticBackdrop" data-backdrop="static" data-keyboard="false"
+      tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="modal-header" style="border-bottom: none; margin-bottom: 0px;">
+            <div style="width: 100%;">
+              <ul class="nav nav-tabs" id="myTab" role="tablist">
+                <li class="nav-item" role="presentation">
+                  <button class="nav-link active" id="e_pg" data-toggle="tab" data-target="#home" type="button" role="tab" aria-controls="home" aria-selected="true">导出为GP文件</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button class="nav-link" id="e_module" data-toggle="tab" data-target="#profile" type="button" role="tab" aria-controls="profile" aria-selected="false">存储至工程</button>
+                </li>
+  
+              </ul> 
+
+              
+
+    
+  
+              <div class="input-group input-group-sm mt-3" style=" width: 100%;">
+                <div class="input-group-prepend">
+                  <span class="input-group-text">保存至工程:</span>
+                </div>
+                <select id="as_modules" class="as_modules custom-select custom-select-sm form-control">
+                </select>
+              </div>
+
+            </div>
+
+            
+
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body" style="margin: 0px;background-color: #f8f9fa;">
+
+            <div class="tab-content" id="myTabContent">
+              <div class="tab-pane fade show active" id="home" role="tabpanel" aria-labelledby="home-tab">
+
+                <div class="text-info mb-3">
+                  <span style="font-size: smaller;">gp文件不但可以打开重复修改,还可以直接运行. <span class="text-danger">但无法更改参数,如需要更改参数,请保存至工程</span></span>
+                </div>
+
+                <form>
+                  
+                  <div id="gp_export_copy" class="input-group input-group-sm " style="">
+                    <div class="input-group-prepend">
+                      <span class="input-group-text">文件命名为:</span>
+                    </div>
+                    <input id="gp_export_name" type="text" class="form-control" id="recipient-name">
+    
+                  </div>
+    
+                  <div class="input-group input-group-sm mt-2" style="">
+                    <textarea id="gp_export_code" class="form-control text-primary" id="message-text"
+                      style="min-height: 30vh;"></textarea>
+    
+                  </div>
+                </form>
+              </div>
+              <div class="tab-pane fade" id="profile" role="tabpanel" aria-labelledby="profile-tab">
+                <div class="text-info mb-3"> 
+                  <span style="font-size: smaller;">所有res资源全都会拷贝至工程目录下. <span class="text-danger">以下代码是相对于__init__.py运行,请注意资源路径</span></span>
+                </div>
+
+                <form>
+                  <div class="input-group input-group-sm" style="">
+                    <textarea id="gp_module_code" class="form-control text-primary" id="message-text"
+                      style="min-height: 30vh;"></textarea>
+                  </div>
+                </form>
+              </div>
+            </div>
+
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-dismiss="modal">取消</button>
+            <button id="gp_export_submitf" type="button" class="btn btn-success">
+              <div id="gp_export_submitf_loading" style="display: none;"
+                class="spinner-border spinner-border-sm text-light" role="status">
+                <span class="sr-only">Loading...</span>
+              </div>
+              保存并复制代码</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/libs/jquery-menu/jquery.contextMenu.js"></script>
+  <script src="/static/js/base/baseurl.js"></script>
+  <script src="/static/js/utils/night_tip.js"></script>
+  <script src="/static/js/screen/screen_api.js"></script>
+  <script src="/static/js/screen/screen.js"></script>
+  <script src="/static/js/screen/img_view.js"></script>
+  <script src="/static/js/screen/image_mouse.js"></script>
+  <script src="/static/js/screen/screen_maker.js"></script>
+  <script src="/static/js/screen/gp_plug.js"></script>
+  <script>
+    // Theme toggle logic for screen.html
+    (function () {
+      var iconMap = { light: 'bi-sun', dark: 'bi-moon-stars', auto: 'bi-circle-half' };
+      var titleMap = { light: '当前: 浅色 (点击切换)', dark: '当前: 深色 (点击切换)', auto: '当前: 跟随系统 (点击切换)' };
+      var order = ['auto', 'light', 'dark'];
+
+      function getMode() {
+        return localStorage.getItem('screen_theme') || 'auto';
+      }
+
+      function applyTheme(m) {
+        var theme;
+        if (m === 'light' || m === 'dark') {
+          theme = m;
+        } else {
+          theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', theme);
+
+        var icon = document.getElementById('theme_icon');
+        if (icon) {
+          icon.className = 'bi ' + iconMap[m];
+        }
+        var btn = document.getElementById('toolbar_theme_toggle');
+        if (btn) btn._themeMode = m;
+      }
+
+      // Listen for system theme changes when in auto mode
+      window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function () {
+        if (getMode() === 'auto') applyTheme('auto');
+      });
+
+      // Apply on load
+      applyTheme(getMode());
+
+      nightTip();
+
+      // Toggle click
+      document.getElementById('toolbar_theme_toggle').addEventListener('click', function () {
+        var current = getMode();
+        var next = order[(order.indexOf(current) + 1) % order.length];
+        if (next === 'auto') {
+          localStorage.removeItem('screen_theme');
+        } else {
+          localStorage.setItem('screen_theme', next);
+        }
+        applyTheme(next);
+        if (typeof api_sys_tip === 'function') api_sys_tip(titleMap[next]);
+      });
+    })();
+  </script>
+
+</body>
+
+</html>

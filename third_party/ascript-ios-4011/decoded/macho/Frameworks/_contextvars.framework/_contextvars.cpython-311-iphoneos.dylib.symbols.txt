@@ -1,0 +1,16 @@
+                 U _PyContextToken_Type
+                 U _PyContextVar_Type
+                 U _PyContext_CopyCurrent
+                 U _PyContext_Type
+0000000000007e90 T _PyInit__contextvars
+                 U _PyModuleDef_Init
+                 U _PyModule_AddType
+0000000000007e9c t __contextvars_copy_context
+0000000000007f90 s __contextvars_copy_context__doc__
+0000000000007ea0 t __contextvars_exec
+00000000000080a8 d __contextvars_methods
+00000000000080e8 d __contextvars_slots
+0000000000008040 d __contextvarsmodule
+0000000000008038 d __dyld_private
+0000000000007f7e s _module_doc
+                 U dyld_stub_binder

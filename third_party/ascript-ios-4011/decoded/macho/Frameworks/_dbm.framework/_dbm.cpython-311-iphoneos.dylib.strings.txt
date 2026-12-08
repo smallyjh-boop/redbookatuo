@@ -1,0 +1,285 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__cstring
+__TEXT
+__const
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__const
+__DATA
+__data
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.11/_dbm.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+argument 2
+embedded null character
+arg 2 to open should be 'r', 'w', 'c', or 'n'
+_dbm.error
+library
+_dbm.dbm
+setdefault
+__enter__
+__exit__
+keys() takes no arguments
+DBM object has already been closed
+s#|O:get
+s#|O:setdefault
+dbm mappings have bytes or string elements only
+cannot add item to database
+dbm key must be bytes or string, not %.100s
+dbm mappings have bytes or string keys only
+cannot delete item from database
+open($module, filename, flags='r', mode=0o666, /)
+Return a database object.
+  filename
+    The filename to open.
+  flags
+    How to open the file.  "r" for reading, "w" for writing, etc.
+  mode
+    If creating a new file, the mode bits for the new file
+    (e.g. os.O_RDWR).
+GNU gdbm
+close($self, /)
+Close the database.
+keys($self, /)
+Return a list of all keys in the database.
+get($self, key, default=None, /)
+Return the value for key if present, otherwise default.
+setdefault($self, key, default=b'', /)
+Return the value for key if present, otherwise default.
+If key is not in the database, it is inserted with default as the value.
+!0`'ARGp
+RASASASASBRFRFR
+>@_PyExc_KeyError
+@_PyExc_OSError
+@_PyExc_TypeError
+@_PyExc_ValueError
+@__Py_NoneStruct
+@dyld_stub_binder
+q0>@_PyBytes_FromStringAndSize
+q8>@_PyErr_Format
+q@>@_PyErr_NewException
+qH>@_PyErr_Occurred
+qP>@_PyErr_SetFromErrnoWithFilename
+qX>@_PyErr_SetObject
+q`>@_PyErr_SetString
+qh>@_PyList_Append
+qp>@_PyList_New
+qx>@_PyModuleDef_Init
+>@_PyModule_AddStringConstant
+>@_PyModule_AddType
+>@_PyModule_GetState
+>@_PyObject_GC_Track
+>@_PyObject_GC_UnTrack
+>@_PyType_FromModuleAndSpec
+>@_PyType_GetModuleState
+>@_PyUnicode_AsUTF8AndSize
+>@_PyUnicode_FSConverter
+>@__PyArg_BadArgument
+>@__PyArg_CheckPositional
+>@__PyArg_ParseStackAndKeywords_SizeT
+>@__PyArg_Parse_SizeT
+>@__PyLong_AsInt
+>@__PyObject_GC_New
+>@__Py_Dealloc
+@_dbm_clearerr
+@_dbm_close
+@_dbm_delete
+@_dbm_error
+@_dbm_fetch
+@_dbm_firstkey
+@_dbm_nextkey
+@_dbm_open
+@_dbm_store
+@_strcmp
+@_strlen
+_PyInit__dbm
+_PyInit__dbm
+_PyBytes_FromStringAndSize
+_PyErr_Format
+_PyErr_NewException
+_PyErr_Occurred
+_PyErr_SetFromErrnoWithFilename
+_PyErr_SetObject
+_PyErr_SetString
+_PyExc_KeyError
+_PyExc_OSError
+_PyExc_TypeError
+_PyExc_ValueError
+_PyList_Append
+_PyList_New
+_PyModuleDef_Init
+_PyModule_AddStringConstant
+_PyModule_AddType
+_PyModule_GetState
+_PyObject_GC_Track
+_PyObject_GC_UnTrack
+_PyType_FromModuleAndSpec
+_PyType_GetModuleState
+_PyUnicode_AsUTF8AndSize
+_PyUnicode_FSConverter
+__PyArg_BadArgument
+__PyArg_CheckPositional
+__PyArg_ParseStackAndKeywords_SizeT
+__PyArg_Parse_SizeT
+__PyLong_AsInt
+__PyObject_GC_New
+__Py_Dealloc
+__Py_NoneStruct
+_dbm_clearerr
+_dbm_close
+_dbm_delete
+_dbm_error
+_dbm_fetch
+_dbm_firstkey
+_dbm_nextkey
+_dbm_open
+_dbm_store
+_strcmp
+_strlen
+dyld_stub_binder
+__dbm_module_traverse
+__dbm_module_clear
+__dbm_module_free
+_dbmopen
+__dbm_exec
+_dbm_dealloc
+_dbm_traverse
+_dbm_contains
+_dbm_length
+_dbm_subscript
+_dbm_ass_sub
+__dbm_dbm_close
+__dbm_dbm_keys
+__dbm_dbm_get
+__dbm_dbm_setdefault
+_dbm__enter__
+_dbm__exit__
+_dbmopen__doc__
+_which_dbm
+__dbm_dbm_close__doc__
+__dbm_dbm_keys__doc__
+__dbm_dbm_get__doc__
+__dbm_dbm_setdefault__doc__
+__dbm_dbm_get._keywords
+__dbm_dbm_setdefault._keywords
+__dyld_private
+__dbmmodule
+_dbmmodule_methods
+__dbmmodule_slots
+_dbmtype_spec
+_dbmtype_spec_slots
+_dbm_methods
+__dbm_dbm_get._parser
+__dbm_dbm_setdefault._parser
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/
+_dbmmodule.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_dbmmodule.o
+_PyInit__dbm
+__dbm_module_traverse
+__dbm_module_clear
+__dbm_module_free
+_dbmopen
+__dbm_exec
+_dbm_dealloc
+_dbm_traverse
+_dbm_contains
+_dbm_length
+_dbm_subscript
+_dbm_ass_sub
+__dbm_dbm_close
+__dbm_dbm_keys
+__dbm_dbm_get
+__dbm_dbm_setdefault
+_dbm__enter__
+_dbm__exit__
+_dbmopen__doc__
+_which_dbm
+__dbm_dbm_close__doc__
+__dbm_dbm_keys__doc__
+__dbm_dbm_get__doc__
+__dbm_dbm_setdefault__doc__
+__dbm_dbm_get._keywords
+__dbm_dbm_setdefault._keywords
+__dbmmodule
+_dbmmodule_methods
+__dbmmodule_slots
+_dbmtype_spec
+_dbmtype_spec_slots
+_dbm_methods
+__dbm_dbm_get._parser
+__dbm_dbm_setdefault._parser
+com.aojoy.ascript.ios.-dbm
+WJ34MKGGVD
+com.aojoy.ascript.ios.-dbm
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.-dbm
+WJ34MKGGVD
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		Kp7dnnRq3mGii/4EEbslEmNVjSQ=
+		</data>
+		<data>
+		4spy4A82A4NAfvCfLJ1FgTiL6/o=
+		</data>
+	</array>
+</dict>
+</plist>

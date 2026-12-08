@@ -1,0 +1,1447 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__cstring
+__TEXT
+__const
+__TEXT
+__unwind_info
+__TEXT
+__eh_frame
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__data
+__DATA
+__DATA
+__LINKEDIT
+numpy/linalg/lapack_lite.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+*@))}@
+T)+@)*
+I)@)(%
++-)B	!
++@)k}@
+	@- ( 
+	@- ( 
+i#@)(!
+i#@)(!
+i#@)(!
+i#@)(!
+	@-!($
+i#@))!
+	@-#($
+	@-!8$
+-h'@))
+	@-!8$
+	@-#($
+	@-!8$
+	@-#($
+	@-!8$
+!	@-#($
+!	@-#($
+	@-!8$
+	@-!8$
+!	@-#($
+	@-!8$
+B@-Q8#
+5H'@))
+5H'@))
+"Bi@{h
+@9l/Q)k	
+) ;)(}}
+R	%19`
+h'@)jN
+'5)@{h
+'5)@{h
+B)k3E)
+#@)k}@
+/R)	-	
+#Eia{h
+'@i`{h
+T.2@)i
+'A)J}@
+@mE	AmD
+7@)K}@
+	@m0 `
++yhxJ	
++yhxJ	
+5('@))
+5('@))
+!@)I)	
+%@))}@
+) :)(}~
+#4)(KB
+k#@)k}@
+3R)	1	
+@-e	A-d
+I!@)(!
+)#@)(!
+	@-0  
++yhxJ	
++yhxJ	
++2))wL
+5('@))
+5('@))
+!@)I)	
+h&@)(!
++1)@{i
+4i*@)?
+*@))}@
+#4)HkA
+#4)(kA
+#4)hgA
+I)@)(%
++@)k}@
+	@m (`
+	@m 8`
+	#@)*!
+QJ/H)J
+"Q))}@
+	@m (`
+!	@m 8`
+I#@)(!
+I#@)(!
+I#@)(!
+I#@)(!
+	@m!(d
+I#@))!
+	@m#(d
+	@m!8d
+mH'@))
+	@m!8d
+	@m#(d
+	@m!8d
+	@m#(d
+	@m!8d
+!	@m#(d
+!	@m#(d
+	@m!8d
+!	@m#(d
+	@m!8d
+	@m!8d
+B@mQ8c
+5H'@))
+5H'@))
+	@-!($
+	@-!($
+	!@)+}
+R	+@)5!
+	@-(  
+A	@-!($
+	@-(  
+A	@-!($
+	@-!($
+-('@)(!
+,/C),/
+	@-!($
+-('@)(!
+	@-!($
+	@-!($
+('@)(!
+A	@-!($
+	@-!($
+-('@)(!
+%@)*}@
+C-('B)+
+h'@)(!
+I)@))}
+'B)I}	
+I)@))}
+('@)(!
+i+@))}
+a	@-!8$
+	@-!8$
+	@-!8$
+Ti*@)+
+Tj&@)k
+q(	Azk
+qH	Azk
+q(	Azk
+qH	Azk
+	@m!(d
+	@m!(d
+	!@)+}
+	!@)I'
+R	+@)5!
+	@m( `
+A	@m!(d
+	@m( `
+A	@m!(d
+	@m!(d
+,/C),/
+	@m!(d
+	@m!(d
+	@m!(d
+Bml#@)
+	@m( `
+('@)*!
+H'@)*!
+	@m!8d
+	@m!8d
+	@m!8d
++ih8J	
++ih8J	
+numpy.core.multiarray failed to import
+lapack_lite.LapackError
+LapackError
+_ilp64
+lapack_lite
+dgelsd
+dgeqrf
+dorgqr
+zgelsd
+zgeqrf
+zungqr
+xerbla
+iiiOiOiOdiOiOi:dgelsd
+NPY_DOUBLE
+NPY_INT
+{s:i,s:i,s:i,s:i,s:i,s:i,s:d,s:i,s:i,s:i}
+dgelsd_
+Expected an array for parameter %s in lapack_lite.%s
+Parameter %s is not contiguous in lapack_lite.%s
+Parameter %s is not of type %s in lapack_lite.%s
+Parameter %s has non-native byte order in lapack_lite.%s
+iiOiOOii:dgeqrf
+{s:i,s:i,s:i,s:i,s:i,s:i}
+dgeqrf_
+iiiOiOOii:dorgqr
+{s:i,s:i}
+dorgqr_
+iiiOiOiOdiOiOOi:zgelsd
+NPY_CDOUBLE
+{s:i,s:i,s:i,s:i,s:i,s:i,s:i,s:i,s:i}
+zgelsd_
+iiOiOOii:zgeqrf
+zgeqrf_
+iiiOiOOii:zungqr
+zungqr_
+numpy.core._multiarray_umath
+_ARRAY_API
+_ARRAY_API not found
+_ARRAY_API is not PyCapsule object
+_ARRAY_API is NULL pointer
+module compiled against ABI version 0x%x but this version of numpy is 0x%x
+module compiled against API version 0x%x but this version of numpy is 0x%x . Check the section C-API incompatibility at the Troubleshooting ImportError section at https://numpy.org/devdocs/user/troubleshooting-importerror.html#c-api-incompatibility for indications on how to solve this problem .
+FATAL: module compiled as unknown endian
+FATAL: module compiled as little endian, but detected different endianness at runtime
+array index out-of-bounds for %s[%d] in routine %s:%d
+ statement executed
+CGEBAK
+CGEBAL
+CGEBD2
+CGEBRD
+No transpose
+Conjugate transpose
+CGEHRD
+CUNGHR
+CGEEV 
+CGEHD2
+Forward
+Columnwise
+CGELQ2
+CGELQF
+Rowwise
+CGELSD
+CGEQRF
+CUNMQR
+CUNMBR
+CUNMLQ
+CGEQR2
+CUNGQR
+CUNGBR
+CUNGLQ
+CGESDD
+CGESV 
+CGETF2
+CGETRF
+CGETRS
+Non-unit
+CHETRD
+CHEEVD
+Safe minimum
+Precision
+CHETD2
+CHSEQR
+CLAED0
+CLAED7
+CLAED8
+Epsilon
+SAFE MINIMUM
+PRECISION
+NO TRANSPOSE
+NON-UNIT
+No Transpose
+CLALS0
+CLALSA
+CLALSD
+CLAQR0
+CLAQR3
+CLAQR4
+CLASCL
+CLASR 
+CLATRS
+CLAUU2
+CLAUUM
+CPOTF2
+Transpose
+CPOTRF
+CPOTRI
+CPOTRS
+CSTEDC
+CSTEQR
+CTREVC
+CTREXC
+CTRTI2
+CTRTRI
+CUNG2R
+CUNGL2
+CUNM2L
+CUNM2R
+CUNMHR
+CUNML2
+CUNMQL
+Backward
+CUNMTR
+DBDSDC
+DBDSQR
+DGEBAK
+DGEBAL
+DGEBD2
+DGEBRD
+DGEHRD
+DORGHR
+DGEEV 
+DGEHD2
+DGELQ2
+DGELQF
+DGELSD
+DGEQRF
+DORMQR
+DORMBR
+DORMLQ
+DGEQR2
+DORGQR
+DORGLQ
+DGESDD
+DGESV 
+DGETF2
+DGETRF
+DGETRS
+DHSEQR
+DLAED0
+DLAED1
+DLAED2
+DLAED3
+DLAED7
+DLAED8
+DLAED9
+DLAEDA
+DLALS0
+DLALSA
+DLALSD
+DLAQR0
+DLAQR3
+DLAQR4
+DLASCL
+DLASD0
+DLASD1
+DLASD2
+DLASD3
+DLASD6
+DLASD7
+DLASD8
+DLASDA
+DLASDQ
+DLASQ1
+DLASQ2
+DLASR 
+DLASRT
+DLAUU2
+DLAUUM
+DORG2R
+DORGBR
+DORGL2
+DORM2L
+DORM2R
+DORMHR
+DORML2
+DORMQL
+DORMTR
+DPOTF2
+DPOTRF
+DPOTRI
+DPOTRS
+DSTEDC
+DSTEQR
+DSTERF
+DSYTRD
+DSYEVD
+DSYTD2
+DTREVC
+DTREXC
+DTRTI2
+DTRTRI
+SBDSDC
+SBDSQR
+SGEBAK
+SGEBAL
+SGEBD2
+SGEBRD
+SGEHRD
+SORGHR
+SGEEV 
+SGEHD2
+SGELQ2
+SGELQF
+SGELSD
+SGEQRF
+SORMQR
+SORMBR
+SORMLQ
+SGEQR2
+SORGQR
+SORGLQ
+SGESDD
+SGESV 
+SGETF2
+SGETRF
+SGETRS
+SHSEQR
+SLAED0
+SLAED1
+SLAED2
+SLAED3
+SafMin
+SLAED7
+SLAED8
+SLAED9
+SLAEDA
+SLALS0
+SLALSA
+SLALSD
+SLAQR0
+SLAQR3
+SLAQR4
+SLASCL
+SLASD0
+SLASD1
+SLASD2
+SLASD3
+SLASD6
+SLASD7
+SLASD8
+SLASDA
+SLASDQ
+SLASQ1
+SLASQ2
+SLASR 
+SLASRT
+SLAUU2
+SLAUUM
+SORG2R
+SORGBR
+SORGL2
+SORM2L
+SORM2R
+SORMHR
+SORML2
+SORMQL
+SORMTR
+SPOTF2
+SPOTRF
+SPOTRI
+SPOTRS
+SSTEDC
+SSTEQR
+SSTERF
+SSYTRD
+SSYEVD
+SSYTD2
+STREVC
+STREXC
+STRTI2
+STRTRI
+ZGEBAK
+ZGEBAL
+ZGEBD2
+ZGEBRD
+ZGEHRD
+ZUNGHR
+ZGEEV 
+ZGEHD2
+ZGELQ2
+ZGELQF
+ZGELSD
+ZGEQRF
+ZUNMQR
+ZUNMBR
+ZUNMLQ
+ZGEQR2
+ZUNGQR
+ZUNGBR
+ZUNGLQ
+ZGESDD
+ZGESV 
+ZGETF2
+ZGETRF
+ZGETRS
+ZHETRD
+ZHEEVD
+ZHETD2
+ZHSEQR
+ZLAED0
+ZLAED7
+ZLAED8
+ZLALS0
+ZLALSA
+ZLALSD
+ZLAQR0
+ZLAQR3
+ZLAQR4
+ZLASCL
+ZLASR 
+ZLATRS
+ZLAUU2
+ZLAUUM
+ZPOTF2
+ZPOTRF
+ZPOTRI
+ZPOTRS
+ZSTEDC
+ZSTEQR
+ZTREVC
+ZTREXC
+ZTRTI2
+ZTRTRI
+ZUNG2R
+ZUNGL2
+ZUNM2L
+ZUNM2R
+ZUNMHR
+ZUNML2
+ZUNMQL
+ZUNMTR
+CGEMM 
+CGEMV 
+CGERC 
+CGERU 
+CHEMV 
+CHER2 
+CHER2K
+CHERK 
+CTRMM 
+CTRMV 
+CTRSM 
+CTRSV 
+DGEMM 
+DGEMV 
+DGER  
+DSYMV 
+DSYR2 
+DSYR2K
+DSYRK 
+DTRMM 
+DTRMV 
+DTRSM 
+SGEMM 
+SGEMV 
+SGER  
+SSYMV 
+SSYR2 
+SSYR2K
+SSYRK 
+STRMM 
+STRMV 
+STRSM 
+ZGEMM 
+ZGEMV 
+ZGERC 
+ZGERU 
+ZHEMV 
+ZHER2 
+ZHER2K
+ZHERK 
+ZTRMM 
+ZTRMV 
+ZTRSM 
+ZTRSV 
+On entry to %.*s parameter number %d had an illegal value
+ WARNING. The value EMIN may be incorrect:-
+  EMIN = 
+ If, after inspection, the value EMIN looks
+ acceptable please comment out 
+ the IF block as marked within the code of routine
+ DLAMC2,
+ otherwise supply EMIN explicitly.
+ WARNING. The value EMIN may be incorrect:-
+  EMIN = 
+ If, after inspection, the value EMIN looks
+ acceptable please comment out 
+ the IF block as marked within the code of routine
+ SLAMC2,
+ otherwise supply EMIN explicitly.
+p RBRBRBRBRBRBR0
+>@_PyCapsule_Type
+@_PyExc_AttributeError
+@_PyExc_ImportError
+@_PyExc_RuntimeError
+@_PyExc_ValueError
+@__Py_FalseStruct
+@__Py_NoneStruct
+@___stack_chk_guard
+@___stderrp
+@dyld_stub_binder
+qP>@_PyCapsule_GetPointer
+qX>@_PyDict_SetItemString
+q`>@_PyErr_Format
+qh>@_PyErr_NewException
+qp>@_PyErr_Occurred
+qx>@_PyErr_Print
+>@_PyErr_SetString
+>@_PyEval_RestoreThread
+>@_PyEval_SaveThread
+>@_PyGILState_Ensure
+>@_PyGILState_Release
+>@_PyImport_ImportModule
+>@_PyModule_Create2
+>@_PyModule_GetDict
+>@_PyOS_snprintf
+>@_PyObject_GetAttrString
+>@_PyType_IsSubtype
+>@__PyArg_ParseTuple_SizeT
+>@__Py_BuildValue_SizeT
+>@__Py_Dealloc
+@___stack_chk_fail
+@_abort
+@_exit
+@_fflush
+@_fprintf
+@_fwrite
+@_logf
+@_memset
+@_putc
+_PyInit_lapack_lite
+,$((<<
+_PyInit_lapack_lite
+_PyCapsule_GetPointer
+_PyCapsule_Type
+_PyDict_SetItemString
+_PyErr_Format
+_PyErr_NewException
+_PyErr_Occurred
+_PyErr_Print
+_PyErr_SetString
+_PyEval_RestoreThread
+_PyEval_SaveThread
+_PyExc_AttributeError
+_PyExc_ImportError
+_PyExc_RuntimeError
+_PyExc_ValueError
+_PyGILState_Ensure
+_PyGILState_Release
+_PyImport_ImportModule
+_PyModule_Create2
+_PyModule_GetDict
+_PyOS_snprintf
+_PyObject_GetAttrString
+_PyType_IsSubtype
+__PyArg_ParseTuple_SizeT
+__Py_BuildValue_SizeT
+__Py_Dealloc
+__Py_FalseStruct
+__Py_NoneStruct
+___stack_chk_fail
+___stack_chk_guard
+___stderrp
+_abort
+_fflush
+_fprintf
+_fwrite
+_memset
+dyld_stub_binder
+_lapack_lite_dgelsd
+_lapack_lite_dgeqrf
+_lapack_lite_dorgqr
+_lapack_lite_zgelsd
+_lapack_lite_zgeqrf
+_lapack_lite_zungqr
+_lapack_lite_xerbla
+_check_object
+_xerbla_
+_numpy_lapack_lite_s_wsfe
+_numpy_lapack_lite_e_wsfe
+_numpy_lapack_lite_do_fio
+_numpy_lapack_lite_s_rnge
+_numpy_lapack_lite_f__cabsf
+_numpy_lapack_lite_f__cabs
+_numpy_lapack_lite_r_cnjg
+_numpy_lapack_lite_d_cnjg
+_numpy_lapack_lite_r_imag
+_numpy_lapack_lite_d_imag
+_numpy_lapack_lite_r_lg10
+_numpy_lapack_lite_d_lg10
+_numpy_lapack_lite_r_sign
+_numpy_lapack_lite_d_sign
+_numpy_lapack_lite_i_dnnt
+_numpy_lapack_lite_i_nint
+_numpy_lapack_lite_pow_dd
+_numpy_lapack_lite_pow_ri
+_numpy_lapack_lite_pow_di
+_numpy_lapack_lite_pow_zi
+_numpy_lapack_lite_z_div
+_numpy_lapack_lite_pow_ci
+_numpy_lapack_lite_s_cat
+_numpy_lapack_lite_s_cmp
+_numpy_lapack_lite_s_copy
+_numpy_lapack_lite_c_abs
+_numpy_lapack_lite_z_abs
+_numpy_lapack_lite_c_div
+_numpy_lapack_lite_c_sqrt
+_numpy_lapack_lite_z_sqrt
+_numpy_lapack_lite_pow_ii
+_numpy_lapack_lite_s_stop
+_cgebak_
+_cgebal_
+_cgebd2_
+_clarfg_
+_clarf_
+_clacgv_
+_cgebrd_
+_clabrd_
+_cgeev_
+_chseqr_
+_clange_
+_clascl_
+_cgehrd_
+_clacpy_
+_cunghr_
+_ctrevc_
+_cgehd2_
+_clahr2_
+_clarfb_
+_cgelq2_
+_cgelqf_
+_clarft_
+_cgelsd_
+_claset_
+_cgeqrf_
+_cunmqr_
+_cunmbr_
+_clalsd_
+_cunmlq_
+_cgeqr2_
+_cgesdd_
+_cungqr_
+_clacp2_
+_cungbr_
+_clarcm_
+_clacrm_
+_cunglq_
+_cgesv_
+_cgetrf_
+_cgetrs_
+_cgetf2_
+_claswp_
+_cheevd_
+_clanhe_
+_chetrd_
+_cstedc_
+_cunmtr_
+_chetd2_
+_clatrd_
+_claqr0_
+_clahqr_
+_cladiv_
+_claed0_
+_claed7_
+_claed8_
+_clals0_
+_clalsa_
+_classq_
+_claqr3_
+_claqr4_
+_claqr5_
+_claqr1_
+_claqr2_
+_cunmhr_
+_ctrexc_
+_clartg_
+_clasr_
+_clatrs_
+_clauu2_
+_clauum_
+_cpotf2_
+_cpotrf_
+_cpotri_
+_ctrtri_
+_cpotrs_
+_crot_
+_csteqr_
+_ctrti2_
+_cung2r_
+_cungl2_
+_cunm2l_
+_cunm2r_
+_cunml2_
+_cunmql_
+_dbdsdc_
+_dlartg_
+_dlasdq_
+_dlaset_
+_dlanst_
+_dlascl_
+_dlasd0_
+_dlasda_
+_dlasr_
+_dbdsqr_
+_dlasq1_
+_dlasv2_
+_dlas2_
+_dgebak_
+_dgebal_
+_disnan_
+_dgebd2_
+_dlarfg_
+_dlarf_
+_dgebrd_
+_dlabrd_
+_dgeev_
+_dhseqr_
+_dlabad_
+_dlange_
+_dgehrd_
+_dlacpy_
+_dorghr_
+_dtrevc_
+_dlapy2_
+_dgehd2_
+_dlahr2_
+_dlarfb_
+_dgelq2_
+_dgelqf_
+_dlarft_
+_dgelsd_
+_dgeqrf_
+_dormqr_
+_dormbr_
+_dlalsd_
+_dormlq_
+_dgeqr2_
+_dgesdd_
+_dorgqr_
+_dorgbr_
+_dorglq_
+_dgesv_
+_dgetrf_
+_dgetrs_
+_dgetf2_
+_dlaswp_
+_dlaqr0_
+_dlahqr_
+_dlaisnan_
+_dladiv_
+_dlae2_
+_dlaed0_
+_dsteqr_
+_dlaed1_
+_dlaed7_
+_dlaed2_
+_dlaed3_
+_dlamrg_
+_dlaed4_
+_dlaed5_
+_dlaed6_
+_dlaeda_
+_dlaed8_
+_dlaed9_
+_dlaev2_
+_dlaexc_
+_dlasy2_
+_dlarfx_
+_dlanv2_
+_dlaln2_
+_dlals0_
+_dlalsa_
+_dlasdt_
+_dlasrt_
+_dlassq_
+_dlansy_
+_dlapy3_
+_dlaqr3_
+_dlaqr4_
+_dlaqr5_
+_dlaqr1_
+_dlaqr2_
+_dormhr_
+_dtrexc_
+_dlasd1_
+_dlasd2_
+_dlasd3_
+_dlasd4_
+_dlasd5_
+_dlasd6_
+_dlasd7_
+_dlasd8_
+_dlasq2_
+_dlasq3_
+_dlasq4_
+_dlasq5_
+_dlasq6_
+_dlatrd_
+_dlauu2_
+_dlauum_
+_dorg2r_
+_dorgl2_
+_dorm2l_
+_dorm2r_
+_dorml2_
+_dormql_
+_dormtr_
+_dpotf2_
+_dpotrf_
+_dpotri_
+_dtrtri_
+_dpotrs_
+_dstedc_
+_dsterf_
+_dsyevd_
+_dsytrd_
+_dsytd2_
+_dtrti2_
+_sbdsdc_
+_slartg_
+_slasdq_
+_slaset_
+_slanst_
+_slascl_
+_slasd0_
+_slasda_
+_slasr_
+_sbdsqr_
+_slasq1_
+_slasv2_
+_slas2_
+_sgebak_
+_sgebal_
+_sisnan_
+_sgebd2_
+_slarfg_
+_slarf_
+_sgebrd_
+_slabrd_
+_sgeev_
+_shseqr_
+_slabad_
+_slange_
+_sgehrd_
+_slacpy_
+_sorghr_
+_strevc_
+_slapy2_
+_sgehd2_
+_slahr2_
+_slarfb_
+_sgelq2_
+_sgelqf_
+_slarft_
+_sgelsd_
+_sgeqrf_
+_sormqr_
+_sormbr_
+_slalsd_
+_sormlq_
+_sgeqr2_
+_sgesdd_
+_sorgqr_
+_sorgbr_
+_sorglq_
+_sgesv_
+_sgetrf_
+_sgetrs_
+_sgetf2_
+_slaswp_
+_slaqr0_
+_slahqr_
+_slaisnan_
+_sladiv_
+_slae2_
+_slaed0_
+_ssteqr_
+_slaed1_
+_slaed7_
+_slaed2_
+_slaed3_
+_slamrg_
+_slaed4_
+_slaed5_
+_slaed6_
+_slaeda_
+_slaed8_
+_slaed9_
+_slaev2_
+_slaexc_
+_slasy2_
+_slarfx_
+_slanv2_
+_slaln2_
+_slals0_
+_slalsa_
+_slasdt_
+_slasrt_
+_slassq_
+_slansy_
+_slapy3_
+_slaqr3_
+_slaqr4_
+_slaqr5_
+_slaqr1_
+_slaqr2_
+_sormhr_
+_strexc_
+_slasd1_
+_slasd2_
+_slasd3_
+_slasd4_
+_slasd5_
+_slasd6_
+_slasd7_
+_slasd8_
+_slasq2_
+_slasq3_
+_slasq4_
+_slasq5_
+_slasq6_
+_slatrd_
+_slauu2_
+_slauum_
+_sorg2r_
+_sorgl2_
+_sorm2l_
+_sorm2r_
+_sorml2_
+_sormql_
+_sormtr_
+_spotf2_
+_spotrf_
+_spotri_
+_strtri_
+_spotrs_
+_sstedc_
+_ssterf_
+_ssyevd_
+_ssytrd_
+_ssytd2_
+_strti2_
+_zgebak_
+_zgebal_
+_zgebd2_
+_zlarfg_
+_zlarf_
+_zlacgv_
+_zgebrd_
+_zlabrd_
+_zgeev_
+_zhseqr_
+_zlange_
+_zlascl_
+_zgehrd_
+_zlacpy_
+_zunghr_
+_ztrevc_
+_zgehd2_
+_zlahr2_
+_zlarfb_
+_zgelq2_
+_zgelqf_
+_zlarft_
+_zgelsd_
+_zlaset_
+_zgeqrf_
+_zunmqr_
+_zunmbr_
+_zlalsd_
+_zunmlq_
+_zgeqr2_
+_zgesdd_
+_zungqr_
+_zlacp2_
+_zungbr_
+_zlarcm_
+_zlacrm_
+_zunglq_
+_zgesv_
+_zgetrf_
+_zgetrs_
+_zgetf2_
+_zlaswp_
+_zheevd_
+_zlanhe_
+_zhetrd_
+_zstedc_
+_zunmtr_
+_zhetd2_
+_zlatrd_
+_zlaqr0_
+_zlahqr_
+_zladiv_
+_zlaed0_
+_zlaed7_
+_zlaed8_
+_zlals0_
+_zlalsa_
+_zlassq_
+_zlaqr3_
+_zlaqr4_
+_zlaqr5_
+_zlaqr1_
+_zlaqr2_
+_zunmhr_
+_ztrexc_
+_zlartg_
+_zlasr_
+_zlatrs_
+_zlauu2_
+_zlauum_
+_zpotf2_
+_zpotrf_
+_zpotri_
+_ztrtri_
+_zpotrs_
+_zrot_
+_zsteqr_
+_ztrti2_
+_zung2r_
+_zungl2_
+_zunm2l_
+_zunm2r_
+_zunml2_
+_zunmql_
+_caxpy_
+_scabs1_
+_ccopy_
+_cdotc_
+_cdotu_
+_cgemm_
+_cgemv_
+_cgerc_
+_cgeru_
+_chemv_
+_cher2_
+_cher2k_
+_cherk_
+_cscal_
+_csrot_
+_csscal_
+_cswap_
+_ctrmm_
+_ctrmv_
+_ctrsm_
+_ctrsv_
+_daxpy_
+_dcabs1_
+_dcopy_
+_ddot_
+_dgemm_
+_dgemv_
+_dger_
+_dnrm2_
+_drot_
+_dscal_
+_dswap_
+_dsymv_
+_dsyr2_
+_dsyr2k_
+_dsyrk_
+_dtrmm_
+_dtrmv_
+_dtrsm_
+_dzasum_
+_dznrm2_
+_icamax_
+_idamax_
+_isamax_
+_izamax_
+_saxpy_
+_scasum_
+_scnrm2_
+_scopy_
+_sdot_
+_sgemm_
+_sgemv_
+_sger_
+_snrm2_
+_srot_
+_sscal_
+_sswap_
+_ssymv_
+_ssyr2_
+_ssyr2k_
+_ssyrk_
+_strmm_
+_strmv_
+_strsm_
+_zaxpy_
+_zcopy_
+_zdotc_
+_zdotu_
+_zdrot_
+_zdscal_
+_zgemm_
+_zgemv_
+_zgerc_
+_zgeru_
+_zhemv_
+_zher2_
+_zher2k_
+_zherk_
+_zscal_
+_zswap_
+_ztrmm_
+_ztrmv_
+_ztrsm_
+_ztrsv_
+_dlamch_
+_dlamc2_
+_lsame_
+_dlamc1_
+_dlamc3_
+_dlamc4_
+_dlamc5_
+_slamch_
+_slamc2_
+_slamc1_
+_slamc3_
+_slamc4_
+_slamc5_
+_ieeeck_
+_ilaclc_
+_ilaclr_
+_iladlc_
+_iladlr_
+_ilaenv_
+_iparmq_
+_ilaslc_
+_ilaslr_
+_ilazlc_
+_ilazlr_
+_xerbla_.format
+_dlaln2_.ipivot
+_dlasy2_.locu12
+_dlasy2_.locl21
+_dlasy2_.locu22
+_slaln2_.ipivot
+_slasy2_.locu12
+_slasy2_.locl21
+_slasy2_.locu22
+__dyld_private
+_moduledef
+_lapack_lite_module_methods
+__MergedGlobals
+__MergedGlobals
+__MergedGlobals
+__MergedGlobals
+_c_b21
+_c_b1078
+_dlamc2_.fmt_9999
+_slamc2_.fmt_9999
+__MergedGlobals
+__MergedGlobals
+__MergedGlobals
+_cgehrd_.t
+_cgetrs_.notran
+_chseqr_.hl
+_clascl_.itype
+_classq_.ix
+_cpotrs_.upper
+_cunmlq_.t
+_cunmql_.t
+_cunmqr_.t
+__MergedGlobals.114
+_dgebd2_.i__
+_dgehrd_.t
+_dgetrs_.notran
+_dhseqr_.hl
+_dlange_.value
+_dlascl_.itype
+_dlasq3_.n0in
+_dlasq4_.s
+_dlasq5_.d__
+_dlasq6_.d__
+_dlasr_.info
+_dorg2r_.i__
+_dorgl2_.i__
+_dormlq_.t
+_dormql_.t
+_dormqr_.t
+_dpotrs_.upper
+__MergedGlobals.131
+__MergedGlobals.132
+_sgebd2_.i__
+_sgehrd_.t
+_sgetrs_.notran
+_shseqr_.hl
+_slange_.value
+_slascl_.itype
+_slasq3_.n0in
+_slasq4_.s
+_slasq5_.d__
+_slasq6_.d__
+_sormlq_.t
+_sormql_.t
+_sormqr_.t
+_spotrs_.upper
+__MergedGlobals.135
+__MergedGlobals.136
+_zgehrd_.t
+_zgetrs_.notran
+_zhseqr_.hl
+_zlascl_.itype
+_zlasr_.info
+_zlassq_.ix
+_zpotrs_.upper
+_zung2r_.i__
+_zunmlq_.t
+_zunmql_.t
+_zunmqr_.t
+__MergedGlobals.113
+__MergedGlobals.114
+_cgeru_.info
+_csscal_.i__
+_dger_.info
+_scasum_.i__
+_sger_.info
+_zgeru_.info
+__MergedGlobals
+_dlamc5_.oldy
+_slamc5_.oldy
+__MergedGlobals.10
+__MergedGlobals.29
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/../../numpy/linalg/
+lapack_litemodule.c
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/linalg/lapack_lite.cpython-311-iphoneos.dylib.p/lapack_litemodule.c.o
+_lapack_lite_dgelsd
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/../../numpy/linalg/lapack_lite/
+python_xerbla.c
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/linalg/lapack_lite.cpython-311-iphoneos.dylib.p/lapack_lite_python_xerbla.c.o
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/../../numpy/linalg/lapack_lite/
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/linalg/lapack_lite.cpython-311-iphoneos.dylib.p/lapack_lite_f2c.c.o
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/../../numpy/linalg/lapack_lite/
+f2c_c_lapack.c
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/linalg/lapack_lite.cpython-311-iphoneos.dylib.p/lapack_lite_f2c_c_lapack.c.o
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/../../numpy/linalg/lapack_lite/
+f2c_d_lapack.c
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/linalg/lapack_lite.cpython-311-iphoneos.dylib.p/lapack_lite_f2c_d_lapack.c.o
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/../../numpy/linalg/lapack_lite/
+f2c_s_lapack.c
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/linalg/lapack_lite.cpython-311-iphoneos.dylib.p/lapack_lite_f2c_s_lapack.c.o
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/../../numpy/linalg/lapack_lite/
+f2c_z_lapack.c
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/linalg/lapack_lite.cpython-311-iphoneos.dylib.p/lapack_lite_f2c_z_lapack.c.o
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/../../numpy/linalg/lapack_lite/
+f2c_blas.c
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/linalg/lapack_lite.cpython-311-iphoneos.dylib.p/lapack_lite_f2c_blas.c.o
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/../../numpy/linalg/lapack_lite/
+f2c_config.c
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/linalg/lapack_lite.cpython-311-iphoneos.dylib.p/lapack_lite_f2c_config.c.o
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/../../numpy/linalg/lapack_lite/
+f2c_lapack.c
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/linalg/lapack_lite.cpython-311-iphoneos.dylib.p/lapack_lite_f2c_lapack.c.o
+com.aojoy.ascript.ios.numpy.linalg.lapack-lite
+WJ34MKGGVD
+t`!Eoc
+tZ{~pa
+#hjJ:X
+P1I61"86
+4imb/+
+=9iCg'
+DO,[n(
+q4mqLn
+`9FH>O
+I]A[rd
+;t<0!c
+hYcS=,
+Kg%|.wy
+u$hw#7
+.com.aojoy.ascript.ios.numpy.linalg.lapack-lite
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.numpy.linalg.lapack-lite
+WJ34MKGGVD
+2pxNRI
+3Xnti6
+RI1me?
+VLN/o=
+CK4],E
+F-94%0
+~K'eJ;
+#`M^oJ
+S3Spr	
+rp;x-6
+z|U4x\z
+"eSm,Zav
+Ue|JqYYA
++>GVU^
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		PaQJneV3F2o605dCRU/J8r7krvo=
+		</data>
+		<data>
+		UsZyVVyVS5Rcxl0dmNgQC5XFg4c=
+		</data>
+	</array>
+</dict>
+</plist>

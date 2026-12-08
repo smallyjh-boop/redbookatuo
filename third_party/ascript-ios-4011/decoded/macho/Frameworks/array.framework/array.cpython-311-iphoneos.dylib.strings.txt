@@ -1,0 +1,822 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__const
+__TEXT
+__cstring
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__const
+__DATA
+__data
+__DATA
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.11/array.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
++ih8J	
++ih8J	
++ih8J	
+@9,	@9-
+9,	@9,
+KCF#&I
+:This module defines an object type which can efficiently represent
+an array of basic values: characters, integers, floating point
+numbers.  Arrays are sequence types and behave very much like lists,
+except that the type of objects stored in them is constrained.
+_array_reconstructor($module, arraytype, typecode, mformat_code, items,
+                     /)
+Internal. Used for pickling support.
+array(typecode [, initializer]) -> array
+Return a new array whose items are restricted by typecode, and
+initialized from the optional initializer value, which must be a list,
+string or iterable over elements of the appropriate type.
+Arrays represent basic values and behave very much like lists, except
+the type of objects stored in them is constrained. The type is specified
+at object creation time by using a type code, which is a single character.
+The following type codes are defined:
+    Type code   C Type             Minimum size in bytes
+    'b'         signed integer     1
+    'B'         unsigned integer   1
+    'u'         Unicode character  2 (see note)
+    'h'         signed integer     2
+    'H'         unsigned integer   2
+    'i'         signed integer     2
+    'I'         unsigned integer   2
+    'l'         signed integer     4
+    'L'         unsigned integer   4
+    'q'         signed integer     8 (see note)
+    'Q'         unsigned integer   8 (see note)
+    'f'         floating point     4
+    'd'         floating point     8
+NOTE: The 'u' typecode corresponds to Python's unicode character. On
+narrow builds this is 2-bytes on wide builds this is 4-bytes.
+NOTE: The 'q' and 'Q' type codes are only available if the platform
+C compiler used to build Python supports 'long long', or, on Windows,
+'__int64'.
+Methods:
+append() -- append a new item to the end of the array
+buffer_info() -- return information giving the current memory info
+byteswap() -- byteswap all the items of the array
+count() -- return number of occurrences of an object
+extend() -- extend array by appending multiple elements from an iterable
+fromfile() -- read items from a file object
+fromlist() -- append items from the list
+frombytes() -- append items from the string
+index() -- return index of first occurrence of an object
+insert() -- insert a new item into the array at a provided position
+pop() -- remove and return item (default last)
+remove() -- remove first occurrence of an object
+reverse() -- reverse the order of the items in the array
+tofile() -- write all items to a file object
+tolist() -- return the array converted to an ordinary list
+tobytes() -- return the array converted to a string
+Attributes:
+typecode -- the typecode character used to create the array
+itemsize -- the length in bytes of one array item
+append($self, v, /)
+Append new value v to the end of the array.
+buffer_info($self, /)
+Return a tuple (address, length) giving the current memory address and the length in items of the buffer used to hold array's contents.
+The length should be multiplied by the itemsize attribute to calculate
+the buffer length in bytes.
+byteswap($self, /)
+Byteswap all items of the array.
+If the items in the array are not 1, 2, 4, or 8 bytes in size, RuntimeError is
+raised.
+__copy__($self, /)
+Return a copy of the array.
+count($self, v, /)
+Return number of occurrences of v in the array.
+__deepcopy__($self, unused, /)
+Return a copy of the array.
+extend($self, bb, /)
+Append items to the end of the array.
+fromfile($self, f, n, /)
+Read n objects from the file object f and append them to the end of the array.
+fromlist($self, list, /)
+Append items to array from list.
+frombytes($self, buffer, /)
+Appends items from the string, interpreting it as an array of machine values, as if it had been read from a file using the fromfile() method.
+fromunicode($self, ustr, /)
+Extends this array with data from the unicode string ustr.
+The array must be a unicode type array; otherwise a ValueError is raised.
+Use array.frombytes(ustr.encode(...)) to append Unicode data to an array of
+some other type.
+index($self, v, start=0, stop=sys.maxsize, /)
+Return index of first occurrence of v in the array.
+Raise ValueError if the value is not present.
+insert($self, i, v, /)
+Insert a new item v into the array before position i.
+pop($self, i=-1, /)
+Return the i-th element and delete it from the array.
+i defaults to -1.
+__reduce_ex__($self, value, /)
+Return state information for pickling.
+remove($self, v, /)
+Remove the first occurrence of v in the array.
+reverse($self, /)
+Reverse the order of the items in the array.
+tofile($self, f, /)
+Write all items (as machine values) to the file object f.
+tolist($self, /)
+Convert array to an ordinary list with the same items.
+tobytes($self, /)
+Convert the array to an array of machine values and return the bytes representation.
+tounicode($self, /)
+Extends this array with data from the unicode string ustr.
+Convert the array to a unicode string.  The array must be a unicode type array;
+otherwise a ValueError is raised.  Use array.tobytes().decode() to obtain a
+unicode string from an array of some other type.
+__sizeof__($self, /)
+Size of the array in memory, in bytes.
+__reduce__($self, /)
+Return state information for pickling.
+__setstate__($self, state, /)
+Set state information for unpickling.
+bBuhHiIl
+_array_reconstructor
+argument 2
+a unicode character
+first argument must be a type object, not %.200s
+%.200s is not a subtype of %.200s
+second argument must be a valid type code
+third argument must be a valid machine format code.
+fourth argument should be bytes, not %.200s
+string length not a multiple of item size
+strict
+h;array item must be integer
+signed char is less than minimum
+signed char is greater than maximum
+b;array item must be integer
+U;array item must be unicode character
+array item must be unicode character
+i;array item must be integer
+unsigned short is less than minimum
+unsigned short is greater than maximum
+unsigned int is greater than maximum
+l;array item must be integer
+L;array item must be integer
+f;array item must be float
+d;array item must be float
+array.array
+C|O:array
+array.__new__
+cannot use a str to initialize an array with typecode '%c'
+cannot use a unicode array to initialize an array with typecode '%c'
+bad typecode (must be b, B, u, h, H, i, I, l, L, q, Q, f or d)
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/arraymodule.c
+array assignment index out of range
+cannot resize an array that is exporting buffers
+frombytes
+argument
+contiguous buffer
+a bytes-like object is required
+bytes length not a multiple of item size
+__dict__
+ArrayType
+collections.abc
+MutableSequence
+register
+typecodes
+%s('%c')
+%s('%c', %R)
+tounicode() may only be called on unicode type arrays
+append
+buffer_info
+byteswap
+__copy__
+__deepcopy__
+extend
+fromfile
+fromlist
+fromunicode
+insert
+__reduce_ex__
+remove
+reverse
+tofile
+tolist
+tobytes
+tounicode
+__sizeof__
+don't know how to byteswap this array type
+can only extend with array of same kind
+negative count
+read() didn't return bytes
+read() didn't return enough bytes
+arg must be list
+list changed size during iteration
+fromunicode() may only be called on unicode type arrays
+array.index(x): x not in array
+pop from empty array
+pop index out of range
+__reduce_ex__ argument should be an integer
+O(CO)O
+O(OCiN)O
+array.remove(x): x not in array
+__weaklistoffset__
+typecode
+the typecode character used to create the array
+itemsize
+the size, in bytes, of one array item
+can only append array (not "%.200s") to array
+array index out of range
+can only extend array with array (not "%.200s")
+array indices must be integers
+can only assign array (not "%.200s") to array slice
+attempt to assign array of size %zd to extended slice of size %zd
+array_buffer_getbuf: view==NULL argument is obsolete
+array.arrayiterator
+__reduce__
+__setstate__
+__reduce__() takes no arguments
+`WATBTBTBTBTBTBTBTBTBTBTBRAp
+p8RAWAp(p
+RASASASASASASASASASASASASASASASASASASASASASAp pHRAp
+RAp8RFRFRFRFp
+RASAp p
+>@_PyByteArray_Type
+@_PyExc_BufferError
+@_PyExc_EOFError
+@_PyExc_IndexError
+@_PyExc_OverflowError
+@_PyExc_RuntimeError
+@_PyExc_TypeError
+@_PyExc_ValueError
+@_PyObject_GenericGetAttr
+@_PyObject_SelfIter
+@_PySlice_Type
+@_PyType_GenericAlloc
+@_PyType_Type
+@__Py_FalseStruct
+@__Py_NoneStruct
+@__Py_NotImplementedStruct
+@__Py_TrueStruct
+@___stack_chk_guard
+@dyld_stub_binder
+>@_PyBuffer_IsContiguous
+>@_PyBuffer_Release
+>@_PyBytes_FromStringAndSize
+>@_PyErr_BadArgument
+>@_PyErr_Format
+>@_PyErr_NoMemory
+>@_PyErr_Occurred
+>@_PyErr_SetString
+>@_PyFloat_FromDouble
+>@_PyFloat_Unpack4
+>@_PyFloat_Unpack8
+>@_PyImport_ImportModule
+>@_PyIndex_Check
+>@_PyIter_Next
+>@_PyList_New
+>@_PyList_Size
+>@_PyLong_AsLong
+>@_PyLong_AsSsize_t
+>@_PyLong_AsUnsignedLong
+>@_PyLong_AsUnsignedLongLong
+>@_PyLong_FromLong
+>@_PyLong_FromLongLong
+>@_PyLong_FromSsize_t
+>@_PyLong_FromUnsignedLong
+>@_PyLong_FromUnsignedLongLong
+>@_PyLong_FromVoidPtr
+>@_PyMem_Free
+>@_PyMem_Malloc
+>@_PyMem_Realloc
+>@_PyModuleDef_Init
+>@_PyModule_AddObject
+>@_PyModule_AddType
+>@_PyNumber_AsSsize_t
+>@_PyObject_ClearWeakRefs
+>@_PyObject_GC_Del
+>@_PyObject_GC_Track
+>@_PyObject_GC_UnTrack
+>@_PyObject_GetAttr
+>@_PyObject_GetAttrString
+>@_PyObject_GetBuffer
+>@_PyObject_GetIter
+>@_PyObject_RichCompare
+>@_PyObject_RichCompareBool
+>@_PyObject_VectorcallMethod
+>@_PySequence_GetItem
+>@_PySlice_AdjustIndices
+>@_PySlice_Unpack
+>@_PySys_Audit
+>@_PyTuple_New
+>@_PyType_FromModuleAndSpec
+>@_PyType_GetModule
+>@_PyType_GetModuleByDef
+>@_PyType_IsSubtype
+>@_PyUnicode_AsWideChar
+>@_PyUnicode_AsWideCharString
+>@_PyUnicode_DecodeASCII
+>@_PyUnicode_DecodeUTF16
+>@_PyUnicode_DecodeUTF32
+>@_PyUnicode_FromFormat
+>@_PyUnicode_FromOrdinal
+>@_PyUnicode_FromWideChar
+>@_PyUnicode_InternFromString
+>@__PyArg_BadArgument
+>@__PyArg_CheckPositional
+>@__PyArg_NoKeywords
+>@__PyArg_ParseTuple_SizeT
+>@__PyArg_Parse_SizeT
+>@__PyArg_UnpackKeywords
+>@__PyBytes_Repeat
+>@__PyErr_BadInternalCall
+>@__PyEval_GetBuiltin
+>@__PyEval_SliceIndexNotNone
+>@__PyLong_AsInt
+>@__PyLong_FromByteArray
+>@__PyNumber_Index
+>@__PyObject_CallMethod
+>@__PyObject_CallMethod_SizeT
+>@__PyObject_GC_New
+>@__PyObject_LookupAttr
+>@__PyType_Name
+>@__PyUnicode_Ready
+>@__Py_BuildValue_SizeT
+>@__Py_Dealloc
+@___memcpy_chk
+@___stack_chk_fail
+@_memcpy
+@_memmove
+_PyInit_array
+_PyInit_array
+_PyBuffer_IsContiguous
+_PyBuffer_Release
+_PyByteArray_Type
+_PyBytes_FromStringAndSize
+_PyErr_BadArgument
+_PyErr_Format
+_PyErr_NoMemory
+_PyErr_Occurred
+_PyErr_SetString
+_PyExc_BufferError
+_PyExc_EOFError
+_PyExc_IndexError
+_PyExc_OverflowError
+_PyExc_RuntimeError
+_PyExc_TypeError
+_PyExc_ValueError
+_PyFloat_FromDouble
+_PyFloat_Unpack4
+_PyFloat_Unpack8
+_PyImport_ImportModule
+_PyIndex_Check
+_PyIter_Next
+_PyList_New
+_PyList_Size
+_PyLong_AsLong
+_PyLong_AsSsize_t
+_PyLong_AsUnsignedLong
+_PyLong_AsUnsignedLongLong
+_PyLong_FromLong
+_PyLong_FromLongLong
+_PyLong_FromSsize_t
+_PyLong_FromUnsignedLong
+_PyLong_FromUnsignedLongLong
+_PyLong_FromVoidPtr
+_PyMem_Free
+_PyMem_Malloc
+_PyMem_Realloc
+_PyModuleDef_Init
+_PyModule_AddObject
+_PyModule_AddType
+_PyNumber_AsSsize_t
+_PyObject_ClearWeakRefs
+_PyObject_GC_Del
+_PyObject_GC_Track
+_PyObject_GC_UnTrack
+_PyObject_GenericGetAttr
+_PyObject_GetAttr
+_PyObject_GetAttrString
+_PyObject_GetBuffer
+_PyObject_GetIter
+_PyObject_RichCompare
+_PyObject_RichCompareBool
+_PyObject_SelfIter
+_PyObject_VectorcallMethod
+_PySequence_GetItem
+_PySlice_AdjustIndices
+_PySlice_Type
+_PySlice_Unpack
+_PySys_Audit
+_PyTuple_New
+_PyType_FromModuleAndSpec
+_PyType_GenericAlloc
+_PyType_GetModule
+_PyType_GetModuleByDef
+_PyType_IsSubtype
+_PyType_Type
+_PyUnicode_AsWideChar
+_PyUnicode_AsWideCharString
+_PyUnicode_DecodeASCII
+_PyUnicode_DecodeUTF16
+_PyUnicode_DecodeUTF32
+_PyUnicode_FromFormat
+_PyUnicode_FromOrdinal
+_PyUnicode_FromWideChar
+_PyUnicode_InternFromString
+__PyArg_BadArgument
+__PyArg_CheckPositional
+__PyArg_NoKeywords
+__PyArg_ParseTuple_SizeT
+__PyArg_Parse_SizeT
+__PyArg_UnpackKeywords
+__PyBytes_Repeat
+__PyErr_BadInternalCall
+__PyEval_GetBuiltin
+__PyEval_SliceIndexNotNone
+__PyLong_AsInt
+__PyLong_FromByteArray
+__PyNumber_Index
+__PyObject_CallMethod
+__PyObject_CallMethod_SizeT
+__PyObject_GC_New
+__PyObject_LookupAttr
+__PyType_Name
+__PyUnicode_Ready
+__Py_BuildValue_SizeT
+__Py_Dealloc
+__Py_FalseStruct
+__Py_NoneStruct
+__Py_NotImplementedStruct
+__Py_TrueStruct
+___memcpy_chk
+___stack_chk_fail
+___stack_chk_guard
+_memcpy
+_memmove
+dyld_stub_binder
+_array_traverse
+_array_clear
+_array_free
+_array__array_reconstructor
+_array__array_reconstructor_impl
+_typecode_to_mformat_code
+_b_getitem
+_b_setitem
+_b_compareitems
+_BB_getitem
+_BB_setitem
+_BB_compareitems
+_u_getitem
+_u_setitem
+_u_compareitems
+_h_getitem
+_h_setitem
+_h_compareitems
+_HH_getitem
+_HH_setitem
+_HH_compareitems
+_i_getitem
+_i_setitem
+_i_compareitems
+_II_getitem
+_II_setitem
+_II_compareitems
+_l_getitem
+_l_setitem
+_l_compareitems
+_LL_getitem
+_LL_setitem
+_LL_compareitems
+_q_getitem
+_q_setitem
+_q_compareitems
+_QQ_getitem
+_QQ_setitem
+_QQ_compareitems
+_f_getitem
+_f_setitem
+_d_getitem
+_d_setitem
+_array_new
+_newarrayobject
+_array_array_frombytes
+_array_iter_extend
+_array_ass_item
+_array_del_slice
+_array_resize
+_array_modexec
+_array_dealloc
+_array_repr
+_array_richcompare
+_array_iter
+_array_tp_traverse
+_array_length
+_array_concat
+_array_repeat
+_array_item
+_array_contains
+_array_inplace_concat
+_array_inplace_repeat
+_array_subscr
+_array_ass_subscr
+_array_buffer_getbuf
+_array_buffer_relbuf
+_array_array_append
+_array_array_buffer_info
+_array_array_byteswap
+_array_array___copy__
+_array_array_count
+_array_array___deepcopy__
+_array_array_extend
+_array_array_fromfile
+_array_array_fromlist
+_array_array_fromunicode
+_array_array_index
+_array_array_insert
+_array_array_pop
+_array_array___reduce_ex__
+_array_array_remove
+_array_array_reverse
+_array_array_tofile
+_array_array_tolist
+_array_array_tobytes
+_array_array_tounicode
+_array_array___sizeof__
+_array_do_extend
+_array_get_typecode
+_array_get_itemsize
+_arrayiter_dealloc
+_arrayiter_traverse
+_arrayiter_next
+_array_arrayiterator___reduce__
+_array_arrayiterator___setstate__
+_module_doc
+_array__array_reconstructor__doc__
+_mformat_descriptors
+_arraytype_doc
+_array_array_append__doc__
+_array_array_buffer_info__doc__
+_array_array_byteswap__doc__
+_array_array___copy____doc__
+_array_array_count__doc__
+_array_array___deepcopy____doc__
+_array_array_extend__doc__
+_array_array_fromfile__doc__
+_array_array_fromlist__doc__
+_array_array_frombytes__doc__
+_array_array_fromunicode__doc__
+_array_array_index__doc__
+_array_array_insert__doc__
+_array_array_pop__doc__
+_array_array___reduce_ex____doc__
+_array_array_remove__doc__
+_array_array_reverse__doc__
+_array_array_tofile__doc__
+_array_array_tolist__doc__
+_array_array_tobytes__doc__
+_array_array_tounicode__doc__
+_array_array___sizeof____doc__
+_array_arrayiterator___reduce____doc__
+_array_arrayiterator___setstate____doc__
+_descriptors
+_array_array_extend._keywords
+_array_array_fromfile._keywords
+_array_array___reduce_ex__._keywords
+_array_array_tofile._keywords
+__dyld_private
+_arraymodule
+_a_methods
+_arrayslots
+_array_slots
+_array_methods
+_array_members
+_array_getsets
+_array_array_extend._parser
+_array_array_fromfile._parser
+_array_array___reduce_ex__._parser
+_array_array_tofile._parser
+_arrayiter_slots
+_arrayiter_methods
+__MergedGlobals
+_array_array___reduce_ex___impl.array_reconstructor
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/
+arraymodule.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/arraymodule.o
+_PyInit_array
+_array_traverse
+_array_clear
+_array_free
+_array__array_reconstructor
+_array__array_reconstructor_impl
+_typecode_to_mformat_code
+_b_getitem
+_b_setitem
+_b_compareitems
+_BB_getitem
+_BB_setitem
+_BB_compareitems
+_u_getitem
+_u_setitem
+_u_compareitems
+_h_getitem
+_h_setitem
+_h_compareitems
+_HH_getitem
+_HH_setitem
+_HH_compareitems
+_i_getitem
+_i_setitem
+_i_compareitems
+_II_getitem
+_II_setitem
+_II_compareitems
+_l_getitem
+_l_setitem
+_l_compareitems
+_LL_getitem
+_LL_setitem
+_LL_compareitems
+_q_getitem
+_q_setitem
+_q_compareitems
+_QQ_getitem
+_QQ_setitem
+_QQ_compareitems
+_f_getitem
+_f_setitem
+_d_getitem
+_d_setitem
+_array_new
+_newarrayobject
+_array_array_frombytes
+_array_iter_extend
+_array_ass_item
+_array_del_slice
+_array_resize
+_array_modexec
+_array_dealloc
+_array_repr
+_array_richcompare
+_array_iter
+_array_tp_traverse
+_array_length
+_array_concat
+_array_repeat
+_array_item
+_array_contains
+_array_inplace_concat
+_array_inplace_repeat
+_array_subscr
+_array_ass_subscr
+_array_buffer_getbuf
+_array_buffer_relbuf
+_array_array_append
+_array_array_buffer_info
+_array_array_byteswap
+_array_array___copy__
+_array_array_count
+_array_array___deepcopy__
+_array_array_extend
+_array_array_fromfile
+_array_array_fromlist
+_array_array_fromunicode
+_array_array_index
+_array_array_insert
+_array_array_pop
+_array_array___reduce_ex__
+_array_array_remove
+_array_array_reverse
+_array_array_tofile
+_array_array_tolist
+_array_array_tobytes
+_array_array_tounicode
+_array_array___sizeof__
+_array_do_extend
+_array_get_typecode
+_array_get_itemsize
+_arrayiter_dealloc
+_arrayiter_traverse
+_arrayiter_next
+_array_arrayiterator___reduce__
+_array_arrayiterator___setstate__
+_module_doc
+_array__array_reconstructor__doc__
+_mformat_descriptors
+_arraytype_doc
+_array_array_append__doc__
+_array_array_buffer_info__doc__
+_array_array_byteswap__doc__
+_array_array___copy____doc__
+_array_array_count__doc__
+_array_array___deepcopy____doc__
+_array_array_extend__doc__
+_array_array_fromfile__doc__
+_array_array_fromlist__doc__
+_array_array_frombytes__doc__
+_array_array_fromunicode__doc__
+_array_array_index__doc__
+_array_array_insert__doc__
+_array_array_pop__doc__
+_array_array___reduce_ex____doc__
+_array_array_remove__doc__
+_array_array_reverse__doc__
+_array_array_tofile__doc__
+_array_array_tolist__doc__
+_array_array_tobytes__doc__
+_array_array_tounicode__doc__
+_array_array___sizeof____doc__
+_array_arrayiterator___reduce____doc__
+_array_arrayiterator___setstate____doc__
+_descriptors
+_array_array_extend._keywords
+_array_array_fromfile._keywords
+_array_array___reduce_ex__._keywords
+_array_array_tofile._keywords
+_arraymodule
+_a_methods
+_arrayslots
+_array_slots
+_array_methods
+_array_members
+_array_getsets
+_array_array_extend._parser
+_array_array_fromfile._parser
+_array_array___reduce_ex__._parser
+_array_array_tofile._parser
+_arrayiter_slots
+_arrayiter_methods
+__MergedGlobals
+_array_array___reduce_ex___impl.array_reconstructor
+com.aojoy.ascript.ios.array
+WJ34MKGGVD
+9~>@@P
+com.aojoy.ascript.ios.array
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.array
+WJ34MKGGVD
+;5O14X
+s&v,>p
+OI7z bR
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		ku2rk3TmqX/EgmWJmqNEw2J5Ces=
+		</data>
+		<data>
+		shubEoba8qOTRvsaIcuzxsikdMI=
+		</data>
+	</array>
+</dict>
+</plist>
+^	 &JH

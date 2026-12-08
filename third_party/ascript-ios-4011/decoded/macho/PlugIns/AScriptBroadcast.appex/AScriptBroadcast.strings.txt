@@ -1,0 +1,929 @@
+__PAGEZERO
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__objc_stubs
+__TEXT
+__const
+__TEXT
+__gcc_except_tab__TEXT
+__ustring
+__TEXT
+__cstring
+__TEXT
+__objc_classname__TEXT
+__objc_methname
+__TEXT
+__objc_methtype
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__mod_init_func
+__DATA
+__const
+__DATA
+__cfstring
+__DATA
+__objc_classlist__DATA
+__objc_imageinfo__DATA
+__objc_const
+__DATA
+__objc_selrefs
+__DATA
+__objc_classrefs__DATA
+__objc_ivar
+__DATA
+__objc_data
+__DATA
+__llvm_prf_cnts
+__DATA
+__llvm_prf_data
+__DATA
+__llvm_prf_names__DATA
+__data
+__DATA
+__llvm_prf_bits
+__DATA
+__llvm_prf_vnds
+__DATA
+__llvm_prf_vns
+__DATA
+__llvm_prf_vtab
+__DATA
+__DATA
+__common
+__DATA
+__LLVM_COV
+__llvm_covfun
+__LLVM_COV
+__llvm_covmap
+__LLVM_COV
+__LINKEDIT
+/usr/lib/dyld
+/System/Library/Frameworks/ReplayKit.framework/ReplayKit
+/System/Library/Frameworks/Foundation.framework/Foundation
+/usr/lib/libobjc.A.dylib
+/usr/lib/libSystem.B.dylib
+/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics
+/System/Library/Frameworks/CoreImage.framework/CoreImage
+/System/Library/Frameworks/CoreMedia.framework/CoreMedia
+/System/Library/Frameworks/CoreVideo.framework/CoreVideo
+/System/Library/Frameworks/Network.framework/Network
+/System/Library/Frameworks/QuartzCore.framework/QuartzCore
+/System/Library/Frameworks/UIKit.framework/UIKit
+@executable_path/Frameworks
+@executable_path/../../Frameworks
+R	h(8(
+(h@y)l@y(
+R	l@yI
+NyZ ns
+NYZ nr
+TJ	@9_
+TJ	@9_
+hkv8	kv8(
+TTky8t
+TH{txh
+#))i#@)
+U_O\/T
+~b0R;NA
+127.0.0.1
+v20@?0i8@"NSObject<OS_nw_error>"12
+v16@?0@"NSObject<OS_nw_connection>"8
+B40@?0@"NSObject<OS_dispatch_data>"8Q16r^v24Q32
+GET /frame
+GET /ping
+v36@?0@"NSObject<OS_dispatch_data>"8@"NSObject<OS_nw_content_context>"16B24@"NSObject<OS_nw_error>"28
+HTTP/1.1 204 No Content
+Connection: close
+HTTP/1.1 200 OK
+Content-Type: image/jpeg
+Content-Length: %lu
+Connection: close
+{"alive":true,"hasFrame":%@,"port":%ld}
+HTTP/1.1 200 OK
+Content-Type: application/json
+Content-Length: %lu
+Connection: close
+HTTP/1.1 404 Not Found
+Connection: close
+v16@?0@"NSObject<OS_nw_error>"8
+http://127.0.0.1:%ld/api/hid/status
+v32@?0@"NSData"8@"NSURLResponse"16@"NSError"24
+http://127.0.0.1:%ld/api/hid/register?port=%ld
+http://127.0.0.1:%ld/api/hid/frame/clear
+http://127.0.0.1:%ld/api/nextap/orientation?v=%u
+http://127.0.0.1:%ld/api/hid/orientation?v=%u
+LLVM_VP_MAX_NUM_VALS_PER_SITE
+LLVM Profile Warning: Unable to track new values: %s.  Consider using option -mllvm -vp-counters-per-site=<n> to allocate more value profile counters at compile time. 
+Running out of static counters
+LLVM Profile Error: %s
+LLVM Profile Note: Profile data not written to file: %s.
+already written
+LLVM Profile Error: Failed to write file : %s
+Filename not set
+LLVM Profile Error: Runtime and instrumentation version mismatch : expected %d, but get %d
+LLVM Profile Error: Failed to write file "%s": %s
+LLVM Profile Warning: Data may be corrupted during profile merging : %s
+Fail to obtain file lock due to system limit.
+%llu_%d
+%02hhx
+LLVM_PROFILE_FILE
+LLVM_PROFILE_VERBOSE
+LLVM Profile Note: Set profile file path to "%s" via %s.
+LLVM Profile Note: Override old profile path "%s" via %s to "%s" via %s.
+default.profraw
+LLVM Profile Warning: Unable to get pid for filename pattern %s. Using the default name.
+LLVM Profile Warning: Unable to get hostname for filename pattern %s. Using the default name.
+TMPDIR
+LLVM Profile Warning: Unable to get the TMPDIR environment variable, referenced in %s. Using the default path.
+LLVM Profile Warning: Unable to get binary ID for filename pattern %s. Using the default name.
+LLVM Profile Warning: %%c specifier can only be specified once in %s.
+LLVM Profile Warning: %%x specifier has been specified too many times in %s.
+LLVM Profile Warning: %%m specifier can only be specified once in %s.
+default setting
+command line
+environment variable
+runtime API
+Unknown
+__LLVM_PROFILE_RT_INIT_ONCE
+LLVM Profile Error: Continuous counter sync mode is enabled, but raw profile is notpage-aligned. CurrentFileOffset = %llu, pagesz = %u.
+LLVM Profile Error: Profile Merging of file %s failed: %s
+Invalid profile data to merge
+LLVM Profile Error: Unable to merge profile data, unable to get size: %s
+LLVM Profile Error: Unable to merge profile data, unable to rewind: %s
+LLVM Profile Warning: Unable to merge profile data: %s
+source profile file is too small.
+LLVM_VP_BUFFER_SIZE
+LLVM Profile Error: Unable to merge profile data: %s
+reading file failed
+source profile file is not compatible.
+LLVM Profile Error: Counters section not page-aligned (start = %p, pagesz = %u).
+LLVM Profile Error: Bitmap section not page-aligned (start = %p, pagesz = %u).
+LLVM Profile Error: Data section not page-aligned (start = %p, pagesz = %u).
+LLVM Profile Error: Continuous counter sync mode is enabled, but mmap() failed (%s).
+  - CountersBegin: %p
+  - PageAlignedCountersLength: %llu
+  - Fileno: %d
+  - FileOffsetToCounters: %llu
+LLVM Profile Error: Continuous counter sync mode is enabled, but mmap() failed (%s).
+  - BitmapBegin: %p
+  - PageAlignedBitmapLength: %llu
+  - Fileno: %d
+  - FileOffsetToBitmap: %llu
+Temporal profiles do not support profile merging at runtime. Instead, merge raw profiles using the llvm-profdata tool.
+LLVM Profile Error: %s: mmap failed: %s
+lprofGetFileContentBuffer
+LLVM Profile Note: %s
+could not use mmap; using fread instead
+LLVM Profile Error: %s: malloc failed: %s
+LLVM Profile Error: %s: expecting ftell to return zero
+LLVM Profile Error: %s: fread failed%s
+: end of file reached
+LLVM Profile Error: %s: Buffer has invalid state: %d
+lprofReleaseBuffer
+LLVM Profile Warning: Unable to install an exit signal handler for %d (errno = %d).
+LLVM_PROFILE_NO_MMAP
+SampleHandler
+_myPort
+T@"CIContext",&,N,V_ciContext
+containsString:
+T@"NSURLSession",&,N,V_urlSession
+findMainAppPort
+TI,N,V_lastNotifiedOrientation
+setMainAppPort:
+.cxx_destruct
+broadcastPaused
+T@"NSObject<OS_nw_listener>",N,V_listener
+context
+TB,N,V_probing
+probing
+TI,N,V_latestOrientation
+T^{__CVBuffer=},N,V_latestPixelBuffer
+Td,N,V_lastProbeTime
+Td,N,V_nextapOrientationStamp
+Tq,N,V_mainAppPort
+Tq,N,V_myPort
+URLWithString:
+UTF8String
+_ciContext
+_lastNotifiedOrientation
+_lastProbeTime
+_latestOrientation
+_latestPixelBuffer
+_listener
+_mainAppPort
+_nextapOrientationStamp
+_probing
+_urlSession
+appendData:
+broadcastFinished
+broadcastResumed
+broadcastStartedWithSetupInfo:
+ciContext
+createCGImage:fromRect:
+dataTaskWithURL:
+dataTaskWithURL:completionHandler:
+dataUsingEncoding:
+dataWithData:
+encodeCurrentFrame
+ephemeralSessionConfiguration
+extent
+handleConnection:
+imageByApplyingOrientation:
+imageWithCGImage:
+imageWithCVPixelBuffer:
+initWithBytes:length:encoding:
+lastNotifiedOrientation
+lastProbeTime
+latestOrientation
+latestPixelBuffer
+length
+listener
+localizedDescription
+mainAppPort
+myPort
+nextapOrientationStamp
+notifyOrientationChange:
+processSampleBuffer:withType:
+rangeOfString:
+registerToMainApp
+respondNotFound:
+respondWithFrame:
+respondWithPing:
+resume
+sendData:connection:
+sessionWithConfiguration:
+setCiContext:
+setLastNotifiedOrientation:
+setLastProbeTime:
+setLatestOrientation:
+setLatestPixelBuffer:
+setListener:
+setMyPort:
+setNextapOrientationStamp:
+setProbing:
+setTimeoutIntervalForRequest:
+setTimeoutIntervalForResource:
+setUrlSession:
+startExtServer
+statusCode
+stringWithFormat:
+substringToIndex:
+tryListenOnPort:
+urlSession
+v24@0:8@16
+v16@0:8
+v24@0:8q16
+v32@0:8@16@24
+@16@0:8
+v32@0:8^{opaqueCMSampleBuffer=}16q24
+v20@0:8I16
+q16@0:8
+d16@0:8
+v24@0:8d16
+B16@0:8
+v20@0:8B16
+^{__CVBuffer=}16@0:8
+v24@0:8^{__CVBuffer=}16
+I16@0:8
+@"CIContext"
+@"NSURLSession"
+@"NSObject<OS_nw_listener>"
+^{__CVBuffer=}
+kv'Q$}
+7JT\x|
+/-JNu$
+"X`VBSCSCSCSCSCSCSCp
+p p0`uASASASASASASASASASASASB`
+@_OBJC_CLASS_$_RPBroadcastSampleHandler
+@_OBJC_METACLASS_$_RPBroadcastSampleHandler
+@_RPVideoSampleOrientationKey
+@_OBJC_CLASS_$_NSString
+@_OBJC_CLASS_$_NSURLSession
+@_OBJC_CLASS_$_NSURLSessionConfiguration
+@_OBJC_METACLASS_$_NSObject
+@___objc_personality_v0
+@__objc_empty_cache
+@_objc_msgSend
+@__NSConcreteGlobalBlock
+@__NSConcreteStackBlock
+@___stack_chk_guard
+@___stderrp
+@_free
+@dyld_stub_binder
+@_OBJC_CLASS_$_NSMutableData
+@_OBJC_CLASS_$_NSURL
+@___CFConstantStringClassReference
+@_OBJC_CLASS_$_CIContext
+@_OBJC_CLASS_$_CIImage
+@__nw_content_context_default_stream
+@__nw_parameters_configure_protocol_default_configuration
+@__nw_parameters_configure_protocol_disable
+@_OBJC_CLASS_$_UIImage
+@_CACurrentMediaTime
+@_CFGetTypeID
+@_CFNumberGetTypeID
+@_CFNumberGetValue
+@_CGImageRelease
+@_CMGetAttachment
+@_CMSampleBufferGetImageBuffer
+@_CVPixelBufferRelease
+@_CVPixelBufferRetain
+@_NSExtensionMain
+@_NSLog
+@_UIImageJPEGRepresentation
+@__Block_object_assign
+@__Block_object_dispose
+@__Unwind_Resume
+@___error
+@___stack_chk_fail
+@_atexit
+@_atoi
+@_bzero
+@_calloc
+@_dispatch_data_apply
+@_dispatch_data_create
+@_dispatch_get_global_queue
+@_exit
+@_fclose
+@_fcntl
+@_fdopen
+@_feof
+@_fflush
+@_fileno
+@_fopen
+@_fprintf
+@_fread
+@_free
+@_fseek
+@_ftell
+@_ftruncate
+@_fwrite
+@_getenv
+@_getpagesize
+@_getpid
+@_malloc
+@_memcpy
+@_mkdir
+@_mmap
+@_munmap
+@_nw_connection_cancel
+@_nw_connection_receive
+@_nw_connection_send
+@_nw_connection_set_queue
+@_nw_connection_start
+@_nw_endpoint_create_host
+@_nw_listener_cancel
+@_nw_listener_create
+@_nw_listener_set_new_connection_handler
+@_nw_listener_set_queue
+@_nw_listener_set_state_changed_handler
+@_nw_listener_start
+@_nw_parameters_create_secure_tcp
+@_nw_parameters_set_local_endpoint
+@_objc_alloc
+@_objc_autoreleasePoolPop
+@_objc_autoreleasePoolPush
+@_objc_autoreleaseReturnValue
+@_objc_copyWeak
+@_objc_destroyWeak
+@_objc_initWeak
+@_objc_loadWeakRetained
+@_objc_release
+@_objc_retain
+@_objc_retainAutorelease
+@_objc_retainAutoreleasedReturnValue
+@_objc_storeStrong
+@_open
+@_setenv
+@_sigaction
+@_snprintf
+@_strchr
+@_strcmp
+@_strdup
+@_strerror
+@_strlen
+@_strncpy
+@_uname
+CLASS_$_SampleHandler
+	METACLASS_$_SampleHandler
+_mh_execute_header
+_OBJC_CLASS_$_SampleHandler
+_OBJC_METACLASS_$_SampleHandler
+__mh_execute_header
+_CACurrentMediaTime
+_CFGetTypeID
+_CFNumberGetTypeID
+_CFNumberGetValue
+_CGImageRelease
+_CMGetAttachment
+_CMSampleBufferGetImageBuffer
+_CVPixelBufferRelease
+_CVPixelBufferRetain
+_NSExtensionMain
+_NSLog
+_OBJC_CLASS_$_CIContext
+_OBJC_CLASS_$_CIImage
+_OBJC_CLASS_$_NSMutableData
+_OBJC_CLASS_$_NSString
+_OBJC_CLASS_$_NSURL
+_OBJC_CLASS_$_NSURLSession
+_OBJC_CLASS_$_NSURLSessionConfiguration
+_OBJC_CLASS_$_RPBroadcastSampleHandler
+_OBJC_CLASS_$_UIImage
+_OBJC_METACLASS_$_NSObject
+_OBJC_METACLASS_$_RPBroadcastSampleHandler
+_RPVideoSampleOrientationKey
+_UIImageJPEGRepresentation
+__Block_object_assign
+__Block_object_dispose
+__NSConcreteGlobalBlock
+__NSConcreteStackBlock
+__Unwind_Resume
+___CFConstantStringClassReference
+___error
+___objc_personality_v0
+___stack_chk_fail
+___stack_chk_guard
+___stderrp
+__nw_content_context_default_stream
+__nw_parameters_configure_protocol_default_configuration
+__nw_parameters_configure_protocol_disable
+__objc_empty_cache
+_atexit
+_bzero
+_calloc
+_dispatch_data_apply
+_dispatch_data_create
+_dispatch_get_global_queue
+_fclose
+_fcntl
+_fdopen
+_fflush
+_fileno
+_fopen
+_fprintf
+_fread
+_fseek
+_ftell
+_ftruncate
+_fwrite
+_getenv
+_getpagesize
+_getpid
+_malloc
+_memcpy
+_mkdir
+_munmap
+_nw_connection_cancel
+_nw_connection_receive
+_nw_connection_send
+_nw_connection_set_queue
+_nw_connection_start
+_nw_endpoint_create_host
+_nw_listener_cancel
+_nw_listener_create
+_nw_listener_set_new_connection_handler
+_nw_listener_set_queue
+_nw_listener_set_state_changed_handler
+_nw_listener_start
+_nw_parameters_create_secure_tcp
+_nw_parameters_set_local_endpoint
+_objc_alloc
+_objc_autoreleasePoolPop
+_objc_autoreleasePoolPush
+_objc_autoreleaseReturnValue
+_objc_copyWeak
+_objc_destroyWeak
+_objc_initWeak
+_objc_loadWeakRetained
+_objc_msgSend
+_objc_release
+_objc_retain
+_objc_retainAutorelease
+_objc_retainAutoreleasedReturnValue
+_objc_storeStrong
+_setenv
+_sigaction
+_snprintf
+_strchr
+_strcmp
+_strdup
+_strerror
+_strlen
+_strncpy
+_uname
+dyld_stub_binder
+-[SampleHandler broadcastStartedWithSetupInfo:]
+-[SampleHandler startExtServer]
+-[SampleHandler tryListenOnPort:]
+___33-[SampleHandler tryListenOnPort:]_block_invoke
+___copy_helper_block_e8_32s40w
+___destroy_helper_block_e8_32s40w
+___33-[SampleHandler tryListenOnPort:]_block_invoke.14
+___copy_helper_block_e8_32w
+___destroy_helper_block_e8_32w
+-[SampleHandler handleConnection:]
+___34-[SampleHandler handleConnection:]_block_invoke
+___Block_byref_object_copy_
+___Block_byref_object_dispose_
+___34-[SampleHandler handleConnection:]_block_invoke.16
+___copy_helper_block_e8_32r
+___destroy_helper_block_e8_32r
+-[SampleHandler respondWithFrame:]
+-[SampleHandler respondWithPing:]
+-[SampleHandler respondNotFound:]
+-[SampleHandler sendData:connection:]
+___37-[SampleHandler sendData:connection:]_block_invoke
+___copy_helper_block_e8_32s
+___destroy_helper_block_e8_32s
+-[SampleHandler encodeCurrentFrame]
+-[SampleHandler findMainAppPort]
+___32-[SampleHandler findMainAppPort]_block_invoke
+-[SampleHandler registerToMainApp]
+___34-[SampleHandler registerToMainApp]_block_invoke
+-[SampleHandler broadcastPaused]
+-[SampleHandler broadcastResumed]
+-[SampleHandler broadcastFinished]
+-[SampleHandler processSampleBuffer:withType:]
+-[SampleHandler notifyOrientationChange:]
+___41-[SampleHandler notifyOrientationChange:]_block_invoke
+-[SampleHandler ciContext]
+-[SampleHandler setCiContext:]
+-[SampleHandler urlSession]
+-[SampleHandler setUrlSession:]
+-[SampleHandler mainAppPort]
+-[SampleHandler setMainAppPort:]
+-[SampleHandler lastProbeTime]
+-[SampleHandler setLastProbeTime:]
+-[SampleHandler probing]
+-[SampleHandler setProbing:]
+-[SampleHandler listener]
+-[SampleHandler setListener:]
+-[SampleHandler myPort]
+-[SampleHandler setMyPort:]
+-[SampleHandler latestPixelBuffer]
+-[SampleHandler setLatestPixelBuffer:]
+-[SampleHandler latestOrientation]
+-[SampleHandler setLatestOrientation:]
+-[SampleHandler lastNotifiedOrientation]
+-[SampleHandler setLastNotifiedOrientation:]
+-[SampleHandler nextapOrientationStamp]
+-[SampleHandler setNextapOrientationStamp:]
+-[SampleHandler .cxx_destruct]
+___llvm_profile_get_magic
+___llvm_profile_get_num_padding_bytes
+___llvm_profile_get_version
+_lprofProfileDumped
+_getValueProfRecordHeaderSize
+_getValueProfRecordValueData
+_getValueProfRecordNext
+_getFirstValueProfRecord
+_lprofSetupValueProfiler
+___llvm_profile_instrument_target_value
+_lprofGetVPDataReader
+_initializeValueProfRuntimeRecord
+_getNumValueDataForSiteWrapper
+_getValueProfDataSizeWrapper
+_getNextNValueData
+_getNumValueSitesRT
+_getNumValueDataRT
+___llvm_profile_is_continuous_mode_enabled
+___llvm_profile_enable_continuous_mode
+___llvm_profile_disable_continuous_mode
+___llvm_profile_set_page_size
+___llvm_profile_get_size_for_buffer
+___llvm_profile_get_size_for_buffer_internal
+___llvm_profile_get_num_data
+___llvm_profile_get_data_size
+___llvm_profile_get_num_vtable
+___llvm_profile_get_num_bitmap_bytes
+___llvm_profile_get_name_size
+___llvm_profile_get_vtable_section_size
+___llvm_profile_counter_entry_size
+___llvm_profile_get_num_counters
+___llvm_profile_get_counters_size
+___llvm_profile_get_padding_sizes_for_counters
+_initBufferWriter
+_getCurFilenameLength
+_getCurFilename
+_parseAndSetFilename
+___llvm_profile_initialize
+___llvm_profile_write_file
+_writeFile
+_writeFileWithoutReturn
+_getProfileFileSizeForMerging
+_mmapForContinuousMode
+_fileWriter
+_binaryIdsStringWriter
+_truncateCurrentFile
+_initializeProfileForContinuousMode
+_createProfileDir
+_exitSignalHandler
+_lprofGetLoadModuleSignature
+___llvm_profile_check_compatibility
+___llvm_profile_merge_from_buffer
+_lprofMergeValueProfData
+_lprofBufferWriter
+_lprofBufferIOWrite
+_lprofWriteData
+_lprofWriteDataImpl
+_createHeader
+_writeValueProfData
+_writeOneValueProfData
+___llvm_profile_begin_data
+___llvm_profile_end_data
+___llvm_profile_begin_names
+___llvm_profile_end_names
+___llvm_profile_begin_counters
+___llvm_profile_end_counters
+___llvm_profile_begin_bitmap
+___llvm_profile_end_bitmap
+___llvm_profile_begin_vtables
+___llvm_profile_end_vtables
+___llvm_profile_begin_vtabnames
+___llvm_profile_end_vtabnames
+___llvm_profile_begin_vnodes
+___llvm_profile_end_vnodes
+_lprofSuspendSigKill
+___llvm_write_binary_ids
+__GLOBAL__sub_I_InstrProfilingRuntime.cpp
+___llvm_profile_recursive_mkdir
+_lprofGetHostName
+_lprofLockFileHandle
+_lprofUnlockFileHandle
+_lprofOpenFileEx
+_lprofGetFileContentBuffer
+_lprofReleaseBuffer
+_lprofFindFirstDirSeparator
+_lprofInstallSignalHandler
+_lprofRestoreSigKill
+_lprofAtExit
+_objc_msgSend$URLWithString:
+_objc_msgSend$UTF8String
+_objc_msgSend$appendData:
+_objc_msgSend$bytes
+_objc_msgSend$containsString:
+_objc_msgSend$context
+_objc_msgSend$createCGImage:fromRect:
+_objc_msgSend$dataTaskWithURL:
+_objc_msgSend$dataTaskWithURL:completionHandler:
+_objc_msgSend$dataUsingEncoding:
+_objc_msgSend$dataWithData:
+_objc_msgSend$encodeCurrentFrame
+_objc_msgSend$ephemeralSessionConfiguration
+_objc_msgSend$extent
+_objc_msgSend$findMainAppPort
+_objc_msgSend$handleConnection:
+_objc_msgSend$imageByApplyingOrientation:
+_objc_msgSend$imageWithCGImage:
+_objc_msgSend$imageWithCVPixelBuffer:
+_objc_msgSend$initWithBytes:length:encoding:
+_objc_msgSend$length
+_objc_msgSend$localizedDescription
+_objc_msgSend$mainAppPort
+_objc_msgSend$myPort
+_objc_msgSend$notifyOrientationChange:
+_objc_msgSend$rangeOfString:
+_objc_msgSend$registerToMainApp
+_objc_msgSend$respondNotFound:
+_objc_msgSend$respondWithFrame:
+_objc_msgSend$respondWithPing:
+_objc_msgSend$resume
+_objc_msgSend$sendData:connection:
+_objc_msgSend$sessionWithConfiguration:
+_objc_msgSend$setListener:
+_objc_msgSend$setMainAppPort:
+_objc_msgSend$setMyPort:
+_objc_msgSend$setProbing:
+_objc_msgSend$setTimeoutIntervalForRequest:
+_objc_msgSend$setTimeoutIntervalForResource:
+_objc_msgSend$startExtServer
+_objc_msgSend$statusCode
+_objc_msgSend$stringWithFormat:
+_objc_msgSend$substringToIndex:
+_objc_msgSend$tryListenOnPort:
+GCC_except_table2
+GCC_except_table9
+GCC_except_table10
+___block_descriptor_56_e8_32s40w_e34_v20
+"NSObject<OS_nw_error>"12l
+___block_descriptor_40_e8_32w_e36_v16
+"NSObject<OS_nw_connection>"8l
+___block_descriptor_40_e8_32r_e47_B40
+"NSObject<OS_dispatch_data>"8Q16r^v24Q32l
+___block_descriptor_48_e8_32s40w_e101_v36
+"NSObject<OS_dispatch_data>"8
+"NSObject<OS_nw_content_context>"16B24
+"NSObject<OS_nw_error>"28l
+___block_descriptor_40_e8_32s_e31_v16
+"NSObject<OS_nw_error>"8l
+___block_descriptor_48_e8_32s_e46_v32
+"NSData"8
+"NSURLResponse"16
+"NSError"24l
+___block_descriptor_40_e8_32s_e46_v32
+"NSData"8
+"NSURLResponse"16
+"NSError"24l
+___block_descriptor_32_e46_v32
+"NSData"8
+"NSURLResponse"16
+"NSError"24l
+___block_literal_global
+__OBJC_METACLASS_RO_$_SampleHandler
+__OBJC_$_INSTANCE_METHODS_SampleHandler
+__OBJC_$_INSTANCE_VARIABLES_SampleHandler
+__OBJC_$_PROP_LIST_SampleHandler
+__OBJC_CLASS_RO_$_SampleHandler
+_OBJC_IVAR_$_SampleHandler._ciContext
+_OBJC_IVAR_$_SampleHandler._mainAppPort
+_OBJC_IVAR_$_SampleHandler._myPort
+_OBJC_IVAR_$_SampleHandler._lastProbeTime
+_OBJC_IVAR_$_SampleHandler._probing
+_OBJC_IVAR_$_SampleHandler._latestPixelBuffer
+_OBJC_IVAR_$_SampleHandler._latestOrientation
+_OBJC_IVAR_$_SampleHandler._lastNotifiedOrientation
+_OBJC_IVAR_$_SampleHandler._urlSession
+_OBJC_IVAR_$_SampleHandler._listener
+_OBJC_IVAR_$_SampleHandler._nextapOrientationStamp
+_VPMaxNumValsPerSite
+_TheVPDataReader
+___llvm_profile_filename
+___llvm_profile_raw_version
+_CurrentVNode
+_EndVNode
+_lprofDirMode
+__dyld_private
+_ProfileDumped
+_RTRecord
+__MergedGlobals
+__MergedGlobals
+___llvm_profile_register_write_file_atexit.HasBeenRegistered
+__MergedGlobals
+_BufferIOBuffer
+__MergedGlobals
+_FreeHook
+_DynamicBufferIOBuffer
+_VPBufferSize
+___llvm_profile_runtime
+_VPMergeHook
+___covrec_CBAD48BD7E373D8Cu
+___covrec_5E4985F64DFAC109u
+___covrec_E3F1C7465BE688A5u
+___covrec_27766B10020291A6u
+___covrec_27B92AF56D26703Au
+___covrec_9177E146DCC217A6u
+___covrec_ECEAFBA72AC0BF7Au
+___covrec_CCD8C2BDED0D4498u
+___covrec_794CC2B4F2D326D6u
+___covrec_C55257B3404EBF96u
+___covrec_ABD3A60B843186DFu
+___covrec_E178E756C4EABE5Cu
+___covrec_44D9E66E850424A4u
+___covrec_A722CFF9510CFF85u
+___covrec_3EDEE39E0D1E7FA0u
+___covrec_6F34E68138B78308u
+___covrec_872C27BDA48715B9u
+___covrec_F717CEE4E668C90Cu
+___covrec_EBF486B799EAAD04u
+___covrec_24BAFB946E672F64u
+___covrec_239C9CDD818F0524u
+___covrec_EF8182A805AB4DA5u
+___covrec_D5CD46B2D5D0EF0Eu
+___covrec_8C9D3ADF83C548E8u
+/tmp/ascript-release-4011/source/AScriptBroadcast/
+SampleHandler.m
+/tmp/ascript-release-4011/derived/Build/Intermediates.noindex/AScriptServer.build/Release-iphoneos/AScriptBroadcast.build/Objects-normal/arm64/SampleHandler.o
+-[SampleHandler broadcastStartedWithSetupInfo:]
+/AppleInternal/Library/BuildRoots/4~CQHLugCT8LLpsvVwycED1RsXuO6umlnGyirvZdM/Library/Caches/com.apple.xbs/TemporaryDirectory.SGtlAl/Sources/clang_compiler_rt/compiler-rt/lib/profile/
+InstrProfiling.c
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.profile_ios.a(InstrProfiling.c.o)
+/AppleInternal/Library/BuildRoots/4~CQHLugCT8LLpsvVwycED1RsXuO6umlnGyirvZdM/Library/Caches/com.apple.xbs/TemporaryDirectory.SGtlAl/Sources/clang_compiler_rt/compiler-rt/lib/profile/
+InstrProfilingInternal.c
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.profile_ios.a(InstrProfilingInternal.c.o)
+/AppleInternal/Library/BuildRoots/4~CQHLugCT8LLpsvVwycED1RsXuO6umlnGyirvZdM/Library/Caches/com.apple.xbs/TemporaryDirectory.SGtlAl/Sources/clang_compiler_rt/compiler-rt/lib/profile/
+InstrProfilingValue.c
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.profile_ios.a(InstrProfilingValue.c.o)
+/AppleInternal/Library/BuildRoots/4~CQHLugCT8LLpsvVwycED1RsXuO6umlnGyirvZdM/Library/Caches/com.apple.xbs/TemporaryDirectory.SGtlAl/Sources/clang_compiler_rt/compiler-rt/lib/profile/
+InstrProfilingBuffer.c
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.profile_ios.a(InstrProfilingBuffer.c.o)
+/AppleInternal/Library/BuildRoots/4~CQHLugCT8LLpsvVwycED1RsXuO6umlnGyirvZdM/Library/Caches/com.apple.xbs/TemporaryDirectory.SGtlAl/Sources/clang_compiler_rt/compiler-rt/lib/profile/
+InstrProfilingFile.c
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.profile_ios.a(InstrProfilingFile.c.o)
+/AppleInternal/Library/BuildRoots/4~CQHLugCT8LLpsvVwycED1RsXuO6umlnGyirvZdM/Library/Caches/com.apple.xbs/TemporaryDirectory.SGtlAl/Sources/clang_compiler_rt/compiler-rt/lib/profile/
+InstrProfilingMerge.c
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.profile_ios.a(InstrProfilingMerge.c.o)
+/AppleInternal/Library/BuildRoots/4~CQHLugCT8LLpsvVwycED1RsXuO6umlnGyirvZdM/Library/Caches/com.apple.xbs/TemporaryDirectory.SGtlAl/Sources/clang_compiler_rt/compiler-rt/lib/profile/
+InstrProfilingMergeFile.c
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.profile_ios.a(InstrProfilingMergeFile.c.o)
+/AppleInternal/Library/BuildRoots/4~CQHLugCT8LLpsvVwycED1RsXuO6umlnGyirvZdM/Library/Caches/com.apple.xbs/TemporaryDirectory.SGtlAl/Sources/clang_compiler_rt/compiler-rt/lib/profile/
+InstrProfilingWriter.c
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.profile_ios.a(InstrProfilingWriter.c.o)
+/AppleInternal/Library/BuildRoots/4~CQHLugCT8LLpsvVwycED1RsXuO6umlnGyirvZdM/Library/Caches/com.apple.xbs/TemporaryDirectory.SGtlAl/Sources/clang_compiler_rt/compiler-rt/lib/profile/
+InstrProfilingPlatformDarwin.c
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.profile_ios.a(InstrProfilingPlatformDarwin.c.o)
+/AppleInternal/Library/BuildRoots/4~CQHLugCT8LLpsvVwycED1RsXuO6umlnGyirvZdM/Library/Caches/com.apple.xbs/TemporaryDirectory.SGtlAl/Sources/clang_compiler_rt/compiler-rt/lib/profile/
+InstrProfilingRuntime.cpp
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.profile_ios.a(InstrProfilingRuntime.cpp.o)
+/AppleInternal/Library/BuildRoots/4~CQHLugCT8LLpsvVwycED1RsXuO6umlnGyirvZdM/Library/Caches/com.apple.xbs/TemporaryDirectory.SGtlAl/Sources/clang_compiler_rt/compiler-rt/lib/profile/
+InstrProfilingUtil.c
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.profile_ios.a(InstrProfilingUtil.c.o)
+com.aojoy.ascript.ios.AScriptBroadcast
+WJ34MKGGVD
+5)'^~)7
+&com.aojoy.ascript.ios.AScriptBroadcast
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+C<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>application-identifier</key>
+	<string>WJ34MKGGVD.com.nonghyup.nheconomy.mdm</string>
+	<key>aps-environment</key>
+	<string>production</string>
+	<key>com.apple.developer.team-identifier</key>
+	<string>WJ34MKGGVD</string>
+	<key>get-task-allow</key>
+	<false/>
+	<key>keychain-access-groups</key>
+	<array>
+		<string>WJ34MKGGVD.*</string>
+		<string>com.apple.token</string>
+	</array>
+</dict>
+</plist>
+application-identifier
+%WJ34MKGGVD.com.nonghyup.nheconomy.mdm0
+aps-environment
+production01
+#com.apple.developer.team-identifier
+WJ34MKGGVD0
+get-task-allow
+keychain-access-groups0
+WJ34MKGGVD.*
+com.apple.token
+com.aojoy.ascript.ios.AScriptBroadcast
+WJ34MKGGVD
+(zxj_N-
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		n+FR+simwxaKbkwOV7ZkWbud+o4=
+		</data>
+		<data>
+		+uSUf9gaHizhz8351vDuQygaO38=
+		</data>
+	</array>
+</dict>
+</plist>

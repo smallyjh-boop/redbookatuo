@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文字识别</title>
+    <script>
+        (function () {
+            try {
+                var t = window.parent.document.documentElement.getAttribute('data-theme');
+                if (t) document.documentElement.setAttribute('data-theme', t);
+            } catch (e) { }
+        })();
+    </script>
+    <link rel="stylesheet" href="/static/libs/bootstrap/css/bootstrap.min.css" crossorigin="anonymous">
+    <link rel="stylesheet" href="/static/libs/bootstrap-icons/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="/static/libs/quickwebsite/quick-website.css" crossorigin="anonymous">
+    <link href="/static/libs/jquery-menu/jquery.contextMenu.min.css" rel="stylesheet" type="text/css">
+
+    <script src="/static/libs/jquery/jquery.min.js"></script>
+    <script src="/static/libs/jquery-menu/jquery.contextMenu.js"></script>
+    <script src="/static/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+    <style>
+        ::-webkit-scrollbar { width: 4px; height: 4px; }
+        ::-webkit-scrollbar-thumb { background: var(--divider-color); border-radius: 2px; }
+        body, html { height: 100vh; margin: 0; font-size: 13px; overflow: hidden; background: var(--background-color); color: var(--normal-text-color); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+        .main-layout { display: flex; height: 100vh; width: 100%; }
+        .interaction-panel { width: 50%; display: flex; flex-direction: column; border-right: 1px solid var(--divider-color); background: var(--background-color-highlight); }
+        .code-panel { width: 50%; display: flex; flex-direction: column; background: var(--background-color); }
+        .module-header { height: 28px; padding: 0 10px; background: var(--background-color-highlight); color: var(--normal-text-color); font-size: 11px; font-weight: bold; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--divider-color); text-transform: uppercase; letter-spacing: 0.3px; flex-shrink: 0; }
+        .config-area { flex: 0 0 auto; padding: 8px 10px; background: var(--background-color-highlight); border-bottom: 1px solid var(--divider-color); }
+        .config-item { display: flex; align-items: center; margin-bottom: 6px; gap: 8px; }
+        .config-label { flex: 0 0 72px; color: var(--normal-text-color); font-size: 12px; white-space: nowrap; }
+        .config-control-wrap { flex: 1; display: flex; align-items: center; gap: 4px; }
+        .form-control-vs { flex: 1; background: var(--input-bg-color); border: 1px solid var(--divider-color); color: var(--normal-text-color); font-size: 12px; padding: 3px 8px; border-radius: 3px; height: 26px; outline: none; }
+        .form-control-vs:focus { border-color: #007acc; }
+        select.form-control-vs { appearance: auto; }
+        .btn-vsc { background: #007acc; color: #fff; border: none; font-size: 12px; padding: 4px 12px; border-radius: 3px; cursor: pointer; height: 28px; display: flex; align-items: center; justify-content: center; }
+        .btn-vsc:hover { background: #005a9e; color: #fff; }
+        .btn-vsc-outline { background: transparent; color: var(--normal-text-color); border: 1px solid var(--divider-color); font-size: 11px; padding: 2px 8px; border-radius: 3px; cursor: pointer; }
+        .btn-vsc-outline:hover { border-color: #007acc; color: #007acc; }
+        .btn-del-mini { cursor: pointer; color: var(--normal-text-color); opacity: 0.5; }
+        .btn-del-mini:hover { opacity: 1; color: #f25767; }
+        .result-panel { flex: 1; display: flex; flex-direction: column; min-height: 0; }
+        .results-list { flex: 1; overflow-y: auto; background: var(--background-color); }
+        .res-item { padding: 6px 10px; border-bottom: 1px solid var(--divider-color); font-size: 12px; color: var(--normal-text-color); cursor: pointer; display: flex; align-items: center; gap: 8px; }
+        .res-item:hover { background: var(--background-color-highlight-hover); }
+        .res-item .res-text { flex: 1; font-weight: bold; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .res-item .res-pos { font-size: 11px; opacity: 0.5; font-family: Consolas, monospace; flex-shrink: 0; }
+        .res-item .res-conf { font-size: 11px; color: #5cc9a7; flex-shrink: 0; }
+        .code-display { flex: 1; padding: 12px; font-family: Consolas, monospace; color: var(--normal-text-color); font-size: 13px; line-height: 1.6; overflow-y: auto; white-space: pre-wrap; word-break: break-all; background: var(--background-color); }
+        .empty-hint { text-align: center; opacity: 0.3; margin-top: 20px; font-size: 12px; }
+        .compat-notice { display: none; margin: 0 0 6px 80px; color: #b26a00; font-size: 11px; line-height: 1.4; }
+        [data-theme="dark"] .compat-notice { color: #e5a84b; }
+    </style>
+</head>
+
+<body>
+    <div class="main-layout">
+        <div class="interaction-panel">
+            <div class="module-header">配置参数</div>
+            <div class="config-area">
+                <div class="config-item">
+                    <span class="config-label">识别引擎</span>
+                    <div class="config-control-wrap">
+                        <select id="cfg_engine" class="form-control-vs">
+                            <option value="vision" selected>Apple Vision — iOS 16+ 中英日韩 · iOS原生</option>
+                            <option value="paddle">PaddleOCR V5 — 多语言 · 精度高</option>
+                        </select>
+                    </div>
+                </div>
+                <div id="vision_compat_notice" class="compat-notice" role="status">
+                    <i class="bi bi-info-circle" style="margin-right:4px;"></i><span id="vision_compat_text">中文识别需要 iOS 16 或更高版本</span>
+                </div>
+
+                <div class="config-item" id="row_language" style="display:none;">
+                    <span class="config-label">识别语言</span>
+                    <div class="config-control-wrap">
+                        <select id="cfg_language" class="form-control-vs">
+                            <option value="chinese" selected>中英日韩（内置）</option>
+                            <option value="latin">Latin 拉丁语系</option>
+                            <option value="arabic">Arabic 阿拉伯语</option>
+                            <option value="cyrillic">Cyrillic 西里尔语</option>
+                            <option value="devanagari">Devanagari 天城文</option>
+                        </select>
+                        <span style="font-size:10px; opacity:0.4;" id="lang_hint">内置</span>
+                    </div>
+                </div>
+
+                <div class="config-item">
+                    <span class="config-label">搜索范围</span>
+                    <div class="config-control-wrap">
+                        <input type="text" id="cfg_rect" class="form-control-vs" readonly placeholder="全屏" style="border-radius:3px 0 0 3px;">
+                        <button class="btn-vsc-outline" style="border-radius:0 3px 3px 0; height:26px; border-left:none;" onclick="$('#cfg_rect').val(''); genCode();"><i class="bi bi-x"></i></button>
+                    </div>
+                </div>
+
+                <div class="config-item">
+                    <span class="config-label">正则过滤</span>
+                    <div class="config-control-wrap">
+                        <input type="text" id="cfg_pattern" class="form-control-vs" placeholder="留空=全部" style="flex:1;">
+                        <select id="cfg_pattern_preset" class="form-control-vs" style="flex:0 0 auto; width:auto;">
+                            <option value="">快捷选择</option>
+                            <option value="\d+">纯数字</option>
+                            <option value="[a-zA-Z]+">纯英文</option>
+                            <option value="[\u4e00-\u9fa5]+">纯中文</option>
+                            <option value="[\d.]+">数字+小数点</option>
+                            <option value="[\d,]+">数字+逗号</option>
+                            <option value="[\u4e00-\u9fa5a-zA-Z0-9]+">中英数混合</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="config-item" id="row_confidence">
+                    <span class="config-label">置信度</span>
+                    <div class="config-control-wrap">
+                        <input type="number" id="cfg_confidence" class="form-control-vs" value="0.5" step="0.1" min="0" max="1">
+                        <span style="font-size:10px; opacity:0.4;">仅PaddleOCR</span>
+                    </div>
+                </div>
+
+                <div class="config-item">
+                    <span class="config-label">二值化</span>
+                    <div class="config-control-wrap">
+                        <select id="cfg_binary_enable" class="form-control-vs" style="flex:0 0 auto; width:auto;">
+                            <option value="off" selected>关闭</option>
+                            <option value="on">开启 — 去除复杂背景，提升识别率</option>
+                        </select>
+                        <input type="number" id="cfg_binary_val" class="form-control-vs" value="128" min="0" max="255" style="display:none; width:60px; flex:0 0 auto;">
+                    </div>
+                </div>
+
+                <div style="display: flex; gap: 6px; margin-top: 4px;">
+                    <button class="btn-vsc" style="flex: 1;" id="btn_test">
+                        <span id="btn_test_content"><i class="bi bi-play-fill" style="margin-right:4px;"></i>测试识别</span>
+                    </button>
+                    <button class="btn-vsc-outline" style="display:none; flex: 1; height: 28px;" id="btn_submit">
+                        <i class="bi bi-plus" style="margin-right:2px;"></i>添加至GP
+                    </button>
+                </div>
+            </div>
+
+            <div class="result-panel">
+                <div class="module-header">
+                    <div>识别结果 <span style="opacity:0.5; margin-left:4px;" id="res_count">0</span></div>
+                    <i class="bi bi-trash btn-del-mini" id="btn_clear_res" title="清空"></i>
+                </div>
+                <div class="results-list" id="res_list">
+                    <div class="empty-hint">点击测试查看结果</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-panel">
+            <div class="module-header">
+                <span>代码预览</span>
+                <button class="btn-vsc-outline" id="btn_copy" style="font-size:10px; padding:1px 6px;">
+                    <i class="bi bi-clipboard" style="margin-right:3px;"></i>COPY
+                </button>
+            </div>
+            <div class="code-display" id="code_display"></div>
+        </div>
+    </div>
+
+    <script src="./gpapi.js"></script>
+    <script>
+        (function () {
+            try {
+                new MutationObserver(function () {
+                    var t = window.parent.document.documentElement.getAttribute('data-theme');
+                    if (t) document.documentElement.setAttribute('data-theme', t);
+                }).observe(window.parent.document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+            } catch (e) { }
+        })();
+    </script>
+</body>
+
+</html>

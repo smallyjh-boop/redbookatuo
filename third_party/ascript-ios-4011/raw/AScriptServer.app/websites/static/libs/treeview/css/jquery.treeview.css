@@ -1,0 +1,252 @@
+/* VS Code 文件树 — 精确复刻 */
+
+.treeview, .treeview ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.treeview ul {
+    background: transparent;
+}
+
+.treeview {
+    color: var(--normal-text-color);
+    font-size: 13px;
+    user-select: none;
+}
+
+/* 隐藏原始 hitarea */
+.treeview .hitarea {
+    display: none;
+}
+
+.treeview li {
+    margin: 0;
+    padding: 0;
+    background: none !important;
+}
+
+.treeview .placeholder { display: none; }
+#treecontrol { display: none; }
+.treeview a.selected { background: none; }
+
+/* ==================== 文件树容器 ==================== */
+
+.filetree {
+    overflow: visible;
+    padding: 0 0 0 8px;
+}
+
+.filetree li {
+    padding: 0 !important;
+    margin: 0;
+    background: none !important;
+}
+
+/* 子级缩进 — hover 时显示所有层级线 */
+.filetree ul {
+    padding-left: 16px;
+    margin: 0;
+    position: relative;
+}
+
+.filetree ul::before {
+    content: '';
+    position: absolute;
+    left: 8px;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background: transparent;
+    transition: background 0.15s;
+}
+
+/* 鼠标 hover 到文件树任意位置时，所有层级线都显示 */
+.filetree:hover ul::before {
+    background: var(--divider-color);
+}
+
+/* ==================== 文件夹行 ==================== */
+
+.filetree span.folder {
+    display: flex;
+    align-items: center;
+    height: 24px;
+    padding: 0 8px 0 4px;
+    cursor: pointer;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: var(--normal-text-color);
+    font-size: 14px;
+    background: none !important;
+    background-image: none !important;
+}
+
+.filetree span.folder:hover {
+    background-color: rgba(255,255,255,0.05) !important;
+}
+
+[data-theme="light"] .filetree span.folder:hover {
+    background-color: rgba(0,0,0,0.04) !important;
+}
+
+/* 折叠箭头 — 小号，居中在图标占位区 */
+.filetree span.folder::before {
+    content: '\F285';
+    font-family: 'bootstrap-icons';
+    font-size: 11px;
+    width: 18px;
+    margin-right: 6px;
+    flex-shrink: 0;
+    text-align: center;
+    opacity: 0.5;
+    transition: transform 0.1s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 展开箭头 — 向下 */
+.filetree li.collapsable > span.folder::before,
+.filetree li.lastCollapsable > span.folder::before {
+    transform: rotate(90deg);
+}
+
+/* 文件夹无图标 — 移除 ::after */
+
+/* ==================== 文件行 ==================== */
+
+.filetree li.file > span {
+    display: flex;
+    align-items: center;
+    height: 24px;
+    padding: 0 8px 0 4px;
+    cursor: pointer;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: var(--normal-text-color);
+    font-size: 14px;
+    background: none !important;
+    background-image: none !important;
+}
+
+.filetree li.file:hover > span {
+    background-color: rgba(255,255,255,0.05) !important;
+}
+
+[data-theme="light"] .filetree li.file:hover > span {
+    background-color: rgba(0,0,0,0.04) !important;
+}
+
+/* ==================== 文件图标 — VS Code Seti 字体 ==================== */
+
+@font-face {
+    font-family: 'seti';
+    src: url('../../../libs/seti/seti.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+.filetree li.file > span::before {
+    font-family: 'seti' !important;
+    font-size: 18px;
+    margin-right: 6px;
+    flex-shrink: 0;
+    width: 18px;
+    text-align: center;
+    content: '\E023';
+    color: #d4d7d6;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Python */ .filetree li.file > span.file_py::before  { content: '\E07B'; color: #519aba; }
+.filetree li.file > span.file_pyc::before { content: '\E07B'; color: #519aba; opacity: 0.4; }
+/* HTML */   .filetree li.file > span.file_html::before { content: '\E048'; color: #e37933; }
+/* CSS */    .filetree li.file > span.file_css::before  { content: '\E01D'; color: #519aba; }
+/* JS */     .filetree li.file > span.file_js::before   { content: '\E051'; color: #cbcb41; }
+/* JSON */   .filetree li.file > span.file_json::before { content: '\E055'; color: #cbcb41; }
+/* Markdown */ .filetree li.file > span.file_md::before  { content: '\E060'; color: #519aba; }
+/* XML */    .filetree li.file > span.file_xml::before  { content: '\E0A5'; color: #e37933; }
+/* Image */  .filetree li.file > span.file_png::before,
+.filetree li.file > span.file_jpg::before,
+.filetree li.file > span.file_jpeg::before,
+.filetree li.file > span.file_gif::before { content: '\E04C'; color: #a074c4; }
+/* SVG */    .filetree li.file > span.file_svg::before  { content: '\E091'; color: #a074c4; }
+/* ICO */    .filetree li.file > span.file_ico::before  { content: '\E02F'; color: #cbcb41; }
+/* TXT */    .filetree li.file > span.file_txt::before,
+.filetree li.file > span.file_log::before { content: '\E023'; color: #d4d7d6; }
+/* Config */ .filetree li.file > span.file_t::before,
+.filetree li.file > span.file_cfg::before,
+.filetree li.file > span.file_ini::before,
+.filetree li.file > span.file_toml::before,
+.filetree li.file > span.file_yaml::before,
+.filetree li.file > span.file_yml::before { content: '\E019'; color: #6d8086; }
+/* AS */     .filetree li.file > span.file_as::before   { content: '\E019'; color: #519aba; }
+/* GP */     .filetree li.file > span.file_gp::before   { content: '\E019'; color: #519aba; }
+/* PDF */    .filetree li.file > span.file_pdf::before   { content: '\E06D'; color: #cc3e44; }
+/* ZIP */    .filetree li.file > span.file_zip::before   { content: '\E0A9'; color: #6d8086; }
+.filetree li.file > span.file_aar::before,
+.filetree li.file > span.file_jar::before,
+.filetree li.file > span.file_apk::before { content: '\E0A9'; color: #cc3e44; }
+/* Binary */ .filetree li.file > span.file_bin::before,
+.filetree li.file > span.file_so::before  { content: '\E023'; color: #6d8086; }
+
+
+/* ==================== 链接样式 ==================== */
+
+/* 内联创建输入框 */
+.filetree .inline-create {
+    display: flex;
+    align-items: center;
+    height: 24px;
+    padding: 0 4px;
+}
+
+.filetree .inline-create input {
+    flex: 1;
+    height: 20px;
+    background: var(--input-bg-color);
+    border: 1px solid #007acc;
+    color: var(--normal-text-color);
+    font-size: 13px;
+    padding: 0 4px;
+    outline: none;
+    border-radius: 2px;
+}
+
+.filetree a {
+    color: var(--normal-text-color) !important;
+    text-decoration: none !important;
+    font-size: 14px;
+    flex: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.filetree a:hover {
+    color: var(--normal-text-color) !important;
+}
+
+/* 选中高亮 */
+.filetree a.selected {
+    background: none;
+}
+
+/* 选中高亮 — VS Code 蓝色蒙版+边框 */
+.filetree li.file.active > span,
+.filetree li.file > span:has(a.selected),
+.filetree span.folder.selected {
+    background-color: rgba(0, 122, 204, 0.15) !important;
+    outline: 1px solid rgba(0, 122, 204, 0.6);
+    outline-offset: -1px;
+}
+
+[data-theme="light"] .filetree li.file.active > span,
+[data-theme="light"] .filetree li.file > span:has(a.selected),
+[data-theme="light"] .filetree span.folder.selected {
+    background-color: rgba(0, 122, 204, 0.1) !important;
+    outline: 1px solid rgba(0, 122, 204, 0.4);
+}

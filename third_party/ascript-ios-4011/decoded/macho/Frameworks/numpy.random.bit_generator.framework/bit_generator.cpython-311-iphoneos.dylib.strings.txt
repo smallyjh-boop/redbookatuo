@@ -1,0 +1,1424 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__const
+__TEXT
+__cstring
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__data
+__DATA
+__common
+__DATA
+__DATA
+__LINKEDIT
+numpy/random/bit_generator.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
++ih8J	
+T	 C)(y
+	 C) y
+	qA9?M
+Kki8J	
+Lii8k	
+Lkh8k	
++ji8J	
+*qA9_M
++ih8J	
+@9hN86u
+@8Ki)8)
+T	 C)(y
+	 C) y
+=""="""""
+""""""""""""""""== "% 
+aaaaaaaaaaaaaaaa
+bit_generator
+BitGenerator base class and SeedSequence used to seed the BitGenerators.
+SeedSequence is derived from Melissa E. O'Neill's C++11 `std::seed_seq`
+implementation, as it has a lot of nice properties that we want.
+https://gist.github.com/imneme/540829265469e673d045
+http://www.pcg-random.org/posts/developing-a-seed_seq-alternative.html
+The MIT License (MIT)
+Copyright (c) 2015 Melissa E. O'Neill
+Copyright (c) 2019 NumPy Developers
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+numpy.random.bit_generator
+<stringsource>
+__reduce__
+__module__
+__doc__
+__name__
+__qualname__
+__dict__
+_is_coroutine
+[0-9]+
+    Abstract base class for seed sequences.
+    ``BitGenerator`` implementations should treat any object that adheres to
+    this interface as a seed sequence.
+    See Also
+    --------
+    SeedSequence, SeedlessSeedSequence
+    Abstract base class for seed sequences that can spawn.
+AssertionError
+BitGenerator is a base class and cannot be instantized
+ Coerce an input to a uint32 array.
+    If a `uint32` array, pass it through directly.
+    If a non-negative integer, then break it up into `uint32` words, lowest
+    bits first.
+    If a string starting with "0x", then interpret as a hex integer, as above.
+    If a string of decimal digits, interpret as a decimal integer, as above.
+    If a sequence of ints or strings, interpret each element as above and
+    concatenate.
+    Note that the handling of `int64` or `uint64` arrays are not just
+    straightforward views as `uint32` arrays. If an element is small enough to
+    fit into a `uint32`, then it will only take up one `uint32` element in the
+    output. This is to make sure that the interpretation of a sequence of
+    integers is the same regardless of numpy's default integer type, which
+    differs on different platforms.
+    Parameters
+    ----------
+    x : int, str, sequence of int or str
+    Returns
+    -------
+    seed_array : uint32 array
+    Examples
+    --------
+    >>> import numpy as np
+    >>> from numpy.random.bit_generator import _coerce_to_uint32_array
+    >>> _coerce_to_uint32_array(12345)
+    array([12345], dtype=uint32)
+    >>> _coerce_to_uint32_array('12345')
+    array([12345], dtype=uint32)
+    >>> _coerce_to_uint32_array('0x12345')
+    array([74565], dtype=uint32)
+    >>> _coerce_to_uint32_array([12345, '67890'])
+    array([12345, 67890], dtype=uint32)
+    >>> _coerce_to_uint32_array(np.array([12345, 67890], dtype=np.uint32))
+    array([12345, 67890], dtype=uint32)
+    >>> _coerce_to_uint32_array(np.array([12345, 67890], dtype=np.int64))
+    array([12345, 67890], dtype=uint32)
+    >>> _coerce_to_uint32_array([12345, 0x10deadbeef, 67890, 0xdeadbeef])
+    array([     12345, 3735928559,         16,      67890, 3735928559],
+          dtype=uint32)
+    >>> _coerce_to_uint32_array(1234567890123456789012345678901234567890)
+    array([3460238034, 2898026390, 3235640248, 2697535605,          3],
+          dtype=uint32)
+DECIMAL_RE
+ISeedSequence
+ISeedSequence.generate_state
+ISpawnableSeedSequence
+ISpawnableSeedSequence.spawn
+ImportError
+Incompatible checksums (0x%x vs (0xe3b0c44, 0xda39a3e, 0xd41d8cd) = ())
+Incompatible checksums (0x%x vs (0x3eaa222, 0xc464c19, 0xf88304a) = (entropy, n_children_spawned, pool, pool_size, spawn_key))
+NotImplementedError
+Not implemented in base BitGenerator
+PickleError
+SeedSequence
+SeedSequence expects int or sequence of ints for entropy not {}
+SeedlessSeedSequence
+SeedlessSequence
+The size of the entropy pool should be at least 
+The underlying SeedSequence does not implement spawning.
+TypeError
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/numpy/random/bit_generator.pyx
+ValueError
+abstractmethod
+__all__
+astype
+asyncio.coroutines
+__bit_generator_ctor
+cline_in_traceback
+_coerce_to_uint32_array (line 81)
+compile
+concatenate
+disable
+enable
+    entropy=
+errstate
+expected non-negative integer
+format
+ignore
+__import__
+__init_subclass__
+_initializing
+isenabled
+itertools
+__main__
+__metaclass__
+method
+__mro_entries__
+n_children
+    n_children_spawned=
+n_words
+__new__
+numpy.core.multiarray failed to import
+numpy.core.umath failed to import
+only support uint32 or uint64
+output
+_pickle
+pickle
+    pool_size=
+__prepare__
+__pyx_PickleError
+__pyx_checksum
+__pyx_result
+__pyx_state
+__pyx_type
+__pyx_vtable__
+randbits
+__reduce_ex__
+register
+secrets
+seed must be integer
+seedless SeedSequences cannot generate state
+__set_name__
+    spawn_key=
+__spec__
+startswith
+subseqs
+__test__
+threading
+uint32
+uint64
+unrecognized seed string
+update
+__getstate__
+__setstate__
+        spawn(n_children)
+        Create new independent child bit generators.
+        See :ref:`seedsequence-spawn` for additional notes on spawning
+        children.  Some bit generators also implement ``jumped``
+        as a different approach for creating independent streams.
+        .. versionadded:: 1.25.0
+        Parameters
+        ----------
+        n_children : int
+        Returns
+        -------
+        child_bit_generators : list of BitGenerators
+        Raises
+        ------
+        TypeError
+            When the underlying SeedSequence does not implement spawning.
+        See Also
+        --------
+        random.Generator.spawn, random.SeedSequence.spawn :
+            Equivalent method on the generator and seed sequence.
+        
+        random_raw(self, size=None)
+        Return randoms as generated by the underlying BitGenerator
+        Parameters
+        ----------
+        size : int or tuple of ints, optional
+            Output shape.  If the given shape is, e.g., ``(m, n, k)``, then
+            ``m * n * k`` samples are drawn.  Default is None, in which case a
+            single value is returned.
+        output : bool, optional
+            Output values.  Used for performance testing since the generated
+            values are not returned.
+        Returns
+        -------
+        out : uint or ndarray
+            Drawn samples.
+        Notes
+        -----
+        This method directly exposes the raw underlying pseudo-random
+        number generator. All values are returned as unsigned 64-bit
+        values irrespective of the number of bits produced by the PRNG.
+        See the class docstring for the number of bits returned.
+        
+Used in tests
+BitGenerator
+00010203040506070809101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354555657585960616263646566676869707172737475767778798081828384858687888990919293949596979899
+generate_state
+        generate_state(n_words, dtype=np.uint32)
+        Return the requested number of words for PRNG seeding.
+        A BitGenerator should call this method in its constructor with
+        an appropriate `n_words` parameter to properly seed itself.
+        Parameters
+        ----------
+        n_words : int
+        dtype : np.uint32 or np.uint64, optional
+            The size of each word. This should only be either `uint32` or
+            `uint64`. Strings (`'uint32'`, `'uint64'`) are fine. Note that
+            requesting `uint64` will draw twice as many bits as `uint32` for
+            the same `n_words`. This is a convenience for `BitGenerator`s that
+            express their states as `uint64` arrays.
+        Returns
+        -------
+        state : uint32 or uint64 array, shape=(n_words,)
+        
+        spawn(n_children)
+        Spawn a number of child `SeedSequence` s by extending the
+        `spawn_key`.
+        See :ref:`seedsequence-spawn` for additional notes on spawning
+        children.
+        Parameters
+        ----------
+        n_children : int
+        Returns
+        -------
+        seqs : list of `SeedSequence` s
+        See Also
+        --------
+        random.Generator.spawn, random.BitGenerator.spawn :
+            Equivalent method on the generator and bit generator.
+        
+__reduce_cython__
+__setstate_cython__
+entropy
+spawn_key
+pool_size
+n_children_spawned
+_int_to_uint32_array
+_coerce_to_uint32_array
+ Coerce an input to a uint32 array.
+    If a `uint32` array, pass it through directly.
+    If a non-negative integer, then break it up into `uint32` words, lowest
+    bits first.
+    If a string starting with "0x", then interpret as a hex integer, as above.
+    If a string of decimal digits, interpret as a decimal integer, as above.
+    If a sequence of ints or strings, interpret each element as above and
+    concatenate.
+    Note that the handling of `int64` or `uint64` arrays are not just
+    straightforward views as `uint32` arrays. If an element is small enough to
+    fit into a `uint32`, then it will only take up one `uint32` element in the
+    output. This is to make sure that the interpretation of a sequence of
+    integers is the same regardless of numpy's default integer type, which
+    differs on different platforms.
+    Parameters
+    ----------
+    x : int, str, sequence of int or str
+    Returns
+    -------
+    seed_array : uint32 array
+    Examples
+    --------
+    >>> import numpy as np
+    >>> from numpy.random.bit_generator import _coerce_to_uint32_array
+    >>> _coerce_to_uint32_array(12345)
+    array([12345], dtype=uint32)
+    >>> _coerce_to_uint32_array('12345')
+    array([12345], dtype=uint32)
+    >>> _coerce_to_uint32_array('0x12345')
+    array([74565], dtype=uint32)
+    >>> _coerce_to_uint32_array([12345, '67890'])
+    array([12345, 67890], dtype=uint32)
+    >>> _coerce_to_uint32_array(np.array([12345, 67890], dtype=np.uint32))
+    array([12345, 67890], dtype=uint32)
+    >>> _coerce_to_uint32_array(np.array([12345, 67890], dtype=np.int64))
+    array([12345, 67890], dtype=uint32)
+    >>> _coerce_to_uint32_array([12345, 0x10deadbeef, 67890, 0xdeadbeef])
+    array([     12345, 3735928559,         16,      67890, 3735928559],
+          dtype=uint32)
+    >>> _coerce_to_uint32_array(1234567890123456789012345678901234567890)
+    array([3460238034, 2898026390, 3235640248, 2697535605,          3],
+          dtype=uint32)
+        generate_state(n_words, dtype=np.uint32)
+        Return the requested number of words for PRNG seeding.
+        A BitGenerator should call this method in its constructor with
+        an appropriate `n_words` parameter to properly seed itself.
+        Parameters
+        ----------
+        n_words : int
+        dtype : np.uint32 or np.uint64, optional
+            The size of each word. This should only be either `uint32` or
+            `uint64`. Strings (`'uint32'`, `'uint64'`) are fine. Note that
+            requesting `uint64` will draw twice as many bits as `uint32` for
+            the same `n_words`. This is a convenience for `BitGenerator`s that
+            express their states as `uint64` arrays.
+        Returns
+        -------
+        state : uint32 or uint64 array, shape=(n_words,)
+        
+        spawn(n_children)
+        Spawn a number of child `SeedSequence` s by extending the
+        `spawn_key`.
+        See :ref:`seedsequence-spawn` for additional notes on spawning
+        children.
+        Parameters
+        ----------
+        n_children : int
+        Returns
+        -------
+        seqs : list of `SeedSequence` s
+        
+__pyx_unpickle_SeedlessSeedSequence
+__pyx_unpickle_SeedSequence
+loader
+__loader__
+origin
+__file__
+parent
+__package__
+submodule_search_locations
+__path__
+Interpreter change detected - this module can only be loaded into one interpreter per process.
+Module 'bit_generator' has already been imported. Re-initialisation is not supported.
+builtins
+cython_runtime
+__builtins__
+__orig_bases__
+init numpy.random.bit_generator
+bit_generator.pyx
+__init__.cython-30.pxd
+bit_generator.pxd
+compile time Python version %d.%d of module '%.100s' %s runtime version %d.%d
+does not match
+_cython_3_0_4
+Shared Cython type %.200s is not a type object
+Shared Cython type %.200s has the wrong size, try recompiling
+_cython_3_0_4.cython_function_or_method
+<cyfunction %U at %p>
+unbound method %.200S() needs an argument
+keywords must be strings
+%.200s() takes no arguments (%zd given)
+%.200s() takes exactly one argument (%zd given)
+Bad call flags for CyFunction
+%.200s() takes no keyword arguments
+func_doc
+func_name
+func_dict
+func_globals
+__globals__
+func_closure
+__closure__
+func_code
+__code__
+func_defaults
+__defaults__
+__kwdefaults__
+__annotations__
+__name__ must be set to a string object
+__qualname__ must be set to a string object
+function's dictionary may not be deleted
+setting function's dictionary to a non-dict
+__defaults__ must be set to a tuple object
+changes to cyfunction.__defaults__ will not currently affect the values used in function calls
+__kwdefaults__ must be set to a dict object
+changes to cyfunction.__kwdefaults__ will not currently affect the values used in function calls
+__annotations__ must be set to a dict object
+4294967296
+numpy.random.bit_generator.BitGenerator
+    BitGenerator(seed=None)
+    Base Class for generic BitGenerators, which provide a stream
+    of random bits based on different algorithms. Must be overridden.
+    Parameters
+    ----------
+    seed : {None, int, array_like[ints], SeedSequence}, optional
+        A seed to initialize the `BitGenerator`. If None, then fresh,
+        unpredictable entropy will be pulled from the OS. If an ``int`` or
+        ``array_like[ints]`` is passed, then it will be passed to
+        `~numpy.random.SeedSequence` to derive the initial `BitGenerator` state.
+        One may also pass in a `SeedSequence` instance.
+        All integer values must be non-negative.
+    Attributes
+    ----------
+    lock : threading.Lock
+        Lock instance that is shared so that the same BitGenerator can
+        be used in multiple Generators without corrupting the state. Code that
+        generates values from a bit generator should hold the bit generator's
+        lock.
+    See Also
+    --------
+    SeedSequence
+random_raw
+_benchmark
+at least
+at most
+exactly
+%.200s() takes %.8s %zd positional argument%.1s (%zd given)
+%.200s() keywords must be strings
+%s() got an unexpected keyword argument '%U'
+numpy.random.bit_generator.BitGenerator.__getstate__
+numpy.random.bit_generator.BitGenerator.__setstate__
+%s() got multiple values for keyword argument '%U'
+numpy.random.bit_generator.BitGenerator.__reduce__
+numpy.random.bit_generator.BitGenerator.spawn
+value too large to convert to int
+an integer is required
+__int__ returned non-int (type %.200s).  The ability to return an instance of a strict subclass of int is deprecated, and may be removed in a future version of Python.
+__%.4s__ returned non-%.4s (type %.200s)
+instance exception may not have a separate value
+calling %R should have returned an instance of BaseException, not %R
+raise: exception class must be a subclass of BaseException
+numpy.random.bit_generator.BitGenerator.random_raw
+numpy.random.bit_generator.BitGenerator._benchmark
+        Get or set the PRNG state
+        The base BitGenerator.state must be overridden by a subclass
+        Returns
+        -------
+        state : dict
+            Dictionary containing the information required to describe the
+            state of the PRNG
+        
+seed_seq
+        Get the seed sequence used to initialize the bit generator.
+        .. versionadded:: 1.25.0
+        Returns
+        -------
+        seed_seq : ISeedSequence
+            The SeedSequence object used to initialize the BitGenerator.
+            This is normally a `np.random.SeedSequence` instance.
+        
+ctypes
+        ctypes interface
+        Returns
+        -------
+        interface : namedtuple
+            Named tuple containing ctypes wrapper
+            * state_address - Memory address of the state struct
+            * state - pointer to the state struct
+            * next_uint64 - function pointer to produce 64 bit integers
+            * next_uint32 - function pointer to produce 32 bit integers
+            * next_double - function pointer to produce doubles
+            * bitgen - pointer to the bit generator struct
+        
+        CFFI interface
+        Returns
+        -------
+        interface : namedtuple
+            Named tuple containing CFFI wrapper
+            * state_address - Memory address of the state struct
+            * state - pointer to the state struct
+            * next_uint64 - function pointer to produce 64 bit integers
+            * next_uint32 - function pointer to produce 32 bit integers
+            * next_double - function pointer to produce doubles
+            * bitgen - pointer to the bit generator struct
+        
+_seed_seq
+_ctypes
+capsule
+numpy.random.bit_generator.BitGenerator.state.__get__
+__del__
+numpy.random.bit_generator.BitGenerator.state.__set__
+numpy.random.bit_generator.BitGenerator.ctypes.__get__
+numpy.random.bit_generator.BitGenerator.cffi.__get__
+__init__
+numpy.random.bit_generator.BitGenerator.__init__
+base class '%.200s' is not a heap type
+extension type '%.200s' has no __dict__ slot, but base type '%.200s' has: either add 'cdef dict __dict__' to the extension type or add '__slots__ = [...]' to the base type
+numpy.random.bit_generator.SeedSequence.mix_entropy
+Buffer has wrong number of dimensions (expected %d, got %d)
+Item size of buffer (%zd byte%s) does not match size of '%s' (%zd byte%s)
+buffer dtype
+Big-endian buffer not supported on little-endian compiler
+Buffer acquisition: Expected '{' after 'T'
+Buffer dtype mismatch, expected %s%s%s but got %s
+Buffer dtype mismatch, expected '%s' but got %s in '%s.%s'
+'bool'
+'char'
+'signed char'
+'unsigned char'
+'short'
+'unsigned short'
+'unsigned int'
+'long'
+'unsigned long'
+'long long'
+'unsigned long long'
+'complex float'
+'float'
+'complex double'
+'double'
+'complex long double'
+'long double'
+a struct
+Python object
+a pointer
+a string
+unparsable format string
+Expected a dimension of size %zu, got %zu
+Expected %d dimensions, got %d
+Buffer dtype mismatch; next field is at offset %zd but %zd expected
+Python does not define a standard format string size for long double ('g')..
+Unexpected format string character: '%c'
+Cannot handle repeated arrays in format string
+Expected a dimension of size %zu, got %d
+Expected a comma in format string, got '%c'
+Expected %d dimension(s), got %d
+Unexpected end of format string, expected ')'
+Does not understand character buffer dtype format string ('%c')
+npy_uint32
+Out of bounds on buffer access (axis %d)
+numpy.random.bit_generator.SeedSequence.get_assembled_entropy
+numpy.random.bit_generator.SeedSequence
+    SeedSequence(entropy=None, *, spawn_key=(), pool_size=4)
+    SeedSequence mixes sources of entropy in a reproducible way to set the
+    initial state for independent and very probably non-overlapping
+    BitGenerators.
+    Once the SeedSequence is instantiated, you can call the `generate_state`
+    method to get an appropriately sized seed. Calling `spawn(n) <spawn>` will
+    create ``n`` SeedSequences that can be used to seed independent
+    BitGenerators, i.e. for different threads.
+    Parameters
+    ----------
+    entropy : {None, int, sequence[int]}, optional
+        The entropy for creating a `SeedSequence`.
+        All integer values must be non-negative.
+    spawn_key : {(), sequence[int]}, optional
+        An additional source of entropy based on the position of this
+        `SeedSequence` in the tree of such objects created with the
+        `SeedSequence.spawn` method. Typically, only `SeedSequence.spawn` will
+        set this, and users will not.
+    pool_size : {int}, optional
+        Size of the pooled entropy to store. Default is 4 to give a 128-bit
+        entropy pool. 8 (for 256 bits) is another reasonable choice if working
+        with larger PRNGs, but there is very little to be gained by selecting
+        another value.
+    n_children_spawned : {int}, optional
+        The number of children already spawned. Only pass this if
+        reconstructing a `SeedSequence` from a serialized form.
+    Notes
+    -----
+    Best practice for achieving reproducible bit streams is to use
+    the default ``None`` for the initial entropy, and then use
+    `SeedSequence.entropy` to log/pickle the `entropy` for reproducibility:
+    >>> sq1 = np.random.SeedSequence()
+    >>> sq1.entropy
+    243799254704924441050048792905230269161  # random
+    >>> sq2 = np.random.SeedSequence(sq1.entropy)
+    >>> np.all(sq1.generate_state(10) == sq2.generate_state(10))
+    True
+numpy.random.bit_generator.SeedSequence.__repr__
+strings are too large to concat
+join() result is too long for a Python string
+__repr__
+numpy.random.bit_generator.SeedSequence.generate_state
+%.200s object is not an iterator
+value too large to convert to uint32_t
+can't convert negative value to uint32_t
+numpy.random.bit_generator.SeedSequence.spawn
+numpy.random.bit_generator.SeedSequence.__reduce_cython__
+numpy.random.bit_generator.SeedSequence.__setstate_cython__
+Expected %s, got %.200s
+'NoneType' object is not subscriptable
+object of type 'NoneType' has no len()
+numpy.random.bit_generator.__pyx_unpickle_SeedSequence__set_state
+hasattr(): attribute name must be string
+numpy.random.bit_generator.SeedSequence.state.__get__
+numpy.random.bit_generator.SeedSequence.pool_size.__get__
+numpy.random.bit_generator.SeedSequence.n_children_spawned.__get__
+numpy.random.bit_generator.SeedSequence.__init__
+Missing type object
+Cannot convert %.200s to %.200s
+multiple bases have vtable conflict: '%.200s' and '%.200s'
+invalid vtable found for imported type
+Unable to initialize pickling for %.200s
+numpy.random.bit_generator.SeedlessSequence
+numpy.random.bit_generator.SeedlessSeedSequence
+    A seed sequence for BitGenerators with no need for seed state.
+    See Also
+    --------
+    SeedSequence, ISeedSequence
+numpy.random.bit_generator.SeedlessSeedSequence.generate_state
+numpy.random.bit_generator.SeedlessSeedSequence.spawn
+numpy.random.bit_generator.SeedlessSeedSequence.__reduce_cython__
+numpy.random.bit_generator.SeedlessSeedSequence.__setstate_cython__
+numpy.random.bit_generator.__pyx_unpickle_SeedlessSeedSequence__set_state
+flatiter
+broadcast
+ndarray
+generic
+number
+integer
+signedinteger
+unsignedinteger
+inexact
+floating
+complexfloating
+flexible
+character
+%.200s.%.200s is not a type object
+%.200s.%.200s size changed, may indicate binary incompatibility. Expected %zd from C header, got %zd from PyObject
+%s.%s size changed, may indicate binary incompatibility. Expected %zd from C header, got %zd from PyObject
+numpy.random._common
+POISSON_LAM_MAX
+double
+LEGACY_POISSON_LAM_MAX
+MAXSIZE
+uint64_t
+__pyx_capi__
+%.200s does not export expected C variable %.200s
+C variable %.200s.%.200s has wrong signature (expected %.500s, got %.500s)
+benchmark
+PyObject *(bitgen_t *, PyObject *, Py_ssize_t, PyObject *)
+PyObject *(bitgen_t *, PyObject *, PyObject *, PyObject *)
+prepare_cffi
+PyObject *(bitgen_t *)
+prepare_ctypes
+%.200s does not export expected C function %.200s
+C function %.200s.%.200s has wrong signature (expected %.500s, got %.500s)
+cannot import name %S
+numpy.import_array
+numpy.core._multiarray_umath
+_ARRAY_API
+_ARRAY_API not found
+_ARRAY_API is not PyCapsule object
+_ARRAY_API is NULL pointer
+module compiled against ABI version 0x%x but this version of numpy is 0x%x
+module compiled against API version 0x%x but this version of numpy is 0x%x . Check the section C-API incompatibility at the Troubleshooting ImportError section at https://numpy.org/devdocs/user/troubleshooting-importerror.html#c-api-incompatibility for indications on how to solve this problem .
+FATAL: module compiled as unknown endian
+FATAL: module compiled as little endian, but detected different endianness at runtime
+name '%U' is not defined
+ while calling a Python object
+NULL result without error in PyObject_Call
+numpy.random.bit_generator._int_to_uint32_array
+numpy.random.bit_generator._coerce_to_uint32_array
+__mro_entries__ must return a tuple
+metaclass conflict: the metaclass of a derived class must be a (non-strict) subclass of the metaclasses of all its bases
+%.200s() needs an argument
+numpy.random.bit_generator.ISeedSequence.generate_state
+numpy.random.bit_generator.__defaults__
+numpy.random.bit_generator.ISpawnableSeedSequence.spawn
+numpy.random.bit_generator.__pyx_unpickle_SeedlessSeedSequence
+numpy.random.bit_generator.__pyx_unpickle_SeedSequence
+%s (%s:%d)
+numpy/random/bit_generator.cpython-311-iphoneos.dylib.p/numpy/random/bit_generator.pyx.c
+FRARDp
+RFpHSBSBSBSBSBSBSBRCRCRCRCRCRCSBSBSBSBRHRBRBRBRASASAp TARAp
+RCRCRCRCRHRBRASASBRFRCRCRCRCRCRHRBRBRBRFRBRASASASBRJpxp
+p p p0RDSBp
+p pPSDp
+pxp0pHQ
+>@_PyBaseObject_Type
+@_PyCFunction_Type
+@_PyCapsule_Type
+@_PyDict_Type
+@_PyExc_AttributeError
+@_PyExc_DeprecationWarning
+@_PyExc_Exception
+@_PyExc_ImportError
+@_PyExc_IndexError
+@_PyExc_KeyError
+@_PyExc_NameError
+@_PyExc_NotImplementedError
+@_PyExc_OverflowError
+@_PyExc_RuntimeError
+@_PyExc_RuntimeWarning
+@_PyExc_StopIteration
+@_PyExc_SystemError
+@_PyExc_TypeError
+@_PyExc_ValueError
+@_PyFloat_Type
+@_PyList_Type
+@_PyLong_Type
+@_PyMethod_Type
+@_PyObject_GenericGetAttr
+@_PyTuple_Type
+@_PyType_Type
+@_PyUnicode_Type
+@_Py_OptimizeFlag
+@_Py_Version
+@__PyObject_NextNotImplemented
+@__Py_FalseStruct
+@__Py_NoneStruct
+@__Py_TrueStruct
+@___stack_chk_guard
+@dyld_stub_binder
+>@_PyBuffer_Release
+>@_PyBytes_FromStringAndSize
+>@_PyCMethod_New
+>@_PyCapsule_GetName
+>@_PyCapsule_GetPointer
+>@_PyCapsule_IsValid
+>@_PyCapsule_New
+>@_PyCode_NewEmpty
+>@_PyCode_NewWithPosOnlyArgs
+>@_PyDict_DelItem
+>@_PyDict_GetItemString
+>@_PyDict_GetItemWithError
+>@_PyDict_New
+>@_PyDict_Next
+>@_PyDict_SetItem
+>@_PyDict_SetItemString
+>@_PyDict_Size
+>@_PyErr_Clear
+>@_PyErr_ExceptionMatches
+>@_PyErr_Format
+>@_PyErr_GivenExceptionMatches
+>@_PyErr_NoMemory
+>@_PyErr_NormalizeException
+>@_PyErr_Occurred
+>@_PyErr_SetObject
+>@_PyErr_SetString
+>@_PyErr_WarnEx
+>@_PyErr_WarnFormat
+>@_PyException_GetTraceback
+>@_PyException_SetTraceback
+>@_PyFloat_FromDouble
+>@_PyFrame_New
+>@_PyGC_Disable
+>@_PyGC_Enable
+>@_PyImport_AddModule
+>@_PyImport_GetModule
+>@_PyImport_GetModuleDict
+>@_PyImport_ImportModule
+>@_PyImport_ImportModuleLevelObject
+>@_PyInterpreterState_GetID
+>@_PyList_Append
+>@_PyList_AsTuple
+>@_PyList_New
+>@_PyList_SetSlice
+>@_PyLong_AsLong
+>@_PyLong_AsSsize_t
+>@_PyLong_AsUnsignedLong
+>@_PyLong_FromLong
+>@_PyLong_FromLongLong
+>@_PyLong_FromSsize_t
+>@_PyLong_FromString
+>@_PyMem_Free
+>@_PyMem_Malloc
+>@_PyMem_Realloc
+>@_PyMethod_New
+>@_PyModuleDef_Init
+>@_PyModule_GetDict
+>@_PyModule_GetName
+>@_PyModule_NewObject
+>@_PyNumber_Add
+>@_PyNumber_And
+>@_PyNumber_InPlaceAdd
+>@_PyNumber_InPlaceFloorDivide
+>@_PyNumber_InPlaceMultiply
+>@_PyNumber_Index
+>@_PyNumber_Long
+>@_PyNumber_Multiply
+>@_PyOS_snprintf
+>@_PyObject_Call
+>@_PyObject_CallFinalizerFromDealloc
+>@_PyObject_ClearWeakRefs
+>@_PyObject_Format
+>@_PyObject_Free
+>@_PyObject_GC_Del
+>@_PyObject_GC_IsFinalized
+>@_PyObject_GC_Track
+>@_PyObject_GC_UnTrack
+>@_PyObject_GetAttr
+>@_PyObject_GetAttrString
+>@_PyObject_GetBuffer
+>@_PyObject_GetItem
+>@_PyObject_GetIter
+>@_PyObject_Hash
+>@_PyObject_IsInstance
+>@_PyObject_IsSubclass
+>@_PyObject_IsTrue
+>@_PyObject_Malloc
+>@_PyObject_Not
+>@_PyObject_Repr
+>@_PyObject_RichCompare
+>@_PyObject_RichCompareBool
+>@_PyObject_SetAttr
+>@_PyObject_SetAttrString
+>@_PyObject_SetItem
+>@_PyObject_Size
+>@_PyObject_VectorcallDict
+>@_PySequence_Contains
+>@_PySequence_Tuple
+>@_PyThreadState_Get
+>@_PyTraceBack_Here
+>@_PyTuple_GetItem
+>@_PyTuple_GetSlice
+>@_PyTuple_New
+>@_PyTuple_Pack
+>@_PyType_IsSubtype
+>@_PyType_Modified
+>@_PyType_Ready
+>@_PyUnicode_AsUTF8
+>@_PyUnicode_Compare
+	>@_PyUnicode_Concat
+	>@_PyUnicode_Decode
+	>@_PyUnicode_Format
+	>@_PyUnicode_FromFormat
+	>@_PyUnicode_FromOrdinal
+	>@_PyUnicode_FromString
+	>@_PyUnicode_FromStringAndSize
+	>@_PyUnicode_InternFromString
+	>@_PyUnicode_Join
+	>@_PyUnicode_New
+	>@_PyUnicode_Resize
+	>@_PyVectorcall_Function
+	>@_Py_EnterRecursiveCall
+	>@_Py_LeaveRecursiveCall
+	>@__PyDict_GetItem_KnownHash
+	>@__PyDict_SetItem_KnownHash
+>@__PyObject_GC_New
+>@__PyObject_GenericGetAttrWithDict
+>@__PyObject_GetDictPtr
+>@__PyThreadState_UncheckedGet
+>@__PyType_Lookup
+>@__PyUnicode_FastCopyCharacters
+>@__PyUnicode_Ready
+>@__Py_Dealloc
+@___stack_chk_fail
+@_free
+@_malloc
+@_memcmp
+@_memcpy
+@_memset
+@_strrchr
+_PyInit_bit_generator
+_PyInit_bit_generator
+_PyBaseObject_Type
+_PyBuffer_Release
+_PyBytes_FromStringAndSize
+_PyCFunction_Type
+_PyCMethod_New
+_PyCapsule_GetName
+_PyCapsule_GetPointer
+_PyCapsule_IsValid
+_PyCapsule_New
+_PyCapsule_Type
+_PyCode_NewEmpty
+_PyCode_NewWithPosOnlyArgs
+_PyDict_DelItem
+_PyDict_GetItemString
+_PyDict_GetItemWithError
+_PyDict_New
+_PyDict_Next
+_PyDict_SetItem
+_PyDict_SetItemString
+_PyDict_Size
+_PyDict_Type
+_PyErr_Clear
+_PyErr_ExceptionMatches
+_PyErr_Format
+_PyErr_GivenExceptionMatches
+_PyErr_NoMemory
+_PyErr_NormalizeException
+_PyErr_Occurred
+_PyErr_SetObject
+_PyErr_SetString
+_PyErr_WarnEx
+_PyErr_WarnFormat
+_PyExc_AttributeError
+_PyExc_DeprecationWarning
+_PyExc_Exception
+_PyExc_ImportError
+_PyExc_IndexError
+_PyExc_KeyError
+_PyExc_NameError
+_PyExc_NotImplementedError
+_PyExc_OverflowError
+_PyExc_RuntimeError
+_PyExc_RuntimeWarning
+_PyExc_StopIteration
+_PyExc_SystemError
+_PyExc_TypeError
+_PyExc_ValueError
+_PyException_GetTraceback
+_PyException_SetTraceback
+_PyFloat_FromDouble
+_PyFloat_Type
+_PyFrame_New
+_PyGC_Disable
+_PyGC_Enable
+_PyImport_AddModule
+_PyImport_GetModule
+_PyImport_GetModuleDict
+_PyImport_ImportModule
+_PyImport_ImportModuleLevelObject
+_PyInterpreterState_GetID
+_PyList_Append
+_PyList_AsTuple
+_PyList_New
+_PyList_SetSlice
+_PyList_Type
+_PyLong_AsLong
+_PyLong_AsSsize_t
+_PyLong_AsUnsignedLong
+_PyLong_FromLong
+_PyLong_FromLongLong
+_PyLong_FromSsize_t
+_PyLong_FromString
+_PyLong_Type
+_PyMem_Free
+_PyMem_Malloc
+_PyMem_Realloc
+_PyMethod_New
+_PyMethod_Type
+_PyModuleDef_Init
+_PyModule_GetDict
+_PyModule_GetName
+_PyModule_NewObject
+_PyNumber_Add
+_PyNumber_And
+_PyNumber_InPlaceAdd
+_PyNumber_InPlaceFloorDivide
+_PyNumber_InPlaceMultiply
+_PyNumber_Index
+_PyNumber_Long
+_PyNumber_Multiply
+_PyOS_snprintf
+_PyObject_Call
+_PyObject_CallFinalizerFromDealloc
+_PyObject_ClearWeakRefs
+_PyObject_Format
+_PyObject_Free
+_PyObject_GC_Del
+_PyObject_GC_IsFinalized
+_PyObject_GC_Track
+_PyObject_GC_UnTrack
+_PyObject_GenericGetAttr
+_PyObject_GetAttr
+_PyObject_GetAttrString
+_PyObject_GetBuffer
+_PyObject_GetItem
+_PyObject_GetIter
+_PyObject_Hash
+_PyObject_IsInstance
+_PyObject_IsSubclass
+_PyObject_IsTrue
+_PyObject_Malloc
+_PyObject_Not
+_PyObject_Repr
+_PyObject_RichCompare
+_PyObject_RichCompareBool
+_PyObject_SetAttr
+_PyObject_SetAttrString
+_PyObject_SetItem
+_PyObject_Size
+_PyObject_VectorcallDict
+_PySequence_Contains
+_PySequence_Tuple
+_PyThreadState_Get
+_PyTraceBack_Here
+_PyTuple_GetItem
+_PyTuple_GetSlice
+_PyTuple_New
+_PyTuple_Pack
+_PyTuple_Type
+_PyType_IsSubtype
+_PyType_Modified
+_PyType_Ready
+_PyType_Type
+_PyUnicode_AsUTF8
+_PyUnicode_Compare
+_PyUnicode_Concat
+_PyUnicode_Decode
+_PyUnicode_Format
+_PyUnicode_FromFormat
+_PyUnicode_FromOrdinal
+_PyUnicode_FromString
+_PyUnicode_FromStringAndSize
+_PyUnicode_InternFromString
+_PyUnicode_Join
+_PyUnicode_New
+_PyUnicode_Resize
+_PyUnicode_Type
+_PyVectorcall_Function
+_Py_EnterRecursiveCall
+_Py_LeaveRecursiveCall
+_Py_OptimizeFlag
+_Py_Version
+__PyDict_GetItem_KnownHash
+__PyDict_SetItem_KnownHash
+__PyObject_GC_New
+__PyObject_GenericGetAttrWithDict
+__PyObject_GetDictPtr
+__PyObject_NextNotImplemented
+__PyThreadState_UncheckedGet
+__PyType_Lookup
+__PyUnicode_FastCopyCharacters
+__PyUnicode_Ready
+__Py_Dealloc
+__Py_FalseStruct
+__Py_NoneStruct
+__Py_TrueStruct
+___stack_chk_fail
+___stack_chk_guard
+_malloc
+_memcmp
+_memcpy
+_memset
+_strrchr
+dyld_stub_binder
+___pyx_pymod_create
+___pyx_pymod_exec_bit_generator
+___Pyx_InitCachedConstants
+___Pyx_modinit_type_init_code
+___Pyx_modinit_type_import_code
+___Pyx_modinit_variable_import_code
+___Pyx_modinit_function_import_code
+___Pyx_ImportDottedModule
+___Pyx_Import
+___Pyx_ImportFrom
+___pyx_f_5numpy_import_array
+___Pyx_GetBuiltinName
+___Pyx__GetModuleGlobalName
+___Pyx_PyObject_Call
+___Pyx_PEP560_update_bases
+___Pyx_CalculateMetaclass
+___Pyx_Py3MetaclassPrepare
+___Pyx_CyFunction_New
+___Pyx_CyFunction_InitDefaults
+___pyx_pf_5numpy_6random_13bit_generator_8__defaults__
+___Pyx_PyObject_FastCallDict
+___Pyx_Py3ClassCreate
+___Pyx__GetNameInClass
+___Pyx_AddTraceback
+___Pyx_CyFunction_dealloc
+___Pyx_CyFunction_repr
+___Pyx_CyFunction_CallAsMethod
+___Pyx_CyFunction_traverse
+___Pyx_CyFunction_clear
+___Pyx_PyMethod_New
+___Pyx_CyFunction_CallMethod
+___Pyx_PyVectorcall_FastCallDict_kw
+___Pyx_CyFunction_reduce
+___Pyx_CyFunction_get_doc
+___Pyx_CyFunction_set_doc
+___Pyx_CyFunction_get_name
+___Pyx_CyFunction_set_name
+___Pyx_CyFunction_get_qualname
+___Pyx_CyFunction_set_qualname
+___Pyx_CyFunction_get_dict
+___Pyx_CyFunction_set_dict
+___Pyx_CyFunction_get_globals
+___Pyx_CyFunction_get_closure
+___Pyx_CyFunction_get_code
+___Pyx_CyFunction_get_defaults
+___Pyx_CyFunction_set_defaults
+___Pyx_CyFunction_get_kwdefaults
+___Pyx_CyFunction_set_kwdefaults
+___Pyx_CyFunction_get_annotations
+___Pyx_CyFunction_set_annotations
+___Pyx_CyFunction_get_is_coroutine
+___Pyx_CyFunction_init_defaults
+___Pyx_PyType_Ready
+___pyx_f_5numpy_6random_13bit_generator_12SeedSequence_mix_entropy
+___pyx_f_5numpy_6random_13bit_generator_12SeedSequence_get_assembled_entropy
+___Pyx_setup_reduce
+___pyx_tp_dealloc_5numpy_6random_13bit_generator_BitGenerator
+___pyx_tp_traverse_5numpy_6random_13bit_generator_BitGenerator
+___pyx_tp_clear_5numpy_6random_13bit_generator_BitGenerator
+___pyx_pw_5numpy_6random_13bit_generator_12BitGenerator_1__init__
+___pyx_tp_new_5numpy_6random_13bit_generator_BitGenerator
+___pyx_pw_5numpy_6random_13bit_generator_12BitGenerator_3__getstate__
+___pyx_pw_5numpy_6random_13bit_generator_12BitGenerator_5__setstate__
+___pyx_pw_5numpy_6random_13bit_generator_12BitGenerator_7__reduce__
+___pyx_pw_5numpy_6random_13bit_generator_12BitGenerator_9spawn
+___pyx_pw_5numpy_6random_13bit_generator_12BitGenerator_11random_raw
+___pyx_pw_5numpy_6random_13bit_generator_12BitGenerator_13_benchmark
+___Pyx_CheckKeywordStrings
+___Pyx_GetKwValue_FASTCALL
+___Pyx_ParseOptionalKeywords
+___Pyx_PyInt_As_int
+___Pyx_PyNumber_IntOrLong
+___Pyx_PyNumber_IntOrLongWrongResultType
+___Pyx_Raise
+___Pyx_PyErr_GivenExceptionMatches
+___Pyx_inner_PyErr_GivenExceptionMatches2
+___Pyx_PyErr_GivenExceptionMatchesTuple
+___Pyx_IsSubtype
+___pyx_getprop_5numpy_6random_13bit_generator_12BitGenerator_state
+___pyx_setprop_5numpy_6random_13bit_generator_12BitGenerator_state
+___pyx_getprop_5numpy_6random_13bit_generator_12BitGenerator_seed_seq
+___pyx_getprop_5numpy_6random_13bit_generator_12BitGenerator_ctypes
+___pyx_getprop_5numpy_6random_13bit_generator_12BitGenerator_cffi
+___pyx_getprop_5numpy_6random_13bit_generator_12BitGenerator__seed_seq
+___pyx_getprop_5numpy_6random_13bit_generator_12BitGenerator_lock
+___pyx_getprop_5numpy_6random_13bit_generator_12BitGenerator__ctypes
+___pyx_getprop_5numpy_6random_13bit_generator_12BitGenerator__cffi
+___pyx_getprop_5numpy_6random_13bit_generator_12BitGenerator_capsule
+___Pyx_PyDict_GetItemStr
+___Pyx__GetBufferAndValidate
+___Pyx_BufFmt_CheckString
+___Pyx_BufFmt_RaiseExpected
+___Pyx_BufFmt_ProcessTypeChunk
+___Pyx_BufFmt_DescribeTypeChar
+___pyx_tp_dealloc_5numpy_6random_13bit_generator_SeedSequence
+___pyx_pw_5numpy_6random_13bit_generator_12SeedSequence_3__repr__
+___pyx_tp_traverse_5numpy_6random_13bit_generator_SeedSequence
+___pyx_tp_clear_5numpy_6random_13bit_generator_SeedSequence
+___pyx_pw_5numpy_6random_13bit_generator_12SeedSequence_1__init__
+___pyx_tp_new_5numpy_6random_13bit_generator_SeedSequence
+___Pyx_PyUnicode_Join
+___pyx_specialmethod___pyx_pw_5numpy_6random_13bit_generator_12SeedSequence_3__repr__
+___pyx_pw_5numpy_6random_13bit_generator_12SeedSequence_5generate_state
+___pyx_pw_5numpy_6random_13bit_generator_12SeedSequence_7spawn
+___pyx_pw_5numpy_6random_13bit_generator_12SeedSequence_9__reduce_cython__
+___pyx_pw_5numpy_6random_13bit_generator_12SeedSequence_11__setstate_cython__
+___Pyx_PyInt_As_uint32_t
+___Pyx_PyIter_Next2Default
+___Pyx_PyInt_As_long
+___Pyx_PyObject_GetAttrStrNoError
+___Pyx_GetAttr3Default
+___Pyx_PyObject_GetAttrStr_ClearAttributeError
+___Pyx_PyErr_ExceptionMatchesInState
+___Pyx_PyErr_ExceptionMatchesTuple
+___pyx_f_5numpy_6random_13bit_generator___pyx_unpickle_SeedSequence__set_state
+___Pyx_GetItemInt_Generic
+___pyx_getprop_5numpy_6random_13bit_generator_12SeedSequence_state
+___pyx_getprop_5numpy_6random_13bit_generator_12SeedSequence_entropy
+___pyx_getprop_5numpy_6random_13bit_generator_12SeedSequence_spawn_key
+___pyx_getprop_5numpy_6random_13bit_generator_12SeedSequence_pool_size
+___pyx_getprop_5numpy_6random_13bit_generator_12SeedSequence_pool
+___pyx_getprop_5numpy_6random_13bit_generator_12SeedSequence_n_children_spawned
+___Pyx_setup_reduce_is_named
+___pyx_tp_dealloc_5numpy_6random_13bit_generator_SeedlessSequence
+___pyx_tp_new_5numpy_6random_13bit_generator_SeedlessSequence
+___pyx_tp_dealloc_5numpy_6random_13bit_generator_SeedlessSeedSequence
+___pyx_tp_new_5numpy_6random_13bit_generator_SeedlessSeedSequence
+___pyx_pw_5numpy_6random_13bit_generator_20SeedlessSeedSequence_1generate_state
+___pyx_pw_5numpy_6random_13bit_generator_20SeedlessSeedSequence_3spawn
+___pyx_pw_5numpy_6random_13bit_generator_20SeedlessSeedSequence_5__reduce_cython__
+___pyx_pw_5numpy_6random_13bit_generator_20SeedlessSeedSequence_7__setstate_cython__
+___pyx_f_5numpy_6random_13bit_generator___pyx_unpickle_SeedlessSeedSequence__set_state
+___Pyx_ImportType_3_0_4
+___Pyx_ImportVoidPtr_3_0_4
+___Pyx_ImportFunction_3_0_4
+___Pyx__GetException
+___Pyx__ExceptionReset
+___pyx_pw_5numpy_6random_13bit_generator_1_int_to_uint32_array
+___Pyx_PyObject_IsTrueAndDecref
+___pyx_pw_5numpy_6random_13bit_generator_3_coerce_to_uint32_array
+___Pyx_CyFunction_Vectorcall_NOARGS
+___Pyx_CyFunction_Vectorcall_O
+___Pyx_CyFunction_Vectorcall_FASTCALL_KEYWORDS_METHOD
+___Pyx_CyFunction_Vectorcall_FASTCALL_KEYWORDS
+___pyx_pw_5numpy_6random_13bit_generator_13ISeedSequence_1generate_state
+___pyx_pw_5numpy_6random_13bit_generator_22ISpawnableSeedSequence_1spawn
+___pyx_pw_5numpy_6random_13bit_generator_5__pyx_unpickle_SeedlessSeedSequence
+___pyx_pw_5numpy_6random_13bit_generator_7__pyx_unpickle_SeedSequence
+___pyx_k_BitGenerator_base_class_and_See
+___pyx_k_0_9
+___pyx_k_0x
+___pyx_k_ABC
+___pyx_k_Abstract_base_class_for_seed_se
+___pyx_k_Abstract_base_class_for_seed_se_2
+___pyx_k_AssertionError
+___pyx_k_BitGenerator_is_a_base_class_and
+___pyx_k_Coerce_an_input_to_a_uint32_arr
+___pyx_k_DECIMAL_RE
+___pyx_k_ISeedSequence
+___pyx_k_ISeedSequence_generate_state
+___pyx_k_ISpawnableSeedSequence
+___pyx_k_ISpawnableSeedSequence_spawn
+___pyx_k_ImportError
+___pyx_k_Incompatible_checksums_0x_x_vs_0
+___pyx_k_Incompatible_checksums_0x_x_vs_0_2
+___pyx_k_Lock
+___pyx_k_NotImplementedError
+___pyx_k_Not_implemented_in_base_BitGener
+___pyx_k_PickleError
+___pyx_k_SeedSequence
+___pyx_k_SeedSequence_expects_int_or_sequ
+___pyx_k_SeedlessSeedSequence
+___pyx_k_SeedlessSequence
+___pyx_k_The_size_of_the_entropy_pool_sho
+___pyx_k_The_underlying_SeedSequence_does
+___pyx_k_TypeError
+___pyx_k_Users_rkm_beeware_mobile_forge
+___pyx_k_ValueError
+___pyx_k__10
+___pyx_k__11
+___pyx_k__12
+___pyx_k__17
+___pyx_k__22
+___pyx_k__35
+___pyx_k__9
+___pyx_k_abc
+___pyx_k_abstractmethod
+___pyx_k_all
+___pyx_k_arr
+___pyx_k_array
+___pyx_k_astype
+___pyx_k_asyncio_coroutines
+___pyx_k_base
+___pyx_k_bit_generator_ctor
+___pyx_k_cline_in_traceback
+___pyx_k_cnt
+___pyx_k_coerce_to_uint32_array_line_81
+___pyx_k_compile
+___pyx_k_concatenate
+___pyx_k_copy
+___pyx_k_cycle
+___pyx_k_disable
+___pyx_k_enable
+___pyx_k_entropy_2
+___pyx_k_errstate
+___pyx_k_expected_non_negative_integer
+___pyx_k_format
+___pyx_k_gc
+___pyx_k_ignore
+___pyx_k_import
+___pyx_k_init_subclass
+___pyx_k_initializing
+___pyx_k_isenabled
+___pyx_k_itertools
+___pyx_k_main
+___pyx_k_match
+___pyx_k_metaclass
+___pyx_k_method
+___pyx_k_mro_entries
+___pyx_k_n
+___pyx_k_n_children
+___pyx_k_n_children_spawned_2
+___pyx_k_n_words
+___pyx_k_new
+___pyx_k_np
+___pyx_k_numpy_core_multiarray_failed_to
+___pyx_k_numpy_core_umath_failed_to_impor
+___pyx_k_only_support_uint32_or_uint64
+___pyx_k_output
+___pyx_k_over
+___pyx_k_pickle
+___pyx_k_pickle_2
+___pyx_k_pool_size_2
+___pyx_k_prepare
+___pyx_k_pyx_PickleError
+___pyx_k_pyx_checksum
+___pyx_k_pyx_result
+___pyx_k_pyx_state
+___pyx_k_pyx_type
+___pyx_k_pyx_vtable
+___pyx_k_randbits
+___pyx_k_range
+___pyx_k_re
+___pyx_k_reduce_ex
+___pyx_k_register
+___pyx_k_secrets
+___pyx_k_seed
+___pyx_k_seed_must_be_integer
+___pyx_k_seedless_SeedSequences_cannot_ge
+___pyx_k_self
+___pyx_k_set_name
+___pyx_k_size
+___pyx_k_spawn_key_2
+___pyx_k_spec
+___pyx_k_startswith
+___pyx_k_subseqs
+___pyx_k_super
+___pyx_k_sys
+___pyx_k_test
+___pyx_k_threading
+___pyx_k_u4
+___pyx_k_u8
+___pyx_k_uint32
+___pyx_k_uint64
+___pyx_k_unrecognized_seed_string
+___pyx_k_update
+___pyx_k_v
+___pyx_k_view
+___pyx_k_x
+___pyx_k_zeros
+___pyx_doc_5numpy_6random_13bit_generator_12BitGenerator_8spawn
+___pyx_doc_5numpy_6random_13bit_generator_12BitGenerator_10random_raw
+___pyx_doc_5numpy_6random_13bit_generator_12BitGenerator_12_benchmark
+_DIGIT_PAIRS_10
+___pyx_doc_5numpy_6random_13bit_generator_12SeedSequence_4generate_state
+___pyx_doc_5numpy_6random_13bit_generator_12SeedSequence_6spawn
+___pyx_doc_5numpy_6random_13bit_generator_2_coerce_to_uint32_array
+___pyx_doc_5numpy_6random_13bit_generator_13ISeedSequence_generate_state
+___pyx_doc_5numpy_6random_13bit_generator_22ISpawnableSeedSequence_spawn
+__dyld_private
+___pyx_moduledef
+___pyx_moduledef_slots
+___Pyx_check_single_interpreter.main_interpreter_id
+___pyx_CyFunction_methods
+___pyx_CyFunction_members
+___pyx_CyFunction_getsets
+___pyx_methods_5numpy_6random_13bit_generator_BitGenerator
+___pyx_getsets_5numpy_6random_13bit_generator_BitGenerator
+___pyx_methods_5numpy_6random_13bit_generator_SeedSequence
+___pyx_getsets_5numpy_6random_13bit_generator_SeedSequence
+___pyx_methods_5numpy_6random_13bit_generator_SeedlessSeedSequence
+__MergedGlobals
+___pyx_module_is_main_numpy__random__bit_generator
+___pyx_methods
+__MergedGlobals.425
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/random/bit_generator.cpython-311-iphoneos.dylib.p/numpy/random/
+bit_generator.pyx.c
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/random/bit_generator.cpython-311-iphoneos.dylib.p/meson-generated_numpy_random_bit_generator.pyx.c.o
+___pyx_pymod_create
+com.aojoy.ascript.ios.numpy.random.bit-generator
+WJ34MKGGVD
+R*~+|}=
+>k)`W9k
+0com.aojoy.ascript.ios.numpy.random.bit-generator
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.numpy.random.bit-generator
+WJ34MKGGVD
+BEN=Z30
+<CkjWP
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+$s_4H2
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		M/RkqAauatxDFG71SGGrYfjJSEg=
+		</data>
+		<data>
+		5UfWC/NhpdXtgLgUf+YGyE+KHwQ=
+		</data>
+	</array>
+</dict>
+</plist>

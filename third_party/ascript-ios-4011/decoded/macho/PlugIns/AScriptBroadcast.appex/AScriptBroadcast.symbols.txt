@@ -1,0 +1,374 @@
+0000000100005b50 t -[SampleHandler .cxx_destruct]
+0000000100005470 t -[SampleHandler broadcastFinished]
+0000000100005448 t -[SampleHandler broadcastPaused]
+000000010000545c t -[SampleHandler broadcastResumed]
+0000000100004000 t -[SampleHandler broadcastStartedWithSetupInfo:]
+0000000100005990 t -[SampleHandler ciContext]
+0000000100004e00 t -[SampleHandler encodeCurrentFrame]
+0000000100004fb4 t -[SampleHandler findMainAppPort]
+0000000100004578 t -[SampleHandler handleConnection:]
+0000000100005b10 t -[SampleHandler lastNotifiedOrientation]
+0000000100005a50 t -[SampleHandler lastProbeTime]
+0000000100005af0 t -[SampleHandler latestOrientation]
+0000000100005ad0 t -[SampleHandler latestPixelBuffer]
+0000000100005a90 t -[SampleHandler listener]
+0000000100005a30 t -[SampleHandler mainAppPort]
+0000000100005ab0 t -[SampleHandler myPort]
+0000000100005b30 t -[SampleHandler nextapOrientationStamp]
+0000000100005898 t -[SampleHandler notifyOrientationChange:]
+0000000100005a70 t -[SampleHandler probing]
+00000001000055b8 t -[SampleHandler processSampleBuffer:withType:]
+0000000100005268 t -[SampleHandler registerToMainApp]
+0000000100004c60 t -[SampleHandler respondNotFound:]
+00000001000049a0 t -[SampleHandler respondWithFrame:]
+0000000100004af0 t -[SampleHandler respondWithPing:]
+0000000100004cd8 t -[SampleHandler sendData:connection:]
+00000001000059a0 t -[SampleHandler setCiContext:]
+0000000100005b20 t -[SampleHandler setLastNotifiedOrientation:]
+0000000100005a60 t -[SampleHandler setLastProbeTime:]
+0000000100005b00 t -[SampleHandler setLatestOrientation:]
+0000000100005ae0 t -[SampleHandler setLatestPixelBuffer:]
+0000000100005aa0 t -[SampleHandler setListener:]
+0000000100005a40 t -[SampleHandler setMainAppPort:]
+0000000100005ac0 t -[SampleHandler setMyPort:]
+0000000100005b40 t -[SampleHandler setNextapOrientationStamp:]
+0000000100005a80 t -[SampleHandler setProbing:]
+00000001000059f0 t -[SampleHandler setUrlSession:]
+000000010000412c t -[SampleHandler startExtServer]
+0000000100004144 t -[SampleHandler tryListenOnPort:]
+00000001000059e0 t -[SampleHandler urlSession]
+000000010000aeec s GCC_except_table10
+000000010000aea8 s GCC_except_table2
+000000010000aed0 s GCC_except_table9
+000000010001c2e0 b _BufferIOBuffer
+                 U _CACurrentMediaTime
+                 U _CFGetTypeID
+                 U _CFNumberGetTypeID
+                 U _CFNumberGetValue
+                 U _CGImageRelease
+                 U _CMGetAttachment
+                 U _CMSampleBufferGetImageBuffer
+                 U _CVPixelBufferRelease
+                 U _CVPixelBufferRetain
+0000000100018788 d _CurrentVNode
+000000010001e408 s _DynamicBufferIOBuffer
+0000000100018790 d _EndVNode
+000000010001e400 s _FreeHook
+                 U _NSExtensionMain
+                 U _NSLog
+                 U _OBJC_CLASS_$_CIContext
+                 U _OBJC_CLASS_$_CIImage
+                 U _OBJC_CLASS_$_NSMutableData
+                 U _OBJC_CLASS_$_NSString
+                 U _OBJC_CLASS_$_NSURL
+                 U _OBJC_CLASS_$_NSURLSession
+                 U _OBJC_CLASS_$_NSURLSessionConfiguration
+                 U _OBJC_CLASS_$_RPBroadcastSampleHandler
+0000000100011020 S _OBJC_CLASS_$_SampleHandler
+                 U _OBJC_CLASS_$_UIImage
+0000000100010fc8 s _OBJC_IVAR_$_SampleHandler._ciContext
+0000000100010fe4 s _OBJC_IVAR_$_SampleHandler._lastNotifiedOrientation
+0000000100010fd4 s _OBJC_IVAR_$_SampleHandler._lastProbeTime
+0000000100010fe0 s _OBJC_IVAR_$_SampleHandler._latestOrientation
+0000000100010fdc s _OBJC_IVAR_$_SampleHandler._latestPixelBuffer
+0000000100010fec s _OBJC_IVAR_$_SampleHandler._listener
+0000000100010fcc s _OBJC_IVAR_$_SampleHandler._mainAppPort
+0000000100010fd0 s _OBJC_IVAR_$_SampleHandler._myPort
+0000000100010ff0 s _OBJC_IVAR_$_SampleHandler._nextapOrientationStamp
+0000000100010fd8 s _OBJC_IVAR_$_SampleHandler._probing
+0000000100010fe8 s _OBJC_IVAR_$_SampleHandler._urlSession
+                 U _OBJC_METACLASS_$_NSObject
+                 U _OBJC_METACLASS_$_RPBroadcastSampleHandler
+0000000100010ff8 S _OBJC_METACLASS_$_SampleHandler
+000000010001c000 b _ProfileDumped
+                 U _RPVideoSampleOrientationKey
+000000010001c008 b _RTRecord
+0000000100018748 d _TheVPDataReader
+                 U _UIImageJPEGRepresentation
+000000010001e410 s _VPBufferSize
+0000000100018740 d _VPMaxNumValsPerSite
+000000010001e418 s _VPMergeHook
+                 U __Block_object_assign
+                 U __Block_object_dispose
+0000000100009ab4 t __GLOBAL__sub_I_InstrProfilingRuntime.cpp
+000000010001c030 b __MergedGlobals
+000000010001c040 b __MergedGlobals
+000000010001c1f8 b __MergedGlobals
+000000010001e2e0 b __MergedGlobals
+                 U __NSConcreteGlobalBlock
+                 U __NSConcreteStackBlock
+0000000100010810 s __OBJC_$_INSTANCE_METHODS_SampleHandler
+0000000100010bc0 s __OBJC_$_INSTANCE_VARIABLES_SampleHandler
+0000000100010d28 s __OBJC_$_PROP_LIST_SampleHandler
+0000000100010de0 s __OBJC_CLASS_RO_$_SampleHandler
+00000001000107c8 s __OBJC_METACLASS_RO_$_SampleHandler
+                 U __Unwind_Resume
+0000000100005128 t ___32-[SampleHandler findMainAppPort]_block_invoke
+0000000100004390 t ___33-[SampleHandler tryListenOnPort:]_block_invoke
+000000010000450c t ___33-[SampleHandler tryListenOnPort:]_block_invoke.14
+00000001000046a0 t ___34-[SampleHandler handleConnection:]_block_invoke
+00000001000048ac t ___34-[SampleHandler handleConnection:]_block_invoke.16
+00000001000053b4 t ___34-[SampleHandler registerToMainApp]_block_invoke
+0000000100004dd8 t ___37-[SampleHandler sendData:connection:]_block_invoke
+000000010000597c t ___41-[SampleHandler notifyOrientationChange:]_block_invoke
+0000000100004894 t ___Block_byref_object_copy_
+00000001000048a4 t ___Block_byref_object_dispose_
+                 U ___CFConstantStringClassReference
+0000000100010458 s ___block_descriptor_32_e46_v32?0"NSData"8"NSURLResponse"16"NSError"24l
+0000000100010368 s ___block_descriptor_40_e8_32r_e47_B40?0"NSObject<OS_dispatch_data>"8Q16r^v24Q32l
+00000001000103c8 s ___block_descriptor_40_e8_32s_e31_v16?0"NSObject<OS_nw_error>"8l
+0000000100010428 s ___block_descriptor_40_e8_32s_e46_v32?0"NSData"8"NSURLResponse"16"NSError"24l
+0000000100010338 s ___block_descriptor_40_e8_32w_e36_v16?0"NSObject<OS_nw_connection>"8l
+0000000100010398 s ___block_descriptor_48_e8_32s40w_e101_v36?0"NSObject<OS_dispatch_data>"8"NSObject<OS_nw_content_context>"16B24"NSObject<OS_nw_error>"28l
+00000001000103f8 s ___block_descriptor_48_e8_32s_e46_v32?0"NSData"8"NSURLResponse"16"NSError"24l
+0000000100010308 s ___block_descriptor_56_e8_32s40w_e34_v20?0i8"NSObject<OS_nw_error>"12l
+0000000100010478 s ___block_literal_global
+0000000100004984 t ___copy_helper_block_e8_32r
+0000000100004df0 t ___copy_helper_block_e8_32s
+00000001000044b4 t ___copy_helper_block_e8_32s40w
+0000000100004564 t ___copy_helper_block_e8_32w
+00000001000207c0 s ___covrec_239C9CDD818F0524u
+0000000100020798 s ___covrec_24BAFB946E672F64u
+00000001000200e8 s ___covrec_27766B10020291A6u
+0000000100020158 s ___covrec_27B92AF56D26703Au
+00000001000205a0 s ___covrec_3EDEE39E0D1E7FA0u
+0000000100020438 s ___covrec_44D9E66E850424A4u
+0000000100020040 s ___covrec_5E4985F64DFAC109u
+0000000100020620 s ___covrec_6F34E68138B78308u
+0000000100020318 s ___covrec_794CC2B4F2D326D6u
+00000001000206b0 s ___covrec_872C27BDA48715B9u
+0000000100020a48 s ___covrec_8C9D3ADF83C548E8u
+0000000100020180 s ___covrec_9177E146DCC217A6u
+0000000100020460 s ___covrec_A722CFF9510CFF85u
+00000001000203d0 s ___covrec_ABD3A60B843186DFu
+0000000100020378 s ___covrec_C55257B3404EBF96u
+0000000100020000 s ___covrec_CBAD48BD7E373D8Cu
+00000001000202c0 s ___covrec_CCD8C2BDED0D4498u
+00000001000209f0 s ___covrec_D5CD46B2D5D0EF0Eu
+00000001000203f8 s ___covrec_E178E756C4EABE5Cu
+0000000100020068 s ___covrec_E3F1C7465BE688A5u
+0000000100020770 s ___covrec_EBF486B799EAAD04u
+00000001000201c0 s ___covrec_ECEAFBA72AC0BF7Au
+0000000100020850 s ___covrec_EF8182A805AB4DA5u
+0000000100020720 s ___covrec_F717CEE4E668C90Cu
+0000000100004994 t ___destroy_helper_block_e8_32r
+0000000100004df8 t ___destroy_helper_block_e8_32s
+00000001000044e4 t ___destroy_helper_block_e8_32s40w
+0000000100004570 t ___destroy_helper_block_e8_32w
+                 U ___error
+0000000100009a4c t ___llvm_profile_begin_bitmap
+0000000100009a34 t ___llvm_profile_begin_counters
+0000000100009a04 t ___llvm_profile_begin_data
+0000000100009a1c t ___llvm_profile_begin_names
+0000000100009a94 t ___llvm_profile_begin_vnodes
+0000000100009a64 t ___llvm_profile_begin_vtables
+0000000100009a7c t ___llvm_profile_begin_vtabnames
+00000001000086a4 t ___llvm_profile_check_compatibility
+0000000100006838 t ___llvm_profile_counter_entry_size
+0000000100006550 t ___llvm_profile_disable_continuous_mode
+0000000100006540 t ___llvm_profile_enable_continuous_mode
+0000000100009a58 t ___llvm_profile_end_bitmap
+0000000100009a40 t ___llvm_profile_end_counters
+0000000100009a10 t ___llvm_profile_end_data
+0000000100009a28 t ___llvm_profile_end_names
+0000000100009aa0 t ___llvm_profile_end_vnodes
+0000000100009a70 t ___llvm_profile_end_vtables
+0000000100009a88 t ___llvm_profile_end_vtabnames
+0000000100018778 d ___llvm_profile_filename
+00000001000068a4 t ___llvm_profile_get_counters_size
+0000000100006808 t ___llvm_profile_get_data_size
+0000000100005b90 t ___llvm_profile_get_magic
+0000000100006830 t ___llvm_profile_get_name_size
+0000000100006830 t ___llvm_profile_get_num_bitmap_bytes
+0000000100006858 t ___llvm_profile_get_num_counters
+00000001000067f8 t ___llvm_profile_get_num_data
+0000000100005ba4 t ___llvm_profile_get_num_padding_bytes
+0000000100006818 t ___llvm_profile_get_num_vtable
+0000000100006900 t ___llvm_profile_get_padding_sizes_for_counters
+0000000100006568 t ___llvm_profile_get_size_for_buffer
+0000000100006630 t ___llvm_profile_get_size_for_buffer_internal
+0000000100005bb0 t ___llvm_profile_get_version
+0000000100006830 t ___llvm_profile_get_vtable_section_size
+00000001000076c8 t ___llvm_profile_initialize
+0000000100005db4 t ___llvm_profile_instrument_target_value
+0000000100006524 t ___llvm_profile_is_continuous_mode_enabled
+0000000100008878 t ___llvm_profile_merge_from_buffer
+0000000100018780 d ___llvm_profile_raw_version
+0000000100009ad0 t ___llvm_profile_recursive_mkdir
+000000010001c1f0 b ___llvm_profile_register_write_file_atexit.HasBeenRegistered
+000000010001e414 s ___llvm_profile_runtime
+000000010000655c t ___llvm_profile_set_page_size
+0000000100007784 t ___llvm_profile_write_file
+0000000100009aac t ___llvm_write_binary_ids
+                 U ___objc_personality_v0
+                 U ___stack_chk_fail
+                 U ___stack_chk_guard
+                 U ___stderrp
+00000001000187a0 d __dyld_private
+0000000100000000 T __mh_execute_header
+                 U __nw_content_context_default_stream
+                 U __nw_parameters_configure_protocol_default_configuration
+                 U __nw_parameters_configure_protocol_disable
+                 U __objc_empty_cache
+                 U _atexit
+                 U _atoi
+00000001000080e4 t _binaryIdsStringWriter
+                 U _bzero
+                 U _calloc
+0000000100009300 t _createHeader
+0000000100008538 t _createProfileDir
+                 U _dispatch_data_apply
+                 U _dispatch_data_create
+                 U _dispatch_get_global_queue
+                 U _exit
+00000001000085c0 t _exitSignalHandler
+                 U _fclose
+                 U _fcntl
+                 U _fdopen
+                 U _feof
+                 U _fflush
+0000000100007fa8 t _fileWriter
+                 U _fileno
+                 U _fopen
+                 U _fprintf
+                 U _fread
+                 U _free
+                 U _fseek
+                 U _ftell
+                 U _ftruncate
+                 U _fwrite
+0000000100006d70 t _getCurFilename
+0000000100006a70 t _getCurFilenameLength
+0000000100005d44 t _getFirstValueProfRecord
+0000000100006390 t _getNextNValueData
+000000010000629c t _getNumValueDataForSiteWrapper
+00000001000063dc t _getNumValueDataRT
+00000001000063cc t _getNumValueSitesRT
+0000000100007c34 t _getProfileFileSizeForMerging
+00000001000062b0 t _getValueProfDataSizeWrapper
+0000000100005bc8 t _getValueProfRecordHeaderSize
+0000000100005be8 t _getValueProfRecordNext
+0000000100005bd4 t _getValueProfRecordValueData
+                 U _getenv
+                 U _getpagesize
+                 U _getpid
+0000000100006a60 t _initBufferWriter
+0000000100008288 t _initializeProfileForContinuousMode
+000000010000608c t _initializeValueProfRuntimeRecord
+000000010000a0b8 t _lprofAtExit
+0000000100008db0 t _lprofBufferIOWrite
+0000000100008d40 t _lprofBufferWriter
+0000000100018798 d _lprofDirMode
+000000010000a054 t _lprofFindFirstDirSeparator
+0000000100009da8 t _lprofGetFileContentBuffer
+0000000100009b2c t _lprofGetHostName
+00000001000085d0 t _lprofGetLoadModuleSignature
+0000000100006080 t _lprofGetVPDataReader
+000000010000a05c t _lprofInstallSignalHandler
+0000000100009bac t _lprofLockFileHandle
+0000000100008c4c t _lprofMergeValueProfData
+0000000100009cd4 t _lprofOpenFileEx
+0000000100005bbc t _lprofProfileDumped
+0000000100009fb0 t _lprofReleaseBuffer
+000000010000a0b4 t _lprofRestoreSigKill
+0000000100005d4c t _lprofSetupValueProfiler
+0000000100009aac t _lprofSuspendSigKill
+0000000100009c40 t _lprofUnlockFileHandle
+0000000100008ee4 t _lprofWriteData
+0000000100008fcc t _lprofWriteDataImpl
+                 U _malloc
+                 U _memcpy
+                 U _mkdir
+                 U _mmap
+0000000100007d48 t _mmapForContinuousMode
+                 U _munmap
+                 U _nw_connection_cancel
+                 U _nw_connection_receive
+                 U _nw_connection_send
+                 U _nw_connection_set_queue
+                 U _nw_connection_start
+                 U _nw_endpoint_create_host
+                 U _nw_listener_cancel
+                 U _nw_listener_create
+                 U _nw_listener_set_new_connection_handler
+                 U _nw_listener_set_queue
+                 U _nw_listener_set_state_changed_handler
+                 U _nw_listener_start
+                 U _nw_parameters_create_secure_tcp
+                 U _nw_parameters_set_local_endpoint
+                 U _objc_alloc
+                 U _objc_autoreleasePoolPop
+                 U _objc_autoreleasePoolPush
+                 U _objc_autoreleaseReturnValue
+                 U _objc_copyWeak
+                 U _objc_destroyWeak
+                 U _objc_initWeak
+                 U _objc_loadWeakRetained
+                 U _objc_msgSend
+000000010000a8e0 s _objc_msgSend$URLWithString:
+000000010000a900 s _objc_msgSend$UTF8String
+000000010000a920 s _objc_msgSend$appendData:
+000000010000a940 s _objc_msgSend$bytes
+000000010000a960 s _objc_msgSend$containsString:
+000000010000a980 s _objc_msgSend$context
+000000010000a9a0 s _objc_msgSend$createCGImage:fromRect:
+000000010000a9c0 s _objc_msgSend$dataTaskWithURL:
+000000010000a9e0 s _objc_msgSend$dataTaskWithURL:completionHandler:
+000000010000aa00 s _objc_msgSend$dataUsingEncoding:
+000000010000aa20 s _objc_msgSend$dataWithData:
+000000010000aa40 s _objc_msgSend$encodeCurrentFrame
+000000010000aa60 s _objc_msgSend$ephemeralSessionConfiguration
+000000010000aa80 s _objc_msgSend$extent
+000000010000aaa0 s _objc_msgSend$findMainAppPort
+000000010000aac0 s _objc_msgSend$handleConnection:
+000000010000aae0 s _objc_msgSend$imageByApplyingOrientation:
+000000010000ab00 s _objc_msgSend$imageWithCGImage:
+000000010000ab20 s _objc_msgSend$imageWithCVPixelBuffer:
+000000010000ab40 s _objc_msgSend$initWithBytes:length:encoding:
+000000010000ab60 s _objc_msgSend$length
+000000010000ab80 s _objc_msgSend$localizedDescription
+000000010000aba0 s _objc_msgSend$mainAppPort
+000000010000abc0 s _objc_msgSend$myPort
+000000010000abe0 s _objc_msgSend$notifyOrientationChange:
+000000010000ac00 s _objc_msgSend$rangeOfString:
+000000010000ac20 s _objc_msgSend$registerToMainApp
+000000010000ac40 s _objc_msgSend$respondNotFound:
+000000010000ac60 s _objc_msgSend$respondWithFrame:
+000000010000ac80 s _objc_msgSend$respondWithPing:
+000000010000aca0 s _objc_msgSend$resume
+000000010000acc0 s _objc_msgSend$sendData:connection:
+000000010000ace0 s _objc_msgSend$sessionWithConfiguration:
+000000010000ad00 s _objc_msgSend$setListener:
+000000010000ad20 s _objc_msgSend$setMainAppPort:
+000000010000ad40 s _objc_msgSend$setMyPort:
+000000010000ad60 s _objc_msgSend$setProbing:
+000000010000ad80 s _objc_msgSend$setTimeoutIntervalForRequest:
+000000010000ada0 s _objc_msgSend$setTimeoutIntervalForResource:
+000000010000adc0 s _objc_msgSend$startExtServer
+000000010000ade0 s _objc_msgSend$statusCode
+000000010000ae00 s _objc_msgSend$stringWithFormat:
+000000010000ae20 s _objc_msgSend$substringToIndex:
+000000010000ae40 s _objc_msgSend$tryListenOnPort:
+                 U _objc_release
+                 U _objc_retain
+                 U _objc_retainAutorelease
+                 U _objc_retainAutoreleasedReturnValue
+                 U _objc_storeStrong
+                 U _open
+0000000100007124 t _parseAndSetFilename
+                 U _setenv
+                 U _sigaction
+                 U _snprintf
+                 U _strchr
+                 U _strcmp
+                 U _strdup
+                 U _strerror
+                 U _strlen
+                 U _strncpy
+00000001000081bc t _truncateCurrentFile
+                 U _uname
+0000000100007934 t _writeFile
+0000000100007c30 t _writeFileWithoutReturn
+0000000100009604 t _writeOneValueProfData
+00000001000094ac t _writeValueProfData
+                 U dyld_stub_binder

@@ -1,0 +1,525 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__const
+__TEXT
+__cstring
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__const
+__DATA
+__data
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.11/_bz2.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+Lii8k	
+)yjx			
+)ij8J 
+)ij8J 
+]8Jik8*	
+ij8)E@
+ij8)E@
+ijx)E@
+yjx)E@
+yjx*E@
+C\x)E@
+J1@9JaKJ
+_A9JaKJ
+_A9JaKJ
+BZ2Compressor(compresslevel=9, /)
+Create a compressor object for compressing data incrementally.
+  compresslevel
+    Compression level, as a number between 1 and 9.
+For one-shot compression, use the compress() function instead.
+compress($self, data, /)
+Provide data to the compressor object.
+Returns a chunk of compressed data if possible, or b'' otherwise.
+When you have finished providing data to the compressor, call the
+flush() method to finish the compression process.
+flush($self, /)
+Finish the compression process.
+Returns the compressed data left in internal buffers.
+The compressor object may not be used after this method is called.
+Unable to allocate output buffer.
+BZ2Decompressor()
+Create a decompressor object for decompressing data incrementally.
+For one-shot decompression, use the decompress() function instead.
+decompress($self, /, data, max_length=-1)
+Decompress *data*, returning uncompressed data as bytes.
+If *max_length* is nonnegative, returns at most *max_length* bytes of
+decompressed data. If this limit is reached and further output can be
+produced, *self.needs_input* will be set to ``False``. In this case, the next
+call to *decompress()* may provide *data* as b'' to obtain more of the output.
+If all of the input data was decompressed and returned (either because this
+was less than *max_length* bytes, or because *max_length* was negative),
+*self.needs_input* will be set to True.
+Attempting to decompress data after the end of stream is reached raises an
+EOFError.  Any data found after the end of the stream is ignored and saved in
+the unused_data attribute.
+True if the end-of-stream marker has been reached.
+Data found after the end of the compressed stream.
+True if more input is needed before more decompressed data can be produced.
+Y@_bz2
+_bz2.BZ2Compressor
+compress
+argument
+contiguous buffer
+Compressor has been flushed
+avail_out is non-zero in _BlocksOutputBuffer_Grow().
+libbzip2 was not compiled correctly
+Internal error - invalid parameters passed to libbzip2
+Invalid data stream
+Unknown I/O error
+Compressed file ended before the logical end-of-stream was detected
+Internal error - Invalid sequence of commands sent to libbzip2
+Unrecognized error from libbzip2: %d
+Repeated call to flush()
+BZ2Compressor
+compresslevel must be between 1 and 9
+Unable to allocate lock
+_bz2.BZ2Decompressor
+decompress
+max_length
+argument 'data'
+End of stream already reached
+BZ2Decompressor
+unused_data
+needs_input
+      %d work, %d block, ratio %5.2f
+    too repetitive; using fallback sorting algorithm
+        bucket sorting ...
+        depth %6d has 
+%6d unresolved strings
+        reconstructing block ...
+        main sort initialise ...
+        qsort [0x%x, 0x%x]   done %d   this %d
+        %d pointers, %d sorted, %d scanned
+    block %d: crc = 0x%08x, combined CRC = 0x%08x, size = %d
+    final combined CRC = 0x%08x
+      %d in block, %d after MTF & 1-2 coding, %d+2 syms in use
+      initial group %d, [%d .. %d], has %d syms (%4.1f%%)
+      pass %d: size is %d, grp uses are 
+      bytes: mapping %d, 
+selectors %d, 
+code lengths %d, 
+codes %d
+    [%d: huff+mtf 
+rt+rld
+bzip2/libbzip2: internal error number %d.
+This is a bug in bzip2/libbzip2, %s.
+Please report it to: bzip2-devel@sourceware.org.  If this happened
+when you were using some program which uses libbzip2 as a
+component, you should also report this bug to the author(s)
+of that program.  Please make an effort to report this bug;
+timely and accurate bug reports eventually lead to higher
+quality software.  Thanks.
+*** A special note about internal error number 1007 ***
+Experience suggests that a common cause of i.e. 1007
+is unreliable memory or other hardware.  The 1007 assertion
+just happens to cross-check the results of huge numbers of
+memory reads/writes, and so acts (unintendedly) as a stress
+test of your memory system.
+I suggest the following: try compressing the file again,
+possibly monitoring progress in detail with the -vv flag.
+* If the error cannot be reproduced, and/or happens at different
+  points in compression, you may have a flaky memory system.
+  Try a memory-test program.  I have used Memtest86
+  (www.memtest86.com).  At the time of writing it is free (GPLd).
+  Memtest86 tests memory much more thorougly than your BIOSs
+  power-on test, and may find failures that the BIOS doesn't.
+* If the error can be repeatably reproduced, this is a bug in
+  bzip2, and I would very much like to hear about it.  Please
+  let me know, and, ideally, save a copy of the file causing the
+  problem -- without which I will be unable to investigate it.
+ {0x%08x, 0x%08x}
+    combined CRCs: stored = 0x%08x, computed = 0x%08x
+1.0.8, 13-Jul-2019
+SEQUENCE_ERROR
+PARAM_ERROR
+MEM_ERROR
+DATA_ERROR
+DATA_ERROR_MAGIC
+IO_ERROR
+UNEXPECTED_EOF
+OUTBUFF_FULL
+CONFIG_ERROR
+!X`8Gp
+RASAp(
+RCRCp0REp
+>@_PyExc_EOFError
+@_PyExc_MemoryError
+@_PyExc_OSError
+@_PyExc_RuntimeError
+@_PyExc_SystemError
+@_PyExc_ValueError
+@_PyType_GenericNew
+@___stack_chk_guard
+@___stderrp
+@___stdinp
+@___stdoutp
+@dyld_stub_binder
+qX>@_PyBuffer_IsContiguous
+q`>@_PyBuffer_Release
+qh>@_PyBytes_FromStringAndSize
+qp>@_PyErr_Format
+qx>@_PyErr_NoMemory
+>@_PyErr_Occurred
+>@_PyErr_SetNone
+>@_PyErr_SetString
+>@_PyEval_RestoreThread
+>@_PyEval_SaveThread
+>@_PyList_Append
+>@_PyList_New
+>@_PyLong_AsSsize_t
+>@_PyMem_Free
+>@_PyMem_Malloc
+>@_PyMem_RawFree
+>@_PyMem_RawMalloc
+>@_PyMem_Realloc
+>@_PyModuleDef_Init
+>@_PyModule_AddType
+>@_PyModule_GetState
+>@_PyObject_GetBuffer
+>@_PyThread_acquire_lock
+>@_PyThread_allocate_lock
+>@_PyThread_free_lock
+>@_PyThread_release_lock
+>@_PyType_FromModuleAndSpec
+>@__PyArg_BadArgument
+>@__PyArg_CheckPositional
+>@__PyArg_NoKeywords
+>@__PyArg_NoPositional
+>@__PyArg_UnpackKeywords
+>@__PyLong_AsInt
+>@__PyNumber_Index
+>@__Py_Dealloc
+@___stack_chk_fail
+@___strcat_chk
+@_exit
+@_fclose
+@_fdopen
+@_ferror
+@_fflush
+@_fgetc
+@_fopen
+@_fprintf
+@_fread
+@_free
+@_fwrite
+@_isdigit
+@_malloc
+@_memcpy
+@_memmove
+@_strcmp
+@_ungetc
+lockSort
+sInitWrite
+Compress
+-Decompress
+BuffToBuff
+3Compress
+Decompress
+__AssertH__fail
+libVersion
+GetUnused
+decompress
+indexIntoF
+ompressBlock
+rc32Table
+AssignCodes
+CreateDecodeTables
+MakeCodeLengths
+PyInit__bz2
+_BZ2_blockSort
+_BZ2_bsInitWrite
+_BZ2_bzBuffToBuffCompress
+_BZ2_bzBuffToBuffDecompress
+_BZ2_bzCompress
+_BZ2_bzCompressEnd
+_BZ2_bzCompressInit
+_BZ2_bzDecompress
+_BZ2_bzDecompressEnd
+_BZ2_bzDecompressInit
+_BZ2_bzRead
+_BZ2_bzReadClose
+_BZ2_bzReadGetUnused
+_BZ2_bzReadOpen
+_BZ2_bzWrite
+_BZ2_bzWriteClose
+_BZ2_bzWriteClose64
+_BZ2_bzWriteOpen
+_BZ2_bz__AssertH__fail
+_BZ2_bzclose
+_BZ2_bzdopen
+_BZ2_bzerror
+_BZ2_bzflush
+_BZ2_bzlibVersion
+_BZ2_bzopen
+_BZ2_bzread
+_BZ2_bzwrite
+_BZ2_compressBlock
+_BZ2_crc32Table
+_BZ2_decompress
+_BZ2_hbAssignCodes
+_BZ2_hbCreateDecodeTables
+_BZ2_hbMakeCodeLengths
+_BZ2_indexIntoF
+_BZ2_rNums
+_PyInit__bz2
+_PyBuffer_IsContiguous
+_PyBuffer_Release
+_PyBytes_FromStringAndSize
+_PyErr_Format
+_PyErr_NoMemory
+_PyErr_Occurred
+_PyErr_SetNone
+_PyErr_SetString
+_PyEval_RestoreThread
+_PyEval_SaveThread
+_PyExc_EOFError
+_PyExc_MemoryError
+_PyExc_OSError
+_PyExc_RuntimeError
+_PyExc_SystemError
+_PyExc_ValueError
+_PyList_Append
+_PyList_New
+_PyLong_AsSsize_t
+_PyMem_Free
+_PyMem_Malloc
+_PyMem_RawFree
+_PyMem_RawMalloc
+_PyMem_Realloc
+_PyModuleDef_Init
+_PyModule_AddType
+_PyModule_GetState
+_PyObject_GetBuffer
+_PyThread_acquire_lock
+_PyThread_allocate_lock
+_PyThread_free_lock
+_PyThread_release_lock
+_PyType_FromModuleAndSpec
+_PyType_GenericNew
+__PyArg_BadArgument
+__PyArg_CheckPositional
+__PyArg_NoKeywords
+__PyArg_NoPositional
+__PyArg_UnpackKeywords
+__PyLong_AsInt
+__PyNumber_Index
+__Py_Dealloc
+___stack_chk_fail
+___stack_chk_guard
+___stderrp
+___stdinp
+___stdoutp
+___strcat_chk
+_fclose
+_fdopen
+_ferror
+_fflush
+_fgetc
+_fopen
+_fprintf
+_fread
+_fwrite
+_isdigit
+_malloc
+_memcpy
+_memmove
+_strcmp
+_ungetc
+dyld_stub_binder
+__bz2_traverse
+__bz2_clear
+__bz2_free
+__bz2_exec
+_BZ2Compressor_dealloc
+__bz2_BZ2Compressor___init__
+_BZ2Compressor_traverse
+__bz2_BZ2Compressor_compress
+__bz2_BZ2Compressor_flush
+_compress
+_OutputBuffer_Grow
+_catch_bz2_error
+_OutputBuffer_Finish
+_BZ2_Malloc
+_BZ2_Free
+_BZ2Decompressor_dealloc
+__bz2_BZ2Decompressor___init__
+_BZ2Decompressor_traverse
+__bz2_BZ2Decompressor_decompress
+_fallbackSort
+_mainSort
+_fallbackQSort3
+_fallbackSimpleSort
+_mainQSort3
+_mainSimpleSort
+_mmed3
+_mainGtU
+_bsPutUChar
+_bsPutUInt32
+_generateMTFValues
+_sendMTFValues
+_bsFinishWrite
+_makeMaps_e
+_makeMaps_d
+_bz_config_ok
+_default_bzalloc
+_default_bzfree
+_init_RL
+_prepare_new_block
+_handle_compress
+_isempty_RL
+_unRLE_obuf_to_output_SMALL
+_unRLE_obuf_to_output_FAST
+_myfeof
+_bzopen_or_bzdopen
+_copy_output_until_stop
+_copy_input_until_stop
+_flush_RL
+_add_pair_to_block
+__bz2_BZ2Compressor___init____doc__
+__bz2_BZ2Compressor_compress__doc__
+__bz2_BZ2Compressor_flush__doc__
+_BUFFER_BLOCK_SIZE
+_unable_allocate_msg
+__bz2_BZ2Decompressor___init____doc__
+__bz2_BZ2Decompressor_decompress__doc__
+_BZ2Decompressor_eof__doc__
+_BZ2Decompressor_unused_data__doc__
+_BZ2Decompressor_needs_input_doc
+__bz2_BZ2Decompressor_decompress._keywords
+__dyld_private
+__bz2module
+__bz2_slots
+_bz2_compressor_type_slots
+_BZ2Compressor_methods
+_bz2_decompressor_type_slots
+_BZ2Decompressor_methods
+_BZ2Decompressor_members
+__bz2_BZ2Decompressor_decompress._parser
+__MergedGlobals
+_bzerrorstrings
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/
+_bz2module.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_bz2module.o
+_PyInit__bz2
+__bz2_traverse
+__bz2_clear
+__bz2_free
+__bz2_exec
+_BZ2Compressor_dealloc
+__bz2_BZ2Compressor___init__
+_BZ2Compressor_traverse
+__bz2_BZ2Compressor_compress
+__bz2_BZ2Compressor_flush
+_compress
+_OutputBuffer_Grow
+_catch_bz2_error
+_OutputBuffer_Finish
+_BZ2_Malloc
+_BZ2_Free
+_BZ2Decompressor_dealloc
+__bz2_BZ2Decompressor___init__
+_BZ2Decompressor_traverse
+__bz2_BZ2Decompressor_decompress
+__bz2_BZ2Compressor___init____doc__
+__bz2_BZ2Compressor_compress__doc__
+__bz2_BZ2Compressor_flush__doc__
+_BUFFER_BLOCK_SIZE
+_unable_allocate_msg
+__bz2_BZ2Decompressor___init____doc__
+__bz2_BZ2Decompressor_decompress__doc__
+_BZ2Decompressor_eof__doc__
+_BZ2Decompressor_unused_data__doc__
+_BZ2Decompressor_needs_input_doc
+__bz2_BZ2Decompressor_decompress._keywords
+__bz2module
+__bz2_slots
+_bz2_compressor_type_slots
+_BZ2Compressor_methods
+_bz2_decompressor_type_slots
+_BZ2Decompressor_methods
+_BZ2Decompressor_members
+__bz2_BZ2Decompressor_decompress._parser
+__MergedGlobals
+com.aojoy.ascript.ios.-bz2
+WJ34MKGGVD
+pkerfQ5
+com.aojoy.ascript.ios.-bz2
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.-bz2
+WJ34MKGGVD
+,cw6"Iscl@
+D_g/xT
+[v:	B8
+O'4L tM
+{f*4gp
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		BoGAbIdpHBEfMJV9BvsQ9pymL+Y=
+		</data>
+		<data>
+		xLI/BSWIuHpG/gxA9PQ0+ltnoMQ=
+		</data>
+	</array>
+</dict>
+</plist>

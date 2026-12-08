@@ -1,0 +1,119 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__cstring
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__data
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.11/_uuid.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+generate_time_safe
+has_uuid_generate_time_safe
+>@__Py_NoneStruct
+@___stack_chk_guard
+@dyld_stub_binder
+>@_PyModuleDef_Init
+q >@_PyModule_AddIntConstant
+q(>@__Py_BuildValue_SizeT
+@___stack_chk_fail
+@_uuid_generate_time
+_PyInit__uuid
+_PyInit__uuid
+_PyModuleDef_Init
+_PyModule_AddIntConstant
+__Py_BuildValue_SizeT
+__Py_NoneStruct
+___stack_chk_fail
+___stack_chk_guard
+_uuid_generate_time
+dyld_stub_binder
+_py_uuid_generate_time_safe
+_uuid_exec
+__dyld_private
+_uuidmodule
+_uuid_methods
+_uuid_slots
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/
+_uuidmodule.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_uuidmodule.o
+_PyInit__uuid
+_py_uuid_generate_time_safe
+_uuid_exec
+_uuidmodule
+_uuid_methods
+_uuid_slots
+com.aojoy.ascript.ios.-uuid
+WJ34MKGGVD
+com.aojoy.ascript.ios.-uuid
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.-uuid
+WJ34MKGGVD
+N@Hzp	
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		ze/T5VOtu7XpEdb7w8F0ZnN81Ic=
+		</data>
+		<data>
+		Ea+n9nLnMCqdbrWrGA8vC2Y31ug=
+		</data>
+	</array>
+</dict>
+</plist>

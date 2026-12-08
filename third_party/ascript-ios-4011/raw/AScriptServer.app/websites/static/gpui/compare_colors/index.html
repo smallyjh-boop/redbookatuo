@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>多点比色</title>
+    <script>
+        (function () {
+            try {
+                var t = window.parent.document.documentElement.getAttribute('data-theme');
+                if (t) document.documentElement.setAttribute('data-theme', t);
+            } catch (e) { }
+        })();
+    </script>
+    <link rel="stylesheet" href="/static/libs/bootstrap/css/bootstrap.min.css" crossorigin="anonymous">
+    <link rel="stylesheet" href="/static/libs/bootstrap-icons/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="/static/libs/quickwebsite/quick-website.css" crossorigin="anonymous">
+    <link href="/static/libs/jquery-menu/jquery.contextMenu.min.css" rel="stylesheet" type="text/css">
+
+    <script src="/static/libs/jquery/jquery.min.js"></script>
+    <script src="/static/libs/jquery-menu/jquery.contextMenu.js"></script>
+    <script src="/static/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+    <style>
+        ::-webkit-scrollbar { width: 4px; height: 4px; }
+        ::-webkit-scrollbar-thumb { background: var(--divider-color); border-radius: 2px; }
+
+        body, html {
+            height: 100vh; margin: 0; font-size: 13px; overflow: hidden;
+            background: var(--background-color); color: var(--normal-text-color);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+
+        .main-layout { display: flex; height: 100vh; width: 100%; }
+
+        .interaction-panel {
+            width: 55%; display: flex; flex-direction: column;
+            border-right: 1px solid var(--divider-color); background: var(--background-color-highlight);
+        }
+
+        .code-panel {
+            width: 45%; display: flex; flex-direction: column; background: var(--background-color);
+        }
+
+        .module-header {
+            height: 28px; padding: 0 10px;
+            background: var(--background-color-highlight); color: var(--normal-text-color);
+            font-size: 11px; font-weight: bold;
+            display: flex; justify-content: space-between; align-items: center;
+            border-bottom: 1px solid var(--divider-color);
+            text-transform: uppercase; letter-spacing: 0.3px; flex-shrink: 0;
+        }
+
+        /* Group tabs */
+        .group-tabs {
+            display: flex; background: var(--background-color-highlight);
+            border-bottom: 1px solid var(--divider-color);
+            flex-shrink: 0; overflow-x: auto; height: 30px; align-items: flex-end;
+        }
+
+        .group-tab {
+            padding: 0 12px; height: 28px; font-size: 12px;
+            display: flex; align-items: center; gap: 6px;
+            cursor: pointer; white-space: nowrap; color: var(--normal-text-color);
+            opacity: 0.6; border-bottom: 2px solid transparent;
+            background: transparent; border-top: none; border-left: none; border-right: none;
+        }
+
+        .group-tab.active { opacity: 1; border-bottom-color: #007acc; color: #007acc; }
+        .group-tab:hover { opacity: 0.9; }
+
+        .group-tab .tab-close {
+            font-size: 14px; opacity: 0; cursor: pointer; margin-left: 2px;
+        }
+        .group-tab:hover .tab-close { opacity: 0.5; }
+        .group-tab .tab-close:hover { opacity: 1; color: #f25767; }
+
+        .group-tab-add {
+            width: 28px; height: 28px; display: flex; align-items: center; justify-content: center;
+            cursor: pointer; color: var(--normal-text-color); opacity: 0.4; font-size: 16px; flex-shrink: 0;
+        }
+        .group-tab-add:hover { opacity: 1; }
+
+        /* Color slots */
+        .color-list { flex: 0 0 auto; max-height: 42%; overflow-y: auto; padding: 4px; background: var(--background-color); }
+
+        .color-row {
+            display: flex; align-items: center; gap: 8px;
+            padding: 4px 10px; background: var(--background-color-highlight);
+            border: 1px solid var(--divider-color); margin-bottom: 2px; border-radius: 3px; height: 28px;
+        }
+        .color-row.active { border-left: 3px solid #007acc; background: var(--background-color-highlight-hover); }
+
+        .c-index { width: 12px; font-size: 11px; color: #007acc; font-weight: bold; }
+        .c-preview { width: 14px; height: 14px; border-radius: 3px; flex-shrink: 0; border: 1px solid var(--divider-color); }
+        .c-hex { font-family: Consolas, monospace; font-size: 12px; color: #ce9178; }
+        .c-pos { color: var(--normal-text-color); opacity: 0.5; font-size: 11px; }
+
+        .btn-del-row {
+            margin-left: auto; cursor: pointer; color: var(--normal-text-color);
+            opacity: 0.3; font-size: 14px; display: flex; align-items: center;
+        }
+        .btn-del-row:hover { opacity: 1; color: #f25767; }
+
+        .btn-del-mini { cursor: pointer; color: var(--normal-text-color); opacity: 0.5; }
+        .btn-del-mini:hover { opacity: 1; color: #f25767; }
+
+        /* Config */
+        .config-area {
+            flex: 0 0 auto; padding: 8px 10px;
+            background: var(--background-color-highlight); border-bottom: 1px solid var(--divider-color);
+        }
+        .config-item { display: flex; align-items: center; margin-bottom: 6px; gap: 8px; }
+        .config-label { flex: 0 0 72px; color: var(--normal-text-color); font-size: 12px; white-space: nowrap; }
+        .config-control-wrap { flex: 1; display: flex; align-items: center; }
+
+        .form-control-vs {
+            flex: 1; background: var(--input-bg-color); border: 1px solid var(--divider-color);
+            color: var(--normal-text-color); font-size: 12px; padding: 3px 8px; border-radius: 3px; height: 26px; outline: none;
+        }
+        .form-control-vs:focus { border-color: #007acc; }
+        select.form-control-vs { appearance: auto; }
+
+        /* Result */
+        .result-panel { flex: 1; display: flex; flex-direction: column; min-height: 0; }
+        .result-display {
+            flex: 1; display: flex; align-items: center; justify-content: center;
+            font-size: 14px; overflow-y: auto; background: var(--background-color);
+        }
+        .result-pass { color: #5cc9a7; font-weight: bold; }
+        .result-fail { color: #f25767; font-weight: bold; }
+        .result-multi-index { color: #007acc; font-weight: bold; font-size: 24px; }
+        .result-waiting { color: var(--normal-text-color); opacity: 0.3; }
+
+        /* Code */
+        .code-display {
+            flex: 1; padding: 12px; font-family: Consolas, monospace;
+            color: var(--normal-text-color); font-size: 13px; line-height: 1.6;
+            overflow-y: auto; white-space: pre-wrap; word-break: break-all; background: var(--background-color);
+        }
+
+        /* Buttons */
+        .btn-vsc {
+            background: #007acc; color: #fff; border: none; font-size: 12px;
+            padding: 4px 12px; border-radius: 3px; cursor: pointer; height: 28px;
+            display: flex; align-items: center; justify-content: center;
+        }
+        .btn-vsc:hover { background: #005a9e; color: #fff; }
+
+        .btn-vsc-outline {
+            background: transparent; color: var(--normal-text-color);
+            border: 1px solid var(--divider-color); font-size: 11px;
+            padding: 2px 8px; border-radius: 3px; cursor: pointer;
+        }
+        .btn-vsc-outline:hover { border-color: #007acc; color: #007acc; }
+    </style>
+</head>
+
+<body>
+    <div class="main-layout">
+        <div class="interaction-panel">
+            <!-- Group tabs -->
+            <div class="group-tabs" id="group_tabs">
+                <div class="group-tab active" data-group="0">组 1</div>
+                <div class="group-tab-add" id="add_group_btn" title="添加特征组">+</div>
+            </div>
+
+            <div class="module-header">
+                <span>取色槽位 (1-9)</span>
+                <i class="bi bi-trash btn-del-mini" id="btn_reset_colors" title="清空当前组"></i>
+            </div>
+            <div class="color-list" id="colors_list"></div>
+
+            <div class="module-header">配置参数</div>
+            <div class="config-area">
+                <div class="config-item">
+                    <span class="config-label">颜色相似度</span>
+                    <div class="config-control-wrap">
+                        <input type="text" id="cfg_diff" class="form-control-vs" value="0.9" placeholder="0-1之间">
+                    </div>
+                </div>
+
+                <div class="config-item">
+                    <span class="config-label">数量相似度</span>
+                    <div class="config-control-wrap">
+                        <input type="number" id="cfg_sim" class="form-control-vs" value="1.0" step="0.1" min="0.1" max="1.0" placeholder="1.0=全部匹配">
+                        <span style="font-size:10px; opacity:0.4; margin-left:4px; white-space:nowrap;">如0.8=80%匹配即通过</span>
+                    </div>
+                </div>
+
+                <div class="config-item">
+                    <span class="config-label">比色算法</span>
+                    <div class="config-control-wrap">
+                        <select id="cfg_mode" class="form-control-vs">
+                            <option value="0" selected>RGB — 逐通道对比，速度最快</option>
+                            <option value="1">归一化RGB — 抗亮度/饱和度变化</option>
+                            <option value="2">Lab Delta E — 最接近人眼感知，抗色温偏移</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- until 参数仅在用户脚本中有意义，UI 测试固定截图不需要重试 -->
+
+                <div style="display: flex; gap: 6px; margin-top: 4px;">
+                    <button class="btn-vsc" style="flex: 1;" id="btn_test">
+                        <span id="btn_test_content"><i class="bi bi-play-fill" style="margin-right:4px;"></i>测试</span>
+                    </button>
+                    <button class="btn-vsc-outline" style="display:none; flex: 1; height: 28px;" id="btn_submit">
+                        <i class="bi bi-plus" style="margin-right:2px;"></i>添加至GP
+                    </button>
+                </div>
+            </div>
+
+            <div class="result-panel">
+                <div class="module-header">
+                    <span id="result_title">比色结果</span>
+                </div>
+                <div class="result-display" id="result_display">
+                    <span class="result-waiting">点击测试查看结果</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="code-panel">
+            <div class="module-header">
+                <span>代码预览</span>
+                <button class="btn-vsc-outline" id="btn_copy" style="font-size:10px; padding:1px 6px;">
+                    <i class="bi bi-clipboard" style="margin-right:3px;"></i>COPY
+                </button>
+            </div>
+            <div class="code-display" id="code_display"></div>
+        </div>
+    </div>
+
+    <script src="./gpapi.js"></script>
+    <script>
+        // Theme sync
+        (function () {
+            try {
+                var observer = new MutationObserver(function () {
+                    var t = window.parent.document.documentElement.getAttribute('data-theme');
+                    if (t) document.documentElement.setAttribute('data-theme', t);
+                });
+                observer.observe(window.parent.document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+            } catch (e) { }
+        })();
+
+        // Forward number keys
+        $(document).on('keydown', function (e) {
+            if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+            if (e.key >= '0' && e.key <= '9') {
+                if (window.parent && typeof window.parent.dispatchEvent === 'function') {
+                    window.parent.dispatchEvent(new KeyboardEvent('keydown', {
+                        key: e.key, code: e.code, ctrlKey: e.ctrlKey, shiftKey: e.shiftKey, altKey: e.altKey, bubbles: true
+                    }));
+                }
+            }
+        });
+    </script>
+</body>
+
+</html>

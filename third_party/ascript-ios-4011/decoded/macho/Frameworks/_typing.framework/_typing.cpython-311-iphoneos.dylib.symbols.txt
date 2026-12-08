@@ -1,0 +1,10 @@
+0000000000007f14 T _PyInit__typing
+                 U _PyModuleDef_Init
+0000000000008010 d __dyld_private
+0000000000007f20 t __typing__idfunc
+0000000000007f99 s __typing__idfunc__doc__
+00000000000080c0 b __typingmodule_slots
+0000000000007f74 s _typing_doc
+0000000000008080 d _typing_methods
+0000000000008018 d _typingmodule
+                 U dyld_stub_binder

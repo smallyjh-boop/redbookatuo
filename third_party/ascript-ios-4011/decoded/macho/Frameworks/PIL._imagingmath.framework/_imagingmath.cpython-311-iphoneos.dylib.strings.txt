@@ -1,0 +1,156 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__cstring
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__data
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-cpython-311/PIL/_imagingmath.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+%NcX nc(a
+%NcX nc(a
+_imagingmath
+diff_I
+invert_I
+lshift_I
+rshift_I
+diff_F
+>@__Py_NoneStruct
+@dyld_stub_binder
+>@_PyArg_ParseTuple
+>@_PyDict_SetItemString
+q >@_PyErr_Clear
+q(>@_PyLong_FromSsize_t
+q0>@_PyModule_Create2
+q8>@_PyModule_GetDict
+q@>@__Py_Dealloc
+@___error
+@_fmod
+@_powf
+shift_I
+PyInit__imagingmath
+invert_I
+rshift_I
+_PyInit__imagingmath
+_abs_F
+_abs_I
+_add_F
+_add_I
+_and_I
+_diff_F
+_diff_I
+_div_F
+_div_I
+_invert_I
+_lshift_I
+_max_F
+_max_I
+_min_F
+_min_I
+_mod_F
+_mod_I
+_mul_F
+_mul_I
+_neg_F
+_neg_I
+_pow_F
+_pow_I
+_rshift_I
+_sub_F
+_sub_I
+_xor_I
+_PyArg_ParseTuple
+_PyDict_SetItemString
+_PyErr_Clear
+_PyLong_FromSsize_t
+_PyModule_Create2
+_PyModule_GetDict
+__Py_Dealloc
+__Py_NoneStruct
+___error
+dyld_stub_binder
+__unop
+__binop
+__dyld_private
+_PyInit__imagingmath.module_def
+__functions
+/Users/rkm/beeware/mobile-forge/build/cp311/Pillow/9.4.0/src/
+_imagingmath.c
+/Users/rkm/beeware/mobile-forge/build/cp311/Pillow/9.4.0/build/temp.ios-12.0-iphoneos-arm64-cpython-311/src/_imagingmath.o
+__unop
+com.aojoy.ascript.ios.PIL.-imagingmath
+WJ34MKGGVD
+ha?(9h
+&com.aojoy.ascript.ios.PIL.-imagingmath
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.PIL.-imagingmath
+WJ34MKGGVD
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		d9+jHvUDPXEXWYjFGk/j7U7BXNQ=
+		</data>
+		<data>
+		SMB5k69BQ9SagO7+HPzCM+zcLG4=
+		</data>
+	</array>
+</dict>
+</plist>
+	>@6SJ

@@ -1,0 +1,8 @@
+/home/user/redbookatuo/third_party/ascript-ios-4011/raw/AScriptServer.app/Frameworks/Utility5sr.framework/Utility5sr:
+	@executable_path/Frameworks/Utility5sr.framework/Utility5sr (compatibility version 0.0.0, current version 0.0.0)
+	/System/Library/Frameworks/Foundation.framework/Foundation (compatibility version 300.0.0, current version 5027.0.69)
+	/System/Library/Frameworks/UIKit.framework/UIKit (compatibility version 1.0.0, current version 9127.0.84)
+	/System/Library/Frameworks/Security.framework/Security (compatibility version 1.0.0, current version 62460.2.2)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1359.0.0)
+	/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation (compatibility version 150.0.0, current version 5027.0.69)
+	/usr/lib/libobjc.A.dylib (compatibility version 1.0.0, current version 228.0.0)

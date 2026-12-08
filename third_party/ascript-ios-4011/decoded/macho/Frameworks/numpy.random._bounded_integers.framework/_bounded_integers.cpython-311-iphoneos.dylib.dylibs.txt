@@ -1,0 +1,3 @@
+/home/user/redbookatuo/third_party/ascript-ios-4011/raw/AScriptServer.app/Frameworks/numpy.random._bounded_integers.framework/_bounded_integers.cpython-311-iphoneos.dylib:
+	numpy/random/_bounded_integers.cpython-311-iphoneos.dylib (compatibility version 0.0.0, current version 0.0.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1336.0.0)

@@ -1,0 +1,550 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__const
+__TEXT
+__cstring
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__const
+__DATA
+__data
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.11/_multibytecodec.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
++ih8J	
+__create_codec($module, arg, /)
+encode($self, /, input, errors=None)
+Return an encoded string version of `input'.
+'errors' may be given to set a different error handling scheme. Default is
+'strict' meaning that encoding errors raise a UnicodeEncodeError. Other possible
+values are 'ignore', 'replace' and 'xmlcharrefreplace' as well as any other name
+registered with codecs.register_error that can handle UnicodeEncodeErrors.
+decode($self, /, input, errors=None)
+Decodes 'input'.
+'errors' may be given to set a different error handling scheme. Default is
+'strict' meaning that encoding errors raise a UnicodeDecodeError. Other possible
+values are 'ignore' and 'replace' as well as any other name registered with
+codecs.register_error that is able to handle UnicodeDecodeErrors."
+encode($self, /, input, final=False)
+getstate($self, /)
+setstate($self, state, /)
+reset($self, /)
+decode($self, /, input, final=False)
+getstate($self, /)
+setstate($self, state, /)
+reset($self, /)
+read($self, sizeobj=None, /)
+readline($self, sizeobj=None, /)
+readlines($self, sizehintobj=None, /)
+reset($self, /)
+write($self, strobj, /)
+writelines($self, lines, /)
+reset($self, /)
+_multibytecodec
+__create_codec
+multibytecodec.__map_*
+argument type invalid
+_multibytecodec.MultibyteCodec
+encode
+decode
+errors
+embedded null character
+argument 'errors'
+str or None
+couldn't convert the object to unicode.
+strict
+ignore
+replace
+illegal multibyte sequence
+incomplete multibyte sequence
+internal codec error
+unknown runtime error
+encoding error handler must return (str, int) tuple
+position %zd from error handler out of bounds
+argument 'input'
+contiguous buffer
+decoding error handler must return (str, int) tuple
+_multibytecodec.MultibyteIncrementalEncoder
+getstate
+setstate
+couldn't convert the object to str.
+pending buffer overflow
+pending buffer too large
+argument
+how to treat errors
+cannot delete attribute
+errors must be a string
+|s:IncrementalEncoder
+codec is unexpected type
+_multibytecodec.MultibyteIncrementalDecoder
+SO!;setstate(): illegal state argument
+|s:IncrementalDecoder
+_multibytecodec.MultibyteStreamReader
+readline
+readlines
+arg 1 must be an integer
+stream function returned a non-bytes object (%.100s)
+stream
+O|s:StreamReader
+_multibytecodec.MultibyteStreamWriter
+writelines
+arg must be a sequence object
+reset() takes no arguments
+O|s:StreamWriter
+!X`OARARARAp
+SARAp(p
+RASAp(RFRFp
+RASASASAp TGRFp
+RASASASAp(RFp
+RASASASAp pPp
+RASASAp pPRFREp
+RBRBRBRBp(p
+>@_PyExc_AttributeError
+@_PyExc_IndexError
+@_PyExc_RuntimeError
+@_PyExc_TypeError
+@_PyExc_UnicodeEncodeError
+@_PyExc_UnicodeError
+@_PyExc_ValueError
+@_PyLong_Type
+@_PyObject_GenericGetAttr
+@__Py_NoneStruct
+@___stack_chk_guard
+@dyld_stub_binder
+qX>@_PyBuffer_IsContiguous
+q`>@_PyBuffer_Release
+qh>@_PyBytes_AsString
+qp>@_PyBytes_FromStringAndSize
+qx>@_PyBytes_Size
+>@_PyCapsule_GetPointer
+>@_PyCapsule_IsValid
+>@_PyCodec_LookupError
+>@_PyCodec_StrictErrors
+>@_PyErr_Clear
+>@_PyErr_Format
+>@_PyErr_NoMemory
+>@_PyErr_Occurred
+>@_PyErr_SetString
+>@_PyLong_AsSsize_t
+>@_PyLong_FromSsize_t
+>@_PyMem_Free
+>@_PyMem_Malloc
+>@_PyModuleDef_Init
+>@_PyModule_AddType
+>@_PyModule_GetState
+>@_PyObject_CallOneArg
+>@_PyObject_GC_Track
+>@_PyObject_GC_UnTrack
+>@_PyObject_GetAttrString
+>@_PyObject_GetBuffer
+>@_PyObject_Str
+>@_PyObject_VectorcallMethod
+>@_PySequence_Check
+>@_PySequence_GetItem
+>@_PySequence_Size
+>@_PyTuple_New
+>@_PyType_FromModuleAndSpec
+>@_PyType_GetModuleByDef
+>@_PyType_GetModuleState
+>@_PyUnicodeDecodeError_Create
+>@_PyUnicodeDecodeError_SetEnd
+>@_PyUnicodeDecodeError_SetReason
+>@_PyUnicodeDecodeError_SetStart
+>@_PyUnicodeEncodeError_SetEnd
+>@_PyUnicodeEncodeError_SetReason
+>@_PyUnicodeEncodeError_SetStart
+>@_PyUnicode_Append
+>@_PyUnicode_AsUTF8
+>@_PyUnicode_AsUTF8AndSize
+>@_PyUnicode_DecodeUTF8
+>@_PyUnicode_FromOrdinal
+>@_PyUnicode_FromString
+>@_PyUnicode_InternFromString
+>@_PyUnicode_New
+>@_PyUnicode_Splitlines
+>@_PyUnicode_Substring
+>@__PyArg_BadArgument
+>@__PyArg_CheckPositional
+>@__PyArg_ParseTupleAndKeywords_SizeT
+>@__PyArg_ParseTuple_SizeT
+>@__PyArg_UnpackKeywords
+>@__PyBytes_Resize
+>@__PyLong_AsByteArray
+>@__PyLong_AsInt
+>@__PyLong_FromByteArray
+>@__PyObject_CallFunction_SizeT
+>@__PyObject_CallMethod_SizeT
+>@__PyObject_GC_New
+>@__PyUnicodeWriter_Dealloc
+>@__PyUnicodeWriter_Finish
+>@__PyUnicodeWriter_Init
+>@__PyUnicodeWriter_WriteChar
+>@__PyUnicodeWriter_WriteStr
+>@__PyUnicode_Ready
+>@__Py_BuildValue_SizeT
+>@__Py_Dealloc
+@___memcpy_chk
+@___stack_chk_fail
+@_memcpy
+@_strcmp
+@_strlen
+_PyInit__multibytecodec
+_PyInit__multibytecodec
+_PyBuffer_IsContiguous
+_PyBuffer_Release
+_PyBytes_AsString
+_PyBytes_FromStringAndSize
+_PyBytes_Size
+_PyCapsule_GetPointer
+_PyCapsule_IsValid
+_PyCodec_LookupError
+_PyCodec_StrictErrors
+_PyErr_Clear
+_PyErr_Format
+_PyErr_NoMemory
+_PyErr_Occurred
+_PyErr_SetString
+_PyExc_AttributeError
+_PyExc_IndexError
+_PyExc_RuntimeError
+_PyExc_TypeError
+_PyExc_UnicodeEncodeError
+_PyExc_UnicodeError
+_PyExc_ValueError
+_PyLong_AsSsize_t
+_PyLong_FromSsize_t
+_PyLong_Type
+_PyMem_Free
+_PyMem_Malloc
+_PyModuleDef_Init
+_PyModule_AddType
+_PyModule_GetState
+_PyObject_CallOneArg
+_PyObject_GC_Track
+_PyObject_GC_UnTrack
+_PyObject_GenericGetAttr
+_PyObject_GetAttrString
+_PyObject_GetBuffer
+_PyObject_Str
+_PyObject_VectorcallMethod
+_PySequence_Check
+_PySequence_GetItem
+_PySequence_Size
+_PyTuple_New
+_PyType_FromModuleAndSpec
+_PyType_GetModuleByDef
+_PyType_GetModuleState
+_PyUnicodeDecodeError_Create
+_PyUnicodeDecodeError_SetEnd
+_PyUnicodeDecodeError_SetReason
+_PyUnicodeDecodeError_SetStart
+_PyUnicodeEncodeError_SetEnd
+_PyUnicodeEncodeError_SetReason
+_PyUnicodeEncodeError_SetStart
+_PyUnicode_Append
+_PyUnicode_AsUTF8
+_PyUnicode_AsUTF8AndSize
+_PyUnicode_DecodeUTF8
+_PyUnicode_FromOrdinal
+_PyUnicode_FromString
+_PyUnicode_InternFromString
+_PyUnicode_New
+_PyUnicode_Splitlines
+_PyUnicode_Substring
+__PyArg_BadArgument
+__PyArg_CheckPositional
+__PyArg_ParseTupleAndKeywords_SizeT
+__PyArg_ParseTuple_SizeT
+__PyArg_UnpackKeywords
+__PyBytes_Resize
+__PyLong_AsByteArray
+__PyLong_AsInt
+__PyLong_FromByteArray
+__PyObject_CallFunction_SizeT
+__PyObject_CallMethod_SizeT
+__PyObject_GC_New
+__PyUnicodeWriter_Dealloc
+__PyUnicodeWriter_Finish
+__PyUnicodeWriter_Init
+__PyUnicodeWriter_WriteChar
+__PyUnicodeWriter_WriteStr
+__PyUnicode_Ready
+__Py_BuildValue_SizeT
+__Py_Dealloc
+__Py_NoneStruct
+___memcpy_chk
+___stack_chk_fail
+___stack_chk_guard
+_memcpy
+_strcmp
+_strlen
+dyld_stub_binder
+__multibytecodec_traverse
+__multibytecodec_clear
+__multibytecodec_free
+__multibytecodec___create_codec
+__multibytecodec_exec
+_multibytecodec_dealloc
+_multibytecodec_traverse
+__multibytecodec_MultibyteCodec_encode
+__multibytecodec_MultibyteCodec_decode
+_multibytecodec_encode
+_multibytecodec_encerror
+_multibytecodec_decerror
+_mbiencoder_dealloc
+_mbiencoder_traverse
+_mbiencoder_init
+_mbiencoder_new
+__multibytecodec_MultibyteIncrementalEncoder_encode
+__multibytecodec_MultibyteIncrementalEncoder_getstate
+__multibytecodec_MultibyteIncrementalEncoder_setstate
+__multibytecodec_MultibyteIncrementalEncoder_reset
+_encoder_encode_stateful
+_codecctx_errors_get
+_codecctx_errors_set
+_mbidecoder_dealloc
+_mbidecoder_traverse
+_mbidecoder_init
+_mbidecoder_new
+__multibytecodec_MultibyteIncrementalDecoder_decode
+__multibytecodec_MultibyteIncrementalDecoder_getstate
+__multibytecodec_MultibyteIncrementalDecoder_setstate
+__multibytecodec_MultibyteIncrementalDecoder_reset
+_mbstreamreader_dealloc
+_mbstreamreader_traverse
+_mbstreamreader_init
+_mbstreamreader_new
+__multibytecodec_MultibyteStreamReader_read
+__multibytecodec_MultibyteStreamReader_readline
+__multibytecodec_MultibyteStreamReader_readlines
+__multibytecodec_MultibyteStreamReader_reset
+_mbstreamreader_iread
+_mbstreamwriter_dealloc
+_mbstreamwriter_traverse
+_mbstreamwriter_init
+_mbstreamwriter_new
+__multibytecodec_MultibyteStreamWriter_write
+__multibytecodec_MultibyteStreamWriter_writelines
+__multibytecodec_MultibyteStreamWriter_reset
+__multibytecodec___create_codec__doc__
+__multibytecodec_MultibyteCodec_encode__doc__
+__multibytecodec_MultibyteCodec_decode__doc__
+__multibytecodec_MultibyteIncrementalEncoder_encode__doc__
+__multibytecodec_MultibyteIncrementalEncoder_getstate__doc__
+__multibytecodec_MultibyteIncrementalEncoder_setstate__doc__
+__multibytecodec_MultibyteIncrementalEncoder_reset__doc__
+__multibytecodec_MultibyteIncrementalDecoder_decode__doc__
+__multibytecodec_MultibyteIncrementalDecoder_getstate__doc__
+__multibytecodec_MultibyteIncrementalDecoder_setstate__doc__
+__multibytecodec_MultibyteIncrementalDecoder_reset__doc__
+__multibytecodec_MultibyteStreamReader_read__doc__
+__multibytecodec_MultibyteStreamReader_readline__doc__
+__multibytecodec_MultibyteStreamReader_readlines__doc__
+__multibytecodec_MultibyteStreamReader_reset__doc__
+__multibytecodec_MultibyteStreamWriter_write__doc__
+__multibytecodec_MultibyteStreamWriter_writelines__doc__
+__multibytecodec_MultibyteStreamWriter_reset__doc__
+__multibytecodec_MultibyteCodec_encode._keywords
+__multibytecodec_MultibyteCodec_decode._keywords
+__multibytecodec_MultibyteIncrementalEncoder_encode._keywords
+__multibytecodec_MultibyteIncrementalDecoder_decode._keywords
+__multibytecodec_MultibyteStreamWriter_write._keywords
+__multibytecodec_MultibyteStreamWriter_writelines._keywords
+__dyld_private
+__multibytecodec_methods
+__multibytecodec_slots
+_multibytecodec_slots
+_multibytecodec_methods
+__multibytecodec_MultibyteCodec_encode._parser
+__multibytecodec_MultibyteCodec_decode._parser
+_encoder_slots
+_mbiencoder_methods
+_codecctx_getsets
+__multibytecodec_MultibyteIncrementalEncoder_encode._parser
+_decoder_slots
+_mbidecoder_methods
+__multibytecodec_MultibyteIncrementalDecoder_decode._parser
+_reader_slots
+_mbstreamreader_methods
+_mbstreamreader_members
+_writer_slots
+_mbstreamwriter_methods
+_mbstreamwriter_members
+__multibytecodec_MultibyteStreamWriter_write._parser
+__multibytecodec_MultibyteStreamWriter_writelines._parser
+__MergedGlobals
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/cjkcodecs/
+multibytecodec.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/cjkcodecs/multibytecodec.o
+_PyInit__multibytecodec
+__multibytecodec_traverse
+__multibytecodec_clear
+__multibytecodec_free
+__multibytecodec___create_codec
+__multibytecodec_exec
+_multibytecodec_dealloc
+_multibytecodec_traverse
+__multibytecodec_MultibyteCodec_encode
+__multibytecodec_MultibyteCodec_decode
+_multibytecodec_encode
+_multibytecodec_encerror
+_multibytecodec_decerror
+_mbiencoder_dealloc
+_mbiencoder_traverse
+_mbiencoder_init
+_mbiencoder_new
+__multibytecodec_MultibyteIncrementalEncoder_encode
+__multibytecodec_MultibyteIncrementalEncoder_getstate
+__multibytecodec_MultibyteIncrementalEncoder_setstate
+__multibytecodec_MultibyteIncrementalEncoder_reset
+_encoder_encode_stateful
+_codecctx_errors_get
+_codecctx_errors_set
+_mbidecoder_dealloc
+_mbidecoder_traverse
+_mbidecoder_init
+_mbidecoder_new
+__multibytecodec_MultibyteIncrementalDecoder_decode
+__multibytecodec_MultibyteIncrementalDecoder_getstate
+__multibytecodec_MultibyteIncrementalDecoder_setstate
+__multibytecodec_MultibyteIncrementalDecoder_reset
+_mbstreamreader_dealloc
+_mbstreamreader_traverse
+_mbstreamreader_init
+_mbstreamreader_new
+__multibytecodec_MultibyteStreamReader_read
+__multibytecodec_MultibyteStreamReader_readline
+__multibytecodec_MultibyteStreamReader_readlines
+__multibytecodec_MultibyteStreamReader_reset
+_mbstreamreader_iread
+_mbstreamwriter_dealloc
+_mbstreamwriter_traverse
+_mbstreamwriter_init
+_mbstreamwriter_new
+__multibytecodec_MultibyteStreamWriter_write
+__multibytecodec_MultibyteStreamWriter_writelines
+__multibytecodec_MultibyteStreamWriter_reset
+__multibytecodec___create_codec__doc__
+__multibytecodec_MultibyteCodec_encode__doc__
+__multibytecodec_MultibyteCodec_decode__doc__
+__multibytecodec_MultibyteIncrementalEncoder_encode__doc__
+__multibytecodec_MultibyteIncrementalEncoder_getstate__doc__
+__multibytecodec_MultibyteIncrementalEncoder_setstate__doc__
+__multibytecodec_MultibyteIncrementalEncoder_reset__doc__
+__multibytecodec_MultibyteIncrementalDecoder_decode__doc__
+__multibytecodec_MultibyteIncrementalDecoder_getstate__doc__
+__multibytecodec_MultibyteIncrementalDecoder_setstate__doc__
+__multibytecodec_MultibyteIncrementalDecoder_reset__doc__
+__multibytecodec_MultibyteStreamReader_read__doc__
+__multibytecodec_MultibyteStreamReader_readline__doc__
+__multibytecodec_MultibyteStreamReader_readlines__doc__
+__multibytecodec_MultibyteStreamReader_reset__doc__
+__multibytecodec_MultibyteStreamWriter_write__doc__
+__multibytecodec_MultibyteStreamWriter_writelines__doc__
+__multibytecodec_MultibyteStreamWriter_reset__doc__
+__multibytecodec_MultibyteCodec_encode._keywords
+__multibytecodec_MultibyteCodec_decode._keywords
+__multibytecodec_MultibyteIncrementalEncoder_encode._keywords
+__multibytecodec_MultibyteIncrementalDecoder_decode._keywords
+__multibytecodec_MultibyteStreamWriter_write._keywords
+__multibytecodec_MultibyteStreamWriter_writelines._keywords
+__multibytecodec_methods
+__multibytecodec_slots
+_multibytecodec_slots
+_multibytecodec_methods
+__multibytecodec_MultibyteCodec_encode._parser
+__multibytecodec_MultibyteCodec_decode._parser
+_encoder_slots
+_mbiencoder_methods
+_codecctx_getsets
+__multibytecodec_MultibyteIncrementalEncoder_encode._parser
+_decoder_slots
+_mbidecoder_methods
+__multibytecodec_MultibyteIncrementalDecoder_decode._parser
+_reader_slots
+_mbstreamreader_methods
+_mbstreamreader_members
+_writer_slots
+_mbstreamwriter_methods
+_mbstreamwriter_members
+__multibytecodec_MultibyteStreamWriter_write._parser
+__multibytecodec_MultibyteStreamWriter_writelines._parser
+__MergedGlobals
+com.aojoy.ascript.ios.-multibytecodec
+WJ34MKGGVD
+<3Yteq
+%com.aojoy.ascript.ios.-multibytecodec
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.-multibytecodec
+WJ34MKGGVD
+e%R&@u
+z](*;nR-21S9
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		+WjEm6K4pgNrR5pKYhyAhpFYcEM=
+		</data>
+		<data>
+		bfPi+i1tpKxQWY3pVXhSwMh8tus=
+		</data>
+	</array>
+</dict>
+</plist>
+.oI.hj

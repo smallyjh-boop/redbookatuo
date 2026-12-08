@@ -1,0 +1,682 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__const
+__TEXT
+__cstring
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__const
+__DATA
+__data
+__DATA
+__common
+__DATA
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.8/pandas/_libs/arrays.cpython-38-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+h"@9i&@9(
+4h*@9H
+Lii8k	
+Lii8k	
+Cython implementations for internal ExtensionArrays.
+pandas._libs.arrays
+stringsource
+Format string allocated too short, see comment in numpy.pxd
+Format string allocated too short.
+ImportError
+Incompatible checksums (0x%x vs (0xd555cb8, 0x4f1061f, 0xb63b53e) = (_dtype, _ndarray))
+NDArrayBacked
+Non-native byte order not supported
+NotImplementedError
+PickleError
+RuntimeError
+ValueError
+cline_in_traceback
+__dict__
+__getstate__
+__import__
+__main__
+__name__
+ndarray is not C contiguous
+ndarray is not Fortran contiguous
+__new__
+numpy.core.multiarray failed to import
+numpy.core.umath failed to import
+order must be one of 'C', 'F', 'A', or 'K' (got '
+pickle
+__pyx_PickleError
+__pyx_checksum
+__pyx_result
+__pyx_state
+__pyx_type
+__pyx_vtable__
+__reduce__
+__reduce_ex__
+repeats
+__test__
+unknown dtype code in numpy.pxd (%d)
+update
+values
+_simple_new
+_from_backing_data
+__setstate__
+delete
+reshape
+transpose
+__reduce_cython__
+__setstate_cython__
+nbytes
+_ndarray
+_dtype
+ndarray
+__pyx_unpickle_NDArrayBacked
+arrays
+pandas/_libs/arrays.c
+loader
+__loader__
+origin
+__file__
+parent
+__package__
+submodule_search_locations
+__path__
+Interpreter change detected - this module can only be loaded into one interpreter per process.
+Module 'arrays' has already been imported. Re-initialisation is not supported.
+builtins
+cython_runtime
+__builtins__
+init pandas._libs.arrays
+compiletime version %s of module '%.100s' does not match runtime version %s
+pandas/_libs/arrays.pyx
+venv3.8-ios_12_0_iphoneos_arm64/build/lib/python3.8/site-packages/Cython/Includes/numpy/__init__.pxd
+name '%U' is not defined
+pandas._libs.arrays.NDArrayBacked._from_backing_data
+Missing type object
+Argument '%.200s' has incorrect type (expected %.200s, got %.200s)
+ while calling a Python object
+NULL result without error in PyObject_Call
+Cannot convert %.200s to %.200s
+'NoneType' object has no attribute '%.30s'
+pandas._libs.arrays.NDArrayBacked.__setstate__
+calling %R should have returned an instance of BaseException, not %R
+raise: exception class must be a subclass of BaseException
+'%.50s' object has no attribute '%U'
+dictionary changed size during iteration
+'NoneType' object is not iterable
+'%.200s' object is unsliceable
+too many values to unpack (expected %zd)
+need more than %zd value%.1s to unpack
+pandas._libs.arrays.NDArrayBacked
+    Implementing these methods in cython improves performance quite a bit.
+    import pandas as pd
+    from pandas._libs.arrays import NDArrayBacked as cls
+    dti = pd.date_range("2016-01-01", periods=3)
+    dta = dti._data
+    arr = dta._ndarray
+    obj = cls._simple_new(arr, arr.dtype)
+    # for foo in [arr, dta, obj]: ...
+    %timeit foo.copy()
+    299 ns 
+ 30 ns per loop     # <-- arr underlying ndarray (for reference)
+    530 ns 
+ 9.24 ns per loop   # <-- dta with cython NDArrayBacked
+    1.66 
+ 46.3 ns per loop  # <-- dta without cython NDArrayBacked
+    328 ns 
+ 5.29 ns per loop   # <-- obj with NDArrayBacked.__cinit__
+    371 ns 
+ 6.97 ns per loop   # <-- obj with NDArrayBacked._simple_new
+    %timeit foo.T
+    125 ns 
+ 6.27 ns per loop   # <-- arr underlying ndarray (for reference)
+    226 ns 
+ 7.66 ns per loop   # <-- dta with cython NDArrayBacked
+    911 ns 
+ 16.6 ns per loop   # <-- dta without cython NDArrayBacked
+    215 ns 
+ 4.54 ns per loop   # <-- obj with NDArrayBacked._simple_new
+pandas._libs.arrays.NDArrayBacked.__len__
+swapaxes
+repeat
+pandas._libs.arrays.NDArrayBacked._simple_new
+at least
+at most
+exactly
+%.200s() takes %.8s %zd positional argument%.1s (%zd given)
+%.200s() keywords must be strings
+%s() got an unexpected keyword argument '%U'
+%s() got multiple values for keyword argument '%U'
+pandas._libs.arrays.NDArrayBacked.copy
+join() result is too long for a Python string
+pandas._libs.arrays.NDArrayBacked.delete
+pandas._libs.arrays.NDArrayBacked.swapaxes
+value too large to convert to int
+an integer is required
+__int__ returned non-int (type %.200s).  The ability to return an instance of a strict subclass of int is deprecated, and may be removed in a future version of Python.
+__%.4s__ returned non-%.4s (type %.200s)
+pandas._libs.arrays.NDArrayBacked.repeat
+pandas._libs.arrays.NDArrayBacked.reshape
+pandas._libs.arrays.NDArrayBacked.ravel
+pandas._libs.arrays.NDArrayBacked.transpose
+pandas._libs.arrays.NDArrayBacked.__reduce_cython__
+Expected %.16s, got %.200s
+pandas._libs.arrays.NDArrayBacked.__setstate_cython__
+'NoneType' object is not subscriptable
+pandas._libs.arrays.__pyx_unpickle_NDArrayBacked__set_state
+hasattr(): attribute name must be string
+pandas._libs.arrays.NDArrayBacked.shape.__get__
+pandas._libs.arrays.NDArrayBacked.ndim.__get__
+pandas._libs.arrays.NDArrayBacked.size.__get__
+pandas._libs.arrays.NDArrayBacked.nbytes.__get__
+pandas._libs.arrays.NDArrayBacked.T.__get__
+__init__
+pandas._libs.arrays.NDArrayBacked.__init__
+Unable to initialize pickling for %s
+complex
+flatiter
+broadcast
+%.200s.%.200s is not a type object
+%.200s.%.200s size changed, may indicate binary incompatibility. Expected %zd from C header, got %zd from PyObject
+%s.%s size changed, may indicate binary incompatibility. Expected %zd from C header, got %zd from PyObject
+numpy.import_array
+numpy.core._multiarray_umath
+_ARRAY_API
+_ARRAY_API not found
+_ARRAY_API is not PyCapsule object
+_ARRAY_API is NULL pointer
+module compiled against ABI version 0x%x but this version of numpy is 0x%x
+module compiled against API version 0x%x but this version of numpy is 0x%x
+FATAL: module compiled as unknown endian
+FATAL: module compiled as little endian, but detected different endianness at runtime
+pandas._libs.arrays.__pyx_unpickle_NDArrayBacked
+cannot import name %S
+%s (%s:%d)
+        Construct a new ExtensionArray `new_array` with `arr` as its _ndarray.
+        This should round-trip:
+            self == self._from_backing_data(self._ndarray)
+        
+`_CRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRNRARDp
+RBRASBRBRBRBRBRBRBRBRBRFRCRCRCRCRCRCR0
+RARARAp
+RERARBSDp
+p0RGSDp
+>@_PyBaseObject_Type
+@_PyCFunction_Type
+@_PyCapsule_Type
+@_PyDict_Type
+@_PyExc_AttributeError
+@_PyExc_DeprecationWarning
+@_PyExc_Exception
+@_PyExc_ImportError
+@_PyExc_NameError
+@_PyExc_OverflowError
+@_PyExc_RuntimeError
+@_PyExc_StopIteration
+@_PyExc_SystemError
+@_PyExc_TypeError
+@_PyExc_ValueError
+@_PyFloat_Type
+@_PyFrame_Type
+@_PyFunction_Type
+@_PyList_Type
+@_PyLong_Type
+@_PyMethodDescr_Type
+@_PyMethod_Type
+@_PyObject_GenericGetAttr
+@_PyTuple_Type
+@_PyUnicode_Type
+@__Py_CheckRecursionLimit
+@__Py_FalseStruct
+@__Py_NoneStruct
+@__Py_TrueStruct
+@__Py_tracemalloc_config
+@___stack_chk_guard
+@dyld_stub_binder
+>@_PyBytes_FromStringAndSize
+>@_PyCFunction_NewEx
+>@_PyCapsule_GetPointer
+>@_PyCapsule_New
+>@_PyClassMethod_New
+>@_PyCode_New
+>@_PyCode_NewEmpty
+>@_PyDescr_NewClassMethod
+>@_PyDict_Copy
+>@_PyDict_DelItem
+>@_PyDict_GetItemString
+>@_PyDict_New
+>@_PyDict_Next
+>@_PyDict_SetItem
+>@_PyDict_SetItemString
+>@_PyDict_Size
+>@_PyErr_Clear
+>@_PyErr_ExceptionMatches
+>@_PyErr_Format
+>@_PyErr_GivenExceptionMatches
+>@_PyErr_NormalizeException
+>@_PyErr_Occurred
+>@_PyErr_SetObject
+>@_PyErr_SetString
+>@_PyErr_WarnEx
+>@_PyErr_WarnFormat
+>@_PyEval_EvalCodeEx
+>@_PyEval_EvalFrameEx
+>@_PyException_SetTraceback
+>@_PyFrame_New
+>@_PyImport_AddModule
+>@_PyImport_GetModuleDict
+>@_PyImport_ImportModule
+>@_PyImport_ImportModuleLevelObject
+>@_PyInterpreterState_GetID
+>@_PyIter_Next
+>@_PyList_New
+>@_PyLong_AsLong
+>@_PyLong_FromLong
+>@_PyLong_FromSsize_t
+>@_PyMem_Malloc
+>@_PyMem_Realloc
+>@_PyModuleDef_Init
+>@_PyModule_GetDict
+>@_PyModule_NewObject
+>@_PyNumber_InPlaceAdd
+>@_PyOS_snprintf
+>@_PyObject_Call
+>@_PyObject_CallFinalizerFromDealloc
+>@_PyObject_Format
+>@_PyObject_GC_Track
+>@_PyObject_GC_UnTrack
+>@_PyObject_GetAttr
+>@_PyObject_GetAttrString
+>@_PyObject_GetItem
+>@_PyObject_GetIter
+>@_PyObject_Hash
+>@_PyObject_IsInstance
+>@_PyObject_Not
+>@_PyObject_RichCompareBool
+>@_PyObject_SetAttr
+>@_PyObject_SetAttrString
+>@_PyObject_Size
+>@_PySequence_Contains
+>@_PySlice_New
+>@_PyThreadState_Get
+>@_PyTraceBack_Here
+>@_PyTuple_New
+>@_PyTuple_Pack
+>@_PyType_GetFlags
+>@_PyType_Modified
+>@_PyType_Ready
+>@_PyUnicode_AsUTF8
+>@_PyUnicode_Compare
+>@_PyUnicode_Decode
+>@_PyUnicode_Format
+>@_PyUnicode_FromFormat
+>@_PyUnicode_FromStringAndSize
+>@_PyUnicode_InternFromString
+>@_PyUnicode_New
+>@_Py_GetVersion
+>@__PyDict_GetItem_KnownHash
+>@__PyObject_GenericGetAttrWithDict
+>@__PyObject_GetDictPtr
+>@__PyThreadState_UncheckedGet
+>@__PyTraceMalloc_NewReference
+>@__PyType_Lookup
+>@__PyUnicode_FastCopyCharacters
+>@__PyUnicode_Ready
+>@__Py_CheckRecursiveCall
+>@__Py_Dealloc
+@___stack_chk_fail
+@_memcpy
+PyInit_arrays
+	__pyx_module_is_main_pandas___libs__arrays
+_PyInit_arrays
+___pyx_module_is_main_pandas___libs__arrays
+_PyBaseObject_Type
+_PyBytes_FromStringAndSize
+_PyCFunction_NewEx
+_PyCFunction_Type
+_PyCapsule_GetPointer
+_PyCapsule_New
+_PyCapsule_Type
+_PyClassMethod_New
+_PyCode_New
+_PyCode_NewEmpty
+_PyDescr_NewClassMethod
+_PyDict_Copy
+_PyDict_DelItem
+_PyDict_GetItemString
+_PyDict_New
+_PyDict_Next
+_PyDict_SetItem
+_PyDict_SetItemString
+_PyDict_Size
+_PyDict_Type
+_PyErr_Clear
+_PyErr_ExceptionMatches
+_PyErr_Format
+_PyErr_GivenExceptionMatches
+_PyErr_NormalizeException
+_PyErr_Occurred
+_PyErr_SetObject
+_PyErr_SetString
+_PyErr_WarnEx
+_PyErr_WarnFormat
+_PyEval_EvalCodeEx
+_PyEval_EvalFrameEx
+_PyExc_AttributeError
+_PyExc_DeprecationWarning
+_PyExc_Exception
+_PyExc_ImportError
+_PyExc_NameError
+_PyExc_OverflowError
+_PyExc_RuntimeError
+_PyExc_StopIteration
+_PyExc_SystemError
+_PyExc_TypeError
+_PyExc_ValueError
+_PyException_SetTraceback
+_PyFloat_Type
+_PyFrame_New
+_PyFrame_Type
+_PyFunction_Type
+_PyImport_AddModule
+_PyImport_GetModuleDict
+_PyImport_ImportModule
+_PyImport_ImportModuleLevelObject
+_PyInterpreterState_GetID
+_PyIter_Next
+_PyList_New
+_PyList_Type
+_PyLong_AsLong
+_PyLong_FromLong
+_PyLong_FromSsize_t
+_PyLong_Type
+_PyMem_Malloc
+_PyMem_Realloc
+_PyMethodDescr_Type
+_PyMethod_Type
+_PyModuleDef_Init
+_PyModule_GetDict
+_PyModule_NewObject
+_PyNumber_InPlaceAdd
+_PyOS_snprintf
+_PyObject_Call
+_PyObject_CallFinalizerFromDealloc
+_PyObject_Format
+_PyObject_GC_Track
+_PyObject_GC_UnTrack
+_PyObject_GenericGetAttr
+_PyObject_GetAttr
+_PyObject_GetAttrString
+_PyObject_GetItem
+_PyObject_GetIter
+_PyObject_Hash
+_PyObject_IsInstance
+_PyObject_Not
+_PyObject_RichCompareBool
+_PyObject_SetAttr
+_PyObject_SetAttrString
+_PyObject_Size
+_PySequence_Contains
+_PySlice_New
+_PyThreadState_Get
+_PyTraceBack_Here
+_PyTuple_New
+_PyTuple_Pack
+_PyTuple_Type
+_PyType_GetFlags
+_PyType_Modified
+_PyType_Ready
+_PyUnicode_AsUTF8
+_PyUnicode_Compare
+_PyUnicode_Decode
+_PyUnicode_Format
+_PyUnicode_FromFormat
+_PyUnicode_FromStringAndSize
+_PyUnicode_InternFromString
+_PyUnicode_New
+_PyUnicode_Type
+_Py_GetVersion
+__PyDict_GetItem_KnownHash
+__PyObject_GenericGetAttrWithDict
+__PyObject_GetDictPtr
+__PyThreadState_UncheckedGet
+__PyTraceMalloc_NewReference
+__PyType_Lookup
+__PyUnicode_FastCopyCharacters
+__PyUnicode_Ready
+__Py_CheckRecursionLimit
+__Py_CheckRecursiveCall
+__Py_Dealloc
+__Py_FalseStruct
+__Py_NoneStruct
+__Py_TrueStruct
+__Py_tracemalloc_config
+___stack_chk_fail
+___stack_chk_guard
+_memcpy
+dyld_stub_binder
+___pyx_pymod_create
+___pyx_pymod_exec_arrays
+___Pyx_modinit_type_init_code
+___Pyx_modinit_type_import_code
+___Pyx_Import
+___pyx_f_5numpy_import_array
+___Pyx__GetNameInClass
+___Pyx_Method_ClassMethod
+___Pyx_AddTraceback
+___Pyx_GetBuiltinName
+___pyx_f_6pandas_5_libs_6arrays_13NDArrayBacked__from_backing_data
+___pyx_f_6pandas_5_libs_6arrays_13NDArrayBacked___setstate__
+___Pyx_object_dict_version_matches
+___pyx_pw_6pandas_5_libs_6arrays_13NDArrayBacked_5_from_backing_data
+___Pyx_PyObject_Call2Args
+___Pyx_PyObject_CallOneArg
+___Pyx_TypeTest
+___Pyx_get_object_dict_version
+___Pyx__ArgTypeTest
+___Pyx_PyFunction_FastCallDict
+___Pyx_PyCFunction_FastCall
+___Pyx_PyObject_Call
+___Pyx_PyObject_CallMethO
+___Pyx__PyObject_CallOneArg
+___pyx_pw_6pandas_5_libs_6arrays_13NDArrayBacked_7__setstate__
+___Pyx_Raise
+___Pyx_dict_iterator
+___Pyx_dict_iter_next
+___Pyx_IternextUnpackEndCheck
+___Pyx_IterFinish
+___Pyx__GetModuleGlobalName
+___Pyx_UnpackTupleError
+___Pyx_unpack_tuple2_generic
+___Pyx_GetItemInt_Generic
+___Pyx_PyErr_GivenExceptionMatches
+___Pyx_inner_PyErr_GivenExceptionMatches2
+___Pyx_PyErr_GivenExceptionMatchesTuple
+___pyx_tp_dealloc_6pandas_5_libs_6arrays_NDArrayBacked
+___pyx_tp_traverse_6pandas_5_libs_6arrays_NDArrayBacked
+___pyx_tp_clear_6pandas_5_libs_6arrays_NDArrayBacked
+___pyx_pw_6pandas_5_libs_6arrays_13NDArrayBacked_1__init__
+___pyx_tp_new_6pandas_5_libs_6arrays_NDArrayBacked
+___pyx_pw_6pandas_5_libs_6arrays_13NDArrayBacked_9__len__
+___pyx_pw_6pandas_5_libs_6arrays_13NDArrayBacked_3_simple_new
+___pyx_pw_6pandas_5_libs_6arrays_13NDArrayBacked_11copy
+___pyx_pw_6pandas_5_libs_6arrays_13NDArrayBacked_13delete
+___pyx_pw_6pandas_5_libs_6arrays_13NDArrayBacked_15swapaxes
+___pyx_pw_6pandas_5_libs_6arrays_13NDArrayBacked_17repeat
+___pyx_pw_6pandas_5_libs_6arrays_13NDArrayBacked_19reshape
+___pyx_pw_6pandas_5_libs_6arrays_13NDArrayBacked_21ravel
+___pyx_pw_6pandas_5_libs_6arrays_13NDArrayBacked_23transpose
+___pyx_pw_6pandas_5_libs_6arrays_13NDArrayBacked_25__reduce_cython__
+___pyx_pw_6pandas_5_libs_6arrays_13NDArrayBacked_27__setstate_cython__
+___Pyx_ParseOptionalKeywords
+___Pyx_PyUnicode_Join
+___Pyx_PyInt_As_int
+___Pyx_PyNumber_IntOrLong
+___Pyx_PyNumber_IntOrLongWrongResultType
+___Pyx_CheckKeywordStrings
+___Pyx_PyErr_ExceptionMatchesInState
+___Pyx_PyErr_ExceptionMatchesTuple
+___pyx_f_6pandas_5_libs_6arrays___pyx_unpickle_NDArrayBacked__set_state
+___pyx_getprop_6pandas_5_libs_6arrays_13NDArrayBacked_shape
+___pyx_getprop_6pandas_5_libs_6arrays_13NDArrayBacked_ndim
+___pyx_getprop_6pandas_5_libs_6arrays_13NDArrayBacked_size
+___pyx_getprop_6pandas_5_libs_6arrays_13NDArrayBacked_nbytes
+___pyx_getprop_6pandas_5_libs_6arrays_13NDArrayBacked_T
+___pyx_getprop_6pandas_5_libs_6arrays_13NDArrayBacked__ndarray
+___pyx_getprop_6pandas_5_libs_6arrays_13NDArrayBacked__dtype
+___Pyx_PyObject_GetAttrStr_ClearAttributeError
+___Pyx_ImportType_0_29_36
+___Pyx__GetException
+___Pyx__ExceptionReset
+___pyx_pw_6pandas_5_libs_6arrays_1__pyx_unpickle_NDArrayBacked
+___Pyx_PyInt_As_long
+___pyx_k_Cython_implementations_for_inte
+___pyx_k_C
+___pyx_k_Format_string_allocated_too_shor
+___pyx_k_Format_string_allocated_too_shor_2
+___pyx_k_ImportError
+___pyx_k_Incompatible_checksums_0x_x_vs_0
+___pyx_k_NDArrayBacked
+___pyx_k_Non_native_byte_order_not_suppor
+___pyx_k_NotImplementedError
+___pyx_k_PickleError
+___pyx_k_RuntimeError
+___pyx_k_ValueError
+___pyx_k__2
+___pyx_k_axis
+___pyx_k_axis1
+___pyx_k_axis2
+___pyx_k_cline_in_traceback
+___pyx_k_data
+___pyx_k_dict
+___pyx_k_getstate
+___pyx_k_import
+___pyx_k_loc
+___pyx_k_main
+___pyx_k_name
+___pyx_k_ndarray_is_not_C_contiguous
+___pyx_k_ndarray_is_not_Fortran_contiguou
+___pyx_k_new
+___pyx_k_np
+___pyx_k_numpy_core_multiarray_failed_to
+___pyx_k_numpy_core_umath_failed_to_impor
+___pyx_k_order
+___pyx_k_order_must_be_one_of_C_F_A_or_K
+___pyx_k_pickle
+___pyx_k_pop
+___pyx_k_pyx_PickleError
+___pyx_k_pyx_checksum
+___pyx_k_pyx_result
+___pyx_k_pyx_state
+___pyx_k_pyx_type
+___pyx_k_pyx_vtable
+___pyx_k_range
+___pyx_k_reduce
+___pyx_k_reduce_ex
+___pyx_k_repeats
+___pyx_k_test
+___pyx_k_unknown_dtype_code_in_numpy_pxd
+___pyx_k_update
+___pyx_string_tab
+__dyld_private
+___pyx_moduledef
+___pyx_moduledef_slots
+___Pyx_check_single_interpreter.main_interpreter_id
+___pyx_tp_as_sequence_NDArrayBacked
+___pyx_tp_as_mapping_NDArrayBacked
+___pyx_methods_6pandas_5_libs_6arrays_NDArrayBacked
+___pyx_getsets_6pandas_5_libs_6arrays_NDArrayBacked
+___pyx_doc_6pandas_5_libs_6arrays_13NDArrayBacked_4_from_backing_data
+___pyx_pw_6pandas_5_libs_6arrays_13NDArrayBacked_11copy.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_6arrays_13NDArrayBacked_13delete.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_6arrays_13NDArrayBacked_15swapaxes.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_6arrays_13NDArrayBacked_17repeat.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_6arrays_13NDArrayBacked_21ravel.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_6arrays_13NDArrayBacked_1__init__.__pyx_pyargnames
+__MergedGlobals
+___pyx_methods
+___pyx_n_s_import
+___pyx_n_s_nbytes
+___pyx_n_s_shape
+___pyx_n_s_size
+___pyx_kp_u_unknown_dtype_code_in_numpy_pxd
+__MergedGlobals.177
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/pandas/_libs/
+arrays.c
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/build/temp.ios-12.0-iphoneos-arm64-3.8/pandas/_libs/arrays.o
+___pyx_pymod_create
+com.aojoy.ascript.ios.pandas.-libs.arrays
+WJ34MKGGVD
+)com.aojoy.ascript.ios.pandas.-libs.arrays
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.pandas.-libs.arrays
+WJ34MKGGVD
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+')CH0<
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		tSCDtahIEoJ23wtlp29txdBNEK4=
+		</data>
+		<data>
+		GovH16SNL0El7c2yOabUqO38xRY=
+		</data>
+	</array>
+</dict>
+</plist>
+HMm6?ey

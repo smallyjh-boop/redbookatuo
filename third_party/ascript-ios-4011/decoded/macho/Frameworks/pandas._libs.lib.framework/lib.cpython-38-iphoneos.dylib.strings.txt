@@ -1,0 +1,3025 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__const
+__TEXT
+__cstring
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__const
+__DATA
+__data
+__DATA
+__common
+__DATA
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.8/pandas/_libs/lib.cpython-38-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
++ih8J	
+Lii8k	
+	qA9?M
+kki8J	
+Lkh8k	
++ji8J	
++ih8J	
++ih8J	
+Ti"C)6y
+i"C)(y
+Ti"C)6y
+i"C)(y
+B9HD 7
+T)#C):y
+)#C)(y
+Lii8k	
+T)#C):y
+)#C)(y
+TI#C)(y
+TI#C))y
+TI#C)<y
+I#C)(y
+I#C)(y
+I#C)(y
+T	#C)7y
+	#C)(y
+Lii8k	
+T	 C)5y
+	 C)(y
+	qA9?M
+T*pA9?
+tA9+tA9_
+T)pA9?!
+B9(B 6
+Ti"C)5y
+i"C)(y
+T	 C)8y
+Ti#C)7y
+T	#C)9y
+	 C)(y
+i#C)(y
+	#C)(y
+T	 C)5y
+	 C)(y
+T	#C)6y
+	#C)(y
++ih8J	
+R	i78 
+@8Ki)8)
+j.Am5G
+i*AmyF
+	(AmSE
++ih8J	
+Lii8k	
+I*)	I*)
+I*)!I*+AI*i
+!`AJ!|
+	J!4AJ!|
+J{hx)	
+?i(8u2@
+i;8u2@
+i;8u2@
+i;8u2@
+?i(8w2@
+?i(8t2@
++ih8J	
+?i(8t2@
+pandas/_libs/lib.pyx
+stringsource
+values
+unicode
+Out of bounds on buffer access (axis %d)
+pandas._libs.lib
+__reduce__
+__module__
+__doc__
+__name__
+__qualname__
+__dict__
+AttributeError
+Buffer view does not expose strides
+Can only create a buffer that is contiguous in memory.
+Cannot assign to read-only memoryview
+Cannot create writable memory view from read-only memoryview
+Cannot index with type '%s'
+    Check if the object is an iterator.
+    This is intended for generators, not list-like objects.
+    Parameters
+    ----------
+    obj : The object to check
+    Returns
+    -------
+    is_iter : bool
+        Whether `obj` is an iterator.
+    Examples
+    --------
+    >>> import datetime
+    >>> is_iterator((x for x in []))
+    True
+    >>> is_iterator([1, 2, 3])
+    False
+    >>> is_iterator(datetime.datetime(2017, 1, 1))
+    False
+    >>> is_iterator("foo")
+    False
+    >>> is_iterator(1)
+    False
+    Check if the object is list-like.
+    Objects that are considered list-like are for example Python
+    lists, tuples, sets, NumPy arrays, and Pandas Series.
+    Strings and datetime objects, however, are not considered list-like.
+    Parameters
+    ----------
+    obj : object
+        Object to check.
+    allow_sets : bool, default True
+        If this parameter is False, sets will not be considered list-like.
+    Returns
+    -------
+    bool
+        Whether `obj` has list-like properties.
+    Examples
+    --------
+    >>> import datetime
+    >>> is_list_like([1, 2, 3])
+    True
+    >>> is_list_like({1, 2, 3})
+    True
+    >>> is_list_like(datetime.datetime(2017, 1, 1))
+    False
+    >>> is_list_like("foo")
+    False
+    >>> is_list_like(1)
+    False
+    >>> is_list_like(np.array([2]))
+    True
+    >>> is_list_like(np.array(2))
+    False
+DatetimeIndex
+Decimal
+Ellipsis
+Empty shape tuple for cython.array
+Empty string encountered
+Expected at least %d argument%s, got %d
+Format string allocated too short, see comment in numpy.pxd
+Format string allocated too short.
+Function call with ambiguous argument types
+_GenericAlias
+    If the value is a zerodim array, return the item it contains.
+    Parameters
+    ----------
+    val : object
+    Returns
+    -------
+    object
+    Examples
+    --------
+    >>> item_from_zerodim(1)
+    >>> item_from_zerodim('foobar')
+    'foobar'
+    >>> item_from_zerodim(np.array(1))
+    >>> item_from_zerodim(np.array([1]))
+    array([1])
+ImportError
+Incompatible checksums (0x%x vs (0xb068931, 0x82a3537, 0x6ae9995) = (name))
+IndexError
+Indirect dimensions not supported
+IntegerArray
+Integer out of range.
+IntervalIndex
+Invalid length for values or for binner
+Invalid mode, expected 'c' or 'fortran', got %s
+Invalid shape in axis %d: %d.
+Literal
+M8[ns]
+MemoryError
+<MemoryView of %r at 0x%x>
+<MemoryView of %r object>
+NO_DEFAULT
+_NoDefault
+NoDefault
+_NoDefault.__repr__
+No matching signature found
+Non-native byte order not supported
+NotImplementedError
+OutOfBoundsDatetime
+OutOfBoundsTimedelta
+OverflowError
+Period
+PeriodIndex
+PickleError
+    Return True if given object is scalar.
+    Parameters
+    ----------
+    val : object
+        This includes:
+        - numpy array scalar (e.g. np.int64)
+        - Python builtin numerics
+        - Python builtin byte arrays and strings
+        - None
+        - datetime.datetime
+        - datetime.timedelta
+        - Period
+        - decimal.Decimal
+        - Interval
+        - DateOffset
+        - Fraction
+        - Number.
+    Returns
+    -------
+    bool
+        Return True if given object is scalar.
+    Examples
+    --------
+    >>> import datetime
+    >>> dt = datetime.datetime(2018, 10, 3)
+    >>> pd.api.types.is_scalar(dt)
+    True
+    >>> pd.api.types.is_scalar([2, 3])
+    False
+    >>> pd.api.types.is_scalar({0: 1, 2: 3})
+    False
+    >>> pd.api.types.is_scalar((0, 2))
+    False
+    pandas supports PEP 3141 numbers:
+    >>> from fractions import Fraction
+    >>> pd.api.types.is_scalar(Fraction(3, 5))
+    True
+    Return a string label of the type of a scalar or list-like of values.
+    Parameters
+    ----------
+    value : scalar, list, ndarray, or pandas type
+    skipna : bool, default True
+        Ignore NaN values when inferring the type.
+    Returns
+    -------
+    str
+        Describing the common type of the input data.
+    Results can include:
+    - string
+    - bytes
+    - floating
+    - integer
+    - mixed-integer
+    - mixed-integer-float
+    - decimal
+    - complex
+    - categorical
+    - boolean
+    - datetime64
+    - datetime
+    - date
+    - timedelta64
+    - timedelta
+    - time
+    - period
+    - mixed
+    - unknown-array
+    Raises
+    ------
+    TypeError
+        If ndarray-like but cannot infer the dtype
+    Notes
+    -----
+    - 'mixed' is the catchall for anything that is not otherwise
+      specialized
+    - 'mixed-integer-float' are floats and integers
+    - 'mixed-integer' are integers mixed with non-integers
+    - 'unknown-array' is the catchall for something that *is* an array (has
+      a dtype attribute), but has a dtype unknown to pandas (e.g. external
+      extension array)
+    Examples
+    --------
+    >>> import datetime
+    >>> infer_dtype(['foo', 'bar'])
+    'string'
+    >>> infer_dtype(['a', np.nan, 'b'], skipna=True)
+    'string'
+    >>> infer_dtype(['a', np.nan, 'b'], skipna=False)
+    'mixed'
+    >>> infer_dtype([b'foo', b'bar'])
+    'bytes'
+    >>> infer_dtype([1, 2, 3])
+    'integer'
+    >>> infer_dtype([1, 2, 3.5])
+    'mixed-integer-float'
+    >>> infer_dtype([1.0, 2.0, 3.5])
+    'floating'
+    >>> infer_dtype(['a', 1])
+    'mixed-integer'
+    >>> infer_dtype([Decimal(1), Decimal(2.0)])
+    'decimal'
+    >>> infer_dtype([True, False])
+    'boolean'
+    >>> infer_dtype([True, False, np.nan])
+    'boolean'
+    >>> infer_dtype([pd.Timestamp('20130101')])
+    'datetime'
+    >>> infer_dtype([datetime.date(2013, 1, 1)])
+    'date'
+    >>> infer_dtype([np.datetime64('2013-01-01')])
+    'datetime64'
+    >>> infer_dtype([datetime.timedelta(0, 1, 1)])
+    'timedelta'
+    >>> infer_dtype(pd.Series(list('aabc')).astype('category'))
+    'categorical'
+RuntimeError
+RuntimeWarning
+_TYPE_MAP
+The values in the array are unorderable. Pass `sort=False` to suppress this warning.
+TimedeltaIndex
+TypeError
+Unable to convert item to object
+ValueError
+Values falls after last bin
+Values falls before first bin
+View.MemoryView
+all_arrays
+all arrays must be same length
+allocate_buffer
+allow_null_in_int
+allow_sets
+argsort
+array_to_datetime
+as_int
+asarray
+astype
+ at position 
+base_val
+binner
+boolean
+bytes_
+categorical
+category
+ child class must define is_valid_null
+ child class must define is_value_typed
+__class__
+cline_in_traceback
+closed
+coerce_numeric
+collections
+complex
+complex128
+complex256
+complex64
+complexes
+complexfloating
+construct_1d_object_array_from_listlike
+construct_array_type
+<contiguous and direct>
+<contiguous and indirect>
+convert
+convert_datetime
+convert_empty
+convert_interval
+convert_na_value
+convert_period
+convert_timedelta
+convert_to_masked_nullable
+convert_to_nullable_integer
+counts
+datetime64
+datetime64[ns]
+decimal
+default
+defaults
+_dtype
+_dtype_code
+dtype_if_all_nat
+dtype_is_object
+encode
+enumerate
+errors
+find_stack_level
+finished
+float128
+float16
+float32
+float64
+floating
+floats
+__getstate__
+got differing extents in dimension %d (got %d and %d)
+group_size
+__hash__
+hasnans
+ignore_na
+__import__
+indexer
+infer_dtype (line 1355)
+inferred
+inferred_type
+insert
+integer
+integer-na
+interval
+is_iterator (line 258)
+is_list_like (line 1088)
+is_scalar (line 164)
+item_from_zerodim (line 290)
+itemsize <= 0 for cython.array
+itemsize_max
+__iter__
+kwargs
+labels
+__len__
+lenbin
+length
+lenidx
+m8[ns]
+__main__
+max_bin
+max_len
+maybe_int
+maybe_ints
+mergesort
+__metaclass__
+min_width
+mixed-integer
+mixed-integer-float
+na_value
+nat_count
+_ndarray
+ndarray[Python object,ndim=1]
+ndarray[Python object,ndim=2]
+ndarray is not C contiguous
+ndarray is not Fortran contiguous
+neginf
+__new__
+ngroups
+<no_default>
+no_default
+no default __reduce__ due to non-trivial __cinit__
+numpy.core.multiarray failed to import
+numpy.core.umath failed to import
+object
+object_
+output
+pandas
+pandas._libs.tslib
+pandas._libs.tslibs
+pandas.core.arrays
+pandas.core.dtypes.cast
+pandas.util._exceptions
+period
+pickle
+__prepare__
+__pyx_PickleError
+__pyx_checksum
+__pyx_getbuffer
+__pyx_result
+__pyx_state
+__pyx_type
+__pyx_vtable__
+__reduce_ex__
+require_iso8601
+result
+return
+rev_indexer
+right_closed
+seen_date
+seen_datetime
+seen_interval
+seen_nat
+seen_pdnat
+seen_period
+seen_str
+seen_timedelta
+seen_tz_aware
+seen_tz_naive
+seen_val
+__setstate__
+signatures
+__sizeof__
+skipna
+stacklevel
+started
+starts
+status
+<strided and direct>
+<strided and direct or indirect>
+<strided and indirect>
+string
+struct
+__test__
+timedelta64
+timedelta64[ns]
+to_numpy
+try_float
+typing
+uint16
+uint32
+uint64
+unable to allocate array data.
+unable to allocate shape and strides.
+uniques
+unknown-array
+unknown dtype code in numpy.pxd (%d)
+unpack
+update
+vstart
+warnings
+__reduce_cython__
+__setstate_cython__
+numeric_
+is_bool
+is_float_or_complex
+memview
+format
+fortran
+itemsize
+ndarray
+datetime
+timedelta
+tzinfo
+pandas._libs.tslibs.period
+memory_usage_of_objects
+is_scalar
+is_iterator
+item_from_zerodim
+fast_unique_multiple
+arrays
+fast_unique_multiple_list
+fast_unique_multiple_list_gen
+dicts_to_array
+columns
+fast_zip
+ndarrays
+get_reverse_indexer
+double
+has_infs
+maybe_indices_to_slice
+indices
+maybe_booleans_to_slice
+array_equivalent_object
+convert_nans_to_NA
+is_all_arraylike
+generate_bins_dt64
+get_level_sorter
+count_level_2d
+generate_slices
+indices_fast
+sorted_labels
+is_float
+is_integer
+is_complex
+is_period
+is_list_like
+infer_dtype
+infer_datetimelike_array
+is_datetime_with_singletz_array
+base_tz
+maybe_convert_numeric
+na_values
+00010203040506070809101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354555657585960616263646566676869707172737475767778798081828384858687888990919293949596979899
+maybe_convert_objects
+objects
+idatetimes
+itimedeltas
+datetimes
+timedeltas
+__repr__
+map_infer_mask
+map_infer
+to_object_array
+tuples_to_object_array
+tuples
+to_object_array_tuples
+fast_multiget
+mapping
+is_bool_list
+dtypes_all_equal
+__pyx_unpickle_Enum
+)K)55)q
+9Y>)F$
+s\ax}?
+tC7Ddx
+xg^Jp5|
+{zel#|67
+Invalid object type
+infinity
+-infinity
++infinity
+Unable to parse string "%s"
+ensure_string_array
+is_decimal
+is_interval
+is_bool_array
+is_integer_array
+is_float_array
+is_string_array
+is_datetime_array
+is_datetime64_array
+is_timedelta_or_timedelta64_array
+is_date_array
+is_time_array
+is_interval_array
+eq_NA_compat
+pandas._libs.lib.ensure_string_array
+%.200s() keywords must be strings
+%s() got an unexpected keyword argument '%U'
+%s() got multiple values for keyword argument '%U'
+venv3.8-ios_12_0_iphoneos_arm64/build/lib/python3.8/site-packages/Cython/Includes/numpy/__init__.pxd
+at least
+at most
+exactly
+%.200s() takes %.8s %zd positional argument%.1s (%zd given)
+pandas/_libs/lib.c
+%s (%s:%d)
+hasattr(): attribute name must be string
+ while calling a Python object
+NULL result without error in PyObject_Call
+Missing type object
+Cannot convert %.200s to %.200s
+name '%U' is not defined
+pandas._libs.lib.is_decimal
+pandas._libs.lib.is_interval
+pandas._libs.lib.is_bool_array
+Argument '%.200s' has incorrect type (expected %.200s, got %.200s)
+pandas._libs.lib.is_integer_array
+pandas._libs.lib.is_float_array
+pandas._libs.lib.is_string_array
+pandas._libs.lib.is_datetime_array
+pandas._libs.lib.is_datetime64_array
+pandas._libs.lib.is_timedelta_or_timedelta64_array
+pandas._libs.lib.is_date_array
+pandas._libs.lib.is_time_array
+pandas._libs.lib.is_interval_array
+Expected %.16s, got %.200s
+calling %R should have returned an instance of BaseException, not %R
+raise: exception class must be a subclass of BaseException
+pandas._libs.tslibs.util.is_nan
+pandas._libs.lib.eq_NA_compat
+Buffer has wrong number of dimensions (expected %d, got %d)
+Item size of buffer (%zd byte%s) does not match size of '%s' (%zd byte%s)
+buffer dtype
+Big-endian buffer not supported on little-endian compiler
+Buffer acquisition: Expected '{' after 'T'
+Buffer dtype mismatch, expected %s%s%s but got %s
+Buffer dtype mismatch, expected '%s' but got %s in '%s.%s'
+'bool'
+'char'
+'signed char'
+'unsigned char'
+'short'
+'unsigned short'
+'unsigned int'
+'long'
+'unsigned long'
+'long long'
+'unsigned long long'
+'complex float'
+'float'
+'complex double'
+'double'
+'complex long double'
+'long double'
+a struct
+Python object
+a pointer
+a string
+unparseable format string
+Expected a dimension of size %zu, got %zu
+Expected %d dimensions, got %d
+Buffer dtype mismatch; next field is at offset %zd but %zd expected
+Python does not define a standard format string size for long double ('g')..
+Unexpected format string character: '%c'
+Cannot handle repeated arrays in format string
+Expected a dimension of size %zu, got %d
+Expected a comma in format string, got '%c'
+Expected %d dimension(s), got %d
+Unexpected end of format string, expected ')'
+Does not understand character buffer dtype format string ('%c')
+uint8_t
+value too large to convert to npy_uint8
+can't convert negative value to npy_uint8
+an integer is required
+__int__ returned non-int (type %.200s).  The ability to return an instance of a strict subclass of int is deprecated, and may be removed in a future version of Python.
+__%.4s__ returned non-%.4s (type %.200s)
+loader
+__loader__
+origin
+__file__
+parent
+__package__
+submodule_search_locations
+__path__
+Interpreter change detected - this module can only be loaded into one interpreter per process.
+Module 'lib' has already been imported. Re-initialisation is not supported.
+builtins
+cython_runtime
+__builtins__
+getbuffer(obj, view, flags)
+init pandas._libs.lib
+compiletime version %s of module '%.100s' does not match runtime version %s
+_cython_0_29_36
+Shared Cython type %.200s is not a type object
+Shared Cython type %.200s has the wrong size, try recompiling
+cython_function_or_method
+<cyfunction %U at %p>
+unbound method %.200S() needs an argument
+%.200s() takes no arguments (%zd given)
+%.200s() takes exactly one argument (%zd given)
+Bad call flags in __Pyx_CyFunction_Call. METH_OLDARGS is no longer supported!
+%.200s() takes no keyword arguments
+func_doc
+func_name
+__self__
+func_dict
+func_globals
+__globals__
+func_closure
+__closure__
+func_code
+__code__
+func_defaults
+__defaults__
+__kwdefaults__
+__annotations__
+__name__ must be set to a string object
+__qualname__ must be set to a string object
+function's dictionary may not be deleted
+setting function's dictionary to a non-dict
+__defaults__ must be set to a tuple object
+__kwdefaults__ must be set to a dict object
+__annotations__ must be set to a dict object
+fused_cython_function
+Function is not fused
+Need at least one argument, 0 given.
+First argument should be of type %.200s, got %.200s.
+__signatures__
+c_is_list_like
+int (PyObject *, int)
+PyArrayObject *(PyArrayObject *, PyObject *, int __pyx_skip_dispatch)
+__pyx_capi__
+pandas._libs.lib.c_is_list_like
+%.200s.%.200s is not a type object
+%.200s.%.200s size changed, may indicate binary incompatibility. Expected %zd from C header, got %zd from PyObject
+%s.%s size changed, may indicate binary incompatibility. Expected %zd from C header, got %zd from PyObject
+pandas._libs.lib.Seen.saw_int
+pandas._libs.lib.Seen
+    Class for keeping track of the types of elements
+    encountered when trying to perform type conversions.
+pandas._libs.lib.Seen.__reduce_cython__
+pandas._libs.lib.Seen.__setstate_cython__
+pandas._libs.lib.Seen.is_bool.__get__
+__cinit__
+pandas._libs.lib.Seen.__cinit__
+Unable to initialize pickling for %s
+pandas._libs.lib.Validator.validate
+pandas._libs.lib.Validator._validate
+pandas._libs.lib.Validator._validate_skipna
+pandas._libs.lib.Validator.is_valid
+pandas._libs.lib.Validator.is_valid_skipna
+pandas._libs.lib.Validator.is_value_typed
+pandas._libs.lib.Validator
+pandas._libs.lib.Validator.__reduce_cython__
+pandas._libs.lib.Validator.__setstate_cython__
+pandas._libs.lib.Validator.__cinit__
+pandas._libs.lib.BoolValidator.is_array_typed
+pandas._libs.lib.BoolValidator
+pandas._libs.lib.BoolValidator.__reduce_cython__
+pandas._libs.lib.BoolValidator.__setstate_cython__
+pandas._libs.lib.IntegerValidator.is_array_typed
+pandas._libs.lib.IntegerValidator
+pandas._libs.lib.IntegerValidator.__reduce_cython__
+pandas._libs.lib.IntegerValidator.__setstate_cython__
+pandas._libs.lib.IntegerNaValidator
+pandas._libs.lib.IntegerNaValidator.__reduce_cython__
+pandas._libs.lib.IntegerNaValidator.__setstate_cython__
+pandas._libs.lib.IntegerFloatValidator.is_array_typed
+pandas._libs.lib.IntegerFloatValidator
+pandas._libs.lib.IntegerFloatValidator.__reduce_cython__
+pandas._libs.lib.IntegerFloatValidator.__setstate_cython__
+pandas._libs.lib.FloatValidator.is_array_typed
+pandas._libs.lib.FloatValidator
+pandas._libs.lib.FloatValidator.__reduce_cython__
+pandas._libs.lib.FloatValidator.__setstate_cython__
+pandas._libs.lib.ComplexValidator.is_array_typed
+pandas._libs.lib.ComplexValidator
+pandas._libs.lib.ComplexValidator.__reduce_cython__
+pandas._libs.lib.ComplexValidator.__setstate_cython__
+pandas._libs.lib.DecimalValidator
+pandas._libs.lib.DecimalValidator.__reduce_cython__
+pandas._libs.lib.DecimalValidator.__setstate_cython__
+pandas._libs.lib.StringValidator.is_array_typed
+pandas._libs.lib.StringValidator
+pandas._libs.lib.StringValidator.__reduce_cython__
+pandas._libs.lib.StringValidator.__setstate_cython__
+pandas._libs.lib.BytesValidator.is_array_typed
+pandas._libs.lib.BytesValidator
+pandas._libs.lib.BytesValidator.__reduce_cython__
+pandas._libs.lib.BytesValidator.__setstate_cython__
+pandas._libs.lib.TemporalValidator._validate_skipna
+pandas._libs.lib.TemporalValidator.is_valid
+pandas._libs.lib.TemporalValidator.is_valid_skipna
+pandas._libs.lib.TemporalValidator.is_valid_null
+pandas._libs.lib.TemporalValidator
+pandas._libs.lib.TemporalValidator.__reduce_cython__
+pandas._libs.lib.TemporalValidator.__setstate_cython__
+pandas._libs.lib.TemporalValidator.__cinit__
+pandas._libs.lib.DatetimeValidator
+pandas._libs.lib.DatetimeValidator.__reduce_cython__
+pandas._libs.lib.DatetimeValidator.__setstate_cython__
+pandas._libs.lib.Datetime64Validator
+pandas._libs.lib.Datetime64Validator.__reduce_cython__
+pandas._libs.lib.Datetime64Validator.__setstate_cython__
+pandas._libs.lib.AnyDatetimeValidator.is_value_typed
+pandas._libs.lib.AnyDatetimeValidator
+pandas._libs.lib.AnyDatetimeValidator.__reduce_cython__
+pandas._libs.lib.AnyDatetimeValidator.__setstate_cython__
+pandas._libs.lib.TimedeltaValidator
+pandas._libs.lib.TimedeltaValidator.__reduce_cython__
+pandas._libs.lib.TimedeltaValidator.__setstate_cython__
+pandas._libs.lib.AnyTimedeltaValidator
+pandas._libs.lib.AnyTimedeltaValidator.__reduce_cython__
+pandas._libs.lib.AnyTimedeltaValidator.__setstate_cython__
+pandas._libs.lib.DateValidator
+pandas._libs.lib.DateValidator.__reduce_cython__
+pandas._libs.lib.DateValidator.__setstate_cython__
+pandas._libs.lib.TimeValidator
+pandas._libs.lib.TimeValidator.__reduce_cython__
+pandas._libs.lib.TimeValidator.__setstate_cython__
+View.MemoryView.array.get_memview
+pandas._libs.lib.array
+View.MemoryView.array.__getitem__
+Subscript deletion not supported by %.200s
+View.MemoryView.array.__setitem__
+View.MemoryView.array.__getattr__
+__getattr__
+View.MemoryView.array.__reduce_cython__
+View.MemoryView.array.__setstate_cython__
+View.MemoryView.array.memview.__get__
+View.MemoryView.array.__cinit__
+Argument '%.200s' must not be None
+object of type 'NoneType' has no len()
+expected bytes, NoneType found
+integer division or modulo by zero
+value too large to perform division
+pandas._libs.lib.Enum
+View.MemoryView.Enum.__reduce_cython__
+View.MemoryView.Enum.__setstate_cython__
+'NoneType' object is not subscriptable
+View.MemoryView.__pyx_unpickle_Enum__set_state
+__init__
+View.MemoryView.Enum.__init__
+View.MemoryView.memoryview.get_item_pointer
+View.MemoryView.pybuffer_index
+View.MemoryView.memoryview.is_slice
+View.MemoryView.memoryview.setitem_slice_assignment
+View.MemoryView.get_slice_from_memview
+value too large to convert to int
+Dimension %d is not direct
+View.MemoryView.memoryview_copy_contents
+View.MemoryView._err_extents
+View.MemoryView._err_dim
+c-string too long to convert to Python
+View.MemoryView.copy_data_to_temp
+View.MemoryView._err
+Cannot transpose memoryview with indirect dimensions
+View.MemoryView.transpose_memslice
+View.MemoryView.memoryview.setitem_slice_assign_scalar
+View.MemoryView.assert_direct_dimensions
+View.MemoryView.memoryview.setitem_indexed
+View.MemoryView.memoryview.convert_item_to_object
+'NoneType' is not iterable
+View.MemoryView.memoryview.assign_item_from_object
+pandas._libs.lib.memoryview
+View.MemoryView.memoryview.__repr__
+View.MemoryView.memoryview.__getitem__
+View.MemoryView._unellipsify
+too many values to unpack (expected %zd)
+need more than %zd value%.1s to unpack
+'NoneType' object is not iterable
+memviewsliceobj
+View.MemoryView.memview_slice
+Index out of bounds (axis %d)
+Step may not be zero (axis %d)
+All dimensions preceding dimension %d must be indexed and not sliced
+View.MemoryView.slice_memviewslice
+local variable '%s' referenced before assignment
+View.MemoryView.memoryview_fromslice
+Acquisition count is %d (line %d)
+View.MemoryView.memoryview.__setitem__
+View.MemoryView.memoryview.__str__
+is_c_contig
+is_f_contig
+copy_fortran
+View.MemoryView.memoryview.is_c_contig
+View.MemoryView.memoryview.is_f_contig
+View.MemoryView.memoryview.copy
+Cannot copy memoryview slice with indirect dimensions (axis %d)
+View.MemoryView.array_cwrapper
+View.MemoryView.memoryview_cwrapper
+memviewslice is already initialized!
+View.MemoryView.memoryview_copy_from_slice
+View.MemoryView.memoryview.copy_fortran
+View.MemoryView.memoryview.__reduce_cython__
+View.MemoryView.memoryview.__setstate_cython__
+strides
+suboffsets
+nbytes
+View.MemoryView.memoryview.T.__get__
+View.MemoryView.memoryview_copy
+View.MemoryView.memoryview.shape.__get__
+View.MemoryView.memoryview.strides.__get__
+View.MemoryView.memoryview.suboffsets.__get__
+View.MemoryView.memoryview.ndim.__get__
+View.MemoryView.memoryview.itemsize.__get__
+View.MemoryView.memoryview.nbytes.__get__
+View.MemoryView.memoryview.size.__get__
+View.MemoryView.memoryview.__cinit__
+View.MemoryView._memoryviewslice.convert_item_to_object
+View.MemoryView._memoryviewslice.assign_item_from_object
+pandas._libs.lib._memoryviewslice
+Internal class for passing memoryview slices to Python
+View.MemoryView._memoryviewslice.__reduce_cython__
+View.MemoryView._memoryviewslice.__setstate_cython__
+flatiter
+broadcast
+pandas._libs.missing
+C_NAType
+pandas._libs.tslibs.conversion
+_TSObject
+pandas._libs.tslibs.nattype
+pandas._libs.tslibs.offsets
+BaseOffset
+pandas._libs.tslibs.timedeltas
+_Timedelta
+invalid vtable found for imported type
+struct __pyx_obj_6pandas_5_libs_7missing_C_NAType *
+NPY_NAT
+__pyx_t_5numpy_int64_t
+c_nat_strings
+PyObject *
+struct __pyx_obj_6pandas_5_libs_6tslibs_7nattype__NaT *
+pandas._libs.tslibs.timezones
+utc_pytz
+PyDateTime_TZInfo *
+%.200s does not export expected C variable %.200s
+C variable %.200s.%.200s has wrong signature (expected %.500s, got %.500s)
+is_matching_na
+int (PyObject *, PyObject *, int __pyx_skip_dispatch, struct __pyx_opt_args_6pandas_5_libs_7missing_is_matching_na *__pyx_optional_args)
+checknull
+int (PyObject *, int __pyx_skip_dispatch, struct __pyx_opt_args_6pandas_5_libs_7missing_checknull *__pyx_optional_args)
+is_null_datetime64
+int (PyObject *)
+is_null_timedelta64
+convert_to_tsobject
+struct __pyx_obj_6pandas_5_libs_6tslibs_10conversion__TSObject *(PyObject *, PyDateTime_TZInfo *, PyObject *, int, int, struct __pyx_opt_args_6pandas_5_libs_6tslibs_10conversion_convert_to_tsobject *__pyx_optional_args)
+checknull_with_nat
+is_offset_object
+is_period_object
+convert_to_timedelta64
+PyObject *(PyObject *, PyObject *)
+tz_compare
+int (PyDateTime_TZInfo *, PyDateTime_TZInfo *, int __pyx_skip_dispatch)
+%.200s does not export expected C function %.200s
+C function %.200s.%.200s has wrong signature (expected %.500s, got %.500s)
+cannot import name %S
+datetime.datetime_CAPI
+numpy.import_array
+numpy.core._multiarray_umath
+_ARRAY_API
+_ARRAY_API not found
+_ARRAY_API is not PyCapsule object
+_ARRAY_API is NULL pointer
+module compiled against ABI version 0x%x but this version of numpy is 0x%x
+module compiled against API version 0x%x but this version of numpy is 0x%x
+FATAL: module compiled as unknown endian
+FATAL: module compiled as little endian, but detected different endianness at runtime
+pandas._libs.lib.memory_usage_of_objects
+pandas._libs.lib.item_from_zerodim
+pandas._libs.lib.fast_unique_multiple
+Buffer acquisition failed on assignment; and then reacquiring the old buffer failed too!
+pandas._libs.lib.fast_unique_multiple_list
+pandas._libs.lib.fast_unique_multiple_list_gen
+pandas._libs.lib.dicts_to_array
+pandas._libs.lib.fast_zip
+pandas._libs.lib.get_reverse_indexer
+Item size of buffer (%zu byte%s) does not match size of '%s' (%zu byte%s)
+Buffer is not indirectly contiguous in dimension %d.
+Buffer and memoryview are not contiguous in the same dimension.
+C-contiguous buffer is not contiguous in dimension %d
+C-contiguous buffer is not indirect in dimension %d
+Buffer exposes suboffsets but no strides
+Buffer not compatible with direct access in dimension %d.
+Buffer is not indirectly accessible in dimension %d.
+Buffer not C contiguous.
+const intp_t
+intp_t
+__pyx_fuse_0has_infs
+pandas._libs.lib.has_infs
+__pyx_fuse_1has_infs
+__pyx_fused_cpdef
+pandas._libs.lib.__pyx_fused_cpdef
+only single character unicode strings can be converted to Py_UCS4, got length %zd
+ord() expected string of length 1, but %.200s found
+ord() expected a character, but string of length %zd found
+dictionary changed size during iteration
+pandas._libs.lib.maybe_indices_to_slice
+pandas._libs.lib.maybe_booleans_to_slice
+pandas._libs.lib.array_equivalent_object
+__pyx_fuse_0convert_nans_to_NA
+pandas._libs.lib.convert_nans_to_NA
+__pyx_fuse_1convert_nans_to_NA
+pandas._libs.lib.is_all_arraylike
+pandas._libs.lib.generate_bins_dt64
+const int64_t
+int64_t
+pandas._libs.lib.get_level_sorter
+pandas._libs.lib.count_level_2d
+pandas._libs.lib.generate_slices
+pandas._libs.lib.indices_fast
+pandas._libs.lib.is_list_like
+pandas._libs.lib.infer_dtype
+pandas._libs.lib._try_infer_map
+pandas._libs.lib.is_integer_float_array
+pandas._libs.lib.is_integer_na_array
+pandas._libs.lib.is_decimal_array
+pandas._libs.lib.is_complex_array
+pandas._libs.lib.is_bytes_array
+pandas._libs.lib.is_period_array
+pandas._libs.lib.infer_datetimelike_array
+pandas._libs.lib.is_datetime_with_singletz_array
+pandas._libs.lib.maybe_convert_numeric
+float64_t
+double complex
+uint64_t
+can't convert negative value to npy_uint64
+join() result is too long for a Python string
+pandas._libs.lib.maybe_convert_objects
+pandas._libs.lib.get_itemsize
+__float__ returned non-float (type %.200s)
+pandas._libs.lib.is_datetime_or_datetime64_array
+pandas._libs.lib._infer_all_nats
+metaclass conflict: the metaclass of a derived class must be a (non-strict) subclass of the metaclasses of all its bases
+'%.200s' object is not subscriptable
+cannot fit '%.200s' into an index-sized integer
+pandas._libs.lib.map_infer_mask
+const uint8_t
+pandas._libs.lib.map_infer
+pandas._libs.lib.to_object_array
+pandas._libs.lib.tuples_to_object_array
+pandas._libs.lib.to_object_array_tuples
+pandas._libs.lib.fast_multiget
+pandas._libs.lib.is_bool_list
+pandas._libs.lib.dtypes_all_equal
+PyObject_GetBuffer: view==NULL argument is obsolete
+View.MemoryView.array.__getbuffer__
+View.MemoryView.memoryview.__getbuffer__
+View.MemoryView.__pyx_unpickle_Enum
+out of memory
+Buffer overflow caught - possible malformed input file.
+Expected %lld fields in line %llu, saw %lld
+Skipping line %llu: expected %lld fields, saw %lld
+Calling read(nbytes) on source failed. Try engine='python'.
+Unknown error in IO callback
+EOF inside string starting at row %llu
+EOF following escape character
+    Returns a new numpy array with object dtype and only strings and na values.
+    Parameters
+    ----------
+    arr : array-like
+        The values to be converted to str, if needed.
+    na_value : Any, default np.nan
+        The value to use for na. For example, np.nan or pd.NA.
+    convert_na_value : bool, default True
+        If False, existing na values will be used unchanged in the new array.
+    copy : bool, default True
+        Whether to ensure that a new array is returned.
+    skipna : bool, default True
+        Whether or not to coerce nulls to their stringified form
+        (e.g. if False, NaN becomes 'nan').
+    Returns
+    -------
+    np.ndarray[object]
+        An array with the input array's elements casted to str or nan-like.
+    Infer with timedeltas and/or nat/none.
+    Is this an ndarray of Interval (or np.nan) with a single dtype?
+    Check for `arr == key`, treating all values as not-equal to pd.NA.
+    key is assumed to have `not isna(key)`
+    Return the memory usage of an object array in bytes.
+    Does not include the actual bytes of the pointers
+    Return True if given object is scalar.
+    Parameters
+    ----------
+    val : object
+        This includes:
+        - numpy array scalar (e.g. np.int64)
+        - Python builtin numerics
+        - Python builtin byte arrays and strings
+        - None
+        - datetime.datetime
+        - datetime.timedelta
+        - Period
+        - decimal.Decimal
+        - Interval
+        - DateOffset
+        - Fraction
+        - Number.
+    Returns
+    -------
+    bool
+        Return True if given object is scalar.
+    Examples
+    --------
+    >>> import datetime
+    >>> dt = datetime.datetime(2018, 10, 3)
+    >>> pd.api.types.is_scalar(dt)
+    True
+    >>> pd.api.types.is_scalar([2, 3])
+    False
+    >>> pd.api.types.is_scalar({0: 1, 2: 3})
+    False
+    >>> pd.api.types.is_scalar((0, 2))
+    False
+    pandas supports PEP 3141 numbers:
+    >>> from fractions import Fraction
+    >>> pd.api.types.is_scalar(Fraction(3, 5))
+    True
+    Check if the object is an iterator.
+    This is intended for generators, not list-like objects.
+    Parameters
+    ----------
+    obj : The object to check
+    Returns
+    -------
+    is_iter : bool
+        Whether `obj` is an iterator.
+    Examples
+    --------
+    >>> import datetime
+    >>> is_iterator((x for x in []))
+    True
+    >>> is_iterator([1, 2, 3])
+    False
+    >>> is_iterator(datetime.datetime(2017, 1, 1))
+    False
+    >>> is_iterator("foo")
+    False
+    >>> is_iterator(1)
+    False
+    If the value is a zerodim array, return the item it contains.
+    Parameters
+    ----------
+    val : object
+    Returns
+    -------
+    object
+    Examples
+    --------
+    >>> item_from_zerodim(1)
+    >>> item_from_zerodim('foobar')
+    'foobar'
+    >>> item_from_zerodim(np.array(1))
+    >>> item_from_zerodim(np.array([1]))
+    array([1])
+    Generate a list of unique values from a list of arrays.
+    Parameters
+    ----------
+    list : array-like
+        List of array-like objects.
+    sort : bool
+        Whether or not to sort the resulting unique list.
+    Returns
+    -------
+    list of unique values
+    Generate a list of unique values from a generator of lists.
+    Parameters
+    ----------
+    gen : generator object
+        Generator of lists from which the unique list is created.
+    sort : bool
+        Whether or not to sort the resulting unique list.
+    Returns
+    -------
+    list of unique values
+    For zipping multiple ndarrays into an ndarray of tuples.
+    Reverse indexing operation.
+    Given `indexer`, make `indexer_inv` of it, such that::
+        indexer_inv[indexer[x]] = x
+    Parameters
+    ----------
+    indexer : np.ndarray[np.intp]
+    length : int
+    Returns
+    -------
+    np.ndarray[np.intp]
+    Notes
+    -----
+    If indexer is not unique, only first occurrence is accounted.
+    Perform an element by element comparison on 1-d object arrays
+    taking into account nan positions.
+    Helper for StringArray that converts null values that
+    are not pd.NA(e.g. np.nan, None) to pd.NA. Assumes elements
+    have already been validated as null.
+    Should we treat these as levels of a MultiIndex, as opposed to Index items?
+    Int64 (datetime64) version of generic python version in ``groupby.py``.
+    Argsort for a single level of a multi-index, keeping the order of higher
+    levels unchanged. `starts` points to starts of same-key indices w.r.t
+    to leading levels; equivalent to:
+        np.hstack([codes[starts[i]:starts[i+1]].argsort(kind='mergesort')
+            + starts[i] for i in range(len(starts) - 1)])
+    Parameters
+    ----------
+    codes : np.ndarray[int64_t, ndim=1]
+    starts : np.ndarray[intp, ndim=1]
+    Returns
+    -------
+    np.ndarray[np.int, ndim=1]
+    Parameters
+    ----------
+    index : ndarray[intp]
+    labels : ndarray[int64]
+    keys : list
+    sorted_labels : list[ndarray[int64]]
+    Return True if given object is float.
+    Returns
+    -------
+    bool
+    Return True if given object is integer.
+    Returns
+    -------
+    bool
+    Return True if given object is boolean.
+    Returns
+    -------
+    bool
+    Return True if given object is complex.
+    Returns
+    -------
+    bool
+    Return True if given object is Period.
+    Returns
+    -------
+    bool
+    Check if the object is list-like.
+    Objects that are considered list-like are for example Python
+    lists, tuples, sets, NumPy arrays, and Pandas Series.
+    Strings and datetime objects, however, are not considered list-like.
+    Parameters
+    ----------
+    obj : object
+        Object to check.
+    allow_sets : bool, default True
+        If this parameter is False, sets will not be considered list-like.
+    Returns
+    -------
+    bool
+        Whether `obj` has list-like properties.
+    Examples
+    --------
+    >>> import datetime
+    >>> is_list_like([1, 2, 3])
+    True
+    >>> is_list_like({1, 2, 3})
+    True
+    >>> is_list_like(datetime.datetime(2017, 1, 1))
+    False
+    >>> is_list_like("foo")
+    False
+    >>> is_list_like(1)
+    False
+    >>> is_list_like(np.array([2]))
+    True
+    >>> is_list_like(np.array(2))
+    False
+    Return a string label of the type of a scalar or list-like of values.
+    Parameters
+    ----------
+    value : scalar, list, ndarray, or pandas type
+    skipna : bool, default True
+        Ignore NaN values when inferring the type.
+    Returns
+    -------
+    str
+        Describing the common type of the input data.
+    Results can include:
+    - string
+    - bytes
+    - floating
+    - integer
+    - mixed-integer
+    - mixed-integer-float
+    - decimal
+    - complex
+    - categorical
+    - boolean
+    - datetime64
+    - datetime
+    - date
+    - timedelta64
+    - timedelta
+    - time
+    - period
+    - mixed
+    - unknown-array
+    Raises
+    ------
+    TypeError
+        If ndarray-like but cannot infer the dtype
+    Notes
+    -----
+    - 'mixed' is the catchall for anything that is not otherwise
+      specialized
+    - 'mixed-integer-float' are floats and integers
+    - 'mixed-integer' are integers mixed with non-integers
+    - 'unknown-array' is the catchall for something that *is* an array (has
+      a dtype attribute), but has a dtype unknown to pandas (e.g. external
+      extension array)
+    Examples
+    --------
+    >>> import datetime
+    >>> infer_dtype(['foo', 'bar'])
+    'string'
+    >>> infer_dtype(['a', np.nan, 'b'], skipna=True)
+    'string'
+    >>> infer_dtype(['a', np.nan, 'b'], skipna=False)
+    'mixed'
+    >>> infer_dtype([b'foo', b'bar'])
+    'bytes'
+    >>> infer_dtype([1, 2, 3])
+    'integer'
+    >>> infer_dtype([1, 2, 3.5])
+    'mixed-integer-float'
+    >>> infer_dtype([1.0, 2.0, 3.5])
+    'floating'
+    >>> infer_dtype(['a', 1])
+    'mixed-integer'
+    >>> infer_dtype([Decimal(1), Decimal(2.0)])
+    'decimal'
+    >>> infer_dtype([True, False])
+    'boolean'
+    >>> infer_dtype([True, False, np.nan])
+    'boolean'
+    >>> infer_dtype([pd.Timestamp('20130101')])
+    'datetime'
+    >>> infer_dtype([datetime.date(2013, 1, 1)])
+    'date'
+    >>> infer_dtype([np.datetime64('2013-01-01')])
+    'datetime64'
+    >>> infer_dtype([datetime.timedelta(0, 1, 1)])
+    'timedelta'
+    >>> infer_dtype(pd.Series(list('aabc')).astype('category'))
+    'categorical'
+    Infer if we have a datetime or timedelta array.
+    - date: we have *only* date and maybe strings, nulls
+    - datetime: we have *only* datetimes and maybe strings, nulls
+    - timedelta: we have *only* timedeltas and maybe strings, nulls
+    - nat: we do not have *any* date, datetimes or timedeltas, but do have
+      at least a NaT
+    - mixed: other objects (strings, a mix of tz-aware and tz-naive, or
+                            actual objects)
+    Parameters
+    ----------
+    arr : ndarray[object]
+    Returns
+    -------
+    str: {datetime, timedelta, date, nat, mixed}
+    bool
+    Check values have the same tzinfo attribute.
+    Doesn't check values are datetime-like types.
+    Convert object array to a numeric array if possible.
+    Parameters
+    ----------
+    values : ndarray[object]
+        Array of object elements to convert.
+    na_values : set
+        Set of values that should be interpreted as NaN.
+    convert_empty : bool, default True
+        If an empty array-like object is encountered, whether to interpret
+        that element as NaN or not. If set to False, a ValueError will be
+        raised if such an element is encountered and 'coerce_numeric' is False.
+    coerce_numeric : bool, default False
+        If initial attempts to convert to numeric have failed, whether to
+        force conversion to numeric via alternative methods or by setting the
+        element to NaN. Otherwise, an Exception will be raised when such an
+        element is encountered.
+        This boolean also has an impact on how conversion behaves when a
+        numeric array has no suitable numerical dtype to return (i.e. uint64,
+        int32, uint8). If set to False, the original object array will be
+        returned. Otherwise, a ValueError will be raised.
+    convert_to_masked_nullable : bool, default False
+        Whether to return a mask for the converted values. This also disables
+        upcasting for ints with nulls to float64.
+    Returns
+    -------
+    np.ndarray
+        Array of converted object values to numerical ones.
+    Optional[np.ndarray]
+        If convert_to_masked_nullable is True,
+        returns a boolean mask for the converted values, otherwise returns None.
+    Type inference function-- convert object array to proper dtype
+    Parameters
+    ----------
+    objects : ndarray[object]
+        Array of object elements to convert.
+    try_float : bool, default False
+        If an array-like object contains only float or NaN values is
+        encountered, whether to convert and return an array of float dtype.
+    safe : bool, default False
+        Whether to upcast numeric type (e.g. int cast to float). If set to
+        True, no upcasting will be performed.
+    convert_datetime : bool, default False
+        If an array-like object contains only datetime values or NaT is
+        encountered, whether to convert and return an array of M8[ns] dtype.
+    convert_timedelta : bool, default False
+        If an array-like object contains only timedelta values or NaT is
+        encountered, whether to convert and return an array of m8[ns] dtype.
+    convert_period : bool, default False
+        If an array-like object contains only (homogeneous-freq) Period values
+        or NaT, whether to convert and return a PeriodArray.
+    convert_interval : bool, default False
+        If an array-like object contains only Interval objects (with matching
+        dtypes and closedness) or NaN, whether to convert to IntervalArray.
+    convert_to_nullable_integer : bool, default False
+        If an array-like object contains only integer values (and NaN) is
+        encountered, whether to convert and return an IntegerArray.
+    dtype_if_all_nat : np.dtype, ExtensionDtype, or None, default None
+        Dtype to cast to if we have all-NaT.
+    Returns
+    -------
+    np.ndarray or ExtensionArray
+        Array of converted object values to more specific dtypes if applicable.
+    Substitute for np.vectorize with pandas-friendly dtype inference.
+    Parameters
+    ----------
+    arr : ndarray
+    f : function
+    mask : ndarray
+        uint8 dtype ndarray indicating values not to apply `f` to.
+    convert : bool, default True
+        Whether to call `maybe_convert_objects` on the resulting ndarray
+    na_value : Any, optional
+        The result value to use for masked values. By default, the
+        input value is used
+    dtype : numpy.dtype
+        The numpy dtype to use for the result ndarray.
+    Returns
+    -------
+    np.ndarray
+    Substitute for np.vectorize with pandas-friendly dtype inference.
+    Parameters
+    ----------
+    arr : ndarray
+    f : function
+    convert : bint
+    ignore_na : bint
+        If True, NA values will not have f applied
+    Returns
+    -------
+    np.ndarray
+    Convert a list of lists into an object array.
+    Parameters
+    ----------
+    rows : 2-d array (N, K)
+        List of lists to be converted into an array.
+    min_width : int
+        Minimum width of the object array. If a list
+        in `rows` contains fewer than `width` elements,
+        the remaining elements in the corresponding row
+        will all be `NaN`.
+    Returns
+    -------
+    np.ndarray[object, ndim=2]
+    Convert a list of tuples into an object array. Any subclass of
+    tuple in `rows` will be casted to tuple.
+    Parameters
+    ----------
+    rows : 2-d array (N, K)
+        List of tuples to be converted into an array.
+    Returns
+    -------
+    np.ndarray[object, ndim=2]
+    Check if this list contains only bool or np.bool_ objects.
+    This is appreciably faster than checking `np.array(obj).dtype == bool`
+    obj1 = [True, False] * 100
+    obj2 = obj1 * 100
+    obj3 = obj2 * 100
+    obj4 = [True, None] + obj1
+    for obj in [obj1, obj2, obj3, obj4]:
+        %timeit is_bool_list(obj)
+        %timeit np.array(obj).dtype.kind == "b"
+    340 ns 
+ 8.22 ns
+    8.78 
+ 253 ns
+    28.8 
+ 704 ns
+    813 
+ 17.8 
+    3.4 ms 
+    78.4 ms 
+ 1.05 ms
+    48.1 ns 
+ 1.26 ns
+    8.1 
+ 198 ns
+    Faster version for:
+    first = types[0]
+    all(is_dtype_equal(first, t) for t in types[1:])
+    And assuming all elements in the list are np.dtype/ExtensionDtype objects
+    See timings at https://github.com/pandas-dev/pandas/pull/44594
+ARCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCR0
+RCRASBRBRBRBRBRBRBRBRASBRBRASAp(p
+UARARARARARARARARBRBRFpHSBSBSBSBSBRCSBSBRCRCRCRCRCRCSBSBSBSHp
+pHRBRFRCRCRHp
+RBRFSARBRFRBRFRBRFRBRFRBRFRBRFRBRFRBRFRBRFRBRFSARBRFRBRFRBRFRBRFRBRFRBRFRBRFp
+p0TARBRBRFRHUARBRFp
+p0TARBRBRBRBRBRFRCRCRCRCRCRCRCRCRHSARBRFR0
+RARARARARARARARARASASASASASBRASBRASASBRBRBRBRBRASASASASASASASBRBRASASASASASASASASASASASASASASASBRASBRASASBSASATATATATATATAVI
+p p p0RDSBp
+p0RESAp
+RDpHpxp
+RDpHpxp
+RDpHpxp
+RDpHpxp
+RDpHpxp
+RDpHpxp
+RDpHpxp
+RDpHpxp
+RDpHpxp
+RDpHpxp
+RDpHpxp
+RDpHpxp
+RDpHpxp
+RDpHpxp
+RDpHpxp
+RDpHpxp
+RDpHpxp
+RDpHpxp
+p pXRDp8p
+>@_PyBaseObject_Type
+@_PyBool_Type
+@_PyByteArray_Type
+@_PyBytes_Type
+@_PyCFunction_Type
+@_PyCapsule_Type
+@_PyComplex_Type
+@_PyDict_Type
+@_PyExc_AssertionError
+@_PyExc_AttributeError
+@_PyExc_BufferError
+@_PyExc_DeprecationWarning
+@_PyExc_Exception
+@_PyExc_ImportError
+@_PyExc_IndexError
+@_PyExc_KeyError
+@_PyExc_NameError
+@_PyExc_NotImplementedError
+@_PyExc_OverflowError
+@_PyExc_RuntimeError
+@_PyExc_StopIteration
+@_PyExc_SystemError
+@_PyExc_TypeError
+@_PyExc_UnboundLocalError
+@_PyExc_ValueError
+@_PyExc_ZeroDivisionError
+@_PyFloat_Type
+@_PyFrame_Type
+@_PyFrozenSet_Type
+@_PyFunction_Type
+@_PyList_Type
+@_PyLong_Type
+@_PyMethod_Type
+@_PyObject_GenericGetAttr
+@_PySet_Type
+@_PySlice_Type
+@_PyTuple_Type
+@_PyType_Type
+@_PyUnicode_Type
+@_Py_OptimizeFlag
+@__PyObject_NextNotImplemented
+@__Py_CheckRecursionLimit
+@__Py_FalseStruct
+@__Py_NoneStruct
+@__Py_TrueStruct
+@__DefaultRuneLocale
+@___stack_chk_guard
+@dyld_stub_binder
+>@_PyBuffer_Release
+>@_PyBytes_FromString
+>@_PyBytes_FromStringAndSize
+>@_PyCFunction_NewEx
+>@_PyCapsule_GetName
+>@_PyCapsule_GetPointer
+>@_PyCapsule_Import
+>@_PyCapsule_IsValid
+>@_PyCapsule_New
+>@_PyCode_New
+>@_PyCode_NewEmpty
+>@_PyComplex_AsCComplex
+>@_PyDict_Contains
+>@_PyDict_DelItem
+>@_PyDict_GetItemString
+>@_PyDict_GetItemWithError
+>@_PyDict_New
+>@_PyDict_Next
+>@_PyDict_SetItem
+>@_PyDict_SetItemString
+>@_PyDict_Size
+>@_PyErr_Clear
+>@_PyErr_ExceptionMatches
+>@_PyErr_Fetch
+>@_PyErr_Format
+>@_PyErr_GivenExceptionMatches
+>@_PyErr_NoMemory
+>@_PyErr_NormalizeException
+>@_PyErr_Occurred
+>@_PyErr_PrintEx
+>@_PyErr_Restore
+>@_PyErr_SetNone
+>@_PyErr_SetObject
+>@_PyErr_SetString
+>@_PyErr_WarnEx
+>@_PyErr_WarnFormat
+>@_PyErr_WriteUnraisable
+>@_PyEval_EvalCodeEx
+>@_PyEval_EvalFrameEx
+>@_PyEval_RestoreThread
+>@_PyEval_SaveThread
+>@_PyException_SetTraceback
+>@_PyFloat_AsDouble
+>@_PyFloat_FromDouble
+>@_PyFloat_FromString
+>@_PyFrame_New
+>@_PyFrozenSet_New
+>@_PyGILState_Ensure
+>@_PyGILState_Release
+>@_PyImport_AddModule
+>@_PyImport_GetModuleDict
+>@_PyImport_ImportModule
+>@_PyImport_ImportModuleLevelObject
+>@_PyInterpreterState_GetID
+>@_PyList_Append
+>@_PyList_AsTuple
+>@_PyList_New
+>@_PyList_Sort
+>@_PyLong_AsLong
+>@_PyLong_AsSsize_t
+>@_PyLong_AsUnsignedLong
+>@_PyLong_FromLong
+>@_PyLong_FromSsize_t
+>@_PyLong_FromUnsignedLong
+>@_PyMem_Free
+>@_PyMem_Malloc
+>@_PyMem_Realloc
+>@_PyMethod_New
+>@_PyModuleDef_Init
+>@_PyModule_AddObject
+>@_PyModule_GetDict
+>@_PyModule_GetName
+>@_PyModule_NewObject
+>@_PyNumber_Add
+>@_PyNumber_Check
+>@_PyNumber_InPlaceAdd
+>@_PyNumber_InPlaceMultiply
+>@_PyNumber_Index
+>@_PyNumber_Invert
+>@_PyNumber_Long
+>@_PyNumber_Multiply
+>@_PyNumber_Remainder
+>@_PyOS_snprintf
+>@_PyOS_string_to_double
+>@_PyObject_Call
+>@_PyObject_CallFinalizerFromDealloc
+>@_PyObject_ClearWeakRefs
+>@_PyObject_Format
+>@_PyObject_Free
+>@_PyObject_GC_Del
+>@_PyObject_GC_Track
+>@_PyObject_GC_UnTrack
+>@_PyObject_GenericGetAttr
+>@_PyObject_GetAttr
+>@_PyObject_GetAttrString
+>@_PyObject_GetBuffer
+	>@_PyObject_GetItem
+	>@_PyObject_GetIter
+	>@_PyObject_Hash
+	>@_PyObject_IsInstance
+	>@_PyObject_IsSubclass
+	>@_PyObject_IsTrue
+	>@_PyObject_Malloc
+	>@_PyObject_Not
+	>@_PyObject_RichCompare
+	>@_PyObject_RichCompareBool
+	>@_PyObject_SetAttr
+	>@_PyObject_SetAttrString
+	>@_PyObject_SetItem
+	>@_PyObject_Size
+	>@_PyObject_Str
+	>@_PySequence_Check
+>@_PySequence_Contains
+>@_PySequence_List
+>@_PySequence_Tuple
+>@_PySet_Contains
+>@_PySlice_New
+>@_PyThreadState_Get
+>@_PyThread_allocate_lock
+>@_PyThread_free_lock
+>@_PyTraceBack_Here
+>@_PyTuple_GetItem
+>@_PyTuple_GetSlice
+>@_PyTuple_New
+>@_PyTuple_Pack
+>@_PyType_IsSubtype
+>@_PyType_Modified
+>@_PyType_Ready
+>@_PyUnicode_AsUTF8
+>@_PyUnicode_AsUTF8String
+>@_PyUnicode_Compare
+>@_PyUnicode_Concat
+>@_PyUnicode_Decode
+>@_PyUnicode_DecodeASCII
+>@_PyUnicode_Format
+>@_PyUnicode_FromFormat
+>@_PyUnicode_FromOrdinal
+>@_PyUnicode_FromString
+>@_PyUnicode_FromStringAndSize
+>@_PyUnicode_InternFromString
+>@_PyUnicode_Join
+>@_PyUnicode_New
+>@_Py_FatalError
+>@_Py_GetVersion
+>@__PyDict_GetItem_KnownHash
+>@__PyDict_NewPresized
+>@__PyDict_SetItem_KnownHash
+>@__PyList_Extend
+>@__PyObject_CallFunction_SizeT
+>@__PyObject_GC_New
+>@__PyObject_GenericGetAttrWithDict
+>@__PyObject_GetDictPtr
+>@__PyThreadState_UncheckedGet
+>@__PyType_Lookup
+>@__PyUnicode_FastCopyCharacters
+>@__PyUnicode_Ready
+>@__Py_CheckRecursiveCall
+>@__Py_Dealloc
+@___error
+@___maskrune
+@___stack_chk_fail
+@_bzero
+@_calloc
+@_free
+@_malloc
+@_memcmp
+@_memcpy
+@_memmove
+@_memset
+@_memset_pattern16
+@_realloc
+@_snprintf
+@_strcasecmp
+@_strlen
+@_vsnprintf
+_pyx_module_is_main_pandas___libs__lib
+str_copy_decimal_str_c
+tokenize_helper
+har_to_string
+toliter_setup
+r_data_buffers
+onsume_rows
+default_options
+skipfirstnrows
+add_skiprow
+trim_buffers
+arser_
+recise_xstrtod
+uint64
+kip_this_line
+tr_to_
+boolean
+double
+all_rows
+kenize_
+64_conflict
+_state_init
+PyInit_lib
+floatify
+max_int_decimal_digits
+round_trip
+xstrtod
+	||L$||$||$||$||$||$||$||$||$||
+||$||$||$||$||$||$||$||
+_PyInit_lib
+___pyx_module_is_main_pandas___libs__lib
+__str_copy_decimal_str_c
+__tokenize_helper
+_char_to_string
+_coliter_setup
+_floatify
+_max_int_decimal_digits
+_parser_add_skiprow
+_parser_cleanup
+_parser_clear_data_buffers
+_parser_consume_rows
+_parser_del
+_parser_free
+_parser_init
+_parser_new
+_parser_set_default_options
+_parser_set_skipfirstnrows
+_parser_trim_buffers
+_precise_xstrtod
+_round_trip
+_skip_this_line
+_str_to_int64
+_str_to_uint64
+_to_boolean
+_to_double
+_tokenize_all_rows
+_tokenize_bytes
+_tokenize_nrows
+_uint64_conflict
+_uint_state_init
+_xstrtod
+_PyBaseObject_Type
+_PyBool_Type
+_PyBuffer_Release
+_PyByteArray_Type
+_PyBytes_FromString
+_PyBytes_FromStringAndSize
+_PyBytes_Type
+_PyCFunction_NewEx
+_PyCFunction_Type
+_PyCapsule_GetName
+_PyCapsule_GetPointer
+_PyCapsule_Import
+_PyCapsule_IsValid
+_PyCapsule_New
+_PyCapsule_Type
+_PyCode_New
+_PyCode_NewEmpty
+_PyComplex_AsCComplex
+_PyComplex_Type
+_PyDict_Contains
+_PyDict_DelItem
+_PyDict_GetItemString
+_PyDict_GetItemWithError
+_PyDict_New
+_PyDict_Next
+_PyDict_SetItem
+_PyDict_SetItemString
+_PyDict_Size
+_PyDict_Type
+_PyErr_Clear
+_PyErr_ExceptionMatches
+_PyErr_Fetch
+_PyErr_Format
+_PyErr_GivenExceptionMatches
+_PyErr_NoMemory
+_PyErr_NormalizeException
+_PyErr_Occurred
+_PyErr_PrintEx
+_PyErr_Restore
+_PyErr_SetNone
+_PyErr_SetObject
+_PyErr_SetString
+_PyErr_WarnEx
+_PyErr_WarnFormat
+_PyErr_WriteUnraisable
+_PyEval_EvalCodeEx
+_PyEval_EvalFrameEx
+_PyEval_RestoreThread
+_PyEval_SaveThread
+_PyExc_AssertionError
+_PyExc_AttributeError
+_PyExc_BufferError
+_PyExc_DeprecationWarning
+_PyExc_Exception
+_PyExc_ImportError
+_PyExc_IndexError
+_PyExc_KeyError
+_PyExc_NameError
+_PyExc_NotImplementedError
+_PyExc_OverflowError
+_PyExc_RuntimeError
+_PyExc_StopIteration
+_PyExc_SystemError
+_PyExc_TypeError
+_PyExc_UnboundLocalError
+_PyExc_ValueError
+_PyExc_ZeroDivisionError
+_PyException_SetTraceback
+_PyFloat_AsDouble
+_PyFloat_FromDouble
+_PyFloat_FromString
+_PyFloat_Type
+_PyFrame_New
+_PyFrame_Type
+_PyFrozenSet_New
+_PyFrozenSet_Type
+_PyFunction_Type
+_PyGILState_Ensure
+_PyGILState_Release
+_PyImport_AddModule
+_PyImport_GetModuleDict
+_PyImport_ImportModule
+_PyImport_ImportModuleLevelObject
+_PyInterpreterState_GetID
+_PyList_Append
+_PyList_AsTuple
+_PyList_New
+_PyList_Sort
+_PyList_Type
+_PyLong_AsLong
+_PyLong_AsSsize_t
+_PyLong_AsUnsignedLong
+_PyLong_FromLong
+_PyLong_FromSsize_t
+_PyLong_FromUnsignedLong
+_PyLong_Type
+_PyMem_Free
+_PyMem_Malloc
+_PyMem_Realloc
+_PyMethod_New
+_PyMethod_Type
+_PyModuleDef_Init
+_PyModule_AddObject
+_PyModule_GetDict
+_PyModule_GetName
+_PyModule_NewObject
+_PyNumber_Add
+_PyNumber_Check
+_PyNumber_InPlaceAdd
+_PyNumber_InPlaceMultiply
+_PyNumber_Index
+_PyNumber_Invert
+_PyNumber_Long
+_PyNumber_Multiply
+_PyNumber_Remainder
+_PyOS_snprintf
+_PyOS_string_to_double
+_PyObject_Call
+_PyObject_CallFinalizerFromDealloc
+_PyObject_ClearWeakRefs
+_PyObject_Format
+_PyObject_Free
+_PyObject_GC_Del
+_PyObject_GC_Track
+_PyObject_GC_UnTrack
+_PyObject_GenericGetAttr
+_PyObject_GetAttr
+_PyObject_GetAttrString
+_PyObject_GetBuffer
+_PyObject_GetItem
+_PyObject_GetIter
+_PyObject_Hash
+_PyObject_IsInstance
+_PyObject_IsSubclass
+_PyObject_IsTrue
+_PyObject_Malloc
+_PyObject_Not
+_PyObject_RichCompare
+_PyObject_RichCompareBool
+_PyObject_SetAttr
+_PyObject_SetAttrString
+_PyObject_SetItem
+_PyObject_Size
+_PyObject_Str
+_PySequence_Check
+_PySequence_Contains
+_PySequence_List
+_PySequence_Tuple
+_PySet_Contains
+_PySet_Type
+_PySlice_New
+_PySlice_Type
+_PyThreadState_Get
+_PyThread_allocate_lock
+_PyThread_free_lock
+_PyTraceBack_Here
+_PyTuple_GetItem
+_PyTuple_GetSlice
+_PyTuple_New
+_PyTuple_Pack
+_PyTuple_Type
+_PyType_IsSubtype
+_PyType_Modified
+_PyType_Ready
+_PyType_Type
+_PyUnicode_AsUTF8
+_PyUnicode_AsUTF8String
+_PyUnicode_Compare
+_PyUnicode_Concat
+_PyUnicode_Decode
+_PyUnicode_DecodeASCII
+_PyUnicode_Format
+_PyUnicode_FromFormat
+_PyUnicode_FromOrdinal
+_PyUnicode_FromString
+_PyUnicode_FromStringAndSize
+_PyUnicode_InternFromString
+_PyUnicode_Join
+_PyUnicode_New
+_PyUnicode_Type
+_Py_FatalError
+_Py_GetVersion
+_Py_OptimizeFlag
+__DefaultRuneLocale
+__PyDict_GetItem_KnownHash
+__PyDict_NewPresized
+__PyDict_SetItem_KnownHash
+__PyList_Extend
+__PyObject_CallFunction_SizeT
+__PyObject_GC_New
+__PyObject_GenericGetAttrWithDict
+__PyObject_GetDictPtr
+__PyObject_NextNotImplemented
+__PyThreadState_UncheckedGet
+__PyType_Lookup
+__PyUnicode_FastCopyCharacters
+__PyUnicode_Ready
+__Py_CheckRecursionLimit
+__Py_CheckRecursiveCall
+__Py_Dealloc
+__Py_FalseStruct
+__Py_NoneStruct
+__Py_TrueStruct
+___error
+___maskrune
+___stack_chk_fail
+___stack_chk_guard
+_bzero
+_calloc
+_malloc
+_memcmp
+_memcpy
+_memmove
+_memset
+_memset_pattern16
+_realloc
+_snprintf
+_strcasecmp
+_strlen
+_vsnprintf
+dyld_stub_binder
+___pyx_pw_6pandas_5_libs_3lib_31ensure_string_array
+___pyx_pw_6pandas_5_libs_3lib_53is_decimal
+___pyx_pw_6pandas_5_libs_3lib_55is_interval
+___pyx_pw_6pandas_5_libs_3lib_65is_bool_array
+___pyx_pw_6pandas_5_libs_3lib_67is_integer_array
+___pyx_pw_6pandas_5_libs_3lib_69is_float_array
+___pyx_pw_6pandas_5_libs_3lib_71is_string_array
+___pyx_pw_6pandas_5_libs_3lib_73is_datetime_array
+___pyx_pw_6pandas_5_libs_3lib_75is_datetime64_array
+___pyx_pw_6pandas_5_libs_3lib_79is_timedelta_or_timedelta64_array
+___pyx_pw_6pandas_5_libs_3lib_81is_date_array
+___pyx_pw_6pandas_5_libs_3lib_83is_time_array
+___pyx_pw_6pandas_5_libs_3lib_85is_interval_array
+___pyx_pw_6pandas_5_libs_3lib_105eq_NA_compat
+___Pyx_ParseOptionalKeywords
+___Pyx_AddTraceback
+___Pyx_ErrRestoreInState
+___Pyx_HasAttr
+___Pyx_PyUnicode_Equals
+___Pyx_PyObject_Call2Args
+___Pyx_PyObject_CallOneArg
+___Pyx_PyObject_CallNoArg
+___Pyx_TypeTest
+___Pyx_GetBuiltinName
+___Pyx__GetModuleGlobalName
+___Pyx_PyObject_Call
+___Pyx_GetItemInt_Fast
+___pyx_f_6pandas_5_libs_6tslibs_4util_is_float_object
+___Pyx_PyFunction_FastCallDict
+___Pyx_PyCFunction_FastCall
+___Pyx_PyObject_CallMethO
+___Pyx__PyObject_CallOneArg
+___Pyx_GetItemInt_Generic
+___pyx_f_6pandas_5_libs_3lib_is_decimal
+___Pyx_WriteUnraisable
+___pyx_f_6pandas_5_libs_3lib_is_interval
+___Pyx_GetAttr3
+___Pyx_GetAttr3Default
+___Pyx_PyErr_ExceptionMatchesInState
+___Pyx_PyErr_ExceptionMatchesTuple
+___Pyx_PyErr_GivenExceptionMatches
+___Pyx_inner_PyErr_GivenExceptionMatches2
+___Pyx_PyErr_GivenExceptionMatchesTuple
+___Pyx__ArgTypeTest
+___pyx_f_6pandas_5_libs_3lib_is_bool_array
+___pyx_f_6pandas_5_libs_3lib_is_integer_array
+___pyx_f_6pandas_5_libs_3lib_is_float_array
+___pyx_f_6pandas_5_libs_3lib_is_string_array
+___pyx_f_6pandas_5_libs_3lib_is_datetime_array
+___pyx_f_6pandas_5_libs_3lib_is_datetime64_array
+___pyx_f_6pandas_5_libs_3lib_is_timedelta_or_timedelta64_array
+___pyx_f_6pandas_5_libs_3lib_is_date_array
+___pyx_f_6pandas_5_libs_3lib_is_time_array
+___pyx_f_6pandas_5_libs_3lib_is_interval_array
+___pyx_f_6pandas_5_libs_6tslibs_4util_is_integer_object
+___pyx_f_6pandas_5_libs_3lib_is_timedelta
+___Pyx_Raise
+___pyx_f_6pandas_5_libs_6tslibs_4util_is_nan
+___pyx_f_6pandas_5_libs_6tslibs_4util_is_complex_object
+___Pyx__GetBufferAndValidate
+___pyx_f_6pandas_5_libs_3lib_eq_NA_compat
+___Pyx_BufFmt_CheckString
+___Pyx_BufFmt_RaiseExpected
+___Pyx_BufFmt_ProcessTypeChunk
+___Pyx_BufFmt_DescribeTypeChar
+___Pyx_PyInt_As_npy_uint8
+___Pyx_PyNumber_IntOrLong
+___Pyx_PyNumber_IntOrLongWrongResultType
+___pyx_pymod_create
+___pyx_pymod_exec_lib
+___Pyx_InitCachedBuiltins
+___Pyx_InitCachedConstants
+___Pyx_modinit_function_export_code
+___Pyx_modinit_type_init_code
+___Pyx_modinit_type_import_code
+___Pyx_modinit_variable_import_code
+___Pyx_modinit_function_import_code
+___Pyx_Import
+___Pyx_ImportFrom
+___pyx_f_5numpy_import_array
+___pyx_FusedFunction_New
+___Pyx__ExceptionSave
+___Pyx__ExceptionReset
+___Pyx_CalculateMetaclass
+___Pyx_Py3MetaclassPrepare
+___Pyx_CyFunction_New
+___Pyx_Py3ClassCreate
+___Pyx_PyObject_GetItem
+___pyx_array_getbuffer
+___pyx_memoryview_getbuffer
+___Pyx_FetchCommonType
+___Pyx_CyFunction_dealloc
+___Pyx_CyFunction_repr
+___Pyx_CyFunction_CallAsMethod
+___Pyx_CyFunction_traverse
+___Pyx_CyFunction_clear
+___Pyx_CyFunction_descr_get
+___Pyx_CyFunction_CallMethod
+___Pyx_CyFunction_reduce
+___Pyx_CyFunction_get_doc
+___Pyx_CyFunction_set_doc
+___Pyx_CyFunction_get_name
+___Pyx_CyFunction_set_name
+___Pyx_CyFunction_get_qualname
+___Pyx_CyFunction_set_qualname
+___Pyx_CyFunction_get_self
+___Pyx_CyFunction_get_dict
+___Pyx_CyFunction_set_dict
+___Pyx_CyFunction_get_globals
+___Pyx_CyFunction_get_closure
+___Pyx_CyFunction_get_code
+___Pyx_CyFunction_get_defaults
+___Pyx_CyFunction_set_defaults
+___Pyx_CyFunction_get_kwdefaults
+___Pyx_CyFunction_set_kwdefaults
+___Pyx_CyFunction_get_annotations
+___Pyx_CyFunction_set_annotations
+___Pyx_CyFunction_init_defaults
+___pyx_FusedFunction_dealloc
+___pyx_FusedFunction_call
+___pyx_FusedFunction_traverse
+___pyx_FusedFunction_clear
+___pyx_FusedFunction_descr_get
+___pyx_FusedFunction_getitem
+___Pyx_ExportFunction
+___pyx_f_6pandas_5_libs_3lib_c_is_list_like
+___Pyx_PyInt_EqObjC
+___Pyx_ImportType_0_29_36
+___pyx_f_6pandas_5_libs_3lib_4Seen_check_uint64_conflict
+___pyx_f_6pandas_5_libs_3lib_4Seen_saw_null
+___pyx_f_6pandas_5_libs_3lib_4Seen_saw_int
+___Pyx_SetVtable
+___Pyx_setup_reduce
+___pyx_f_6pandas_5_libs_3lib_9Validator_validate
+___pyx_f_6pandas_5_libs_3lib_9Validator__validate
+___pyx_f_6pandas_5_libs_3lib_9Validator__validate_skipna
+___pyx_f_6pandas_5_libs_3lib_9Validator_is_valid
+___pyx_f_6pandas_5_libs_3lib_9Validator_is_valid_skipna
+___pyx_f_6pandas_5_libs_3lib_9Validator_is_value_typed
+___pyx_f_6pandas_5_libs_3lib_9Validator_is_valid_null
+___pyx_f_6pandas_5_libs_3lib_9Validator_is_array_typed
+___pyx_f_6pandas_5_libs_3lib_13BoolValidator_is_value_typed
+___pyx_f_6pandas_5_libs_3lib_13BoolValidator_is_array_typed
+___pyx_f_6pandas_5_libs_3lib_16IntegerValidator_is_value_typed
+___pyx_f_6pandas_5_libs_3lib_16IntegerValidator_is_array_typed
+___pyx_f_6pandas_5_libs_3lib_18IntegerNaValidator_is_value_typed
+___pyx_f_6pandas_5_libs_3lib_21IntegerFloatValidator_is_value_typed
+___pyx_f_6pandas_5_libs_3lib_21IntegerFloatValidator_is_array_typed
+___pyx_f_6pandas_5_libs_3lib_14FloatValidator_is_value_typed
+___pyx_f_6pandas_5_libs_3lib_14FloatValidator_is_array_typed
+___pyx_f_6pandas_5_libs_3lib_16ComplexValidator_is_value_typed
+___pyx_f_6pandas_5_libs_3lib_16ComplexValidator_is_array_typed
+___pyx_f_6pandas_5_libs_3lib_16DecimalValidator_is_value_typed
+___pyx_f_6pandas_5_libs_3lib_15StringValidator_is_value_typed
+___pyx_f_6pandas_5_libs_3lib_15StringValidator_is_array_typed
+___pyx_f_6pandas_5_libs_3lib_14BytesValidator_is_value_typed
+___pyx_f_6pandas_5_libs_3lib_14BytesValidator_is_array_typed
+___pyx_f_6pandas_5_libs_3lib_17TemporalValidator__validate_skipna
+___pyx_f_6pandas_5_libs_3lib_17TemporalValidator_is_valid
+___pyx_f_6pandas_5_libs_3lib_17TemporalValidator_is_valid_skipna
+___pyx_f_6pandas_5_libs_3lib_17TemporalValidator_is_valid_null
+___pyx_f_6pandas_5_libs_3lib_17DatetimeValidator_is_value_typed
+___pyx_f_6pandas_5_libs_3lib_17DatetimeValidator_is_valid_null
+___pyx_f_6pandas_5_libs_3lib_19Datetime64Validator_is_value_typed
+___pyx_f_6pandas_5_libs_3lib_20AnyDatetimeValidator_is_value_typed
+___pyx_f_6pandas_5_libs_3lib_18TimedeltaValidator_is_value_typed
+___pyx_f_6pandas_5_libs_3lib_18TimedeltaValidator_is_valid_null
+___pyx_f_6pandas_5_libs_3lib_21AnyTimedeltaValidator_is_value_typed
+___pyx_f_6pandas_5_libs_3lib_13DateValidator_is_value_typed
+___pyx_f_6pandas_5_libs_3lib_13TimeValidator_is_value_typed
+___pyx_array_get_memview
+___pyx_memoryview_get_item_pointer
+___pyx_memoryview_is_slice
+___pyx_memoryview_setitem_slice_assignment
+___pyx_memoryview_setitem_slice_assign_scalar
+___pyx_memoryview_setitem_indexed
+___pyx_memoryview_convert_item_to_object
+___pyx_memoryview_assign_item_from_object
+___pyx_memoryviewslice_convert_item_to_object
+___pyx_memoryviewslice_assign_item_from_object
+___pyx_tp_dealloc_6pandas_5_libs_3lib_Seen
+___pyx_tp_new_6pandas_5_libs_3lib_Seen
+___pyx_pw_6pandas_5_libs_3lib_4Seen_3__reduce_cython__
+___pyx_pw_6pandas_5_libs_3lib_4Seen_5__setstate_cython__
+___pyx_getprop_6pandas_5_libs_3lib_4Seen_numeric_
+___pyx_getprop_6pandas_5_libs_3lib_4Seen_is_bool
+___pyx_getprop_6pandas_5_libs_3lib_4Seen_is_float_or_complex
+___Pyx_PyObject_GetAttrStr_ClearAttributeError
+___pyx_tp_dealloc_6pandas_5_libs_3lib_Validator
+___pyx_tp_traverse_6pandas_5_libs_3lib_Validator
+___pyx_tp_clear_6pandas_5_libs_3lib_Validator
+___pyx_tp_new_6pandas_5_libs_3lib_Validator
+___pyx_pw_6pandas_5_libs_3lib_9Validator_3__reduce_cython__
+___pyx_pw_6pandas_5_libs_3lib_9Validator_5__setstate_cython__
+___pyx_f_6pandas_5_libs_6tslibs_4util_is_bool_object
+___pyx_tp_new_6pandas_5_libs_3lib_BoolValidator
+___pyx_pw_6pandas_5_libs_3lib_13BoolValidator_1__reduce_cython__
+___pyx_pw_6pandas_5_libs_3lib_13BoolValidator_3__setstate_cython__
+___pyx_tp_new_6pandas_5_libs_3lib_IntegerValidator
+___pyx_pw_6pandas_5_libs_3lib_16IntegerValidator_1__reduce_cython__
+___pyx_pw_6pandas_5_libs_3lib_16IntegerValidator_3__setstate_cython__
+___pyx_tp_new_6pandas_5_libs_3lib_IntegerNaValidator
+___pyx_pw_6pandas_5_libs_3lib_18IntegerNaValidator_1__reduce_cython__
+___pyx_pw_6pandas_5_libs_3lib_18IntegerNaValidator_3__setstate_cython__
+___pyx_tp_new_6pandas_5_libs_3lib_IntegerFloatValidator
+___pyx_pw_6pandas_5_libs_3lib_21IntegerFloatValidator_1__reduce_cython__
+___pyx_pw_6pandas_5_libs_3lib_21IntegerFloatValidator_3__setstate_cython__
+___pyx_tp_new_6pandas_5_libs_3lib_FloatValidator
+___pyx_pw_6pandas_5_libs_3lib_14FloatValidator_1__reduce_cython__
+___pyx_pw_6pandas_5_libs_3lib_14FloatValidator_3__setstate_cython__
+___pyx_tp_new_6pandas_5_libs_3lib_ComplexValidator
+___pyx_pw_6pandas_5_libs_3lib_16ComplexValidator_1__reduce_cython__
+___pyx_pw_6pandas_5_libs_3lib_16ComplexValidator_3__setstate_cython__
+___pyx_tp_new_6pandas_5_libs_3lib_DecimalValidator
+___pyx_pw_6pandas_5_libs_3lib_16DecimalValidator_1__reduce_cython__
+___pyx_pw_6pandas_5_libs_3lib_16DecimalValidator_3__setstate_cython__
+___pyx_tp_new_6pandas_5_libs_3lib_StringValidator
+___pyx_pw_6pandas_5_libs_3lib_15StringValidator_1__reduce_cython__
+___pyx_pw_6pandas_5_libs_3lib_15StringValidator_3__setstate_cython__
+___pyx_tp_new_6pandas_5_libs_3lib_BytesValidator
+___pyx_pw_6pandas_5_libs_3lib_14BytesValidator_1__reduce_cython__
+___pyx_pw_6pandas_5_libs_3lib_14BytesValidator_3__setstate_cython__
+___pyx_tp_new_6pandas_5_libs_3lib_TemporalValidator
+___pyx_pw_6pandas_5_libs_3lib_17TemporalValidator_3__reduce_cython__
+___pyx_pw_6pandas_5_libs_3lib_17TemporalValidator_5__setstate_cython__
+___pyx_tp_new_6pandas_5_libs_3lib_DatetimeValidator
+___pyx_pw_6pandas_5_libs_3lib_17DatetimeValidator_1__reduce_cython__
+___pyx_pw_6pandas_5_libs_3lib_17DatetimeValidator_3__setstate_cython__
+___pyx_tp_new_6pandas_5_libs_3lib_Datetime64Validator
+___pyx_pw_6pandas_5_libs_3lib_19Datetime64Validator_1__reduce_cython__
+___pyx_pw_6pandas_5_libs_3lib_19Datetime64Validator_3__setstate_cython__
+___pyx_tp_new_6pandas_5_libs_3lib_AnyDatetimeValidator
+___pyx_pw_6pandas_5_libs_3lib_20AnyDatetimeValidator_1__reduce_cython__
+___pyx_pw_6pandas_5_libs_3lib_20AnyDatetimeValidator_3__setstate_cython__
+___pyx_tp_new_6pandas_5_libs_3lib_TimedeltaValidator
+___pyx_pw_6pandas_5_libs_3lib_18TimedeltaValidator_1__reduce_cython__
+___pyx_pw_6pandas_5_libs_3lib_18TimedeltaValidator_3__setstate_cython__
+___pyx_tp_new_6pandas_5_libs_3lib_AnyTimedeltaValidator
+___pyx_pw_6pandas_5_libs_3lib_21AnyTimedeltaValidator_1__reduce_cython__
+___pyx_pw_6pandas_5_libs_3lib_21AnyTimedeltaValidator_3__setstate_cython__
+___pyx_tp_new_6pandas_5_libs_3lib_DateValidator
+___pyx_pw_6pandas_5_libs_3lib_13DateValidator_1__reduce_cython__
+___pyx_pw_6pandas_5_libs_3lib_13DateValidator_3__setstate_cython__
+___pyx_tp_new_6pandas_5_libs_3lib_TimeValidator
+___pyx_pw_6pandas_5_libs_3lib_13TimeValidator_1__reduce_cython__
+___pyx_pw_6pandas_5_libs_3lib_13TimeValidator_3__setstate_cython__
+___pyx_tp_dealloc_array
+___pyx_tp_getattro_array
+___pyx_tp_new_array
+___pyx_memoryview_refcount_objects_in_slice
+___pyx_array___len__
+___pyx_sq_item_array
+___pyx_array___getitem__
+___pyx_mp_ass_subscript_array
+___pyx_array___getattr__
+___pyx_pw___pyx_array_1__reduce_cython__
+___pyx_pw___pyx_array_3__setstate_cython__
+___pyx_getprop___pyx_array_memview
+___pyx_tp_dealloc_Enum
+___pyx_MemviewEnum___repr__
+___pyx_tp_traverse_Enum
+___pyx_tp_clear_Enum
+___pyx_MemviewEnum___init__
+___pyx_tp_new_Enum
+___pyx_pw___pyx_MemviewEnum_1__reduce_cython__
+___pyx_pw___pyx_MemviewEnum_3__setstate_cython__
+___pyx_unpickle_Enum__set_state
+___Pyx__GetException
+___pyx_memoryview_get_slice_from_memoryview
+___Pyx_PyInt_As_int
+___pyx_memoryview_copy_contents
+___pyx_memoryview_err_dim
+___pyx_memslice_transpose
+___Pyx_decode_c_string
+___pyx_memoryview_err
+__copy_strided_to_strided
+___pyx_memoryview__slice_assign_scalar
+___pyx_tp_dealloc_memoryview
+___pyx_memoryview___repr__
+___pyx_memoryview___str__
+___pyx_tp_traverse_memoryview
+___pyx_tp_clear_memoryview
+___pyx_tp_new_memoryview
+___pyx_memoryview___len__
+___pyx_sq_item_memoryview
+___pyx_memoryview___getitem__
+___pyx_mp_ass_subscript_memoryview
+__unellipsify
+___pyx_memoryview_fromslice
+___pyx_fatalerror
+___pyx_memoryview_is_c_contig
+___pyx_memoryview_is_f_contig
+___pyx_memoryview_copy
+___pyx_memoryview_copy_fortran
+___pyx_pw___pyx_memoryview_1__reduce_cython__
+___pyx_pw___pyx_memoryview_3__setstate_cython__
+___pyx_memoryview_copy_new_contig
+___pyx_memoryview_new
+___Pyx_init_memviewslice
+___pyx_getprop___pyx_memoryview_T
+___pyx_getprop___pyx_memoryview_base
+___pyx_getprop___pyx_memoryview_shape
+___pyx_getprop___pyx_memoryview_strides
+___pyx_getprop___pyx_memoryview_suboffsets
+___pyx_getprop___pyx_memoryview_ndim
+___pyx_getprop___pyx_memoryview_itemsize
+___pyx_getprop___pyx_memoryview_nbytes
+___pyx_getprop___pyx_memoryview_size
+___pyx_tp_dealloc__memoryviewslice
+___pyx_tp_traverse__memoryviewslice
+___pyx_tp_clear__memoryviewslice
+___pyx_tp_new__memoryviewslice
+___Pyx_XDEC_MEMVIEW
+___pyx_pw___pyx_memoryviewslice_1__reduce_cython__
+___pyx_pw___pyx_memoryviewslice_3__setstate_cython__
+___pyx_getprop___pyx_memoryviewslice_base
+___Pyx_GetVtable
+___Pyx_ImportVoidPtr_0_29_36
+___Pyx_ImportFunction_0_29_36
+___pyx_pw_6pandas_5_libs_3lib_1memory_usage_of_objects
+___Pyx_PyInt_As_npy_int64
+___pyx_pw_6pandas_5_libs_3lib_3is_scalar
+___pyx_pw_6pandas_5_libs_3lib_5is_iterator
+___pyx_pw_6pandas_5_libs_3lib_7item_from_zerodim
+___pyx_pw_6pandas_5_libs_3lib_9fast_unique_multiple
+___pyx_pw_6pandas_5_libs_3lib_11fast_unique_multiple_list
+___pyx_pw_6pandas_5_libs_3lib_13fast_unique_multiple_list_gen
+___pyx_pw_6pandas_5_libs_3lib_15dicts_to_array
+___Pyx_PyDict_GetItem
+___pyx_pw_6pandas_5_libs_3lib_17fast_zip
+___pyx_pw_6pandas_5_libs_3lib_19get_reverse_indexer
+___Pyx_ValidateAndInit_memviewslice
+___pyx_typeinfo_cmp
+___pyx_fuse_0__pyx_pw_6pandas_5_libs_3lib_109has_infs
+___pyx_fuse_1__pyx_pw_6pandas_5_libs_3lib_111has_infs
+___pyx_pw_6pandas_5_libs_3lib_21has_infs
+___Pyx__PyObject_Ord
+___Pyx__ImportNumPyArray
+___Pyx_IterFinish
+___Pyx_IternextUnpackEndCheck
+___pyx_pw_6pandas_5_libs_3lib_23maybe_indices_to_slice
+___pyx_pw_6pandas_5_libs_3lib_25maybe_booleans_to_slice
+___pyx_pw_6pandas_5_libs_3lib_27array_equivalent_object
+___pyx_fuse_0__pyx_pw_6pandas_5_libs_3lib_115convert_nans_to_NA
+___pyx_fuse_1__pyx_pw_6pandas_5_libs_3lib_117convert_nans_to_NA
+___pyx_pw_6pandas_5_libs_3lib_29convert_nans_to_NA
+___pyx_pw_6pandas_5_libs_3lib_33is_all_arraylike
+___pyx_pw_6pandas_5_libs_3lib_35generate_bins_dt64
+___pyx_pw_6pandas_5_libs_3lib_37get_level_sorter
+___pyx_pw_6pandas_5_libs_3lib_39count_level_2d
+___pyx_pw_6pandas_5_libs_3lib_41generate_slices
+___Pyx_PyObject_to_MemoryviewSlice_dc_nn___pyx_t_5numpy_int64_t
+___pyx_memview_get_nn___pyx_t_5numpy_int64_t
+___pyx_memview_set_nn___pyx_t_5numpy_int64_t
+___pyx_pw_6pandas_5_libs_3lib_43indices_fast
+___pyx_pw_6pandas_5_libs_3lib_45is_float
+___pyx_pw_6pandas_5_libs_3lib_47is_integer
+___pyx_pw_6pandas_5_libs_3lib_49is_bool
+___pyx_pw_6pandas_5_libs_3lib_51is_complex
+___pyx_pw_6pandas_5_libs_3lib_57is_period
+___pyx_pw_6pandas_5_libs_3lib_59is_list_like
+___pyx_pw_6pandas_5_libs_3lib_61infer_dtype
+___pyx_f_6pandas_5_libs_3lib__try_infer_map
+___pyx_f_6pandas_5_libs_3lib_is_integer_float_array
+___pyx_f_6pandas_5_libs_3lib_is_integer_na_array
+___pyx_f_6pandas_5_libs_3lib_is_decimal_array
+___pyx_f_6pandas_5_libs_3lib_is_complex_array
+___pyx_f_6pandas_5_libs_3lib_is_bytes_array
+___pyx_f_6pandas_5_libs_3lib_is_period_array
+___pyx_pw_6pandas_5_libs_3lib_63infer_datetimelike_array
+___pyx_pw_6pandas_5_libs_3lib_77is_datetime_with_singletz_array
+___pyx_pw_6pandas_5_libs_3lib_87maybe_convert_numeric
+___pyx_pf_6pandas_5_libs_3lib_86maybe_convert_numeric
+___Pyx_PySet_ContainsTF
+___Pyx_PyInt_As_npy_uint64
+___Pyx_PyUnicode_From_Py_ssize_t
+___Pyx_PyUnicode_Join
+___Pyx_PySet_ContainsUnhashable
+___pyx_pw_6pandas_5_libs_3lib_89maybe_convert_objects
+___pyx_pf_6pandas_5_libs_3lib_88maybe_convert_objects
+___Pyx__PyObject_AsDouble
+___pyx_f_6pandas_5_libs_3lib_is_datetime_or_datetime64_array
+___pyx_f_6pandas_5_libs_3lib__infer_all_nats
+___pyx_pw_6pandas_5_libs_3lib_10_NoDefault_1__repr__
+___Pyx_PyObject_GetIndex
+___pyx_pw_6pandas_5_libs_3lib_91map_infer_mask
+___pyx_pw_6pandas_5_libs_3lib_93map_infer
+___pyx_pw_6pandas_5_libs_3lib_95to_object_array
+___pyx_pw_6pandas_5_libs_3lib_97tuples_to_object_array
+___pyx_pw_6pandas_5_libs_3lib_99to_object_array_tuples
+___pyx_pw_6pandas_5_libs_3lib_101fast_multiget
+___pyx_pw_6pandas_5_libs_3lib_103is_bool_list
+___pyx_pw_6pandas_5_libs_3lib_107dtypes_all_equal
+___pyx_pw_15View_dot_MemoryView_1__pyx_unpickle_Enum
+___Pyx_PyInt_As_long
+_make_stream_space
+_end_line
+_end_field
+___pyx_k_ASCII
+___pyx_k_AttributeError
+___pyx_k_Buffer_view_does_not_expose_stri
+___pyx_k_Can_only_create_a_buffer_that_is
+___pyx_k_Cannot_assign_to_read_only_memor
+___pyx_k_Cannot_create_writable_memory_vi
+___pyx_k_Cannot_index_with_type_s
+___pyx_k_Check_if_the_object_is_an_itera
+___pyx_k_Check_if_the_object_is_list_lik
+___pyx_k_DatetimeIndex
+___pyx_k_Decimal
+___pyx_k_Ellipsis
+___pyx_k_Empty_shape_tuple_for_cython_arr
+___pyx_k_Empty_string_encountered
+___pyx_k_Enum
+___pyx_k_Expected_at_least_d_argument_s_g
+___pyx_k_Format_string_allocated_too_shor
+___pyx_k_Format_string_allocated_too_shor_2
+___pyx_k_Function_call_with_ambiguous_arg
+___pyx_k_GenericAlias
+___pyx_k_If_the_value_is_a_zerodim_array
+___pyx_k_ImportError
+___pyx_k_Incompatible_checksums_0x_x_vs_0
+___pyx_k_IndexError
+___pyx_k_Indirect_dimensions_not_supporte
+___pyx_k_IntegerArray
+___pyx_k_Integer_out_of_range
+___pyx_k_IntervalIndex
+___pyx_k_Invalid_length_for_values_or_for
+___pyx_k_Invalid_mode_expected_c_or_fortr
+___pyx_k_Invalid_shape_in_axis_d_d
+___pyx_k_Literal
+___pyx_k_M
+___pyx_k_M8_ns
+___pyx_k_MemoryError
+___pyx_k_MemoryView_of_r_at_0x_x
+___pyx_k_MemoryView_of_r_object
+___pyx_k_NO_DEFAULT
+___pyx_k_NaN
+___pyx_k_NoDefault
+___pyx_k_NoDefault_2
+___pyx_k_NoDefault___repr
+___pyx_k_No_matching_signature_found
+___pyx_k_Non_native_byte_order_not_suppor
+___pyx_k_NotImplementedError
+___pyx_k_O
+___pyx_k_OutOfBoundsDatetime
+___pyx_k_OutOfBoundsTimedelta
+___pyx_k_OverflowError
+___pyx_k_Period
+___pyx_k_PeriodIndex
+___pyx_k_PickleError
+___pyx_k_Return_True_if_given_object_is
+___pyx_k_Return_a_string_label_of_the_ty
+___pyx_k_RuntimeError
+___pyx_k_RuntimeWarning
+___pyx_k_S
+___pyx_k_Set
+___pyx_k_TYPE_MAP
+___pyx_k_The_values_in_the_array_are_unor
+___pyx_k_TimedeltaIndex
+___pyx_k_TypeError
+___pyx_k_U
+___pyx_k_Unable_to_convert_item_to_object
+___pyx_k_ValueError
+___pyx_k_Values_falls_after_last_bin
+___pyx_k_Values_falls_before_first_bin
+___pyx_k_View_MemoryView
+___pyx_k__5
+___pyx_k_abc
+___pyx_k_all
+___pyx_k_all_arrays
+___pyx_k_all_arrays_must_be_same_length
+___pyx_k_allocate_buffer
+___pyx_k_allow_null_in_int
+___pyx_k_allow_sets
+___pyx_k_args
+___pyx_k_argsort
+___pyx_k_array
+___pyx_k_array_to_datetime
+___pyx_k_as_int
+___pyx_k_asarray
+___pyx_k_astype
+___pyx_k_at_position
+___pyx_k_axis
+___pyx_k_b
+___pyx_k_base_val
+___pyx_k_bc
+___pyx_k_binner
+___pyx_k_bins
+___pyx_k_bool
+___pyx_k_bool_2
+___pyx_k_boolean
+___pyx_k_bools
+___pyx_k_buf
+___pyx_k_bytes_2
+___pyx_k_categorical
+___pyx_k_category
+___pyx_k_child_class_must_define_is_vali
+___pyx_k_child_class_must_define_is_valu
+___pyx_k_class
+___pyx_k_cline_in_traceback
+___pyx_k_closed
+___pyx_k_coerce_numeric
+___pyx_k_col
+___pyx_k_collections
+___pyx_k_complex
+___pyx_k_complex128
+___pyx_k_complex256
+___pyx_k_complex64
+___pyx_k_complexes
+___pyx_k_complexfloating
+___pyx_k_construct_1d_object_array_from_l
+___pyx_k_construct_array_type
+___pyx_k_contiguous_and_direct
+___pyx_k_contiguous_and_indirect
+___pyx_k_convert
+___pyx_k_convert_datetime
+___pyx_k_convert_empty
+___pyx_k_convert_interval
+___pyx_k_convert_na_value
+___pyx_k_convert_period
+___pyx_k_convert_timedelta
+___pyx_k_convert_to_masked_nullable
+___pyx_k_convert_to_nullable_integer
+___pyx_k_counts
+___pyx_k_cur
+___pyx_k_data
+___pyx_k_datetime64
+___pyx_k_datetime64_ns
+___pyx_k_decimal
+___pyx_k_default
+___pyx_k_defaults
+___pyx_k_dti
+___pyx_k_dtype_2
+___pyx_k_dtype_code
+___pyx_k_dtype_if_all_nat
+___pyx_k_dtype_is_object
+___pyx_k_empty
+___pyx_k_encode
+___pyx_k_ends
+___pyx_k_enum
+___pyx_k_enumerate
+___pyx_k_err
+___pyx_k_error
+___pyx_k_errors
+___pyx_k_f
+___pyx_k_f8
+___pyx_k_fill
+___pyx_k_find_stack_level
+___pyx_k_finished
+___pyx_k_first
+___pyx_k_flags
+___pyx_k_float128
+___pyx_k_float16
+___pyx_k_float32
+___pyx_k_float64
+___pyx_k_floating
+___pyx_k_floats
+___pyx_k_fnan
+___pyx_k_full
+___pyx_k_fval
+___pyx_k_gen
+___pyx_k_getstate
+___pyx_k_got_differing_extents_in_dimensi
+___pyx_k_group_size
+___pyx_k_hash
+___pyx_k_hasnans
+___pyx_k_i
+___pyx_k_i8
+___pyx_k_i8max
+___pyx_k_id
+___pyx_k_idx
+___pyx_k_ignore_na
+___pyx_k_ii
+___pyx_k_import
+___pyx_k_indexer
+___pyx_k_infer_dtype_line_1355
+___pyx_k_inferred
+___pyx_k_inferred_type
+___pyx_k_insert
+___pyx_k_int16
+___pyx_k_int32
+___pyx_k_int64
+___pyx_k_int8
+___pyx_k_integer
+___pyx_k_integer_na
+___pyx_k_interval
+___pyx_k_intp
+___pyx_k_ints
+___pyx_k_is_iterator_line_258
+___pyx_k_is_list_like_line_1088
+___pyx_k_is_scalar_line_164
+___pyx_k_isna
+___pyx_k_it
+___pyx_k_item
+___pyx_k_item_from_zerodim_line_290
+___pyx_k_itemsize_0_for_cython_array
+___pyx_k_itemsize_max
+___pyx_k_iter
+___pyx_k_j
+___pyx_k_k
+___pyx_k_key
+___pyx_k_kind
+___pyx_k_kwargs
+___pyx_k_l
+___pyx_k_l_bin
+___pyx_k_lab
+___pyx_k_labels
+___pyx_k_left
+___pyx_k_len
+___pyx_k_lenbin
+___pyx_k_length
+___pyx_k_lenidx
+___pyx_k_m
+___pyx_k_m8_ns
+___pyx_k_main
+___pyx_k_max_bin
+___pyx_k_max_len
+___pyx_k_maybe_int
+___pyx_k_maybe_ints
+___pyx_k_mergesort
+___pyx_k_metaclass
+___pyx_k_min_width
+___pyx_k_mixed
+___pyx_k_mixed_integer
+___pyx_k_mixed_integer_float
+___pyx_k_mode
+___pyx_k_n
+___pyx_k_na_value
+___pyx_k_nan
+___pyx_k_nat
+___pyx_k_nat_count
+___pyx_k_ndarray
+___pyx_k_ndarray_Python_object_ndim_1
+___pyx_k_ndarray_Python_object_ndim_2
+___pyx_k_ndarray_is_not_C_contiguous
+___pyx_k_ndarray_is_not_Fortran_contiguou
+___pyx_k_neginf
+___pyx_k_new
+___pyx_k_ngroups
+___pyx_k_no_default
+___pyx_k_no_default_2
+___pyx_k_no_default___reduce___due_to_non
+___pyx_k_np
+___pyx_k_ns
+___pyx_k_numpy_core_multiarray_failed_to
+___pyx_k_numpy_core_umath_failed_to_impor
+___pyx_k_object
+___pyx_k_object_2
+___pyx_k_objs
+___pyx_k_onan
+___pyx_k_out
+___pyx_k_output
+___pyx_k_pack
+___pyx_k_pandas
+___pyx_k_pandas__libs_tslib
+___pyx_k_pandas__libs_tslibs
+___pyx_k_pandas_core_arrays
+___pyx_k_pandas_core_dtypes_cast
+___pyx_k_pandas_util__exceptions
+___pyx_k_period
+___pyx_k_pi
+___pyx_k_pickle
+___pyx_k_prepare
+___pyx_k_pyx_PickleError
+___pyx_k_pyx_checksum
+___pyx_k_pyx_getbuffer
+___pyx_k_pyx_result
+___pyx_k_pyx_state
+___pyx_k_pyx_type
+___pyx_k_pyx_vtable
+___pyx_k_r
+___pyx_k_r_bin
+___pyx_k_raise
+___pyx_k_range
+___pyx_k_reduce_ex
+___pyx_k_require_iso8601
+___pyx_k_result
+___pyx_k_ret
+___pyx_k_return
+___pyx_k_rev_indexer
+___pyx_k_right
+___pyx_k_right_closed
+___pyx_k_row
+___pyx_k_rows
+___pyx_k_safe
+___pyx_k_seen
+___pyx_k_seen_date
+___pyx_k_seen_datetime
+___pyx_k_seen_interval
+___pyx_k_seen_nat
+___pyx_k_seen_pdnat
+___pyx_k_seen_period
+___pyx_k_seen_str
+___pyx_k_seen_timedelta
+___pyx_k_seen_tz_aware
+___pyx_k_seen_tz_naive
+___pyx_k_seen_val
+___pyx_k_self
+___pyx_k_setstate
+___pyx_k_signatures
+___pyx_k_sizeof
+___pyx_k_skipna
+___pyx_k_sort
+___pyx_k_split
+___pyx_k_stacklevel
+___pyx_k_start
+___pyx_k_started
+___pyx_k_starts
+___pyx_k_status
+___pyx_k_step
+___pyx_k_stop
+___pyx_k_str
+___pyx_k_strided_and_direct
+___pyx_k_strided_and_direct_or_indirect
+___pyx_k_strided_and_indirect
+___pyx_k_string
+___pyx_k_strip
+___pyx_k_struct
+___pyx_k_stub
+___pyx_k_sum
+___pyx_k_t
+___pyx_k_table
+___pyx_k_tdi
+___pyx_k_test
+___pyx_k_timedelta64
+___pyx_k_timedelta64_ns
+___pyx_k_tmp
+___pyx_k_to_numpy
+___pyx_k_try_float
+___pyx_k_tup
+___pyx_k_typ
+___pyx_k_typing
+___pyx_k_tz
+___pyx_k_u
+___pyx_k_u1
+___pyx_k_u8max
+___pyx_k_uint16
+___pyx_k_uint32
+___pyx_k_uint64
+___pyx_k_uint8
+___pyx_k_uints
+___pyx_k_unable_to_allocate_array_data
+___pyx_k_unable_to_allocate_shape_and_str
+___pyx_k_uniques
+___pyx_k_unknown_array
+___pyx_k_unknown_dtype_code_in_numpy_pxd
+___pyx_k_unpack
+___pyx_k_update
+___pyx_k_v
+___pyx_k_val
+___pyx_k_value
+___pyx_k_vc
+___pyx_k_view
+___pyx_k_vlast
+___pyx_k_vstart
+___pyx_k_warn
+___pyx_k_warnings
+___pyx_k_x
+___pyx_k_y
+___pyx_k_zeros
+_DIGIT_PAIRS_10
+_precise_xstrtod.e
+___pyx_string_tab
+__dyld_private
+___pyx_moduledef
+___pyx_methods
+___pyx_moduledef_slots
+___pyx_doc_6pandas_5_libs_3lib_30ensure_string_array
+___pyx_doc_6pandas_5_libs_3lib_78is_timedelta_or_timedelta64_array
+___pyx_doc_6pandas_5_libs_3lib_84is_interval_array
+___pyx_doc_6pandas_5_libs_3lib_104eq_NA_compat
+___pyx_pw_6pandas_5_libs_3lib_31ensure_string_array.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_3lib_65is_bool_array.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_3lib_67is_integer_array.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_3lib_71is_string_array.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_3lib_73is_datetime_array.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_3lib_75is_datetime64_array.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_3lib_79is_timedelta_or_timedelta64_array.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_3lib_81is_date_array.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_3lib_83is_time_array.__pyx_pyargnames
+___Pyx_check_single_interpreter.main_interpreter_id
+___pyx_mdef_6pandas_5_libs_3lib_10_NoDefault_1__repr__
+___pyx_CyFunction_methods
+___pyx_CyFunction_members
+___pyx_CyFunction_getsets
+___pyx_FusedFunction_mapping_methods
+___pyx_FusedFunction_members
+___pyx_methods_6pandas_5_libs_3lib_Seen
+___pyx_getsets_6pandas_5_libs_3lib_Seen
+___pyx_pw_6pandas_5_libs_3lib_4Seen_1__cinit__.__pyx_pyargnames
+___pyx_methods_6pandas_5_libs_3lib_Validator
+___pyx_pw_6pandas_5_libs_3lib_9Validator_1__cinit__.__pyx_pyargnames
+___pyx_methods_6pandas_5_libs_3lib_BoolValidator
+___pyx_methods_6pandas_5_libs_3lib_IntegerValidator
+___pyx_methods_6pandas_5_libs_3lib_IntegerNaValidator
+___pyx_methods_6pandas_5_libs_3lib_IntegerFloatValidator
+___pyx_methods_6pandas_5_libs_3lib_FloatValidator
+___pyx_methods_6pandas_5_libs_3lib_ComplexValidator
+___pyx_methods_6pandas_5_libs_3lib_DecimalValidator
+___pyx_methods_6pandas_5_libs_3lib_StringValidator
+___pyx_methods_6pandas_5_libs_3lib_BytesValidator
+___pyx_methods_6pandas_5_libs_3lib_TemporalValidator
+___pyx_pw_6pandas_5_libs_3lib_17TemporalValidator_1__cinit__.__pyx_pyargnames
+___pyx_methods_6pandas_5_libs_3lib_DatetimeValidator
+___pyx_methods_6pandas_5_libs_3lib_Datetime64Validator
+___pyx_methods_6pandas_5_libs_3lib_AnyDatetimeValidator
+___pyx_methods_6pandas_5_libs_3lib_TimedeltaValidator
+___pyx_methods_6pandas_5_libs_3lib_AnyTimedeltaValidator
+___pyx_methods_6pandas_5_libs_3lib_DateValidator
+___pyx_methods_6pandas_5_libs_3lib_TimeValidator
+___pyx_tp_as_sequence_array
+___pyx_tp_as_mapping_array
+___pyx_tp_as_buffer_array
+___pyx_methods_array
+___pyx_getsets_array
+___pyx_array___cinit__.__pyx_pyargnames
+___pyx_methods_Enum
+___pyx_MemviewEnum___init__.__pyx_pyargnames
+___pyx_tp_as_sequence_memoryview
+___pyx_tp_as_mapping_memoryview
+___pyx_tp_as_buffer_memoryview
+___pyx_methods_memoryview
+___pyx_getsets_memoryview
+___pyx_memoryview___cinit__.__pyx_pyargnames
+___pyx_methods__memoryviewslice
+___pyx_getsets__memoryviewslice
+___pyx_doc_6pandas_5_libs_3lib_memory_usage_of_objects
+___pyx_doc_6pandas_5_libs_3lib_2is_scalar
+___pyx_doc_6pandas_5_libs_3lib_4is_iterator
+___pyx_doc_6pandas_5_libs_3lib_6item_from_zerodim
+___pyx_doc_6pandas_5_libs_3lib_8fast_unique_multiple
+___pyx_pw_6pandas_5_libs_3lib_11fast_unique_multiple_list.__pyx_pyargnames
+___pyx_doc_6pandas_5_libs_3lib_12fast_unique_multiple_list_gen
+___pyx_pw_6pandas_5_libs_3lib_13fast_unique_multiple_list_gen.__pyx_pyargnames
+___pyx_doc_6pandas_5_libs_3lib_16fast_zip
+___pyx_doc_6pandas_5_libs_3lib_18get_reverse_indexer
+___pyx_doc_6pandas_5_libs_3lib_26array_equivalent_object
+___pyx_pw_6pandas_5_libs_3lib_27array_equivalent_object.__pyx_pyargnames
+___pyx_doc_6pandas_5_libs_3lib_28convert_nans_to_NA
+___pyx_doc_6pandas_5_libs_3lib_32is_all_arraylike
+___pyx_doc_6pandas_5_libs_3lib_34generate_bins_dt64
+___pyx_doc_6pandas_5_libs_3lib_36get_level_sorter
+___pyx_doc_6pandas_5_libs_3lib_42indices_fast
+___pyx_doc_6pandas_5_libs_3lib_44is_float
+___pyx_doc_6pandas_5_libs_3lib_46is_integer
+___pyx_doc_6pandas_5_libs_3lib_48is_bool
+___pyx_doc_6pandas_5_libs_3lib_50is_complex
+___pyx_doc_6pandas_5_libs_3lib_56is_period
+___pyx_doc_6pandas_5_libs_3lib_58is_list_like
+___pyx_pw_6pandas_5_libs_3lib_59is_list_like.__pyx_pyargnames
+___pyx_doc_6pandas_5_libs_3lib_60infer_dtype
+___pyx_pw_6pandas_5_libs_3lib_61infer_dtype.__pyx_pyargnames
+___pyx_doc_6pandas_5_libs_3lib_62infer_datetimelike_array
+___pyx_doc_6pandas_5_libs_3lib_76is_datetime_with_singletz_array
+___pyx_doc_6pandas_5_libs_3lib_86maybe_convert_numeric
+___pyx_pw_6pandas_5_libs_3lib_87maybe_convert_numeric.__pyx_pyargnames
+___pyx_doc_6pandas_5_libs_3lib_88maybe_convert_objects
+___pyx_pw_6pandas_5_libs_3lib_89maybe_convert_objects.__pyx_pyargnames
+___pyx_doc_6pandas_5_libs_3lib_90map_infer_mask
+___pyx_doc_6pandas_5_libs_3lib_92map_infer
+___pyx_doc_6pandas_5_libs_3lib_94to_object_array
+___pyx_doc_6pandas_5_libs_3lib_98to_object_array_tuples
+___pyx_doc_6pandas_5_libs_3lib_102is_bool_list
+___pyx_doc_6pandas_5_libs_3lib_106dtypes_all_equal
+__MergedGlobals
+__MergedGlobals.889
+__MergedGlobals.890
+__MergedGlobals.891
+___pyx_n_s_doc
+___pyx_n_s_import
+___pyx_n_s_memview
+___pyx_n_s_metaclass
+___pyx_n_s_name
+___pyx_kp_u_no_default
+___pyx_kp_u_unknown_dtype_code_in_numpy_pxd
+__MergedGlobals.892
+__MergedGlobals.893
+__MergedGlobals.894
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/pandas/_libs/
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/build/temp.ios-12.0-iphoneos-arm64-3.8/pandas/_libs/lib.o
+___pyx_pw_6pandas_5_libs_3lib_31ensure_string_array
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/pandas/_libs/src/parser/
+tokenizer.c
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/build/temp.ios-12.0-iphoneos-arm64-3.8/pandas/_libs/src/parser/tokenizer.o
+com.aojoy.ascript.ios.pandas.-libs.lib
+WJ34MKGGVD
+kY<>~d
+Ci?06#
+k)!%V(
+I^L3Ub
+.@^A 0
+FT4+pb
+bLW.B\1
+&com.aojoy.ascript.ios.pandas.-libs.lib
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.pandas.-libs.lib
+WJ34MKGGVD
+$<N-<2
+wCOB26`
+5|M>mj
+j0_u.%T
+).94+:C
+j%f%0.
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		HP3ctONPdodb0Dod9XKD3kXk1Ts=
+		</data>
+		<data>
+		XGv/lf/0RVCNd7ghhlpmaP+cRAc=
+		</data>
+	</array>
+</dict>
+</plist>

@@ -1,0 +1,744 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__cstring
+__TEXT
+__const
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__data
+__DATA
+__common
+__DATA
+__DATA
+__LINKEDIT
+numpy/random/_mt19937.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+T	 C)(y
+	 C) y
+T	 C)5y
+	 C)(y
+B9I>(6)
+T	 C)(y
+	 C) y
+	J)IIJ
+IHJ }`
+*xAJJ%
+_mt19937
+loader
+__loader__
+origin
+__file__
+parent
+__package__
+submodule_search_locations
+__path__
+Interpreter change detected - this module can only be loaded into one interpreter per process.
+Module '_mt19937' has already been imported. Re-initialisation is not supported.
+builtins
+cython_runtime
+__builtins__
+numpy.random._mt19937
+init numpy.random._mt19937
+_mt19937.pyx
+__init__.cython-30.pxd
+<stringsource>
+compile time Python version %d.%d of module '%.100s' %s runtime version %d.%d
+does not match
+4294967295
+name '%U' is not defined
+numpy.random.bit_generator
+BitGenerator
+%.200s.%.200s is not a type object
+%.200s.%.200s size changed, may indicate binary incompatibility. Expected %zd from C header, got %zd from PyObject
+%s.%s size changed, may indicate binary incompatibility. Expected %zd from C header, got %zd from PyObject
+numpy.random._mt19937.MT19937.jump_inplace
+an integer is required
+__int__ returned non-int (type %.200s).  The ability to return an instance of a strict subclass of int is deprecated, and may be removed in a future version of Python.
+__%.4s__ returned non-%.4s (type %.200s)
+numpy.random._mt19937.MT19937
+    MT19937(seed=None)
+    Container for the Mersenne Twister pseudo-random number generator.
+    Parameters
+    ----------
+    seed : {None, int, array_like[ints], SeedSequence}, optional
+        A seed to initialize the `BitGenerator`. If None, then fresh,
+        unpredictable entropy will be pulled from the OS. If an ``int`` or
+        ``array_like[ints]`` is passed, then it will be passed to
+        `SeedSequence` to derive the initial `BitGenerator` state. One may also
+        pass in a `SeedSequence` instance.
+    Attributes
+    ----------
+    lock: threading.Lock
+        Lock instance that is shared so that the same bit git generator can
+        be used in multiple Generators without corrupting the state. Code that
+        generates values from a bit generator should hold the bit generator's
+        lock.
+    Notes
+    -----
+    ``MT19937`` provides a capsule containing function pointers that produce
+    doubles, and unsigned 32 and 64- bit integers [1]_. These are not
+    directly consumable in Python and must be consumed by a ``Generator``
+    or similar object that supports low-level access.
+    The Python stdlib module "random" also contains a Mersenne Twister
+    pseudo-random number generator.
+    **State and Seeding**
+    The ``MT19937`` state vector consists of a 624-element array of
+    32-bit unsigned integers plus a single integer value between 0 and 624
+    that indexes the current position within the main array.
+    The input seed is processed by `SeedSequence` to fill the whole state. The
+    first element is reset such that only its most significant bit is set.
+    **Parallel Features**
+    The preferred way to use a BitGenerator in parallel applications is to use
+    the `SeedSequence.spawn` method to obtain entropy values, and to use these
+    to generate new BitGenerators:
+    >>> from numpy.random import Generator, MT19937, SeedSequence
+    >>> sg = SeedSequence(1234)
+    >>> rg = [Generator(MT19937(s)) for s in sg.spawn(10)]
+    Another method is to use `MT19937.jumped` which advances the state as-if
+    :math:`2^{128}` random numbers have been generated ([1]_, [2]_). This
+    allows the original sequence to be split so that distinct segments can be
+    used in each worker process. All generators should be chained to ensure
+    that the segments come from the same sequence.
+    >>> from numpy.random import Generator, MT19937, SeedSequence
+    >>> sg = SeedSequence(1234)
+    >>> bit_generator = MT19937(sg)
+    >>> rg = []
+    >>> for _ in range(10):
+    ...    rg.append(Generator(bit_generator))
+    ...    # Chain the BitGenerators
+    ...    bit_generator = bit_generator.jumped()
+    **Compatibility Guarantee**
+    ``MT19937`` makes a guarantee that a fixed seed will always produce
+    the same random integer stream.
+    References
+    ----------
+    .. [1] Hiroshi Haramoto, Makoto Matsumoto, and Pierre L'Ecuyer, "A Fast
+        Jump Ahead Algorithm for Linear Recurrences in a Polynomial Space",
+        Sequences and Their Applications - SETA, 290--298, 2008.
+    .. [2] Hiroshi Haramoto, Makoto Matsumoto, Takuji Nishimura, Fran
+        Panneton, Pierre L'Ecuyer, "Efficient Jump Ahead for F2-Linear
+        Random Number Generators", INFORMS JOURNAL ON COMPUTING, Vol. 20,
+        No. 3, Summer 2008, pp. 385-390.
+_legacy_seeding
+jumped
+numpy.random._mt19937.MT19937._legacy_seeding
+%.200s() keywords must be strings
+%s() got an unexpected keyword argument '%U'
+%s() got multiple values for keyword argument '%U'
+at least
+at most
+exactly
+%.200s() takes %.8s %zd positional argument%.1s (%zd given)
+ while calling a Python object
+NULL result without error in PyObject_Call
+value too large to convert to uint32_t
+can't convert negative value to uint32_t
+hasattr(): attribute name must be string
+instance exception may not have a separate value
+calling %R should have returned an instance of BaseException, not %R
+raise: exception class must be a subclass of BaseException
+Missing type object
+Cannot convert %.200s to %.200s
+numpy.random._mt19937.MT19937.jumped
+numpy.random._mt19937.MT19937.__reduce_cython__
+numpy.random._mt19937.MT19937.__setstate_cython__
+        Get or set the PRNG state
+        Returns
+        -------
+        state : dict
+            Dictionary containing the information required to describe the
+            state of the PRNG
+        
+numpy.random._mt19937.MT19937.state.__get__
+__del__
+numpy.random._mt19937.MT19937.state.__set__
+value too large to convert to int
+numpy.random._mt19937.MT19937.__init__
+base class '%.200s' is not a heap type
+extension type '%.200s' has no __dict__ slot, but base type '%.200s' has: either add 'cdef dict __dict__' to the extension type or add '__slots__ = [...]' to the base type
+multiple bases have vtable conflict: '%.200s' and '%.200s'
+invalid vtable found for imported type
+Unable to initialize pickling for %.200s
+flatiter
+broadcast
+ndarray
+generic
+number
+integer
+signedinteger
+unsignedinteger
+inexact
+floating
+complexfloating
+flexible
+character
+SeedSequence
+SeedlessSequence
+numpy.import_array
+numpy.core._multiarray_umath
+_ARRAY_API
+_ARRAY_API not found
+_ARRAY_API is not PyCapsule object
+_ARRAY_API is NULL pointer
+module compiled against ABI version 0x%x but this version of numpy is 0x%x
+module compiled against API version 0x%x but this version of numpy is 0x%x . Check the section C-API incompatibility at the Troubleshooting ImportError section at https://numpy.org/devdocs/user/troubleshooting-importerror.html#c-api-incompatibility for indications on how to solve this problem .
+FATAL: module compiled as unknown endian
+FATAL: module compiled as little endian, but detected different endianness at runtime
+%s (%s:%d)
+numpy/random/_mt19937.cpython-311-iphoneos.dylib.p/numpy/random/_mt19937.pyx.c
+ImportError
+MT19937
+Seed array must be 1-d
+Seed must be between 0 and 2**32 - 1
+Seed must be non-empty
+TypeError
+ValueError
+__all__
+asarray
+astype
+bit_generator
+casting
+__class__
+cline_in_traceback
+disable
+enable
+__enter__
+__exit__
+format
+generate_state
+__getstate__
+__import__
+_initializing
+isenabled
+__main__
+__name__
+numpy.core.multiarray failed to import
+numpy.core.umath failed to import
+operator
+__pyx_state
+__pyx_vtable__
+__reduce__
+__reduce_ex__
+self._bitgen cannot be converted to a Python object for pickling
+__setstate__
+__spec__
+squeeze
+state is not a legacy MT19937 state
+state must be a dict
+state must be for a {0} PRNG
+__test__
+uint32
+unsafe
+        _legacy_seeding(seed)
+        Seed the generator in a backward compatible way. For modern
+        applications, creating a new instance is preferable. Calling this
+        overrides self._seed_seq
+        Parameters
+        ----------
+        seed : {None, int, array_like}
+            Random seed initializing the pseudo-random number generator.
+            Can be an integer in [0, 2**32-1], array of integers in
+            [0, 2**32-1], a `SeedSequence, or ``None``. If `seed`
+            is ``None``, then fresh, unpredictable entropy will be pulled from
+            the OS.
+        Raises
+        ------
+        ValueError
+            If seed values are out of range for the PRNG.
+        
+        jumped(jumps=1)
+        Returns a new bit generator with the state jumped
+        The state of the returned bit generator is jumped as-if
+        2**(128 * jumps) random numbers have been generated.
+        Parameters
+        ----------
+        jumps : integer, positive
+            Number of times to jump the state of the bit generator returned
+        Returns
+        -------
+        bit_generator : MT19937
+            New instance of generator jumped iter times
+        Notes
+        -----
+        The jump step is computed using a modified version of Matsumoto's
+        implementation of Horner's method. The step polynomial is precomputed
+        to perform 2**128 steps. The jumped state has been verified to match
+        the state produced using Matsumoto's original code.
+        References
+        ----------
+        .. [1] Matsumoto, M, Generating multiple disjoint streams of
+           pseudorandom number sequences.  Accessed on: May 6, 2020.
+           http://www.math.sci.hiroshima-u.ac.jp/~m-mat/MT/JUMP/
+        .. [2] Hiroshi Haramoto, Makoto Matsumoto, Takuji Nishimura, Fran
+           Panneton, Pierre L'Ecuyer, "Efficient Jump Ahead for F2-Linear
+           Random Number Generators", INFORMS JOURNAL ON COMPUTING, Vol. 20,
+           No. 3, Summer 2008, pp. 385-390.
+        
+__reduce_cython__
+__setstate_cython__
+__init__
+pXRASASBRFT
+>@_PyBaseObject_Type
+@_PyCFunction_Type
+@_PyCapsule_Type
+@_PyDict_Type
+@_PyExc_AttributeError
+@_PyExc_DeprecationWarning
+@_PyExc_Exception
+@_PyExc_ImportError
+@_PyExc_KeyError
+@_PyExc_NameError
+@_PyExc_NotImplementedError
+@_PyExc_OverflowError
+@_PyExc_RuntimeError
+@_PyExc_SystemError
+@_PyExc_TypeError
+@_PyExc_ValueError
+@_PyList_Type
+@_PyLong_Type
+@_PyMethod_Type
+@_PyObject_GenericGetAttr
+@_PyTuple_Type
+@_PyUnicode_Type
+@_Py_Version
+@__Py_FalseStruct
+@__Py_NoneStruct
+@__Py_TrueStruct
+@___stack_chk_guard
+@dyld_stub_binder
+>@_PyBytes_FromStringAndSize
+>@_PyCapsule_GetPointer
+>@_PyCapsule_New
+>@_PyCode_NewEmpty
+>@_PyDict_DelItem
+>@_PyDict_GetItemString
+>@_PyDict_GetItemWithError
+>@_PyDict_New
+>@_PyDict_Next
+>@_PyDict_SetItem
+>@_PyDict_SetItemString
+>@_PyDict_Size
+>@_PyErr_Clear
+>@_PyErr_ExceptionMatches
+>@_PyErr_Format
+>@_PyErr_GivenExceptionMatches
+>@_PyErr_NormalizeException
+>@_PyErr_Occurred
+>@_PyErr_SetObject
+>@_PyErr_SetString
+>@_PyErr_WarnEx
+>@_PyErr_WarnFormat
+>@_PyException_GetTraceback
+>@_PyException_SetTraceback
+>@_PyFrame_New
+>@_PyGC_Disable
+>@_PyGC_Enable
+>@_PyImport_AddModule
+>@_PyImport_GetModule
+>@_PyImport_GetModuleDict
+>@_PyImport_ImportModule
+>@_PyImport_ImportModuleLevelObject
+>@_PyInterpreterState_GetID
+>@_PyList_New
+>@_PyLong_AsLong
+>@_PyLong_AsSsize_t
+>@_PyLong_AsUnsignedLong
+>@_PyLong_FromLong
+>@_PyLong_FromSsize_t
+>@_PyLong_FromString
+>@_PyMem_Malloc
+>@_PyMem_Realloc
+>@_PyModuleDef_Init
+>@_PyModule_GetDict
+>@_PyModule_NewObject
+>@_PyNumber_Index
+>@_PyNumber_Long
+>@_PyNumber_Or
+>@_PyOS_snprintf
+>@_PyObject_Call
+>@_PyObject_GetAttr
+>@_PyObject_GetAttrString
+>@_PyObject_GetItem
+>@_PyObject_Hash
+>@_PyObject_IsSubclass
+>@_PyObject_IsTrue
+>@_PyObject_Not
+>@_PyObject_RichCompare
+>@_PyObject_RichCompareBool
+>@_PyObject_SetAttr
+>@_PyObject_SetAttrString
+>@_PyObject_SetItem
+>@_PyObject_Size
+>@_PyObject_VectorcallDict
+>@_PyThreadState_Get
+>@_PyTraceBack_Here
+>@_PyTuple_New
+>@_PyTuple_Pack
+>@_PyType_IsSubtype
+>@_PyType_Modified
+>@_PyType_Ready
+>@_PyUnicode_AsUTF8
+>@_PyUnicode_Compare
+>@_PyUnicode_Decode
+>@_PyUnicode_FromFormat
+>@_PyUnicode_FromStringAndSize
+>@_PyUnicode_InternFromString
+>@_PyVectorcall_Function
+>@_Py_EnterRecursiveCall
+>@_Py_LeaveRecursiveCall
+>@__PyDict_GetItem_KnownHash
+>@__PyObject_GenericGetAttrWithDict
+>@__PyObject_GetDictPtr
+>@__PyThreadState_UncheckedGet
+>@__PyType_Lookup
+>@__PyUnicode_Ready
+>@__Py_Dealloc
+@___stack_chk_fail
+@_calloc
+@_free
+@_malloc
+@_memcmp
+@_memcpy
+_PyInit__mt19937
+_PyInit__mt19937
+_PyBaseObject_Type
+_PyBytes_FromStringAndSize
+_PyCFunction_Type
+_PyCapsule_GetPointer
+_PyCapsule_New
+_PyCapsule_Type
+_PyCode_NewEmpty
+_PyDict_DelItem
+_PyDict_GetItemString
+_PyDict_GetItemWithError
+_PyDict_New
+_PyDict_Next
+_PyDict_SetItem
+_PyDict_SetItemString
+_PyDict_Size
+_PyDict_Type
+_PyErr_Clear
+_PyErr_ExceptionMatches
+_PyErr_Format
+_PyErr_GivenExceptionMatches
+_PyErr_NormalizeException
+_PyErr_Occurred
+_PyErr_SetObject
+_PyErr_SetString
+_PyErr_WarnEx
+_PyErr_WarnFormat
+_PyExc_AttributeError
+_PyExc_DeprecationWarning
+_PyExc_Exception
+_PyExc_ImportError
+_PyExc_KeyError
+_PyExc_NameError
+_PyExc_NotImplementedError
+_PyExc_OverflowError
+_PyExc_RuntimeError
+_PyExc_SystemError
+_PyExc_TypeError
+_PyExc_ValueError
+_PyException_GetTraceback
+_PyException_SetTraceback
+_PyFrame_New
+_PyGC_Disable
+_PyGC_Enable
+_PyImport_AddModule
+_PyImport_GetModule
+_PyImport_GetModuleDict
+_PyImport_ImportModule
+_PyImport_ImportModuleLevelObject
+_PyInterpreterState_GetID
+_PyList_New
+_PyList_Type
+_PyLong_AsLong
+_PyLong_AsSsize_t
+_PyLong_AsUnsignedLong
+_PyLong_FromLong
+_PyLong_FromSsize_t
+_PyLong_FromString
+_PyLong_Type
+_PyMem_Malloc
+_PyMem_Realloc
+_PyMethod_Type
+_PyModuleDef_Init
+_PyModule_GetDict
+_PyModule_NewObject
+_PyNumber_Index
+_PyNumber_Long
+_PyNumber_Or
+_PyOS_snprintf
+_PyObject_Call
+_PyObject_GenericGetAttr
+_PyObject_GetAttr
+_PyObject_GetAttrString
+_PyObject_GetItem
+_PyObject_Hash
+_PyObject_IsSubclass
+_PyObject_IsTrue
+_PyObject_Not
+_PyObject_RichCompare
+_PyObject_RichCompareBool
+_PyObject_SetAttr
+_PyObject_SetAttrString
+_PyObject_SetItem
+_PyObject_Size
+_PyObject_VectorcallDict
+_PyThreadState_Get
+_PyTraceBack_Here
+_PyTuple_New
+_PyTuple_Pack
+_PyTuple_Type
+_PyType_IsSubtype
+_PyType_Modified
+_PyType_Ready
+_PyUnicode_AsUTF8
+_PyUnicode_Compare
+_PyUnicode_Decode
+_PyUnicode_FromFormat
+_PyUnicode_FromStringAndSize
+_PyUnicode_InternFromString
+_PyUnicode_Type
+_PyVectorcall_Function
+_Py_EnterRecursiveCall
+_Py_LeaveRecursiveCall
+_Py_Version
+__PyDict_GetItem_KnownHash
+__PyObject_GenericGetAttrWithDict
+__PyObject_GetDictPtr
+__PyThreadState_UncheckedGet
+__PyType_Lookup
+__PyUnicode_Ready
+__Py_Dealloc
+__Py_FalseStruct
+__Py_NoneStruct
+__Py_TrueStruct
+___stack_chk_fail
+___stack_chk_guard
+_calloc
+_malloc
+_memcmp
+_memcpy
+dyld_stub_binder
+___pyx_pymod_create
+___pyx_pymod_exec__mt19937
+___Pyx_modinit_type_init_code
+___Pyx_modinit_type_import_code
+___Pyx_ImportDottedModule
+___pyx_f_5numpy_import_array
+___Pyx_AddTraceback
+___Pyx_GetBuiltinName
+___Pyx_PyObject_GetAttrStrNoError
+___Pyx_PyObject_GetAttrStr_ClearAttributeError
+___Pyx_PyErr_ExceptionMatchesInState
+___Pyx_ErrRestoreInState
+___Pyx_PyErr_ExceptionMatchesTuple
+___Pyx_inner_PyErr_GivenExceptionMatches2
+___Pyx_ImportType_3_0_4
+___pyx_f_5numpy_6random_8_mt19937_7MT19937_jump_inplace
+___Pyx_PyInt_As_long
+___Pyx_PyNumber_IntOrLong
+___Pyx_PyNumber_IntOrLongWrongResultType
+___pyx_tp_traverse_5numpy_6random_8_mt19937_MT19937
+___pyx_tp_clear_5numpy_6random_8_mt19937_MT19937
+___pyx_pw_5numpy_6random_8_mt19937_7MT19937_1__init__
+___pyx_tp_new_5numpy_6random_8_mt19937_MT19937
+___Pyx_call_next_tp_traverse
+___Pyx_call_next_tp_clear
+___pyx_pw_5numpy_6random_8_mt19937_7MT19937_3_legacy_seeding
+___pyx_pw_5numpy_6random_8_mt19937_7MT19937_5jumped
+___pyx_pw_5numpy_6random_8_mt19937_7MT19937_7__reduce_cython__
+___pyx_pw_5numpy_6random_8_mt19937_7MT19937_9__setstate_cython__
+___Pyx_ParseOptionalKeywords
+___Pyx_PyUnicode_Equals
+___Pyx_PyObject_FastCallDict
+___Pyx_GetItemInt_Fast
+___Pyx_PyInt_As_uint32_t
+___Pyx__GetModuleGlobalName
+___Pyx_PyObject_Call
+___Pyx_Raise
+___Pyx__GetException
+___Pyx_TypeTest
+___Pyx__ExceptionReset
+___Pyx_CheckKeywordStrings
+___pyx_getprop_5numpy_6random_8_mt19937_7MT19937_state
+___pyx_setprop_5numpy_6random_8_mt19937_7MT19937_state
+___Pyx_PyDict_GetItem
+___Pyx_PyInt_As_int
+___pyx_f_5numpy_6random_8_mt19937_mt19937_uint64
+___pyx_f_5numpy_6random_8_mt19937_mt19937_uint32
+___pyx_f_5numpy_6random_8_mt19937_mt19937_double
+___pyx_f_5numpy_6random_8_mt19937_mt19937_raw
+___Pyx_PyDict_GetItemStr
+___Pyx_GetVtable
+___Pyx_setup_reduce_is_named
+_mt19937_seed
+_mt19937_init_by_array
+_mt19937_gen
+_mt19937_jump
+_get_coef
+_copy_state
+_gen_next
+_add_state
+_horner1
+_mt19937_jump_state
+___pyx_k_C
+___pyx_k_ImportError
+___pyx_k_MT19937
+___pyx_k_Seed_array_must_be_1_d
+___pyx_k_Seed_must_be_between_0_and_2_32
+___pyx_k_Seed_must_be_non_empty
+___pyx_k_TypeError
+___pyx_k_ValueError
+___pyx_k__12
+___pyx_k__13
+___pyx_k_all
+___pyx_k_any
+___pyx_k_asarray
+___pyx_k_astype
+___pyx_k_bit_generator
+___pyx_k_casting
+___pyx_k_class
+___pyx_k_cline_in_traceback
+___pyx_k_disable
+___pyx_k_enable
+___pyx_k_enter
+___pyx_k_exit
+___pyx_k_format
+___pyx_k_gc
+___pyx_k_generate_state
+___pyx_k_get
+___pyx_k_getstate
+___pyx_k_import
+___pyx_k_index
+___pyx_k_initializing
+___pyx_k_int64
+___pyx_k_isenabled
+___pyx_k_jumps
+___pyx_k_key
+___pyx_k_main
+___pyx_k_name
+___pyx_k_np
+___pyx_k_numpy_core_multiarray_failed_to
+___pyx_k_numpy_core_umath_failed_to_impor
+___pyx_k_operator
+___pyx_k_order
+___pyx_k_pos
+___pyx_k_pyx_state
+___pyx_k_pyx_vtable
+___pyx_k_range
+___pyx_k_reduce
+___pyx_k_reduce_ex
+___pyx_k_safe
+___pyx_k_seed
+___pyx_k_self__bitgen_cannot_be_converted
+___pyx_k_setstate
+___pyx_k_spec
+___pyx_k_squeeze
+___pyx_k_state_is_not_a_legacy_MT19937_st
+___pyx_k_state_must_be_a_dict
+___pyx_k_state_must_be_for_a_0_PRNG
+___pyx_k_test
+___pyx_k_uint32
+___pyx_k_unsafe
+___pyx_k_zeros
+___pyx_doc_5numpy_6random_8_mt19937_7MT19937_2_legacy_seeding
+___pyx_doc_5numpy_6random_8_mt19937_7MT19937_4jumped
+_gen_next.mag02
+_poly_coef
+__dyld_private
+___pyx_moduledef
+___pyx_moduledef_slots
+___Pyx_check_single_interpreter.main_interpreter_id
+___pyx_type_5numpy_6random_8_mt19937_MT19937
+___pyx_methods_5numpy_6random_8_mt19937_MT19937
+___pyx_getsets_5numpy_6random_8_mt19937_MT19937
+___pyx_module_is_main_numpy__random___mt19937
+___pyx_methods
+__MergedGlobals
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/random/_mt19937.cpython-311-iphoneos.dylib.p/numpy/random/
+_mt19937.pyx.c
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/random/_mt19937.cpython-311-iphoneos.dylib.p/meson-generated_numpy_random__mt19937.pyx.c.o
+___pyx_pymod_create
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/../../numpy/random/src/mt19937/
+mt19937.c
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/random/_mt19937.cpython-311-iphoneos.dylib.p/src_mt19937_mt19937.c.o
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/../../numpy/random/src/mt19937/
+mt19937-jump.c
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/random/_mt19937.cpython-311-iphoneos.dylib.p/src_mt19937_mt19937-jump.c.o
+com.aojoy.ascript.ios.numpy.random.-mt19937
+WJ34MKGGVD
++com.aojoy.ascript.ios.numpy.random.-mt19937
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.numpy.random.-mt19937
+WJ34MKGGVD
+%hUSp8
+=#Yu@R5
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		BP855oG9wHVDNhHb7SDL7rSp3jM=
+		</data>
+		<data>
+		El6hd7AxUYA4EdwddN94Xgr2LYU=
+		</data>
+	</array>
+</dict>
+</plist>

@@ -1,0 +1,329 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__const
+__TEXT
+__cstring
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__data
+__DATA
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.11/_lsprof.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
++ih8J	
+Profiler(timer=None, timeunit=None, subcalls=True, builtins=True)
+    Builds a profiler object using the specified timer function.
+    The default timer is a fast built-in one based on real time.
+    For custom timer functions returning integers, timeunit can
+    be a float specifying a scale (i.e. how long each integer unit
+    is, in seconds).
+getstats($self, /)
+list of profiler_entry objects.
+getstats() -> list of profiler_entry objects
+Return all information collected by the profiler.
+Each profiler_entry is a tuple-like object with the
+following attributes:
+    code          code object
+    callcount     how many times this was called
+    reccallcount  how many times called recursively
+    totaltime     total time in this entry
+    inlinetime    inline time in this entry (not in subcalls)
+    calls         details of the calls
+The calls attribute is either None or a list of
+profiler_subentry objects:
+    code          called code object
+    callcount     how many times this is called
+    reccallcount  how many times this is called recursively
+    totaltime     total time spent in this call
+    inlinetime    inline time (not in further subcalls)
+enable(subcalls=True, builtins=True)
+Start collecting profiling information.
+If 'subcalls' is True, also records for each function
+statistics separated according to its current caller.
+If 'builtins' is True, records the time spent in
+built-in functions separately from their caller.
+disable()
+Stop collecting profiling information.
+clear()
+Clear all profiling information collected so far.
+_lsprof
+Fast profiler
+_lsprof.Profiler
+getstats
+enable
+disable
+getstats() takes no arguments
+memory was exhausted while profiling
+((OllddO))
+((Olldd))
+subcalls
+builtins
+|ii:enable
+<%U.%s>
+<built-in method %S.%s>
+<built-in method %s>
+When destroying _lsprof profiler
+timeunit
+|Odii:Profiler
+_lsprof.profiler_entry
+code object or built-in function name
+callcount
+how many times this was called
+reccallcount
+how many times called recursively
+totaltime
+total time in this entry
+inlinetime
+inline time in this entry (not in subcalls)
+details of the calls
+_lsprof.profiler_subentry
+called code object or built-in function name
+how many times this is called
+how many times this is called recursively
+total time spent in this call
+inline time (not in further subcalls)
+!8`#FRAUAp
+RASASASAp RATA\BZBp
+>@_PyCFunction_Type
+@_PyExc_MemoryError
+@_PyExc_TypeError
+@_PyModule_Type
+@__PyRuntime
+@__Py_NoneStruct
+@dyld_stub_binder
+q8>@_PyArg_ParseTupleAndKeywords
+q@>@_PyErr_Clear
+qH>@_PyErr_Fetch
+qP>@_PyErr_Restore
+qX>@_PyErr_SetString
+q`>@_PyErr_WriteUnraisable
+qh>@_PyFrame_GetCode
+qp>@_PyList_Append
+qx>@_PyList_New
+>@_PyMem_Free
+>@_PyMem_Malloc
+>@_PyModuleDef_Init
+>@_PyModule_AddType
+>@_PyModule_GetNameObject
+>@_PyModule_GetState
+>@_PyObject_CallFunction
+>@_PyObject_GC_UnTrack
+>@_PyObject_Repr
+>@_PyStructSequence_NewType
+>@_PyType_FromModuleAndSpec
+>@_PyType_GetModuleState
+>@_PyType_IsSubtype
+>@_PyUnicode_FromFormat
+>@_PyUnicode_FromString
+>@__PyErr_WriteUnraisableMsg
+>@__PyEval_SetProfile
+>@__PyObject_MakeTpCall
+>@__PyTime_FromNanosecondsObject
+>@__PyTime_FromSeconds
+>@__PyTime_FromSecondsObject
+>@__PyTime_GetPerfCounter
+>@__PyType_Lookup
+>@__PyUnicode_EqualToASCIIString
+>@__Py_CheckFunctionResult
+>@__Py_Dealloc
+_PyInit__lsprof
+_PyInit__lsprof
+_PyArg_ParseTupleAndKeywords
+_PyCFunction_Type
+_PyErr_Clear
+_PyErr_Fetch
+_PyErr_Restore
+_PyErr_SetString
+_PyErr_WriteUnraisable
+_PyExc_MemoryError
+_PyExc_TypeError
+_PyFrame_GetCode
+_PyList_Append
+_PyList_New
+_PyMem_Free
+_PyMem_Malloc
+_PyModuleDef_Init
+_PyModule_AddType
+_PyModule_GetNameObject
+_PyModule_GetState
+_PyModule_Type
+_PyObject_CallFunction
+_PyObject_GC_UnTrack
+_PyObject_Repr
+_PyStructSequence_NewType
+_PyType_FromModuleAndSpec
+_PyType_GetModuleState
+_PyType_IsSubtype
+_PyUnicode_FromFormat
+_PyUnicode_FromString
+__PyErr_WriteUnraisableMsg
+__PyEval_SetProfile
+__PyObject_MakeTpCall
+__PyRuntime
+__PyTime_FromNanosecondsObject
+__PyTime_FromSeconds
+__PyTime_FromSecondsObject
+__PyTime_GetPerfCounter
+__PyType_Lookup
+__PyUnicode_EqualToASCIIString
+__Py_CheckFunctionResult
+__Py_Dealloc
+__Py_NoneStruct
+dyld_stub_binder
+__lsprof_traverse
+__lsprof_clear
+__lsprof_free
+__lsprof_exec
+_profiler_dealloc
+_profiler_init
+_profiler_traverse
+__lsprof_Profiler_getstats
+_profiler_enable
+_profiler_disable
+_profiler_clear
+_statsForEntry
+_statsForSubEntry
+_profiler_callback
+_ptrace_enter_call
+_call_timer
+_freeEntry
+_freeSubEntry
+_RotatingTree_Add
+_RotatingTree_Get
+_RotatingTree_Enum
+_profiler_doc
+__lsprof_Profiler_getstats__doc__
+_enable_doc
+_disable_doc
+_clear_doc
+__dyld_private
+__lsprofmodule
+__lsprofslots
+__lsprof_profiler_type_spec_slots
+_profiler_methods
+_profiler_enable.kwlist
+_profiler_init.kwlist
+_profiler_entry_fields
+_profiler_subentry_fields
+__MergedGlobals
+_random_value
+_moduleMethods
+_random_stream
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/
+_lsprof.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_lsprof.o
+_PyInit__lsprof
+__lsprof_traverse
+__lsprof_clear
+__lsprof_free
+__lsprof_exec
+_profiler_dealloc
+_profiler_init
+_profiler_traverse
+__lsprof_Profiler_getstats
+_profiler_enable
+_profiler_disable
+_profiler_clear
+_statsForEntry
+_statsForSubEntry
+_profiler_callback
+_ptrace_enter_call
+_call_timer
+_freeEntry
+_freeSubEntry
+_profiler_doc
+__lsprof_Profiler_getstats__doc__
+_enable_doc
+_disable_doc
+_clear_doc
+__lsprofmodule
+__lsprofslots
+__lsprof_profiler_type_spec_slots
+_profiler_methods
+_profiler_enable.kwlist
+_profiler_init.kwlist
+_profiler_entry_fields
+_profiler_subentry_fields
+__MergedGlobals
+_moduleMethods
+rotatingtree.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/rotatingtree.o
+_RotatingTree_Add
+_RotatingTree_Get
+_RotatingTree_Enum
+_random_value
+_random_stream
+com.aojoy.ascript.ios.-lsprof
+WJ34MKGGVD
+com.aojoy.ascript.ios.-lsprof
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.-lsprof
+WJ34MKGGVD
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		0wPoixEBODqoLZ3LHrCtx1IQzIk=
+		</data>
+		<data>
+		JQ+3xoYCxjw5aHOaGCBLvvHijfw=
+		</data>
+	</array>
+</dict>
+</plist>

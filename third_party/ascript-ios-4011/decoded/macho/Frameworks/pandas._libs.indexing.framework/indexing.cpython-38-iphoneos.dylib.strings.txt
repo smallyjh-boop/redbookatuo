@@ -1,0 +1,445 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__const
+__TEXT
+__cstring
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__const
+__DATA
+__data
+__DATA
+__common
+__DATA
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.8/pandas/_libs/indexing.cpython-38-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+Lii8k	
+pandas._libs.indexing
+stringsource
+Incompatible checksums (0x%x vs (0x41661aa, 0xc17d480, 0x5374d65) = (_ndim, name, obj))
+NDFrameIndexerBase
+NDFrameIndexer does not support NDFrame objects with ndim > 2
+PickleError
+ValueError
+cline_in_traceback
+__dict__
+__getstate__
+__import__
+__main__
+__name__
+__new__
+pickle
+__pyx_PickleError
+__pyx_checksum
+__pyx_result
+__pyx_state
+__pyx_type
+__reduce__
+__reduce_ex__
+__setstate__
+__test__
+update
+__reduce_cython__
+__setstate_cython__
+__pyx_unpickle_NDFrameIndexerBase
+indexing
+pandas/_libs/indexing.c
+loader
+__loader__
+origin
+__file__
+parent
+__package__
+submodule_search_locations
+__path__
+Interpreter change detected - this module can only be loaded into one interpreter per process.
+Module 'indexing' has already been imported. Re-initialisation is not supported.
+builtins
+cython_runtime
+__builtins__
+init pandas._libs.indexing
+compiletime version %s of module '%.100s' does not match runtime version %s
+pandas/_libs/indexing.pyx
+name '%U' is not defined
+pandas._libs.indexing.NDFrameIndexerBase
+    A base class for _NDFrameIndexer for fast instantiation and attribute access.
+pandas._libs.indexing.NDFrameIndexerBase.__reduce_cython__
+Expected %.16s, got %.200s
+pandas._libs.indexing.NDFrameIndexerBase.__setstate_cython__
+'NoneType' object is not subscriptable
+unicode
+pandas._libs.indexing.__pyx_unpickle_NDFrameIndexerBase__set_state
+hasattr(): attribute name must be string
+ while calling a Python object
+NULL result without error in PyObject_Call
+pandas._libs.indexing.NDFrameIndexerBase.ndim.__get__
+calling %R should have returned an instance of BaseException, not %R
+raise: exception class must be a subclass of BaseException
+pandas._libs.indexing.NDFrameIndexerBase.name.__set__
+__init__
+pandas._libs.indexing.NDFrameIndexerBase.__init__
+exactly
+%.200s() takes %.8s %zd positional argument%.1s (%zd given)
+%.200s() keywords must be strings
+%s() got an unexpected keyword argument '%U'
+%s() got multiple values for keyword argument '%U'
+Argument '%.200s' has incorrect type (expected %.200s, got %.200s)
+Unable to initialize pickling for %s
+pandas._libs.indexing.__pyx_unpickle_NDFrameIndexerBase
+an integer is required
+__int__ returned non-int (type %.200s).  The ability to return an instance of a strict subclass of int is deprecated, and may be removed in a future version of Python.
+__%.4s__ returned non-%.4s (type %.200s)
+cannot import name %S
+%s (%s:%d)
+`NCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRNp
+RBRBRFRCSBSGRASDp
+Q>@_PyBaseObject_Type
+@_PyCFunction_Type
+@_PyExc_AttributeError
+@_PyExc_DeprecationWarning
+@_PyExc_ImportError
+@_PyExc_NameError
+@_PyExc_RuntimeError
+@_PyExc_SystemError
+@_PyExc_TypeError
+@_PyFloat_Type
+@_PyFrame_Type
+@_PyFunction_Type
+@_PyLong_Type
+@_PyMethod_Type
+@_PyObject_GenericGetAttr
+@_PyTuple_Type
+@_PyUnicode_Type
+@__Py_CheckRecursionLimit
+@__Py_FalseStruct
+@__Py_NoneStruct
+@__Py_TrueStruct
+@___stack_chk_guard
+@dyld_stub_binder
+>@_PyBytes_FromStringAndSize
+>@_PyCFunction_NewEx
+>@_PyCode_New
+>@_PyCode_NewEmpty
+>@_PyDict_DelItem
+>@_PyDict_GetItemString
+>@_PyDict_New
+>@_PyDict_Next
+>@_PyDict_SetItem
+>@_PyDict_SetItemString
+>@_PyDict_Size
+>@_PyErr_Clear
+>@_PyErr_ExceptionMatches
+>@_PyErr_Format
+>@_PyErr_GivenExceptionMatches
+>@_PyErr_Occurred
+>@_PyErr_SetObject
+>@_PyErr_SetString
+>@_PyErr_WarnEx
+>@_PyErr_WarnFormat
+>@_PyEval_EvalCodeEx
+>@_PyEval_EvalFrameEx
+>@_PyFrame_New
+>@_PyImport_AddModule
+>@_PyImport_GetModuleDict
+>@_PyImport_ImportModuleLevelObject
+>@_PyInterpreterState_GetID
+>@_PyList_New
+>@_PyLong_AsLong
+>@_PyLong_AsSsize_t
+>@_PyLong_FromLong
+>@_PyLong_FromSsize_t
+>@_PyMem_Malloc
+>@_PyMem_Realloc
+>@_PyModuleDef_Init
+>@_PyModule_GetDict
+>@_PyModule_NewObject
+>@_PyNumber_InPlaceAdd
+>@_PyNumber_Index
+>@_PyOS_snprintf
+>@_PyObject_Call
+>@_PyObject_CallFinalizerFromDealloc
+>@_PyObject_GC_UnTrack
+>@_PyObject_GetAttr
+>@_PyObject_GetAttrString
+>@_PyObject_GetItem
+>@_PyObject_Hash
+>@_PyObject_IsTrue
+>@_PyObject_Not
+>@_PyObject_RichCompare
+>@_PyObject_RichCompareBool
+>@_PyObject_SetAttr
+>@_PyObject_SetAttrString
+>@_PySequence_Contains
+>@_PyThreadState_Get
+>@_PyTraceBack_Here
+>@_PyTuple_New
+>@_PyTuple_Pack
+>@_PyType_Modified
+>@_PyType_Ready
+>@_PyUnicode_AsUTF8
+>@_PyUnicode_Compare
+>@_PyUnicode_Decode
+>@_PyUnicode_Format
+>@_PyUnicode_FromFormat
+>@_PyUnicode_FromStringAndSize
+>@_PyUnicode_InternFromString
+>@_Py_GetVersion
+>@__PyDict_GetItem_KnownHash
+>@__PyObject_GenericGetAttrWithDict
+>@__PyObject_GetDictPtr
+>@__PyThreadState_UncheckedGet
+>@__PyType_Lookup
+>@__Py_CheckRecursiveCall
+>@__Py_Dealloc
+@___stack_chk_fail
+PyInit_indexing
+	__pyx_module_is_main_pandas___libs__indexing
+_PyInit_indexing
+___pyx_module_is_main_pandas___libs__indexing
+_PyBaseObject_Type
+_PyBytes_FromStringAndSize
+_PyCFunction_NewEx
+_PyCFunction_Type
+_PyCode_New
+_PyCode_NewEmpty
+_PyDict_DelItem
+_PyDict_GetItemString
+_PyDict_New
+_PyDict_Next
+_PyDict_SetItem
+_PyDict_SetItemString
+_PyDict_Size
+_PyErr_Clear
+_PyErr_ExceptionMatches
+_PyErr_Format
+_PyErr_GivenExceptionMatches
+_PyErr_Occurred
+_PyErr_SetObject
+_PyErr_SetString
+_PyErr_WarnEx
+_PyErr_WarnFormat
+_PyEval_EvalCodeEx
+_PyEval_EvalFrameEx
+_PyExc_AttributeError
+_PyExc_DeprecationWarning
+_PyExc_ImportError
+_PyExc_NameError
+_PyExc_RuntimeError
+_PyExc_SystemError
+_PyExc_TypeError
+_PyFloat_Type
+_PyFrame_New
+_PyFrame_Type
+_PyFunction_Type
+_PyImport_AddModule
+_PyImport_GetModuleDict
+_PyImport_ImportModuleLevelObject
+_PyInterpreterState_GetID
+_PyList_New
+_PyLong_AsLong
+_PyLong_AsSsize_t
+_PyLong_FromLong
+_PyLong_FromSsize_t
+_PyLong_Type
+_PyMem_Malloc
+_PyMem_Realloc
+_PyMethod_Type
+_PyModuleDef_Init
+_PyModule_GetDict
+_PyModule_NewObject
+_PyNumber_InPlaceAdd
+_PyNumber_Index
+_PyOS_snprintf
+_PyObject_Call
+_PyObject_CallFinalizerFromDealloc
+_PyObject_GC_UnTrack
+_PyObject_GenericGetAttr
+_PyObject_GetAttr
+_PyObject_GetAttrString
+_PyObject_GetItem
+_PyObject_Hash
+_PyObject_IsTrue
+_PyObject_Not
+_PyObject_RichCompare
+_PyObject_RichCompareBool
+_PyObject_SetAttr
+_PyObject_SetAttrString
+_PySequence_Contains
+_PyThreadState_Get
+_PyTraceBack_Here
+_PyTuple_New
+_PyTuple_Pack
+_PyTuple_Type
+_PyType_Modified
+_PyType_Ready
+_PyUnicode_AsUTF8
+_PyUnicode_Compare
+_PyUnicode_Decode
+_PyUnicode_Format
+_PyUnicode_FromFormat
+_PyUnicode_FromStringAndSize
+_PyUnicode_InternFromString
+_PyUnicode_Type
+_Py_GetVersion
+__PyDict_GetItem_KnownHash
+__PyObject_GenericGetAttrWithDict
+__PyObject_GetDictPtr
+__PyThreadState_UncheckedGet
+__PyType_Lookup
+__Py_CheckRecursionLimit
+__Py_CheckRecursiveCall
+__Py_Dealloc
+__Py_FalseStruct
+__Py_NoneStruct
+__Py_TrueStruct
+___stack_chk_fail
+___stack_chk_guard
+dyld_stub_binder
+___pyx_pymod_create
+___pyx_pymod_exec_indexing
+___Pyx_modinit_type_init_code
+___Pyx_AddTraceback
+___pyx_tp_dealloc_6pandas_5_libs_8indexing_NDFrameIndexerBase
+___pyx_tp_traverse_6pandas_5_libs_8indexing_NDFrameIndexerBase
+___pyx_tp_clear_6pandas_5_libs_8indexing_NDFrameIndexerBase
+___pyx_pw_6pandas_5_libs_8indexing_18NDFrameIndexerBase_1__init__
+___pyx_tp_new_6pandas_5_libs_8indexing_NDFrameIndexerBase
+___pyx_pw_6pandas_5_libs_8indexing_18NDFrameIndexerBase_3__reduce_cython__
+___pyx_pw_6pandas_5_libs_8indexing_18NDFrameIndexerBase_5__setstate_cython__
+___Pyx_PyErr_ExceptionMatchesTuple
+___pyx_f_6pandas_5_libs_8indexing___pyx_unpickle_NDFrameIndexerBase__set_state
+___Pyx_PyObject_Call2Args
+___Pyx_PyObject_CallOneArg
+___Pyx_GetItemInt_Generic
+___Pyx_PyFunction_FastCallDict
+___Pyx_PyCFunction_FastCall
+___Pyx_PyObject_Call
+___Pyx__PyObject_CallOneArg
+___pyx_getprop_6pandas_5_libs_8indexing_18NDFrameIndexerBase_ndim
+___pyx_getprop_6pandas_5_libs_8indexing_18NDFrameIndexerBase_name
+___pyx_setprop_6pandas_5_libs_8indexing_18NDFrameIndexerBase_name
+___pyx_getprop_6pandas_5_libs_8indexing_18NDFrameIndexerBase_obj
+___pyx_setprop_6pandas_5_libs_8indexing_18NDFrameIndexerBase_obj
+___Pyx_Raise
+___Pyx_ParseOptionalKeywords
+___Pyx_PyObject_GetAttrStr_ClearAttributeError
+___pyx_pw_6pandas_5_libs_8indexing_1__pyx_unpickle_NDFrameIndexerBase
+___Pyx_PyInt_As_long
+___Pyx_PyNumber_IntOrLong
+___Pyx_PyNumber_IntOrLongWrongResultType
+___pyx_k_Incompatible_checksums_0x_x_vs_0
+___pyx_k_NDFrameIndexerBase
+___pyx_k_NDFrameIndexer_does_not_support
+___pyx_k_PickleError
+___pyx_k_ValueError
+___pyx_k_cline_in_traceback
+___pyx_k_dict
+___pyx_k_getstate
+___pyx_k_import
+___pyx_k_main
+___pyx_k_name_2
+___pyx_k_new
+___pyx_k_pickle
+___pyx_k_pyx_PickleError
+___pyx_k_pyx_checksum
+___pyx_k_pyx_result
+___pyx_k_pyx_state
+___pyx_k_pyx_type
+___pyx_k_reduce
+___pyx_k_reduce_ex
+___pyx_k_setstate
+___pyx_k_test
+___pyx_k_update
+___pyx_string_tab
+__dyld_private
+___pyx_moduledef
+___pyx_moduledef_slots
+___Pyx_check_single_interpreter.main_interpreter_id
+___pyx_mdef_6pandas_5_libs_8indexing_1__pyx_unpickle_NDFrameIndexerBase
+___pyx_methods_6pandas_5_libs_8indexing_NDFrameIndexerBase
+___pyx_getsets_6pandas_5_libs_8indexing_NDFrameIndexerBase
+___pyx_pw_6pandas_5_libs_8indexing_18NDFrameIndexerBase_1__init__.__pyx_pyargnames
+__MergedGlobals
+___pyx_methods
+___pyx_n_s_import
+__MergedGlobals.93
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/pandas/_libs/
+indexing.c
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/build/temp.ios-12.0-iphoneos-arm64-3.8/pandas/_libs/indexing.o
+___pyx_pymod_create
+com.aojoy.ascript.ios.pandas.-libs.indexing
+WJ34MKGGVD
++com.aojoy.ascript.ios.pandas.-libs.indexing
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.pandas.-libs.indexing
+WJ34MKGGVD
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		1Nz9goqZTp4sTOjKoN9BI5/Vw8U=
+		</data>
+		<data>
+		3PzkPrqWMGOAwM1q4LnpNz8Ldjs=
+		</data>
+	</array>
+</dict>
+</plist>
+K7ypP)F\jR

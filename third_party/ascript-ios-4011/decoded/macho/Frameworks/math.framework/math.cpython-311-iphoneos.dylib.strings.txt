@@ -1,0 +1,773 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__const
+__TEXT
+__cstring
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__const
+__DATA
+__data
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.11/math.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
++ih8J	
++ih8J	
++ih8J	
++it8,is8)ij8
+lit8H}
+This module provides access to the mathematical functions
+defined by the C standard.
+acos($module, x, /)
+Return the arc cosine (measured in radians) of x.
+The result is between 0 and pi.
+acosh($module, x, /)
+Return the inverse hyperbolic cosine of x.
+asin($module, x, /)
+Return the arc sine (measured in radians) of x.
+The result is between -pi/2 and pi/2.
+asinh($module, x, /)
+Return the inverse hyperbolic sine of x.
+atan($module, x, /)
+Return the arc tangent (measured in radians) of x.
+The result is between -pi/2 and pi/2.
+atan2($module, y, x, /)
+Return the arc tangent (measured in radians) of y/x.
+Unlike atan(y/x), the signs of both x and y are considered.
+atanh($module, x, /)
+Return the inverse hyperbolic tangent of x.
+cbrt($module, x, /)
+Return the cube root of x.
+ceil($module, x, /)
+Return the ceiling of x as an Integral.
+This is the smallest integer >= x.
+copysign($module, x, y, /)
+Return a float with the magnitude (absolute value) of x but the sign of y.
+On platforms that support signed zeros, copysign(1.0, -0.0)
+returns -1.0.
+cos($module, x, /)
+Return the cosine of x (measured in radians).
+cosh($module, x, /)
+Return the hyperbolic cosine of x.
+degrees($module, x, /)
+Convert angle x from radians to degrees.
+dist($module, p, q, /)
+Return the Euclidean distance between two points p and q.
+The points should be specified as sequences (or iterables) of
+coordinates.  Both inputs must have the same dimension.
+Roughly equivalent to:
+    sqrt(sum((px - qx) ** 2.0 for px, qx in zip(p, q)))
+erf($module, x, /)
+Error function at x.
+erfc($module, x, /)
+Complementary error function at x.
+exp($module, x, /)
+Return e raised to the power of x.
+exp2($module, x, /)
+Return 2 raised to the power of x.
+expm1($module, x, /)
+Return exp(x)-1.
+This function avoids the loss of precision involved in the direct evaluation of exp(x)-1 for small x.
+fabs($module, x, /)
+Return the absolute value of the float x.
+factorial($module, n, /)
+Find n!.
+Raise a ValueError if x is negative or non-integral.
+floor($module, x, /)
+Return the floor of x as an Integral.
+This is the largest integer <= x.
+fmod($module, x, y, /)
+Return fmod(x, y), according to platform C.
+x % y may differ.
+frexp($module, x, /)
+Return the mantissa and exponent of x, as pair (m, e).
+m is a float and e is an int, such that x = m * 2.**e.
+If x is 0, m and e are both 0.  Else 0.5 <= abs(m) < 1.0.
+fsum($module, seq, /)
+Return an accurate floating point sum of values in the iterable seq.
+Assumes IEEE-754 floating point arithmetic.
+gamma($module, x, /)
+Gamma function at x.
+gcd($module, *integers)
+Greatest Common Divisor.
+hypot(*coordinates) -> value
+Multidimensional Euclidean distance from the origin to a point.
+Roughly equivalent to:
+    sqrt(sum(x**2 for x in coordinates))
+For a two dimensional point (x, y), gives the hypotenuse
+using the Pythagorean theorem:  sqrt(x*x + y*y).
+For example, the hypotenuse of a 3/4/5 right triangle is:
+    >>> hypot(3.0, 4.0)
+    5.0
+isclose($module, /, a, b, *, rel_tol=1e-09, abs_tol=0.0)
+Determine whether two floating point numbers are close in value.
+  rel_tol
+    maximum difference for being considered "close", relative to the
+    magnitude of the input values
+  abs_tol
+    maximum difference for being considered "close", regardless of the
+    magnitude of the input values
+Return True if a is close in value to b, and False otherwise.
+For the values to be considered close, the difference between them
+must be smaller than at least one of the tolerances.
+-inf, inf and NaN behave similarly to the IEEE 754 Standard.  That
+is, NaN is not close to anything, even itself.  inf and -inf are
+only close to themselves.
+isfinite($module, x, /)
+Return True if x is neither an infinity nor a NaN, and False otherwise.
+isinf($module, x, /)
+Return True if x is a positive or negative infinity, and False otherwise.
+isnan($module, x, /)
+Return True if x is a NaN (not a number), and False otherwise.
+isqrt($module, n, /)
+Return the integer part of the square root of the input.
+lcm($module, *integers)
+Least Common Multiple.
+ldexp($module, x, i, /)
+Return x * (2**i).
+This is essentially the inverse of frexp().
+lgamma($module, x, /)
+Natural logarithm of absolute value of Gamma function at x.
+log(x, [base=math.e])
+Return the logarithm of x to the given base.
+If the base not specified, returns the natural logarithm (base e) of x.
+log1p($module, x, /)
+Return the natural logarithm of 1+x (base e).
+The result is computed in a way which is accurate for x near zero.
+log10($module, x, /)
+Return the base 10 logarithm of x.
+log2($module, x, /)
+Return the base 2 logarithm of x.
+modf($module, x, /)
+Return the fractional and integer parts of x.
+Both results carry the sign of x and are floats.
+pow($module, x, y, /)
+Return x**y (x to the power of y).
+radians($module, x, /)
+Convert angle x from degrees to radians.
+remainder($module, x, y, /)
+Difference between x and the closest integer multiple of y.
+Return x - n*y where n*y is the closest integer multiple of y.
+In the case where x is exactly halfway between two multiples of
+y, the nearest even value of n is used. The result is always exact.
+sin($module, x, /)
+Return the sine of x (measured in radians).
+sinh($module, x, /)
+Return the hyperbolic sine of x.
+sqrt($module, x, /)
+Return the square root of x.
+tan($module, x, /)
+Return the tangent of x (measured in radians).
+tanh($module, x, /)
+Return the hyperbolic tangent of x.
+trunc($module, x, /)
+Truncates the Real x to the nearest Integral toward 0.
+Uses the __trunc__ magic method.
+prod($module, iterable, /, *, start=1)
+Calculate the product of all the elements in the input iterable.
+The default start value for the product is 1.
+When the iterable is empty, return the start value.  This function is
+intended specifically for use with numeric values and may reject
+non-numeric types.
+perm($module, n, k=None, /)
+Number of ways to choose k items from n items without repetition and with order.
+Evaluates to n! / (n - k)! when k <= n and evaluates
+to zero when k > n.
+If k is not specified or is None, then k defaults to n
+and the function returns n!.
+Raises TypeError if either of the arguments are not integers.
+Raises ValueError if either of the arguments are negative.
+comb($module, n, k, /)
+Number of ways to choose k items from n items without repetition and without order.
+Evaluates to n! / (k! * (n - k)!) when k <= n and evaluates
+to zero when k > n.
+Also called the binomial coefficient because it is equivalent
+to the coefficient of k-th term in polynomial expansion of the
+expression (1 + x)**n.
+Raises TypeError if either of the arguments are not integers.
+Raises ValueError if either of the arguments are negative.
+nextafter($module, x, y, /)
+Return the next floating-point value after x towards y.
+ulp($module, x, /)
+Return the value of the least significant bit of the float x.
+YaRwND
+tia[VRNLJHGFEDDCCCC
+c`8,'>
+6^=2Sf
+SS&`8+_c	=K
+  ""##&&''))**..//112255668899??@@BBCCFFGGIIJJNNOOQQRRUUVVXXYY^^__aabbeeffhhiimmnnppqqttuuwwxx
+copysign
+degrees
+factorial
+isclose
+isfinite
+lgamma
+radians
+remainder
+nextafter
+math domain error
+math range error
+__ceil__
+both points must have the same number of dimensions
+factorial() argument should not exceed %ld
+factorial() not defined for negative values
+__floor__
+intermediate overflow in fsum
+-inf + inf in fsum
+math.fsum partials
+rel_tol
+abs_tol
+tolerances must be non-negative
+isqrt() argument must be nonnegative
+Expected an int as second argument to ldexp.
+OO:log
+math.log requires 1 to 2 arguments
+__trunc__
+type %.100s doesn't define __trunc__ method
+n must be a non-negative integer
+k must be a non-negative integer
+k must not exceed %lld
+min(n - k, k) must not exceed %lld
+`YARGRARCRASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASAp(p
+R>@_PyExc_MemoryError
+@_PyExc_OverflowError
+@_PyExc_TypeError
+@_PyExc_ValueError
+@_PyFloat_Type
+@_PyLong_Type
+@__PyRuntime
+@__Py_NoneStruct
+@___stack_chk_guard
+@_copysign
+@_exp2
+@_fabs
+@_sqrt
+@dyld_stub_binder
+>@_PyArg_ParseTuple
+>@_PyBool_FromLong
+>@_PyErr_Clear
+>@_PyErr_ExceptionMatches
+>@_PyErr_Format
+>@_PyErr_NoMemory
+>@_PyErr_Occurred
+>@_PyErr_SetFromErrno
+>@_PyErr_SetString
+>@_PyFloat_AsDouble
+>@_PyFloat_FromDouble
+>@_PyIter_Next
+>@_PyLong_AsDouble
+>@_PyLong_AsLongAndOverflow
+>@_PyLong_AsLongLongAndOverflow
+>@_PyLong_AsUnsignedLongLong
+>@_PyLong_FromDouble
+>@_PyLong_FromLong
+>@_PyLong_FromUnsignedLong
+>@_PyLong_FromUnsignedLongLong
+>@_PyMem_Free
+>@_PyMem_Malloc
+>@_PyMem_Realloc
+>@_PyModuleDef_Init
+>@_PyNumber_Absolute
+>@_PyNumber_Add
+>@_PyNumber_FloorDivide
+>@_PyNumber_Index
+>@_PyNumber_Multiply
+>@_PyNumber_Subtract
+>@_PyNumber_TrueDivide
+>@_PyObject_Free
+>@_PyObject_GetIter
+>@_PyObject_Malloc
+>@_PyObject_RichCompareBool
+>@_PySequence_Tuple
+>@_PyType_Ready
+>@_Py_BuildValue
+>@__PyArg_CheckPositional
+>@__PyArg_UnpackKeywords
+>@__PyLong_Frexp
+>@__PyLong_GCD
+>@__PyLong_Lshift
+>@__PyLong_NumBits
+>@__PyLong_Rshift
+>@__PyLong_Sign
+>@__PyModule_Add
+>@__PyNumber_Index
+>@__PyObject_LookupSpecialId
+>@__PyObject_MakeTpCall
+>@__Py_CheckFunctionResult
+>@__Py_Dealloc
+>@__Py_dg_infinity
+>@__Py_dg_stdnan
+@___error
+@___stack_chk_fail
+@_acos
+@_acosh
+@_asin
+@_asinh
+@_atan
+@_atan2
+@_atanh
+@_cbrt
+@_cosh
+@_erfc
+@_expm1
+@_fmod
+@_frexp
+@_ldexp
+@_log10
+@_log1p
+@_log2
+@_memcpy
+@_modf
+@_nextafter
+@_sinh
+@_tanh
+_PyInit_math
+_PyInit_math
+_PyArg_ParseTuple
+_PyBool_FromLong
+_PyErr_Clear
+_PyErr_ExceptionMatches
+_PyErr_Format
+_PyErr_NoMemory
+_PyErr_Occurred
+_PyErr_SetFromErrno
+_PyErr_SetString
+_PyExc_MemoryError
+_PyExc_OverflowError
+_PyExc_TypeError
+_PyExc_ValueError
+_PyFloat_AsDouble
+_PyFloat_FromDouble
+_PyFloat_Type
+_PyIter_Next
+_PyLong_AsDouble
+_PyLong_AsLongAndOverflow
+_PyLong_AsLongLongAndOverflow
+_PyLong_AsUnsignedLongLong
+_PyLong_FromDouble
+_PyLong_FromLong
+_PyLong_FromUnsignedLong
+_PyLong_FromUnsignedLongLong
+_PyLong_Type
+_PyMem_Free
+_PyMem_Malloc
+_PyMem_Realloc
+_PyModuleDef_Init
+_PyNumber_Absolute
+_PyNumber_Add
+_PyNumber_FloorDivide
+_PyNumber_Index
+_PyNumber_Multiply
+_PyNumber_Subtract
+_PyNumber_TrueDivide
+_PyObject_Free
+_PyObject_GetIter
+_PyObject_Malloc
+_PyObject_RichCompareBool
+_PySequence_Tuple
+_PyType_Ready
+_Py_BuildValue
+__PyArg_CheckPositional
+__PyArg_UnpackKeywords
+__PyLong_Frexp
+__PyLong_GCD
+__PyLong_Lshift
+__PyLong_NumBits
+__PyLong_Rshift
+__PyLong_Sign
+__PyModule_Add
+__PyNumber_Index
+__PyObject_LookupSpecialId
+__PyObject_MakeTpCall
+__PyRuntime
+__Py_CheckFunctionResult
+__Py_Dealloc
+__Py_NoneStruct
+__Py_dg_infinity
+__Py_dg_stdnan
+___error
+___stack_chk_fail
+___stack_chk_guard
+_acosh
+_asinh
+_atan2
+_atanh
+_copysign
+_expm1
+_frexp
+_ldexp
+_log10
+_log1p
+_memcpy
+_nextafter
+dyld_stub_binder
+_math_acos
+_math_acosh
+_math_asin
+_math_asinh
+_math_atan
+_math_atan2
+_math_atanh
+_math_cbrt
+_math_ceil
+_math_copysign
+_math_cos
+_math_cosh
+_math_degrees
+_math_dist
+_math_erf
+_math_erfc
+_math_exp
+_math_exp2
+_math_expm1
+_math_fabs
+_math_factorial
+_math_floor
+_math_fmod
+_math_frexp
+_math_fsum
+_math_gamma
+_math_gcd
+_math_hypot
+_math_isclose
+_math_isfinite
+_math_isinf
+_math_isnan
+_math_isqrt
+_math_lcm
+_math_ldexp
+_math_lgamma
+_math_log
+_math_log1p
+_math_log10
+_math_log2
+_math_modf
+_math_pow
+_math_radians
+_math_remainder
+_math_sin
+_math_sinh
+_math_sqrt
+_math_tan
+_math_tanh
+_math_trunc
+_math_prod
+_math_perm
+_math_comb
+_math_nextafter
+_math_ulp
+_math_1
+_math_2
+_m_atan2
+_vector_norm
+_factorial_partial_product
+_loghelper
+_m_log
+__Py_log1p
+_m_log10
+_m_log2
+_m_remainder
+_perm_comb_small
+_perm_comb
+_math_exec
+_module_doc
+_math_acos_doc
+_math_acosh_doc
+_math_asin_doc
+_math_asinh_doc
+_math_atan_doc
+_math_atan2_doc
+_math_atanh_doc
+_math_cbrt_doc
+_math_ceil__doc__
+_math_copysign_doc
+_math_cos_doc
+_math_cosh_doc
+_math_degrees__doc__
+_math_dist__doc__
+_math_erf_doc
+_math_erfc_doc
+_math_exp_doc
+_math_exp2_doc
+_math_expm1_doc
+_math_fabs_doc
+_math_factorial__doc__
+_math_floor__doc__
+_math_fmod__doc__
+_math_frexp__doc__
+_math_fsum__doc__
+_math_gamma_doc
+_math_gcd_doc
+_math_hypot_doc
+_math_isclose__doc__
+_math_isfinite__doc__
+_math_isinf__doc__
+_math_isnan__doc__
+_math_isqrt__doc__
+_math_lcm_doc
+_math_ldexp__doc__
+_math_lgamma_doc
+_math_log__doc__
+_math_log1p_doc
+_math_log10__doc__
+_math_log2__doc__
+_math_modf__doc__
+_math_pow__doc__
+_math_radians__doc__
+_math_remainder_doc
+_math_sin_doc
+_math_sinh_doc
+_math_sqrt_doc
+_math_tan_doc
+_math_tanh_doc
+_math_trunc__doc__
+_math_prod__doc__
+_math_perm__doc__
+_math_comb__doc__
+_math_nextafter__doc__
+_math_ulp__doc__
+_SmallFactorials
+_gamma_integral
+__approximate_isqrt_tab
+_perm_comb_small.fast_comb_limits1
+_reduced_factorial_odd_part
+_inverted_factorial_odd_part
+_factorial_trailing_zeros
+_perm_comb_small.fast_comb_limits2
+_perm_comb_small.fast_perm_limits
+_math_isclose._keywords
+_math_prod._keywords
+__dyld_private
+_mathmodule
+_math_methods
+_math_slots
+_math_ceil.PyId___ceil__
+_math_floor.PyId___floor__
+_math_isclose._parser
+_math_trunc.PyId___trunc__
+_math_prod._parser
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/
+mathmodule.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/mathmodule.o
+_PyInit_math
+_math_acos
+_math_acosh
+_math_asin
+_math_asinh
+_math_atan
+_math_atan2
+_math_atanh
+_math_cbrt
+_math_ceil
+_math_copysign
+_math_cos
+_math_cosh
+_math_degrees
+_math_dist
+_math_erf
+_math_erfc
+_math_exp
+_math_exp2
+_math_expm1
+_math_fabs
+_math_factorial
+_math_floor
+_math_fmod
+_math_frexp
+_math_fsum
+_math_gamma
+_math_gcd
+_math_hypot
+_math_isclose
+_math_isfinite
+_math_isinf
+_math_isnan
+_math_isqrt
+_math_lcm
+_math_ldexp
+_math_lgamma
+_math_log
+_math_log1p
+_math_log10
+_math_log2
+_math_modf
+_math_pow
+_math_radians
+_math_remainder
+_math_sin
+_math_sinh
+_math_sqrt
+_math_tan
+_math_tanh
+_math_trunc
+_math_prod
+_math_perm
+_math_comb
+_math_nextafter
+_math_ulp
+_math_1
+_math_2
+_m_atan2
+_vector_norm
+_factorial_partial_product
+_loghelper
+_m_log
+__Py_log1p
+_m_log10
+_m_log2
+_m_remainder
+_perm_comb_small
+_perm_comb
+_math_exec
+_module_doc
+_math_acos_doc
+_math_acosh_doc
+_math_asin_doc
+_math_asinh_doc
+_math_atan_doc
+_math_atan2_doc
+_math_atanh_doc
+_math_cbrt_doc
+_math_ceil__doc__
+_math_copysign_doc
+_math_cos_doc
+_math_cosh_doc
+_math_degrees__doc__
+_math_dist__doc__
+_math_erf_doc
+_math_erfc_doc
+_math_exp_doc
+_math_exp2_doc
+_math_expm1_doc
+_math_fabs_doc
+_math_factorial__doc__
+_math_floor__doc__
+_math_fmod__doc__
+_math_frexp__doc__
+_math_fsum__doc__
+_math_gamma_doc
+_math_gcd_doc
+_math_hypot_doc
+_math_isclose__doc__
+_math_isfinite__doc__
+_math_isinf__doc__
+_math_isnan__doc__
+_math_isqrt__doc__
+_math_lcm_doc
+_math_ldexp__doc__
+_math_lgamma_doc
+_math_log__doc__
+_math_log1p_doc
+_math_log10__doc__
+_math_log2__doc__
+_math_modf__doc__
+_math_pow__doc__
+_math_radians__doc__
+_math_remainder_doc
+_math_sin_doc
+_math_sinh_doc
+_math_sqrt_doc
+_math_tan_doc
+_math_tanh_doc
+_math_trunc__doc__
+_math_prod__doc__
+_math_perm__doc__
+_math_comb__doc__
+_math_nextafter__doc__
+_math_ulp__doc__
+_SmallFactorials
+_gamma_integral
+__approximate_isqrt_tab
+_perm_comb_small.fast_comb_limits1
+_reduced_factorial_odd_part
+_inverted_factorial_odd_part
+_factorial_trailing_zeros
+_perm_comb_small.fast_comb_limits2
+_perm_comb_small.fast_perm_limits
+_math_isclose._keywords
+_math_prod._keywords
+_mathmodule
+_math_methods
+_math_slots
+_math_ceil.PyId___ceil__
+_math_floor.PyId___floor__
+_math_isclose._parser
+_math_trunc.PyId___trunc__
+_math_prod._parser
+com.aojoy.ascript.ios.math
+WJ34MKGGVD
+u.*1PGxkg
+com.aojoy.ascript.ios.math
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.math
+WJ34MKGGVD
+ WbC;MXh
+,f4qD9oI
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		c0qFEMGW2XvJ9MPkG9mH2JLipGs=
+		</data>
+		<data>
+		zT9Uau4B87jZSNfKvvCeSfdx3n4=
+		</data>
+	</array>
+</dict>
+</plist>

@@ -1,0 +1,1552 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__const
+__TEXT
+__cstring
+__TEXT
+__unwind_info
+__TEXT
+__eh_frame
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__const
+__DATA
+__data
+__DATA
+__common
+__DATA
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.11/_ctypes.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+Lii8k	
++ih8J	
+jyhx)	
+@9jj(8
++ih8J	
+Rha+9y
+pE@-rMA-!
+pE@-r	@
+pE@mrMAm
+pE@mr	@
+8888888
+8!888888888888888888888888
+888888#
+Convert a Python object into a function call parameter.
+C.from_address(integer) -> C instance
+access a C instance at the specified address
+C.from_buffer(object, offset=0) -> C instance
+create a C instance from a writeable buffer
+C.from_buffer_copy(object, offset=0) -> C instance
+create a C instance from a readable buffer
+C.in_dll(dll, name) -> C instance
+access a C instance in a dll
+cbBhHiIlLdfuzZqQPXOv?g
+Create and manipulate C compatible data types in Python.
+	@@@@@
+@@@@@@@@
+@@@@@@@	Q(@(@
+@@@@@@@@
+alignment(C type) -> integer
+alignment(C instance) -> integer
+Return the alignment requirements of a C instance
+sizeof(C type) -> integer
+sizeof(C instance) -> integer
+Return the size in bytes of a C instance
+byref(C instance[, offset=0]) -> byref-object
+Return a pointer lookalike to a C instance, only usable
+as function argument
+addressof(C instance) -> integer
+Return the address of the C instance internal buffer
+_ctypes.PyCStructType
+metatype for the CData Objects
+_ctypes.PyCPointerType
+metatype for the Pointer Objects
+_ctypes.PyCArrayType
+metatype for the Array Objects
+_ctypes.PyCSimpleType
+metatype for the PyCSimpleType Objects
+_ctypes.PyCFuncPtrType
+metatype for C function pointers
+_ctypes._CData
+XXX to be provided
+abstract class
+ctypes.cdata
+not a ctype instance
+_ctypes.CFuncPtr
+Function Pointer
+_ctypes.Array
+Expected a type object
+%.200s_Array_%ld
+s(O){s:n,s:O}
+_length_
+_type_
+_ctypes._Pointer
+_ctypes.DictRemover
+deletes a key from a dictionary
+on calling _ctypes.DictRemover
+Array length must be >= 0, not %zd
+_fields_
+from_param
+from_address
+from_buffer
+from_buffer_copy
+in_dll
+_as_parameter_
+expected %s instance instead of pointer to %s
+expected %s instance instead of %s
+integer expected
+O|n:from_buffer
+underlying buffer is not writable
+underlying buffer is not C contiguous
+offset cannot be negative
+Buffer size too small (%zd instead of at least %zd bytes)
+ctypes.cdata/buffer
+y*|n:from_buffer_copy
+Os:in_dll
+ctypes.dlsym
+_handle
+the _handle attribute of the second argument must be an integer
+could not convert the _handle attribute to a pointer
+_abstract_
+_ctypes.StructParam_Type
+set_type
+expected CData instance
+_type_ must be a type
+_type_ must have storage info
+class must define a '_length_' attribute
+The '_length_' attribute must be an integer
+The '_length_' attribute must not be negative
+The '_length_' attribute is too large
+class must define a '_type_' attribute
+array too large
+string value
+cannot delete attribute
+byte string too long
+can't delete attribute
+bytes expected instead of %s instance
+unicode string expected instead of %s instance
+string too long
+while processing _as_parameter_
+wrong type
+class must define a '_type_' string attribute
+class must define a '_type_' attribute which must be a string of length 1
+class must define a '_type_' attribute which must be
+a single character string containing one of '%s'.
+_type_ '%s' not supported
+__ctype_be__
+__ctype_le__
+_flags_
+_argtypes_
+_restype_
+_check_retval_
+class must define _flags_ which must be an integer
+_restype_ must be a type, a callable, or None
+_argtypes_ must be a sequence of types
+_argtypes_ has too many arguments (%zi), maximum is %i
+item %zd in _argtypes_ has no from_param method
+unhashable type
+__ctypes_from_outparam__
+__reduce__
+__setstate__
+ctypes objects containing pointers cannot be pickled
+__dict__
+O(O(NN))
+%.200s.__dict__ must be a dictionary, not %.200s
+_b_base_
+the base object
+_b_needsfree_
+whether the object owns the memory or not
+_objects
+internal objects tree (NEVER CHANGE THIS OBJECT!)
+expected %s instance, got %s
+incompatible types, %s instance instead of %s instance
+ctypes object structure too deep
+<%s object at %p>
+this function takes at least %d argument%s (%d given)
+this function takes %d argument%s (%d given)
+NULL stgdict unexpected
+%s 'out' parameter must be passed as default value
+paramflag %u not yet implemented
+call takes exactly %d arguments (%zd given)
+required argument '%S' missing
+not enough arguments
+errcheck
+a function to check for errors
+restype
+specify the result type
+argtypes
+specify the argument types
+the errcheck attribute must be callable
+restype must be a type, a callable, or None
+argument must be callable or integer function address
+cannot construct instance of this class: no argtypes
+O&O;illegal func_spec argument
+function name must be string, bytes object or integer
+paramflags must be a tuple or None
+paramflags must have the same length as argtypes
+paramflags must be a sequence of (int [,string [,value]]) tuples
+paramflag value %d not supported
+'out' parameter %d must be a pointer type, not %s
+invalid index
+Array does not support item deletion
+indices must be integers
+Can only assign sequence of same size
+indices must be integer
+__class_getitem__
+See PEP 585
+args not a tuple?
+_ctypes._SimpleCData
+%s(%R)
+current value
+__init__
+NULL pointer access
+Pointer does not support item deletion
+slice step cannot be zero
+slice start is required for step < 0
+slice stop is required
+Pointer indices must be integer
+contents
+the object this pointer points to (read-write)
+expected %s instead of %s
+POINTER
+Cannot create instance: has no _type_
+_ctypes
+_unpickle
+ctypes.ArgumentError
+_ctypes.UnionType
+_ctypes.Structure
+Structure base class
+too many initializers
+duplicate values for field %R
+_ctypes.Union
+Union base class
+_pointer_type_cache
+FUNCFLAG_CDECL
+FUNCFLAG_USE_ERRNO
+FUNCFLAG_USE_LASTERROR
+FUNCFLAG_PYTHONAPI
+__version__
+_memmove_addr
+_memset_addr
+_string_at_addr
+_cast_addr
+_wstring_at_addr
+RTLD_LOCAL
+RTLD_GLOBAL
+CTYPES_MAX_ARGCOUNT
+ArgumentError
+ctypes.string_at
+sPzUZXO
+cast() argument 2 must be a pointer type, not %s
+ctypes.wstring_at
+_ctypes.CThunkObject
+CThunkObject
+invalid result type for callback function
+ffi_prep_cif failed with %d
+ffi_prep_closure failed with %d
+create argument %zd:
+unexpected result of create argument %zd:
+cannot build parameter
+Parsing argument %zd
+on calling ctypes callback function
+on converting result of ctypes callback function
+memory leak in callback function.
+stderr
+cannot get thread state
+ctypes.error_object
+_ctypes pymem
+ctypes.error_object is an invalid capsule
+CArgObject
+too many arguments (%zi), maximum is %i
+argument %zd: 
+get_errno
+set_errno
+pointer
+buffer_info
+Return buffer interface information
+resize
+Resize the memory buffer of a ctypes instance
+dlopen
+dlopen(name, flag={RTLD_GLOBAL|RTLD_LOCAL}) open a shared library
+dlclose
+dlclose a library
+find symbol in shared library
+_dyld_shared_cache_contains_path
+check if path is in the shared cache
+alignment
+sizeof
+addressof
+call_function
+call_cdeclfunction
+PyObj_FromPtr
+Py_INCREF
+Py_DECREF
+<cparam '%c' (%d)>
+<cparam '%c' (%ld)>
+<cparam '%c' (%lld)>
+<cparam '%c' (%R)>
+<cparam '%c' ('%c')>
+<cparam '%c' ('\x%02x')>
+<cparam '%c' (%p)>
+<cparam '%c' at %p>
+<cparam 0x%02x at %p>
+the wrapped object
+int too long to convert
+Don't know how to convert parameter %d
+ffi_prep_cif_var failed
+ffi_prep_cif failed
+GetResult
+_ctypes/callproc.c
+ctypes.get_errno
+ctypes.set_errno
+s(O){}
+s(O){sO}
+must be a ctypes type
+__new__
+not a ctypes type or object
+On:resize
+excepted ctypes instance
+minimum size is %zd
+Memory cannot be resized because this object doesn't own it
+O|i:dlopen
+ctypes.dlopen
+dlopen() error
+O&:dlclose
+O&s:dlsym
+ctypes.dlsym/handle
+_dyld_shared_cache_contains_path symbol is missing
+no alignment info
+this type has no size
+byref() argument must be a ctypes instance, not '%s'
+invalid type
+ctypes.addressof
+ctypes.call_function
+O&:PyObj_FromPtr
+ctypes.PyObj_FromPtr
+has no _stginfo_
+_ctypes.CField
+Structure/Union member
+<Field type=%s, ofs=%zd:%zd, bits=%zd>
+<Field type=%s, ofs=%zd, size=%zd>
+offset
+offset in bytes of this field
+size in bytes of this field
+expected bytes, %s found
+bytes too long (%zd, maximum length %zd)
+one character bytes, bytearray or integer expected
+cannot be converted to pointer
+bytes or integer address expected instead of %s instance
+one character unicode string expected
+string too long (%zd, maximum length %zd)
+unicode string or integer address expected instead of %s instance
+_ctypes/cfield.c pymem
+PyObject is NULL
+StgDict
+_swappedbytes_
+_use_broken_old_ctypes_structure_semantics_
+_pack_
+_pack_ must be a non-negative integer
+'_fields_' must be a sequence of pairs
+ctypes state is not initialized
+_fields_ is final
+'_fields_' must be a sequence of (name, C type) pairs
+second item in _fields_ tuple (index %zd) must be a C type
+bit fields not allowed for type %s
+number of bits invalid for bit field
+%s:%s:
+Structure or union cannot contain itself
+__sizeof__
+_anonymous_
+_anonymous_ must be a sequence
+'%U' is specified in _anonymous_ but not in _fields_
+_fields_ must be a sequence
+unexpected type
+_availability_version_check
+kCFAllocatorNull
+CFDataCreateWithBytesNoCopy
+CFPropertyListCreateWithData
+CFPropertyListCreateFromXMLData
+CFStringCreateWithCStringNoCopy
+CFDictionaryGetValue
+CFGetTypeID
+CFStringGetTypeID
+CFStringGetCString
+CFRelease
+/System/Library/CoreServices/SystemVersion.plist
+ProductVersion
+%d.%d.%d
+p8RASASASASAp8pHp(p
+SDpHpXRASASASASASIpHp@SDpHpppHp@p0pHpXRASASASASAp8pHp@p0pHpppHp@SDpHpXp
+RBRBRFp
+RCRCp@p
+TATATIp
+SFp8pXp
+p TBp8pHREp
+TIp@SEp
+RBRBRBTKRAp TATIp
+SDpHppp
+p(RBRBRBRBRBRASASASASASASASASASASBRBRBRBRFp
+p pPSFp
+R0xRAp
+RAp8RDRDRDRDRARARDRARARARARARARARARARARARARARARARARARARDRDRDRDRDRDRDRIRIp
+Q>@_PyByteArray_Type
+@_PyDict_Type
+@_PyExc_AttributeError
+@_PyExc_IndexError
+@_PyExc_NotImplementedError
+@_PyExc_OSError
+@_PyExc_OverflowError
+@_PyExc_RuntimeError
+@_PyExc_RuntimeWarning
+@_PyExc_TypeError
+@_PyExc_ValueError
+@_PySlice_Type
+@_PyTuple_Type
+@_PyType_GenericNew
+@_PyType_Type
+@_PyUnicode_Type
+@_Py_GenericAlias
+@__PyRuntime
+@__PyWeakref_CallableProxyType
+@__PyWeakref_ProxyType
+@__Py_FalseStruct
+@__Py_NoneStruct
+@__Py_TrueStruct
+@___stack_chk_guard
+@_mach_task_self_
+@_memmove
+@_memset
+@dyld_stub_binder
+@_CFBundleGetVersionNumber
+>@_PyArg_ParseTuple
+>@_PyArg_UnpackTuple
+>@_PyBool_FromLong
+>@_PyBuffer_IsContiguous
+>@_PyBuffer_Release
+>@_PyBytes_AsString
+>@_PyBytes_FromStringAndSize
+>@_PyCallable_Check
+>@_PyCapsule_GetPointer
+>@_PyCapsule_IsValid
+>@_PyCapsule_New
+>@_PyDescr_NewClassMethod
+>@_PyDescr_NewGetSet
+>@_PyDict_Contains
+>@_PyDict_DelItem
+>@_PyDict_GetItemWithError
+>@_PyDict_New
+>@_PyDict_Next
+>@_PyDict_SetItem
+>@_PyDict_SetItemString
+>@_PyDict_Update
+>@_PyErr_Clear
+>@_PyErr_ExceptionMatches
+>@_PyErr_Fetch
+>@_PyErr_Format
+>@_PyErr_NewException
+>@_PyErr_NoMemory
+>@_PyErr_NormalizeException
+>@_PyErr_Occurred
+>@_PyErr_Print
+>@_PyErr_SetObject
+>@_PyErr_SetString
+>@_PyErr_WarnEx
+>@_PyEval_RestoreThread
+>@_PyEval_SaveThread
+>@_PyFile_WriteString
+>@_PyFloat_AsDouble
+>@_PyFloat_FromDouble
+>@_PyFloat_Pack4
+>@_PyFloat_Pack8
+>@_PyFloat_Unpack4
+>@_PyFloat_Unpack8
+>@_PyGILState_Ensure
+>@_PyGILState_Release
+>@_PyIndex_Check
+>@_PyList_New
+>@_PyLong_AsLong
+>@_PyLong_AsSsize_t
+>@_PyLong_AsUnsignedLong
+>@_PyLong_AsUnsignedLongLongMask
+>@_PyLong_AsUnsignedLongMask
+>@_PyLong_AsVoidPtr
+>@_PyLong_FromLong
+>@_PyLong_FromLongLong
+>@_PyLong_FromSsize_t
+>@_PyLong_FromUnsignedLong
+>@_PyLong_FromUnsignedLongLong
+>@_PyLong_FromVoidPtr
+>@_PyMem_Calloc
+>@_PyMem_Free
+>@_PyMem_Malloc
+>@_PyMem_Realloc
+>@_PyMemoryView_FromObject
+>@_PyModule_AddObjectRef
+>@_PyModule_AddType
+>@_PyModule_Create2
+>@_PyNumber_AsSsize_t
+>@_PyOS_vsnprintf
+>@_PyObject_Call
+>@_PyObject_CallFunction
+>@_PyObject_CallFunctionObjArgs
+>@_PyObject_CallObject
+>@_PyObject_CallOneArg
+>@_PyObject_Free
+>@_PyObject_GC_Del
+>@_PyObject_GC_Track
+>@_PyObject_GC_UnTrack
+>@_PyObject_GenericSetAttr
+>@_PyObject_GetAttr
+>@_PyObject_GetAttrString
+>@_PyObject_GetBuffer
+>@_PyObject_IsInstance
+>@_PyObject_IsSubclass
+>@_PyObject_IsTrue
+>@_PyObject_SetAttr
+>@_PyObject_SetAttrString
+>@_PyObject_Str
+>@_PyObject_Vectorcall
+>@_PyObject_VectorcallMethod
+>@_PySequence_Fast
+>@_PySequence_GetItem
+>@_PySequence_SetItem
+>@_PySequence_Size
+>@_PySequence_Tuple
+>@_PySlice_AdjustIndices
+>@_PySlice_Unpack
+>@_PySys_Audit
+>@_PySys_GetObject
+>@_PyThreadState_GetDict
+>@_PyTuple_GetItem
+>@_PyTuple_New
+>@_PyTuple_Pack
+>@_PyTuple_Size
+>@_PyType_GetName
+>@_PyType_IsSubtype
+>@_PyType_Ready
+>@_PyUnicode_AppendAndDel
+>@_PyUnicode_AsUTF8
+>@_PyUnicode_AsUTF8AndSize
+>@_PyUnicode_AsWideChar
+>@_PyUnicode_AsWideCharString
+>@_PyUnicode_Concat
+>@_PyUnicode_FSConverter
+>@_PyUnicode_FromFormat
+>@_PyUnicode_FromFormatV
+>@_PyUnicode_FromString
+	>@_PyUnicode_FromStringAndSize
+	>@_PyUnicode_FromWideChar
+	>@_PyUnicode_InternFromString
+	>@_PyUnicode_New
+	>@_PyWeakref_NewProxy
+	>@_Py_BuildValue
+	>@__PyArg_ParseTuple_SizeT
+	>@__PyDict_ContainsId
+	>@__PyDict_GetItemIdWithError
+	>@__PyDict_SetItemId
+	>@__PyDict_SizeOf
+	>@__PyErr_WriteUnraisableMsg
+	>@__PyLong_AsInt
+	>@__PyLong_Sign
+	>@__PyObject_CallFunction_SizeT
+	>@__PyObject_GC_NewVar
+>@__PyObject_GetAttrId
+>@__PyObject_LookupAttrId
+>@__PyObject_MakeTpCall
+>@__PyObject_New
+>@__PyObject_SetAttrId
+>@__PyTraceback_Add
+>@__PyUnicode_EqualToASCIIString
+>@__PyUnicode_FromId
+>@__PyUnicode_IsPrintable
+>@__Py_BuildValue_SizeT
+>@__Py_CheckFunctionResult
+>@__Py_CheckRecursiveCall
+>@__Py_Dealloc
+@___error
+@___memcpy_chk
+@___sprintf_chk
+@___stack_chk_fail
+A__dyld_shared_cache_contains_path
+@_abort
+@_bzero
+@_calloc
+@_dispatch_once_f
+@_dlclose
+@_dlerror
+@_dlopen
+@_dlsym
+@_fclose
+@_fopen
+@_fread
+@_free
+@_fseek
+@_ftell
+@_malloc
+@_memchr
+@_memcmp
+@_memcpy
+@_memmove
+@_pthread_mutex_lock
+@_pthread_mutex_unlock
+@_rewind
+@_sprintf
+@_sscanf
+@_strcat
+@_strcpy
+@_strlen
+@_vm_allocate
+@_vm_deallocate
+@_vm_protect
+@_vm_remap
+@_wcslen
+PyInit__ctypes
+#losure_
+)get_struct_offsets
+~prep_c
+losure
+double
+complex_
+double
+pointer
+	`dp4D
+_PyInit__ctypes
+_ffi_call
+_ffi_closure_alloc
+_ffi_closure_free
+_ffi_get_struct_offsets
+_ffi_prep_cif
+_ffi_prep_cif_var
+_ffi_prep_closure
+_ffi_prep_closure_loc
+_ffi_type_complex_double
+_ffi_type_complex_float
+_ffi_type_double
+_ffi_type_float
+_ffi_type_pointer
+_ffi_type_sint16
+_ffi_type_sint32
+_ffi_type_sint64
+_ffi_type_sint8
+_ffi_type_uint16
+_ffi_type_uint32
+_ffi_type_uint64
+_ffi_type_uint8
+_ffi_type_void
+_CFBundleGetVersionNumber
+_PyArg_ParseTuple
+_PyArg_UnpackTuple
+_PyBool_FromLong
+_PyBuffer_IsContiguous
+_PyBuffer_Release
+_PyByteArray_Type
+_PyBytes_AsString
+_PyBytes_FromStringAndSize
+_PyCallable_Check
+_PyCapsule_GetPointer
+_PyCapsule_IsValid
+_PyCapsule_New
+_PyDescr_NewClassMethod
+_PyDescr_NewGetSet
+_PyDict_Contains
+_PyDict_DelItem
+_PyDict_GetItemWithError
+_PyDict_New
+_PyDict_Next
+_PyDict_SetItem
+_PyDict_SetItemString
+_PyDict_Type
+_PyDict_Update
+_PyErr_Clear
+_PyErr_ExceptionMatches
+_PyErr_Fetch
+_PyErr_Format
+_PyErr_NewException
+_PyErr_NoMemory
+_PyErr_NormalizeException
+_PyErr_Occurred
+_PyErr_Print
+_PyErr_SetObject
+_PyErr_SetString
+_PyErr_WarnEx
+_PyEval_RestoreThread
+_PyEval_SaveThread
+_PyExc_AttributeError
+_PyExc_IndexError
+_PyExc_NotImplementedError
+_PyExc_OSError
+_PyExc_OverflowError
+_PyExc_RuntimeError
+_PyExc_RuntimeWarning
+_PyExc_TypeError
+_PyExc_ValueError
+_PyFile_WriteString
+_PyFloat_AsDouble
+_PyFloat_FromDouble
+_PyFloat_Pack4
+_PyFloat_Pack8
+_PyFloat_Unpack4
+_PyFloat_Unpack8
+_PyGILState_Ensure
+_PyGILState_Release
+_PyIndex_Check
+_PyList_New
+_PyLong_AsLong
+_PyLong_AsSsize_t
+_PyLong_AsUnsignedLong
+_PyLong_AsUnsignedLongLongMask
+_PyLong_AsUnsignedLongMask
+_PyLong_AsVoidPtr
+_PyLong_FromLong
+_PyLong_FromLongLong
+_PyLong_FromSsize_t
+_PyLong_FromUnsignedLong
+_PyLong_FromUnsignedLongLong
+_PyLong_FromVoidPtr
+_PyMem_Calloc
+_PyMem_Free
+_PyMem_Malloc
+_PyMem_Realloc
+_PyMemoryView_FromObject
+_PyModule_AddObjectRef
+_PyModule_AddType
+_PyModule_Create2
+_PyNumber_AsSsize_t
+_PyOS_vsnprintf
+_PyObject_Call
+_PyObject_CallFunction
+_PyObject_CallFunctionObjArgs
+_PyObject_CallObject
+_PyObject_CallOneArg
+_PyObject_Free
+_PyObject_GC_Del
+_PyObject_GC_Track
+_PyObject_GC_UnTrack
+_PyObject_GenericSetAttr
+_PyObject_GetAttr
+_PyObject_GetAttrString
+_PyObject_GetBuffer
+_PyObject_IsInstance
+_PyObject_IsSubclass
+_PyObject_IsTrue
+_PyObject_SetAttr
+_PyObject_SetAttrString
+_PyObject_Str
+_PyObject_Vectorcall
+_PyObject_VectorcallMethod
+_PySequence_Fast
+_PySequence_GetItem
+_PySequence_SetItem
+_PySequence_Size
+_PySequence_Tuple
+_PySlice_AdjustIndices
+_PySlice_Type
+_PySlice_Unpack
+_PySys_Audit
+_PySys_GetObject
+_PyThreadState_GetDict
+_PyTuple_GetItem
+_PyTuple_New
+_PyTuple_Pack
+_PyTuple_Size
+_PyTuple_Type
+_PyType_GenericNew
+_PyType_GetName
+_PyType_IsSubtype
+_PyType_Ready
+_PyType_Type
+_PyUnicode_AppendAndDel
+_PyUnicode_AsUTF8
+_PyUnicode_AsUTF8AndSize
+_PyUnicode_AsWideChar
+_PyUnicode_AsWideCharString
+_PyUnicode_Concat
+_PyUnicode_FSConverter
+_PyUnicode_FromFormat
+_PyUnicode_FromFormatV
+_PyUnicode_FromString
+_PyUnicode_FromStringAndSize
+_PyUnicode_FromWideChar
+_PyUnicode_InternFromString
+_PyUnicode_New
+_PyUnicode_Type
+_PyWeakref_NewProxy
+_Py_BuildValue
+_Py_GenericAlias
+__PyArg_ParseTuple_SizeT
+__PyDict_ContainsId
+__PyDict_GetItemIdWithError
+__PyDict_SetItemId
+__PyDict_SizeOf
+__PyErr_WriteUnraisableMsg
+__PyLong_AsInt
+__PyLong_Sign
+__PyObject_CallFunction_SizeT
+__PyObject_GC_NewVar
+__PyObject_GetAttrId
+__PyObject_LookupAttrId
+__PyObject_MakeTpCall
+__PyObject_New
+__PyObject_SetAttrId
+__PyRuntime
+__PyTraceback_Add
+__PyUnicode_EqualToASCIIString
+__PyUnicode_FromId
+__PyUnicode_IsPrintable
+__PyWeakref_CallableProxyType
+__PyWeakref_ProxyType
+__Py_BuildValue_SizeT
+__Py_CheckFunctionResult
+__Py_CheckRecursiveCall
+__Py_Dealloc
+__Py_FalseStruct
+__Py_NoneStruct
+__Py_TrueStruct
+___error
+___memcpy_chk
+___sprintf_chk
+___stack_chk_fail
+___stack_chk_guard
+__dyld_shared_cache_contains_path
+_abort
+_bzero
+_calloc
+_dispatch_once_f
+_dlclose
+_dlerror
+_dlopen
+_dlsym
+_fclose
+_fopen
+_fread
+_fseek
+_ftell
+_mach_task_self_
+_malloc
+_memchr
+_memcmp
+_memcpy
+_memmove
+_memset
+_pthread_mutex_lock
+_pthread_mutex_unlock
+_rewind
+_sprintf
+_sscanf
+_strcat
+_strcpy
+_strlen
+_vm_allocate
+_vm_deallocate
+_vm_protect
+_vm_remap
+_wcslen
+dyld_stub_binder
+_PyDict_SetItemProxy
+_PyDict_GetItemProxy
+__ctypes_alloc_format_string
+__ctypes_alloc_format_string_with_shape
+_PyCStructType_setattro
+_CDataType_traverse
+_CDataType_clear
+_PyCStructType_new
+_PyCPointerType_new
+_PyCArrayType_new
+_PyCSimpleType_new
+_PyCFuncPtrType_new
+_PyCData_dealloc
+_PyCData_nohash
+_PyCData_traverse
+_PyCData_clear
+_PyCData_FromBaseObj
+_PyCData_AtAddress
+__ctypes_simple_instance
+_PyCData_get
+_PyCData_set
+__PyCData_set
+_KeepRef
+_PyCFuncPtr_dealloc
+_PyCFuncPtr_repr
+_PyCFuncPtr_call
+_PyCFuncPtr_traverse
+_PyCFuncPtr_clear
+_PyCFuncPtr_new
+_Array_init
+_GenericPyCData_new
+_PyCArrayType_from_ctype
+_Pointer_init
+_Pointer_new
+__DictRemover_dealloc
+__DictRemover_call
+_CDataType_repeat
+_CDataType_from_param
+_CDataType_from_address
+_CDataType_from_buffer
+_CDataType_from_buffer_copy
+_CDataType_in_dll
+_StructUnionType_new
+_StructUnionType_paramfunc
+_StructParam_dealloc
+_PyCPointerType_from_param
+_PyCPointerType_set_type
+_PyCPointerType_paramfunc
+_PyCArrayType_paramfunc
+_CharArray_get_raw
+_CharArray_set_raw
+_CharArray_get_value
+_CharArray_set_value
+_WCharArray_get_value
+_WCharArray_set_value
+_PyCSimpleType_from_param
+_PyCSimpleType_paramfunc
+_c_char_p_from_param
+_c_wchar_p_from_param
+_c_void_p_from_param
+_PyCFuncPtrType_paramfunc
+_converters_from_argtypes
+_PyCData_NewGetBuffer
+_PyCData_from_outparam
+_PyCData_reduce
+_PyCData_setstate
+_PyCFuncPtr_bool
+_PyCFuncPtr_get_errcheck
+_PyCFuncPtr_set_errcheck
+_PyCFuncPtr_get_restype
+_PyCFuncPtr_set_restype
+_PyCFuncPtr_get_argtypes
+_PyCFuncPtr_set_argtypes
+__get_name
+_Array_length
+_Array_item
+_Array_ass_item
+_Array_subscript
+_Array_ass_subscript
+_Simple_repr
+_Simple_init
+_Simple_get_value
+_Simple_bool
+_Simple_from_outparm
+_Simple_set_value
+_Pointer_bool
+_Pointer_item
+_Pointer_ass_item
+_Pointer_subscript
+_Pointer_get_contents
+_Pointer_set_contents
+_UnionType_setattro
+_UnionType_new
+_Struct_init
+__init_pos_args
+_string_at
+_wstring_at
+_CThunkObject_dealloc
+_CThunkObject_traverse
+_CThunkObject_clear
+__ctypes_alloc_callback
+_closure_fcn
+__CallPythonObject
+_PrintError
+__ctypes_get_errobj
+_pymem_destructor
+_PyCArgObject_new
+_PyCArg_dealloc
+_PyCArg_repr
+__ctypes_get_ffi_type
+__ctypes_extend_error
+__ctypes_callproc
+_ConvParam
+_get_errno
+_set_errno
+_POINTER
+_pointer
+_unpickle
+_buffer_info
+_resize
+_py_dl_open
+_py_dl_close
+_py_dl_sym
+_py_dyld_shared_cache_contains_path
+_align_func
+_sizeof_func
+_byref
+_addressof
+_call_function
+_call_cdeclfunction
+_My_PyObj_FromPtr
+_My_Py_INCREF
+_My_Py_DECREF
+__parse_voidp
+_converter
+_PyCField_FromDesc
+__ctypes_get_fielddesc
+_PyCField_dealloc
+_PyCField_repr
+_PyCField_traverse
+_PyCField_clear
+_PyCField_get
+_PyCField_set
+__ctypes_init_fielddesc
+_PyCField_get_offset
+_PyCField_get_size
+_s_set
+_s_get
+_b_set
+_b_get
+_B_set
+_B_get
+_c_set
+_c_get
+_d_set
+_d_get
+_d_set_sw
+_d_get_sw
+_g_set
+_g_get
+_f_set
+_f_get
+_f_set_sw
+_f_get_sw
+_h_set
+_h_get
+_h_set_sw
+_h_get_sw
+_H_set
+_H_get
+_H_set_sw
+_H_get_sw
+_i_set
+_i_get
+_i_set_sw
+_i_get_sw
+_I_set
+_I_get
+_I_set_sw
+_I_get_sw
+_l_set
+_l_get
+_l_set_sw
+_l_get_sw
+_L_set
+_L_get
+_L_set_sw
+_L_get_sw
+_q_set
+_q_get
+_q_set_sw
+_q_get_sw
+_Q_set
+_Q_get
+_Q_set_sw
+_Q_get_sw
+_P_set
+_P_get
+_z_set
+_z_get
+_u_set
+_u_get
+_U_set
+_U_get
+_Z_set
+_Z_get
+_vBOOL_set
+_vBOOL_get
+_bool_set
+_bool_get
+_O_set
+_O_get
+_Py_ffi_closure_free
+_Py_ffi_closure_alloc
+_PyCStgDict_clone
+_PyCStgDict_dealloc
+_PyCStgDict_init
+_PyType_stgdict
+_PyObject_stgdict
+_PyCStructUnionType_update_stgdict
+_PyCStgDict_sizeof
+_MakeFields
+_ffi_prep_cif_core
+_initialize_aggregate
+_ffi_trampoline_table_alloc
+_ffi_trampoline_table_free
+_ffi_prep_cif_machdep
+_is_vfp_type
+_ffi_prep_cif_machdep_var
+_ffi_call_int
+_ffi_closure_SYSV_inner
+_arg_init
+_allocate_int_to_reg_or_stack
+_compress_hfa_type
+_allocate_to_stack
+_is_hfa0
+_is_hfa1
+_extend_integer_type
+_extend_hfa_type
+_allocate_and_copy_struct_to_stack
+_ffi_call_SYSV
+_ffi_closure_SYSV_V
+_ffi_closure_SYSV
+_ffi_closure_trampoline_table_page
+___isOSVersionAtLeast
+_compatibilityInitializeAvailabilityCheck
+___isPlatformVersionAtLeast
+_initializeAvailabilityCheck
+__initializeAvailabilityCheck
+___clang_at_available_requires_core_foundation_framework
+_from_param_doc
+_from_address_doc
+_from_buffer_doc
+_from_buffer_copy_doc
+_in_dll_doc
+_SIMPLE_TYPE_CHARS
+__ctypes__doc__
+_alignment_doc
+_sizeof_doc
+_byref_doc
+_addressof_doc
+__dyld_private
+_CDataType_as_sequence
+_CDataType_methods
+_PyCStructType_Type
+_PyCPointerType_methods
+_PyCPointerType_Type
+_PyCArrayType_Type
+_PyCSimpleType_methods
+_PyCSimpleType_Type
+_PyCFuncPtrType_Type
+_PyCData_as_buffer
+_PyCData_methods
+_PyCData_members
+_PyCData_Type
+_PyCFuncPtr_as_number
+_PyCFuncPtr_getsets
+_PyCFuncPtr_Type
+_Array_as_sequence
+_Array_as_mapping
+_Array_methods
+_PyCArray_Type
+_Pointer_as_number
+_Pointer_as_sequence
+_Pointer_as_mapping
+_Pointer_getsets
+_PyCPointer_Type
+_CDataType_from_param.PyId__as_parameter_
+_PyCPointerType_set_type.PyId__type_
+_PyCPointerType_new.PyId__type_
+_PyCSimpleType_from_param.PyId__as_parameter_
+_c_char_p_from_param.PyId__as_parameter_
+_c_wchar_p_from_param.PyId__as_parameter_
+_c_void_p_from_param.PyId__as_parameter_
+_converters_from_argtypes.PyId_from_param
+__build_result.PyId___ctypes_from_outparam__
+_PyCFuncPtr_set_restype.PyId__check_retval_
+_Simple_as_number
+_Simple_methods
+_Simple_getsets
+__init_pos_args.PyId__fields_
+__MergedGlobals
+_PyCThunk_Type
+_PyCArg_Type
+_PyCArgType_members
+__ctypes_module_methods
+_ConvParam.PyId__as_parameter_
+_PyCField_Type
+_PyCField_getset
+_formattable
+_PyCStgDict_methods
+_PyCStgDict_Type
+_ffi_elements_complex_float
+_ffi_elements_complex_double
+_ffi_trampoline_lock
+_PyExc_ArgError
+__ctypes_ptrtype_cache
+_PyCArrayType_from_ctype.cache
+_CreateSwappedType.suffix
+__unpickle
+__ctypes_get_errobj.error_object_name
+__ctypes_get_fielddesc.initialized
+_ffi_trampoline_tables
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_ctypes/
+_ctypes.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_ctypes/_ctypes.o
+_PyDict_SetItemProxy
+_PyDict_GetItemProxy
+__ctypes_alloc_format_string
+__ctypes_alloc_format_string_with_shape
+_PyCStructType_setattro
+_CDataType_traverse
+_CDataType_clear
+_PyCStructType_new
+_PyCPointerType_new
+_PyCArrayType_new
+_PyCSimpleType_new
+_PyCFuncPtrType_new
+_PyCData_dealloc
+_PyCData_nohash
+_PyCData_traverse
+_PyCData_clear
+_PyCData_FromBaseObj
+_PyCData_AtAddress
+__ctypes_simple_instance
+_PyCData_get
+_PyCData_set
+__PyCData_set
+_KeepRef
+_PyCFuncPtr_dealloc
+_PyCFuncPtr_repr
+_PyCFuncPtr_call
+_PyCFuncPtr_traverse
+_PyCFuncPtr_clear
+_PyCFuncPtr_new
+_Array_init
+_GenericPyCData_new
+_PyCArrayType_from_ctype
+_Pointer_init
+_Pointer_new
+_PyInit__ctypes
+__DictRemover_dealloc
+__DictRemover_call
+_CDataType_repeat
+_CDataType_from_param
+_CDataType_from_address
+_CDataType_from_buffer
+_CDataType_from_buffer_copy
+_CDataType_in_dll
+_StructUnionType_new
+_StructUnionType_paramfunc
+_StructParam_dealloc
+_PyCPointerType_from_param
+_PyCPointerType_set_type
+_PyCPointerType_paramfunc
+_PyCArrayType_paramfunc
+_CharArray_get_raw
+_CharArray_set_raw
+_CharArray_get_value
+_CharArray_set_value
+_WCharArray_get_value
+_WCharArray_set_value
+_PyCSimpleType_from_param
+_PyCSimpleType_paramfunc
+_c_char_p_from_param
+_c_wchar_p_from_param
+_c_void_p_from_param
+_PyCFuncPtrType_paramfunc
+_converters_from_argtypes
+_PyCData_NewGetBuffer
+_PyCData_from_outparam
+_PyCData_reduce
+_PyCData_setstate
+_PyCFuncPtr_bool
+_PyCFuncPtr_get_errcheck
+_PyCFuncPtr_set_errcheck
+_PyCFuncPtr_get_restype
+_PyCFuncPtr_set_restype
+_PyCFuncPtr_get_argtypes
+_PyCFuncPtr_set_argtypes
+__get_name
+_Array_length
+_Array_item
+_Array_ass_item
+_Array_subscript
+_Array_ass_subscript
+_Simple_repr
+_Simple_init
+_Simple_get_value
+_Simple_bool
+_Simple_from_outparm
+_Simple_set_value
+_Pointer_bool
+_Pointer_item
+_Pointer_ass_item
+_Pointer_subscript
+_Pointer_get_contents
+_Pointer_set_contents
+_UnionType_setattro
+_UnionType_new
+_Struct_init
+__init_pos_args
+_string_at
+_wstring_at
+_from_param_doc
+_from_address_doc
+_from_buffer_doc
+_from_buffer_copy_doc
+_in_dll_doc
+_SIMPLE_TYPE_CHARS
+__ctypes__doc__
+_CDataType_as_sequence
+_CDataType_methods
+_PyCStructType_Type
+_PyCPointerType_methods
+_PyCPointerType_Type
+_PyCArrayType_Type
+_PyCSimpleType_methods
+_PyCSimpleType_Type
+_PyCFuncPtrType_Type
+_PyCData_as_buffer
+_PyCData_methods
+_PyCData_members
+_PyCData_Type
+_PyCFuncPtr_as_number
+_PyCFuncPtr_getsets
+_PyCFuncPtr_Type
+_Array_as_sequence
+_Array_as_mapping
+_Array_methods
+_PyCArray_Type
+_Pointer_as_number
+_Pointer_as_sequence
+_Pointer_as_mapping
+_Pointer_getsets
+_PyCPointer_Type
+_CDataType_from_param.PyId__as_parameter_
+_PyCPointerType_set_type.PyId__type_
+_PyCPointerType_new.PyId__type_
+_PyCSimpleType_from_param.PyId__as_parameter_
+_c_char_p_from_param.PyId__as_parameter_
+_c_wchar_p_from_param.PyId__as_parameter_
+_c_void_p_from_param.PyId__as_parameter_
+_converters_from_argtypes.PyId_from_param
+__build_result.PyId___ctypes_from_outparam__
+_PyCFuncPtr_set_restype.PyId__check_retval_
+_Simple_as_number
+_Simple_methods
+_Simple_getsets
+__init_pos_args.PyId__fields_
+__MergedGlobals
+_PyExc_ArgError
+__ctypes_ptrtype_cache
+_PyCArrayType_from_ctype.cache
+_CreateSwappedType.suffix
+__unpickle
+callbacks.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_ctypes/callbacks.o
+_CThunkObject_dealloc
+_CThunkObject_traverse
+_CThunkObject_clear
+__ctypes_alloc_callback
+_closure_fcn
+__CallPythonObject
+_PrintError
+_PyCThunk_Type
+callproc.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_ctypes/callproc.o
+__ctypes_get_errobj
+_pymem_destructor
+_PyCArgObject_new
+_PyCArg_dealloc
+_PyCArg_repr
+__ctypes_get_ffi_type
+__ctypes_extend_error
+__ctypes_callproc
+_ConvParam
+_get_errno
+_set_errno
+_POINTER
+_pointer
+_unpickle
+_buffer_info
+_resize
+_py_dl_open
+_py_dl_close
+_py_dl_sym
+_py_dyld_shared_cache_contains_path
+_align_func
+_sizeof_func
+_byref
+_addressof
+_call_function
+_call_cdeclfunction
+_My_PyObj_FromPtr
+_My_Py_INCREF
+_My_Py_DECREF
+__parse_voidp
+_converter
+___clang_at_available_requires_core_foundation_framework
+_alignment_doc
+_sizeof_doc
+_byref_doc
+_addressof_doc
+_PyCArg_Type
+_PyCArgType_members
+__ctypes_module_methods
+_ConvParam.PyId__as_parameter_
+__MergedGlobals
+__ctypes_get_errobj.error_object_name
+cfield.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_ctypes/cfield.o
+_PyCField_FromDesc
+__ctypes_get_fielddesc
+_PyCField_dealloc
+_PyCField_repr
+_PyCField_traverse
+_PyCField_clear
+_PyCField_get
+_PyCField_set
+__ctypes_init_fielddesc
+_PyCField_get_offset
+_PyCField_get_size
+_s_set
+_s_get
+_b_set
+_b_get
+_B_set
+_B_get
+_c_set
+_c_get
+_d_set
+_d_get
+_d_set_sw
+_d_get_sw
+_g_set
+_g_get
+_f_set
+_f_get
+_f_set_sw
+_f_get_sw
+_h_set
+_h_get
+_h_set_sw
+_h_get_sw
+_H_set
+_H_get
+_H_set_sw
+_H_get_sw
+_i_set
+_i_get
+_i_set_sw
+_i_get_sw
+_I_set
+_I_get
+_I_set_sw
+_I_get_sw
+_l_set
+_l_get
+_l_set_sw
+_l_get_sw
+_L_set
+_L_get
+_L_set_sw
+_L_get_sw
+_q_set
+_q_get
+_q_set_sw
+_q_get_sw
+_Q_set
+_Q_get
+_Q_set_sw
+_Q_get_sw
+_P_set
+_P_get
+_z_set
+_z_get
+_u_set
+_u_get
+_U_set
+_U_get
+_Z_set
+_Z_get
+_vBOOL_set
+_vBOOL_get
+_bool_set
+_bool_get
+_O_set
+_O_get
+_pymem_destructor
+_PyCField_Type
+_PyCField_getset
+_formattable
+__ctypes_get_fielddesc.initialized
+malloc_closure.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_ctypes/malloc_closure.o
+_Py_ffi_closure_free
+_Py_ffi_closure_alloc
+stgdict.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_ctypes/stgdict.o
+_PyCStgDict_clone
+_PyCStgDict_dealloc
+_PyCStgDict_init
+_PyType_stgdict
+_PyObject_stgdict
+_PyCStructUnionType_update_stgdict
+_PyCStgDict_sizeof
+_MakeFields
+_PyCStgDict_methods
+_PyCStgDict_Type
+__MergedGlobals
+com.aojoy.ascript.ios.-ctypes
+WJ34MKGGVD
+mA&ZV^
+szlw2m
+com.aojoy.ascript.ios.-ctypes
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.-ctypes
+WJ34MKGGVD
+DyvW1|
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+A7qO*n0
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		/vhlMjqk1JkVy0czJyQ6YTp2eV4=
+		</data>
+		<data>
+		wTzV4a2Ndyl+bBwvl5T67uK+HXA=
+		</data>
+	</array>
+</dict>
+</plist>

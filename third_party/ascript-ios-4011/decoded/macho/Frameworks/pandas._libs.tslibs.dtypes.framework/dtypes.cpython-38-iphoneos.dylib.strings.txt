@@ -1,0 +1,1032 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__const
+__TEXT
+__cstring
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__const
+__DATA
+__data
+__DATA
+__common
+__DATA
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.8/pandas/_libs/tslibs/dtypes.cpython-38-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+Lii8k	
++ih8J	
++ih8J	
+Lii8k	
+Lii8k	
+"%(+.1
+pandas/_libs/tslibs/dtypes.pyx
+pandas._libs.tslibs.dtypes
+__reduce__
+__module__
+__doc__
+__name__
+__qualname__
+FR_ANN
+FR_BUS
+FR_DAY
+FR_MIN
+FR_MTH
+FR_QTR
+FR_SEC
+FR_UND
+Format string allocated too short, see comment in numpy.pxd
+Format string allocated too short.
+FreqGroup
+FreqGroup.from_period_dtype_code
+ImportError
+KeyError
+NPY_FR_D
+NPY_FR_GENERIC
+NPY_FR_M
+NPY_FR_W
+NPY_FR_Y
+NPY_FR_as
+NPY_FR_fs
+NPY_FR_h
+NPY_FR_m
+NPY_FR_ms
+NPY_FR_ns
+NPY_FR_ps
+NPY_FR_s
+NPY_FR_us
+Non-native byte order not supported
+NotImplementedError
+NpyDatetimeUnit
+PeriodDtypeBase
+    Python-space analogue to NPY_DATETIMEUNIT.
+RESO_DAY
+RESO_HR
+RESO_MIN
+RESO_MS
+RESO_MTH
+RESO_NS
+RESO_QTR
+RESO_SEC
+RESO_US
+RESO_YR
+Resolution
+Resolution.__ge__
+Resolution.__lt__
+Resolution.attr_abbrev
+Resolution.attrname
+Resolution.attrname (line 206)
+Resolution.from_attrname
+Resolution.from_attrname (line 218)
+Resolution.get_reso_from_freqstr
+Resolution.get_reso_from_freqstr (line 233)
+        Return datetime attribute name corresponding to this Resolution.
+        Examples
+        --------
+        >>> Resolution.RESO_SEC.attrname
+        'second'
+        
+        Return resolution code against frequency str.
+        `freq` is given by the `offset.freqstr` for some DateOffset object.
+        Examples
+        --------
+        >>> Resolution.get_reso_from_freqstr('H')
+        <Resolution.RESO_HR: 5>
+        >>> Resolution.get_reso_from_freqstr('H') == Resolution.RESO_HR
+        True
+        
+        Return resolution str against resolution code.
+        Examples
+        --------
+        >>> Resolution.from_attrname('second')
+        <Resolution.RESO_SEC: 3>
+        >>> Resolution.from_attrname('second') == Resolution.RESO_SEC
+        True
+        
+RuntimeError
+TypeError
+Unrecognized unit 
+ValueError
+attr_name
+_attrname_to_abbrevs
+attrname_to_abbrevs
+cline_in_traceback
+__getstate__
+__import__
+__main__
+__metaclass__
+microsecond
+millisecond
+minute
+nanosecond
+ndarray is not C contiguous
+ndarray is not Fortran contiguous
+no default __reduce__ due to non-trivial __cinit__
+numpy.core.multiarray failed to import
+numpy.core.umath failed to import
+_period_code_map
+__prepare__
+property
+__pyx_vtable__
+quarter
+__reduce_ex__
+return
+_reverse_period_code_map
+second
+__setstate__
+split_freq
+startswith
+staticmethod
+__test__
+unknown dtype code in numpy.pxd (%d)
+update
+__pyx_capi__
+_get_to_timestamp_base
+__reduce_cython__
+__setstate_cython__
+_freq_group_code
+_dtype_code
+from_period_dtype_code
+__lt__
+__ge__
+attr_abbrev
+unicode
+attrname
+from_attrname
+get_reso_from_freqstr
+is_supported_unit
+dtypes
+npy_unit_to_abbrev
+periods_per_day
+periods_per_second
+pandas._libs.tslibs.dtypes.npy_unit_to_abbrev
+pandas/_libs/tslibs/dtypes.c
+value too large to convert to NPY_DATETIMEUNIT
+an integer is required
+__int__ returned non-int (type %.200s).  The ability to return an instance of a strict subclass of int is deprecated, and may be removed in a future version of Python.
+__%.4s__ returned non-%.4s (type %.200s)
+stringsource
+pandas/_libs/tslibs/dtypes.pxd
+%s (%s:%d)
+ while calling a Python object
+NULL result without error in PyObject_Call
+calling %R should have returned an instance of BaseException, not %R
+raise: exception class must be a subclass of BaseException
+pandas._libs.tslibs.dtypes.periods_per_day
+%.200s() keywords must be strings
+%s() got an unexpected keyword argument '%U'
+%s() got multiple values for keyword argument '%U'
+at least
+at most
+exactly
+%.200s() takes %.8s %zd positional argument%.1s (%zd given)
+pandas._libs.tslibs.dtypes.periods_per_second
+loader
+__loader__
+origin
+__file__
+parent
+__package__
+submodule_search_locations
+__path__
+Interpreter change detected - this module can only be loaded into one interpreter per process.
+Module 'dtypes' has already been imported. Re-initialisation is not supported.
+builtins
+cython_runtime
+__builtins__
+'NoneType' object has no attribute '%.30s'
+Expected %.16s, got %.200s
+init pandas._libs.tslibs.dtypes
+compiletime version %s of module '%.100s' does not match runtime version %s
+_cython_0_29_36
+Shared Cython type %.200s is not a type object
+Shared Cython type %.200s has the wrong size, try recompiling
+cython_function_or_method
+<cyfunction %U at %p>
+unbound method %.200S() needs an argument
+%.200s() takes no arguments (%zd given)
+%.200s() takes exactly one argument (%zd given)
+Bad call flags in __Pyx_CyFunction_Call. METH_OLDARGS is no longer supported!
+%.200s() takes no keyword arguments
+func_doc
+func_name
+__self__
+func_dict
+__dict__
+func_globals
+__globals__
+func_closure
+__closure__
+func_code
+__code__
+func_defaults
+__defaults__
+__kwdefaults__
+__annotations__
+__name__ must be set to a string object
+__qualname__ must be set to a string object
+function's dictionary may not be deleted
+setting function's dictionary to a non-dict
+__defaults__ must be set to a tuple object
+__kwdefaults__ must be set to a dict object
+__annotations__ must be set to a dict object
+PyObject *
+PyObject *(NPY_DATETIMEUNIT, int __pyx_skip_dispatch)
+abbrev_to_npy_unit
+NPY_DATETIMEUNIT (PyObject *)
+freq_group_code_to_npy_unit
+NPY_DATETIMEUNIT (int)
+__pyx_t_5numpy_int64_t (int __pyx_skip_dispatch, struct __pyx_opt_args_6pandas_5_libs_6tslibs_6dtypes_periods_per_day *__pyx_optional_args)
+__pyx_t_5numpy_int64_t (NPY_DATETIMEUNIT, int __pyx_skip_dispatch)
+pandas._libs.tslibs.dtypes.abbrev_to_npy_unit
+pandas._libs.tslibs.dtypes.PeriodDtypeBase._get_to_timestamp_base
+value too large to convert to int
+pandas._libs.tslibs.dtypes.PeriodDtypeBase
+    Similar to an actual dtype, this contains all of the information
+    describing a PeriodDtype in an integer code.
+pandas._libs.tslibs.dtypes.PeriodDtypeBase.__eq__
+pandas._libs.tslibs.dtypes.PeriodDtypeBase.__reduce_cython__
+pandas._libs.tslibs.dtypes.PeriodDtypeBase.__setstate_cython__
+_resolution_obj
+_freqstr
+pandas._libs.tslibs.dtypes.PeriodDtypeBase._freq_group_code.__get__
+'NoneType' object is not subscriptable
+pandas._libs.tslibs.dtypes.PeriodDtypeBase._resolution_obj.__get__
+pandas._libs.tslibs.dtypes.PeriodDtypeBase._freqstr.__get__
+pandas._libs.tslibs.dtypes.PeriodDtypeBase._dtype_code.__get__
+__cinit__
+pandas._libs.tslibs.dtypes.PeriodDtypeBase.__cinit__
+value too large to convert to enum __pyx_t_6pandas_5_libs_6tslibs_6dtypes_PeriodDtypeCode
+Unable to initialize pickling for %s
+flatiter
+broadcast
+ndarray
+datetime
+timedelta
+tzinfo
+%.200s.%.200s is not a type object
+%.200s.%.200s size changed, may indicate binary incompatibility. Expected %zd from C header, got %zd from PyObject
+%s.%s size changed, may indicate binary incompatibility. Expected %zd from C header, got %zd from PyObject
+pandas._libs.tslibs.np_datetime
+get_conversion_factor
+__pyx_t_5numpy_int64_t (NPY_DATETIMEUNIT, NPY_DATETIMEUNIT)
+%.200s does not export expected C function %.200s
+C function %.200s.%.200s has wrong signature (expected %.500s, got %.500s)
+cannot import name %S
+name '%U' is not defined
+'%.200s' object is not subscriptable
+cannot fit '%.200s' into an index-sized integer
+'%.200s' object is unsliceable
+'%.50s' object has no attribute '%U'
+dictionary changed size during iteration
+'NoneType' object is not iterable
+need more than %zd value%.1s to unpack
+too many values to unpack (expected %zd)
+metaclass conflict: the metaclass of a derived class must be a (non-strict) subclass of the metaclasses of all its bases
+pandas._libs.tslibs.dtypes.FreqGroup.from_period_dtype_code
+pandas._libs.tslibs.dtypes.Resolution.__lt__
+pandas._libs.tslibs.dtypes.Resolution.__ge__
+pandas._libs.tslibs.dtypes.Resolution.attr_abbrev
+pandas._libs.tslibs.dtypes.Resolution.attrname
+pandas._libs.tslibs.dtypes.Resolution.from_attrname
+Argument '%.200s' has incorrect type (expected %.200s, got %.200s)
+pandas._libs.tslibs.dtypes.Resolution.get_reso_from_freqstr
+pandas._libs.tslibs.dtypes.is_supported_unit
+    How many of the given time units fit into a single day?
+        Return frequency code group used for base of to_timestamp against
+        frequency code.
+        Return day freq code against longer freq than day.
+        Return second freq code against hour between second.
+        Returns
+        -------
+        int
+        
+        Return datetime attribute name corresponding to this Resolution.
+        Examples
+        --------
+        >>> Resolution.RESO_SEC.attrname
+        'second'
+        
+        Return resolution str against resolution code.
+        Examples
+        --------
+        >>> Resolution.from_attrname('second')
+        <Resolution.RESO_SEC: 3>
+        >>> Resolution.from_attrname('second') == Resolution.RESO_SEC
+        True
+        
+        Return resolution code against frequency str.
+        `freq` is given by the `offset.freqstr` for some DateOffset object.
+        Examples
+        --------
+        >>> Resolution.get_reso_from_freqstr('H')
+        <Resolution.RESO_HR: 5>
+        >>> Resolution.get_reso_from_freqstr('H') == Resolution.RESO_HR
+        True
+        
+`vCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRNp
+RCRBRASGp
+RFpHSBSBSBSBSBRCSBSBRCRCRCRCRCRCSBSBSBSJp
+p8p`RASBRFRCRCRCR0
+RCRBRBRBRBRASASASEp
+p p p0RDSBQ
+>@_PyBaseObject_Type
+@_PyCFunction_Type
+@_PyDict_Type
+@_PyExc_AttributeError
+@_PyExc_DeprecationWarning
+@_PyExc_ImportError
+@_PyExc_IndexError
+@_PyExc_KeyError
+@_PyExc_NameError
+@_PyExc_OverflowError
+@_PyExc_RuntimeError
+@_PyExc_StopIteration
+@_PyExc_SystemError
+@_PyExc_TypeError
+@_PyExc_ValueError
+@_PyFrame_Type
+@_PyFrozenSet_Type
+@_PyFunction_Type
+@_PyList_Type
+@_PyLong_Type
+@_PyMethodDescr_Type
+@_PyMethod_Type
+@_PyObject_GenericGetAttr
+@_PySet_Type
+@_PyTuple_Type
+@_PyType_Type
+@_PyUnicode_Type
+@__Py_CheckRecursionLimit
+@__Py_FalseStruct
+@__Py_NoneStruct
+@__Py_NotImplementedStruct
+@__Py_TrueStruct
+@___stack_chk_guard
+@dyld_stub_binder
+>@_PyBytes_FromStringAndSize
+>@_PyCFunction_NewEx
+>@_PyCapsule_GetName
+>@_PyCapsule_GetPointer
+>@_PyCapsule_IsValid
+>@_PyCapsule_New
+>@_PyClassMethod_New
+>@_PyCode_New
+>@_PyCode_NewEmpty
+>@_PyDescr_NewClassMethod
+>@_PyDict_DelItem
+>@_PyDict_GetItem
+>@_PyDict_GetItemString
+>@_PyDict_GetItemWithError
+>@_PyDict_New
+>@_PyDict_Next
+>@_PyDict_SetItem
+>@_PyDict_SetItemString
+>@_PyDict_Size
+>@_PyErr_Clear
+>@_PyErr_ExceptionMatches
+>@_PyErr_Format
+>@_PyErr_GivenExceptionMatches
+>@_PyErr_NormalizeException
+>@_PyErr_Occurred
+>@_PyErr_PrintEx
+>@_PyErr_SetObject
+>@_PyErr_SetString
+>@_PyErr_WarnEx
+>@_PyErr_WarnFormat
+>@_PyErr_WriteUnraisable
+>@_PyEval_EvalCodeEx
+>@_PyEval_EvalFrameEx
+>@_PyException_SetTraceback
+>@_PyFrame_New
+>@_PyFrozenSet_New
+>@_PyImport_AddModule
+>@_PyImport_GetModuleDict
+>@_PyImport_ImportModule
+>@_PyImport_ImportModuleLevelObject
+>@_PyInterpreterState_GetID
+>@_PyIter_Next
+>@_PyList_New
+>@_PyLong_AsLong
+>@_PyLong_AsSsize_t
+>@_PyLong_FromLong
+>@_PyLong_FromSsize_t
+>@_PyMem_Malloc
+>@_PyMem_Realloc
+>@_PyMethod_New
+>@_PyModuleDef_Init
+>@_PyModule_AddObject
+>@_PyModule_GetDict
+>@_PyModule_GetName
+>@_PyModule_NewObject
+>@_PyNumber_Add
+>@_PyNumber_FloorDivide
+>@_PyNumber_Index
+>@_PyNumber_Multiply
+>@_PyOS_snprintf
+>@_PyObject_Call
+>@_PyObject_CallFinalizerFromDealloc
+>@_PyObject_ClearWeakRefs
+>@_PyObject_Free
+>@_PyObject_GC_Del
+>@_PyObject_GC_Track
+>@_PyObject_GC_UnTrack
+>@_PyObject_GetAttr
+>@_PyObject_GetAttrString
+>@_PyObject_GetItem
+>@_PyObject_GetIter
+>@_PyObject_Hash
+>@_PyObject_IsTrue
+>@_PyObject_Not
+>@_PyObject_RichCompare
+>@_PyObject_RichCompareBool
+>@_PyObject_SetAttr
+>@_PyObject_SetAttrString
+>@_PyObject_SetItem
+>@_PyObject_Size
+>@_PySet_Add
+>@_PySet_Contains
+>@_PySet_New
+>@_PySlice_New
+>@_PyThreadState_Get
+>@_PyTraceBack_Here
+>@_PyTuple_GetItem
+>@_PyTuple_GetSlice
+>@_PyTuple_New
+>@_PyTuple_Pack
+>@_PyType_IsSubtype
+>@_PyType_Modified
+>@_PyType_Ready
+>@_PyUnicode_AsUTF8
+>@_PyUnicode_Compare
+>@_PyUnicode_Concat
+>@_PyUnicode_Decode
+>@_PyUnicode_FromFormat
+>@_PyUnicode_FromString
+>@_PyUnicode_FromStringAndSize
+>@_PyUnicode_InternFromString
+>@_PyUnicode_Split
+>@_Py_GetVersion
+>@__PyDict_GetItem_KnownHash
+>@__PyDict_NewPresized
+>@__PyDict_SetItem_KnownHash
+>@__PyObject_GC_New
+>@__PyObject_GenericGetAttrWithDict
+>@__PyObject_GetDictPtr
+>@__PyThreadState_UncheckedGet
+	>@__PyType_Lookup
+	>@__PyUnicode_Ready
+	>@__Py_CheckRecursiveCall
+	>@__Py_Dealloc
+@___stack_chk_fail
+@_memcmp
+PyInit_dtypes
+	__pyx_module_is_main_pandas___libs__tslibs__dtypes
+_PyInit_dtypes
+___pyx_module_is_main_pandas___libs__tslibs__dtypes
+_PyBaseObject_Type
+_PyBytes_FromStringAndSize
+_PyCFunction_NewEx
+_PyCFunction_Type
+_PyCapsule_GetName
+_PyCapsule_GetPointer
+_PyCapsule_IsValid
+_PyCapsule_New
+_PyClassMethod_New
+_PyCode_New
+_PyCode_NewEmpty
+_PyDescr_NewClassMethod
+_PyDict_DelItem
+_PyDict_GetItem
+_PyDict_GetItemString
+_PyDict_GetItemWithError
+_PyDict_New
+_PyDict_Next
+_PyDict_SetItem
+_PyDict_SetItemString
+_PyDict_Size
+_PyDict_Type
+_PyErr_Clear
+_PyErr_ExceptionMatches
+_PyErr_Format
+_PyErr_GivenExceptionMatches
+_PyErr_NormalizeException
+_PyErr_Occurred
+_PyErr_PrintEx
+_PyErr_SetObject
+_PyErr_SetString
+_PyErr_WarnEx
+_PyErr_WarnFormat
+_PyErr_WriteUnraisable
+_PyEval_EvalCodeEx
+_PyEval_EvalFrameEx
+_PyExc_AttributeError
+_PyExc_DeprecationWarning
+_PyExc_ImportError
+_PyExc_IndexError
+_PyExc_KeyError
+_PyExc_NameError
+_PyExc_OverflowError
+_PyExc_RuntimeError
+_PyExc_StopIteration
+_PyExc_SystemError
+_PyExc_TypeError
+_PyExc_ValueError
+_PyException_SetTraceback
+_PyFrame_New
+_PyFrame_Type
+_PyFrozenSet_New
+_PyFrozenSet_Type
+_PyFunction_Type
+_PyImport_AddModule
+_PyImport_GetModuleDict
+_PyImport_ImportModule
+_PyImport_ImportModuleLevelObject
+_PyInterpreterState_GetID
+_PyIter_Next
+_PyList_New
+_PyList_Type
+_PyLong_AsLong
+_PyLong_AsSsize_t
+_PyLong_FromLong
+_PyLong_FromSsize_t
+_PyLong_Type
+_PyMem_Malloc
+_PyMem_Realloc
+_PyMethodDescr_Type
+_PyMethod_New
+_PyMethod_Type
+_PyModuleDef_Init
+_PyModule_AddObject
+_PyModule_GetDict
+_PyModule_GetName
+_PyModule_NewObject
+_PyNumber_Add
+_PyNumber_FloorDivide
+_PyNumber_Index
+_PyNumber_Multiply
+_PyOS_snprintf
+_PyObject_Call
+_PyObject_CallFinalizerFromDealloc
+_PyObject_ClearWeakRefs
+_PyObject_Free
+_PyObject_GC_Del
+_PyObject_GC_Track
+_PyObject_GC_UnTrack
+_PyObject_GenericGetAttr
+_PyObject_GetAttr
+_PyObject_GetAttrString
+_PyObject_GetItem
+_PyObject_GetIter
+_PyObject_Hash
+_PyObject_IsTrue
+_PyObject_Not
+_PyObject_RichCompare
+_PyObject_RichCompareBool
+_PyObject_SetAttr
+_PyObject_SetAttrString
+_PyObject_SetItem
+_PyObject_Size
+_PySet_Add
+_PySet_Contains
+_PySet_New
+_PySet_Type
+_PySlice_New
+_PyThreadState_Get
+_PyTraceBack_Here
+_PyTuple_GetItem
+_PyTuple_GetSlice
+_PyTuple_New
+_PyTuple_Pack
+_PyTuple_Type
+_PyType_IsSubtype
+_PyType_Modified
+_PyType_Ready
+_PyType_Type
+_PyUnicode_AsUTF8
+_PyUnicode_Compare
+_PyUnicode_Concat
+_PyUnicode_Decode
+_PyUnicode_FromFormat
+_PyUnicode_FromString
+_PyUnicode_FromStringAndSize
+_PyUnicode_InternFromString
+_PyUnicode_Split
+_PyUnicode_Type
+_Py_GetVersion
+__PyDict_GetItem_KnownHash
+__PyDict_NewPresized
+__PyDict_SetItem_KnownHash
+__PyObject_GC_New
+__PyObject_GenericGetAttrWithDict
+__PyObject_GetDictPtr
+__PyThreadState_UncheckedGet
+__PyType_Lookup
+__PyUnicode_Ready
+__Py_CheckRecursionLimit
+__Py_CheckRecursiveCall
+__Py_Dealloc
+__Py_FalseStruct
+__Py_NoneStruct
+__Py_NotImplementedStruct
+__Py_TrueStruct
+___stack_chk_fail
+___stack_chk_guard
+_memcmp
+dyld_stub_binder
+___pyx_pw_6pandas_5_libs_6tslibs_6dtypes_3npy_unit_to_abbrev
+___pyx_pw_6pandas_5_libs_6tslibs_6dtypes_5periods_per_day
+___pyx_pw_6pandas_5_libs_6tslibs_6dtypes_7periods_per_second
+___Pyx_PyInt_As_NPY_DATETIMEUNIT
+___Pyx_AddTraceback
+___Pyx_PyNumber_IntOrLong
+___Pyx_PyNumber_IntOrLongWrongResultType
+___Pyx_ErrRestoreInState
+___pyx_f_6pandas_5_libs_6tslibs_6dtypes_npy_unit_to_abbrev
+___Pyx_PyObject_CallOneArg
+___Pyx_Raise
+___Pyx_PyFunction_FastCallDict
+___Pyx_PyObject_CallMethO
+___Pyx_PyCFunction_FastCall
+___Pyx__PyObject_CallOneArg
+___Pyx_PyObject_Call
+___Pyx_ParseOptionalKeywords
+___pyx_f_6pandas_5_libs_6tslibs_6dtypes_periods_per_day
+___pyx_f_6pandas_5_libs_6tslibs_6dtypes_periods_per_second
+___pyx_pymod_create
+___pyx_pymod_exec_dtypes
+___Pyx_InitCachedConstants
+___Pyx_modinit_global_init_code
+___Pyx_modinit_variable_export_code
+___Pyx_modinit_function_export_code
+___Pyx_modinit_type_init_code
+___Pyx_modinit_type_import_code
+___Pyx_modinit_function_import_code
+___Pyx_Import
+___Pyx_ImportFrom
+___Pyx_GetBuiltinName
+___Pyx__GetModuleGlobalName
+___Pyx_PyErr_GivenExceptionMatches
+___Pyx_PyObject_GetItem
+___Pyx_PyObject_Call2Args
+___Pyx_PyObject_GetSlice
+___Pyx_dict_iterator
+___Pyx_dict_iter_next
+___Pyx_GetItemInt_Fast
+___Pyx_CalculateMetaclass
+___Pyx_Py3MetaclassPrepare
+___Pyx_CyFunction_New
+___Pyx_Py3ClassCreate
+___Pyx_Method_ClassMethod
+___Pyx_CyFunction_dealloc
+___Pyx_CyFunction_repr
+___Pyx_CyFunction_CallAsMethod
+___Pyx_CyFunction_traverse
+___Pyx_CyFunction_clear
+___Pyx_CyFunction_descr_get
+___Pyx_CyFunction_CallMethod
+___Pyx_CyFunction_reduce
+___Pyx_CyFunction_get_doc
+___Pyx_CyFunction_set_doc
+___Pyx_CyFunction_get_name
+___Pyx_CyFunction_set_name
+___Pyx_CyFunction_get_qualname
+___Pyx_CyFunction_set_qualname
+___Pyx_CyFunction_get_self
+___Pyx_CyFunction_get_dict
+___Pyx_CyFunction_set_dict
+___Pyx_CyFunction_get_globals
+___Pyx_CyFunction_get_closure
+___Pyx_CyFunction_get_code
+___Pyx_CyFunction_get_defaults
+___Pyx_CyFunction_set_defaults
+___Pyx_CyFunction_get_kwdefaults
+___Pyx_CyFunction_set_kwdefaults
+___Pyx_CyFunction_get_annotations
+___Pyx_CyFunction_set_annotations
+___Pyx_CyFunction_init_defaults
+___Pyx_ExportFunction
+___pyx_f_6pandas_5_libs_6tslibs_6dtypes_abbrev_to_npy_unit
+___pyx_f_6pandas_5_libs_6tslibs_6dtypes_freq_group_code_to_npy_unit
+___Pyx_PyUnicode_Equals
+___Pyx_WriteUnraisable
+___pyx_f_6pandas_5_libs_6tslibs_6dtypes_15PeriodDtypeBase__get_to_timestamp_base
+___Pyx_object_dict_version_matches
+___pyx_pw_6pandas_5_libs_6tslibs_6dtypes_15PeriodDtypeBase_5_get_to_timestamp_base
+___Pyx_PyObject_CallNoArg
+___Pyx_PyInt_As_int
+___Pyx_get_object_dict_version
+___pyx_tp_dealloc_6pandas_5_libs_6tslibs_6dtypes_PeriodDtypeBase
+___pyx_tp_richcompare_6pandas_5_libs_6tslibs_6dtypes_PeriodDtypeBase
+___pyx_tp_new_6pandas_5_libs_6tslibs_6dtypes_PeriodDtypeBase
+___pyx_pw_6pandas_5_libs_6tslibs_6dtypes_15PeriodDtypeBase_3__eq__
+___pyx_pw_6pandas_5_libs_6tslibs_6dtypes_15PeriodDtypeBase_7__reduce_cython__
+___pyx_pw_6pandas_5_libs_6tslibs_6dtypes_15PeriodDtypeBase_9__setstate_cython__
+___pyx_getprop_6pandas_5_libs_6tslibs_6dtypes_15PeriodDtypeBase__freq_group_code
+___pyx_getprop_6pandas_5_libs_6tslibs_6dtypes_15PeriodDtypeBase__resolution_obj
+___pyx_getprop_6pandas_5_libs_6tslibs_6dtypes_15PeriodDtypeBase__freqstr
+___pyx_getprop_6pandas_5_libs_6tslibs_6dtypes_15PeriodDtypeBase__dtype_code
+___Pyx_PyDict_GetItem
+___Pyx_PyInt_As_enum____pyx_t_6pandas_5_libs_6tslibs_6dtypes_PeriodDtypeCode
+___Pyx_PyObject_GetAttrStr_ClearAttributeError
+___Pyx_PyErr_ExceptionMatchesInState
+___Pyx_PyErr_ExceptionMatchesTuple
+___Pyx_ImportType_0_29_36
+___Pyx_inner_PyErr_GivenExceptionMatches2
+___Pyx_PyErr_GivenExceptionMatchesTuple
+___Pyx_PyObject_GetIndex
+___Pyx_IterFinish
+___Pyx_UnpackTupleError
+___Pyx_unpack_tuple2_generic
+___pyx_pw_6pandas_5_libs_6tslibs_6dtypes_9FreqGroup_1from_period_dtype_code
+___pyx_pw_6pandas_5_libs_6tslibs_6dtypes_10Resolution_1__lt__
+___pyx_pw_6pandas_5_libs_6tslibs_6dtypes_10Resolution_3__ge__
+___pyx_pw_6pandas_5_libs_6tslibs_6dtypes_10Resolution_5attr_abbrev
+___pyx_pw_6pandas_5_libs_6tslibs_6dtypes_10Resolution_7attrname
+___pyx_pw_6pandas_5_libs_6tslibs_6dtypes_10Resolution_9from_attrname
+___pyx_pw_6pandas_5_libs_6tslibs_6dtypes_10Resolution_11get_reso_from_freqstr
+___Pyx__GetException
+___Pyx_PySet_ContainsTF
+___Pyx__ExceptionReset
+___Pyx_PySet_ContainsUnhashable
+___pyx_pw_6pandas_5_libs_6tslibs_6dtypes_1is_supported_unit
+___pyx_k_
+___pyx_k_A
+___pyx_k_A_2
+___pyx_k_A_APR
+___pyx_k_A_AUG
+___pyx_k_A_DEC
+___pyx_k_A_FEB
+___pyx_k_A_JAN
+___pyx_k_A_JUL
+___pyx_k_A_JUN
+___pyx_k_A_MAR
+___pyx_k_A_MAY
+___pyx_k_A_NOV
+___pyx_k_A_OCT
+___pyx_k_A_SEP
+___pyx_k_B
+___pyx_k_C
+___pyx_k_D
+___pyx_k_Enum
+___pyx_k_FR_ANN
+___pyx_k_FR_BUS
+___pyx_k_FR_DAY
+___pyx_k_FR_HR
+___pyx_k_FR_MIN
+___pyx_k_FR_MS
+___pyx_k_FR_MTH
+___pyx_k_FR_NS
+___pyx_k_FR_QTR
+___pyx_k_FR_SEC
+___pyx_k_FR_UND
+___pyx_k_FR_US
+___pyx_k_FR_WK
+___pyx_k_Format_string_allocated_too_shor
+___pyx_k_Format_string_allocated_too_shor_2
+___pyx_k_FreqGroup
+___pyx_k_FreqGroup_from_period_dtype_code
+___pyx_k_H
+___pyx_k_ImportError
+___pyx_k_KeyError
+___pyx_k_L
+___pyx_k_M
+___pyx_k_N
+___pyx_k_NPY_FR_D
+___pyx_k_NPY_FR_GENERIC
+___pyx_k_NPY_FR_M
+___pyx_k_NPY_FR_W
+___pyx_k_NPY_FR_Y
+___pyx_k_NPY_FR_as
+___pyx_k_NPY_FR_fs
+___pyx_k_NPY_FR_h
+___pyx_k_NPY_FR_m
+___pyx_k_NPY_FR_ms
+___pyx_k_NPY_FR_ns
+___pyx_k_NPY_FR_ps
+___pyx_k_NPY_FR_s
+___pyx_k_NPY_FR_us
+___pyx_k_Non_native_byte_order_not_suppor
+___pyx_k_None
+___pyx_k_NotImplementedError
+___pyx_k_NpyDatetimeUnit
+___pyx_k_PeriodDtypeBase
+___pyx_k_Python_space_analogue_to_NPY_DA
+___pyx_k_Q
+___pyx_k_Q_APR
+___pyx_k_Q_AUG
+___pyx_k_Q_DEC
+___pyx_k_Q_FEB
+___pyx_k_Q_JAN
+___pyx_k_Q_JUL
+___pyx_k_Q_JUN
+___pyx_k_Q_MAR
+___pyx_k_Q_MAY
+___pyx_k_Q_NOV
+___pyx_k_Q_OCT
+___pyx_k_Q_SEP
+___pyx_k_RESO_DAY
+___pyx_k_RESO_HR
+___pyx_k_RESO_MIN
+___pyx_k_RESO_MS
+___pyx_k_RESO_MTH
+___pyx_k_RESO_NS
+___pyx_k_RESO_QTR
+___pyx_k_RESO_SEC
+___pyx_k_RESO_US
+___pyx_k_RESO_YR
+___pyx_k_Resolution
+___pyx_k_Resolution___ge
+___pyx_k_Resolution___lt
+___pyx_k_Resolution_attr_abbrev
+___pyx_k_Resolution_attrname
+___pyx_k_Resolution_attrname_line_206
+___pyx_k_Resolution_from_attrname
+___pyx_k_Resolution_from_attrname_line_21
+___pyx_k_Resolution_get_reso_from_freqstr
+___pyx_k_Resolution_get_reso_from_freqstr_2
+___pyx_k_Return_datetime_attribute_name
+___pyx_k_Return_resolution_code_against
+___pyx_k_Return_resolution_str_against_r
+___pyx_k_RuntimeError
+___pyx_k_S
+___pyx_k_T
+___pyx_k_TypeError
+___pyx_k_U
+___pyx_k_Unrecognized_unit
+___pyx_k_ValueError
+___pyx_k_W
+___pyx_k_W_FRI
+___pyx_k_W_MON
+___pyx_k_W_SAT
+___pyx_k_W_SUN
+___pyx_k_W_THU
+___pyx_k_W_TUE
+___pyx_k_W_WED
+___pyx_k_Y
+___pyx_k_as
+___pyx_k_attr_name
+___pyx_k_attrname_to_abbrevs
+___pyx_k_attrname_to_abbrevs_2
+___pyx_k_cline_in_traceback
+___pyx_k_cls
+___pyx_k_code
+___pyx_k_d
+___pyx_k_day
+___pyx_k_enum
+___pyx_k_fs
+___pyx_k_get
+___pyx_k_getstate
+___pyx_k_h
+___pyx_k_hour
+___pyx_k_import
+___pyx_k_m
+___pyx_k_main
+___pyx_k_metaclass
+___pyx_k_microsecond
+___pyx_k_millisecond
+___pyx_k_minute
+___pyx_k_month
+___pyx_k_ms
+___pyx_k_nanosecond
+___pyx_k_ndarray_is_not_C_contiguous
+___pyx_k_ndarray_is_not_Fortran_contiguou
+___pyx_k_no_default___reduce___due_to_non
+___pyx_k_ns
+___pyx_k_numpy_core_multiarray_failed_to
+___pyx_k_numpy_core_umath_failed_to_impor
+___pyx_k_other
+___pyx_k_period_code_map
+___pyx_k_prepare
+___pyx_k_property
+___pyx_k_ps
+___pyx_k_pyx_vtable
+___pyx_k_quarter
+___pyx_k_range
+___pyx_k_reduce_ex
+___pyx_k_reso
+___pyx_k_return
+___pyx_k_reverse_period_code_map
+___pyx_k_second
+___pyx_k_self
+___pyx_k_setstate
+___pyx_k_split_freq
+___pyx_k_startswith
+___pyx_k_staticmethod
+___pyx_k_test
+___pyx_k_unknown_dtype_code_in_numpy_pxd
+___pyx_k_update
+___pyx_k_us
+___pyx_k_value
+___pyx_k_year
+___pyx_string_tab
+__dyld_private
+___pyx_moduledef
+___pyx_methods
+___pyx_moduledef_slots
+___pyx_doc_6pandas_5_libs_6tslibs_6dtypes_4periods_per_day
+___pyx_pw_6pandas_5_libs_6tslibs_6dtypes_5periods_per_day.__pyx_pyargnames
+___Pyx_check_single_interpreter.main_interpreter_id
+___pyx_CyFunction_methods
+___pyx_CyFunction_members
+___pyx_CyFunction_getsets
+___pyx_type_6pandas_5_libs_6tslibs_6dtypes_PeriodDtypeBase
+___pyx_methods_6pandas_5_libs_6tslibs_6dtypes_PeriodDtypeBase
+___pyx_getsets_6pandas_5_libs_6tslibs_6dtypes_PeriodDtypeBase
+___pyx_doc_6pandas_5_libs_6tslibs_6dtypes_15PeriodDtypeBase_4_get_to_timestamp_base
+___pyx_pw_6pandas_5_libs_6tslibs_6dtypes_15PeriodDtypeBase_1__cinit__.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_6tslibs_6dtypes_10Resolution_1__lt__.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_6tslibs_6dtypes_10Resolution_3__ge__.__pyx_pyargnames
+___pyx_doc_6pandas_5_libs_6tslibs_6dtypes_10Resolution_6attrname
+___pyx_doc_6pandas_5_libs_6tslibs_6dtypes_10Resolution_8from_attrname
+___pyx_pw_6pandas_5_libs_6tslibs_6dtypes_10Resolution_9from_attrname.__pyx_pyargnames
+___pyx_doc_6pandas_5_libs_6tslibs_6dtypes_10Resolution_10get_reso_from_freqstr
+___pyx_pw_6pandas_5_libs_6tslibs_6dtypes_10Resolution_11get_reso_from_freqstr.__pyx_pyargnames
+__MergedGlobals
+___pyx_n_s_items
+___pyx_kp_u_None
+___pyx_n_s_get_to_timestamp_base
+___pyx_n_s_import
+___pyx_n_s_metaclass
+___pyx_kp_u_unknown_dtype_code_in_numpy_pxd
+__MergedGlobals.278
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/pandas/_libs/tslibs/
+dtypes.c
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/build/temp.ios-12.0-iphoneos-arm64-3.8/pandas/_libs/tslibs/dtypes.o
+___pyx_pw_6pandas_5_libs_6tslibs_6dtypes_3npy_unit_to_abbrev
+com.aojoy.ascript.ios.pandas.-libs.tslibs.dtypes
+WJ34MKGGVD
+0com.aojoy.ascript.ios.pandas.-libs.tslibs.dtypes
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.pandas.-libs.tslibs.dtypes
+WJ34MKGGVD
+d,=R	n
+B#p=_B
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		4m6gDtKlPsg3gkOLL4p+620zD7E=
+		</data>
+		<data>
+		1zTgc74rjSYcHBi1Os6Sz2PMaFs=
+		</data>
+	</array>
+</dict>
+</plist>

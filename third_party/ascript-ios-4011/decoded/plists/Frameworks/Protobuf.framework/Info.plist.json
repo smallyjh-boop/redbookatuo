@@ -1,0 +1,31 @@
+{
+ "BuildMachineOSBuild": "25G83",
+ "CFBundleDevelopmentRegion": "en",
+ "CFBundleExecutable": "Protobuf",
+ "CFBundleIdentifier": "org.cocoapods.Protobuf",
+ "CFBundleInfoDictionaryVersion": "6.0",
+ "CFBundleName": "Protobuf",
+ "CFBundlePackageType": "FMWK",
+ "CFBundleShortVersionString": "3.28.0",
+ "CFBundleSignature": "????",
+ "CFBundleSupportedPlatforms": [
+  "iPhoneOS"
+ ],
+ "CFBundleVersion": "4011",
+ "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+ "DTPlatformBuild": "23F81a",
+ "DTPlatformName": "iphoneos",
+ "DTPlatformVersion": "26.5",
+ "DTSDKBuild": "23F81a",
+ "DTSDKName": "iphoneos26.5",
+ "DTXcode": "2660",
+ "DTXcodeBuild": "17F113",
+ "MinimumOSVersion": "10.0",
+ "UIDeviceFamily": [
+  1,
+  2
+ ],
+ "UIRequiredDeviceCapabilities": [
+  "arm64"
+ ]
+}

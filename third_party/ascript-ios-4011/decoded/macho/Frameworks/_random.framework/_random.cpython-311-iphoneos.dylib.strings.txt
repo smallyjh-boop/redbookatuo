@@ -1,0 +1,261 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__cstring
+__TEXT
+__const
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__data
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.11/_random.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+R)yIJ,}
+_random
+__abs__
+_random.Random
+random
+getstate
+setstate
+getrandbits
+state vector must be a tuple
+state vector is the wrong size
+invalid state
+number of bits must be non-negative
+Random
+Random() requires 0 or 1 argument
+Module implements the Mersenne Twister random number generator.
+Random() -> create a random number generator with its own internal state.
+random($self, /)
+random() -> x in the interval [0, 1).
+seed($self, n=None, /)
+seed([n]) -> None.
+Defaults to use urandom and falls back to a combination
+of the current time and the process identifier.
+getstate($self, /)
+getstate() -> tuple containing the current state.
+setstate($self, state, /)
+setstate(state) -> None.  Restores generator state.
+getrandbits($self, k, /)
+getrandbits(k) -> x.  Generates an int with k random bits.
+!0`$FRBTAp
+p RASASASASAQ
+>@_PyExc_TypeError
+@_PyExc_ValueError
+@_PyLong_Type
+@_PyObject_Free
+@_PyType_GenericNew
+@__Py_NoneStruct
+@___stack_chk_guard
+@dyld_stub_binder
+q0>@_PyErr_Clear
+q8>@_PyErr_NoMemory
+q@>@_PyErr_Occurred
+qH>@_PyErr_SetString
+qP>@_PyFloat_FromDouble
+qX>@_PyLong_AsLong
+q`>@_PyLong_AsUnsignedLong
+qh>@_PyLong_FromLong
+qp>@_PyLong_FromSize_t
+qx>@_PyLong_FromUnsignedLong
+>@_PyMem_Free
+>@_PyMem_Malloc
+>@_PyModuleDef_Init
+>@_PyModule_AddType
+>@_PyNumber_Absolute
+>@_PyObject_CallOneArg
+>@_PyObject_GetAttrString
+>@_PyObject_Hash
+>@_PyObject_Type
+>@_PyTuple_New
+>@_PyTuple_Size
+>@_PyType_FromModuleAndSpec
+>@_PyType_GetModuleByDef
+>@__PyArg_CheckPositional
+>@__PyArg_NoKeywords
+>@__PyLong_AsByteArray
+>@__PyLong_AsInt
+>@__PyLong_FromByteArray
+>@__PyLong_NumBits
+>@__PyOS_URandomNonblock
+>@__PyTime_GetMonotonicClock
+>@__PyTime_GetSystemClock
+>@__Py_Dealloc
+@___stack_chk_fail
+@_getpid
+@_memcpy
+_PyInit__random
+_PyInit__random
+_PyErr_Clear
+_PyErr_NoMemory
+_PyErr_Occurred
+_PyErr_SetString
+_PyExc_TypeError
+_PyExc_ValueError
+_PyFloat_FromDouble
+_PyLong_AsLong
+_PyLong_AsUnsignedLong
+_PyLong_FromLong
+_PyLong_FromSize_t
+_PyLong_FromUnsignedLong
+_PyLong_Type
+_PyMem_Free
+_PyMem_Malloc
+_PyModuleDef_Init
+_PyModule_AddType
+_PyNumber_Absolute
+_PyObject_CallOneArg
+_PyObject_Free
+_PyObject_GetAttrString
+_PyObject_Hash
+_PyObject_Type
+_PyTuple_New
+_PyTuple_Size
+_PyType_FromModuleAndSpec
+_PyType_GenericNew
+_PyType_GetModuleByDef
+__PyArg_CheckPositional
+__PyArg_NoKeywords
+__PyLong_AsByteArray
+__PyLong_AsInt
+__PyLong_FromByteArray
+__PyLong_NumBits
+__PyOS_URandomNonblock
+__PyTime_GetMonotonicClock
+__PyTime_GetSystemClock
+__Py_Dealloc
+__Py_NoneStruct
+___stack_chk_fail
+___stack_chk_guard
+_getpid
+_memcpy
+dyld_stub_binder
+__random_traverse
+__random_clear
+__random_free
+__random_exec
+_random_init
+__random_Random_random
+__random_Random_seed
+__random_Random_getstate
+__random_Random_setstate
+__random_Random_getrandbits
+_genrand_uint32
+_random_seed
+_module_doc
+_random_doc
+__random_Random_random__doc__
+__random_Random_seed__doc__
+__random_Random_getstate__doc__
+__random_Random_setstate__doc__
+__random_Random_getrandbits__doc__
+_genrand_uint32.mag01
+__dyld_private
+__randommodule
+__random_slots
+_Random_Type_spec
+_Random_Type_slots
+_random_methods
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/
+_randommodule.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_randommodule.o
+_PyInit__random
+__random_traverse
+__random_clear
+__random_free
+__random_exec
+_random_init
+__random_Random_random
+__random_Random_seed
+__random_Random_getstate
+__random_Random_setstate
+__random_Random_getrandbits
+_genrand_uint32
+_random_seed
+_module_doc
+_random_doc
+__random_Random_random__doc__
+__random_Random_seed__doc__
+__random_Random_getstate__doc__
+__random_Random_setstate__doc__
+__random_Random_getrandbits__doc__
+_genrand_uint32.mag01
+__randommodule
+__random_slots
+_Random_Type_spec
+_Random_Type_slots
+_random_methods
+com.aojoy.ascript.ios.-random
+WJ34MKGGVD
+A[DQy8w}m
+com.aojoy.ascript.ios.-random
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.-random
+WJ34MKGGVD
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		7ssORRv6SFr4QURO/sCssOsDzoI=
+		</data>
+		<data>
+		Rf4chkTaSEhsTNyDahurQprtbfQ=
+		</data>
+	</array>
+</dict>
+</plist>

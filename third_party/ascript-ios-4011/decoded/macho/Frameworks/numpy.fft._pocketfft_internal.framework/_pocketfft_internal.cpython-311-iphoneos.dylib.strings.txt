@@ -1,0 +1,224 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__const
+__TEXT
+__cstring
+__TEXT
+__unwind_info
+__TEXT
+__eh_frame
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__data
+__DATA
+__DATA
+__LINKEDIT
+numpy/fft/_pocketfft_internal.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+jih8)	
+jih8)	
+~m1AAm
+pG@mTW@m
+~m1AAm
+pG@mTW@m
+}m6IBm5*r
+~m9aAm
+U@m2Z@m4*r
+e@m6j@m
+u@mzy@m<+z
++|@m)	
+@m#	@m$
+@m#	@m$
+'7/?///
+numpy.core.multiarray failed to import
+_pocketfft_internal
+execute
+Oiid:execute
+numpy.core._multiarray_umath
+_ARRAY_API
+_ARRAY_API not found
+_ARRAY_API is not PyCapsule object
+_ARRAY_API is NULL pointer
+module compiled against ABI version 0x%x but this version of numpy is 0x%x
+module compiled against API version 0x%x but this version of numpy is 0x%x . Check the section C-API incompatibility at the Troubleshooting ImportError section at https://numpy.org/devdocs/user/troubleshooting-importerror.html#c-api-incompatibility for indications on how to solve this problem .
+FATAL: module compiled as unknown endian
+FATAL: module compiled as little endian, but detected different endianness at runtime
+>@_PyCapsule_Type
+@_PyExc_AttributeError
+@_PyExc_ImportError
+@_PyExc_RuntimeError
+@___stack_chk_guard
+@dyld_stub_binder
+q0>@_PyCapsule_GetPointer
+q8>@_PyErr_Format
+q@>@_PyErr_NoMemory
+qH>@_PyErr_Print
+qP>@_PyErr_SetString
+qX>@_PyEval_RestoreThread
+q`>@_PyEval_SaveThread
+qh>@_PyImport_ImportModule
+qp>@_PyModule_Create2
+qx>@_PyObject_GetAttrString
+>@__PyArg_ParseTuple_SizeT
+>@__Py_Dealloc
+@___stack_chk_fail
+@_calloc
+@_free
+@_malloc
+@_memcpy
+_PyInit__pocketfft_internal
+_PyInit__pocketfft_internal
+_PyCapsule_GetPointer
+_PyCapsule_Type
+_PyErr_Format
+_PyErr_NoMemory
+_PyErr_Print
+_PyErr_SetString
+_PyEval_RestoreThread
+_PyEval_SaveThread
+_PyExc_AttributeError
+_PyExc_ImportError
+_PyExc_RuntimeError
+_PyImport_ImportModule
+_PyModule_Create2
+_PyObject_GetAttrString
+__PyArg_ParseTuple_SizeT
+__Py_Dealloc
+___stack_chk_fail
+___stack_chk_guard
+_calloc
+_malloc
+_memcpy
+dyld_stub_binder
+_execute
+_make_rfft_plan
+_largest_prime_factor
+_make_rfftp_plan
+_cost_guess
+_good_size
+_make_fftblue_plan
+_rfftp_comp_twiddle
+_sincos_2pibyn_half
+_calc_first_octant
+_fill_first_quadrant
+_fill_first_half
+_calc_first_quadrant
+_calc_first_half
+_sincos_2pibyn
+_make_cfftp_plan
+_cfftp_forward
+_fill_second_half
+_cfftp_factorize
+_cfftp_twsize
+_cfftp_comp_twiddle
+_pass_all
+_pass4b
+_pass4f
+_pass2b
+_pass2f
+_pass3b
+_pass3f
+_pass5b
+_pass5f
+_pass7
+_pass11
+_passg
+_radf4
+_radf2
+_radf3
+_radf5
+_radfg
+_fftblue_fft
+_cfftp_backward
+_destroy_fftblue_plan
+_destroy_rfftp_plan
+_radb4
+_radb2
+_radb3
+_radb5
+_radbg
+_execute__doc__
+__dyld_private
+_moduledef
+_methods
+_PyArray_API
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/../../numpy/fft/
+_pocketfft.c
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/fft/_pocketfft_internal.cpython-311-iphoneos.dylib.p/_pocketfft.c.o
+_execute
+com.aojoy.ascript.ios.numpy.fft.-pocketfft-internal
+WJ34MKGGVD
+_LL8;9R
+o:\3n~
+7O`OeHqa
+3com.aojoy.ascript.ios.numpy.fft.-pocketfft-internal
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.numpy.fft.-pocketfft-internal
+WJ34MKGGVD
+na-RPt5
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		7HbzSxahsCcj31KR05I98a5aXJs=
+		</data>
+		<data>
+		MFKSCsUxvUTZhZCmeCXeZkQ1tJY=
+		</data>
+	</array>
+</dict>
+</plist>
+u.'&?ZM

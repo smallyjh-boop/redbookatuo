@@ -1,0 +1,153 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__cstring
+__TEXT
+__const
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__const
+__DATA
+__data
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.11/_opcode.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+_opcode
+Opcode support module.
+stack_effect
+get_specialization_stats
+stack_effect: opcode requires oparg but oparg was not specified
+stack_effect: opcode does not permit oparg but oparg was specified
+stack_effect: jump must be False, True or None
+invalid opcode or oparg
+stack_effect($module, opcode, oparg=None, /, *, jump=None)
+Compute the stack effect of the opcode.
+get_specialization_stats($module, /)
+Return the specialization stats
+!0\GRAp RASAp(R>@_PyExc_ValueError
+@__Py_FalseStruct
+@__Py_NoneStruct
+@__Py_TrueStruct
+@___stack_chk_guard
+@dyld_stub_binder
+q0>@_PyCompile_OpcodeStackEffectWithJump
+q8>@_PyErr_Occurred
+q@>@_PyErr_SetString
+qH>@_PyLong_AsLong
+qP>@_PyLong_FromLong
+qX>@_PyModuleDef_Init
+q`>@__PyArg_UnpackKeywords
+qh>@__PyLong_AsInt
+@___stack_chk_fail
+_PyInit__opcode
+_PyInit__opcode
+_PyCompile_OpcodeStackEffectWithJump
+_PyErr_Occurred
+_PyErr_SetString
+_PyExc_ValueError
+_PyLong_AsLong
+_PyLong_FromLong
+_PyModuleDef_Init
+__PyArg_UnpackKeywords
+__PyLong_AsInt
+__Py_FalseStruct
+__Py_NoneStruct
+__Py_TrueStruct
+___stack_chk_fail
+___stack_chk_guard
+dyld_stub_binder
+__opcode_stack_effect
+__opcode_get_specialization_stats
+__opcode_stack_effect__doc__
+__opcode_get_specialization_stats__doc__
+__opcode_stack_effect._keywords
+__dyld_private
+_opcodemodule
+_opcode_functions
+__opcode_stack_effect._parser
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/
+_opcode.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_opcode.o
+_PyInit__opcode
+__opcode_stack_effect
+__opcode_get_specialization_stats
+__opcode_stack_effect__doc__
+__opcode_get_specialization_stats__doc__
+__opcode_stack_effect._keywords
+_opcodemodule
+_opcode_functions
+__opcode_stack_effect._parser
+com.aojoy.ascript.ios.-opcode
+WJ34MKGGVD
+com.aojoy.ascript.ios.-opcode
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.-opcode
+WJ34MKGGVD
+qgI{nR
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		g5d8tyheXKSuze4QeWPv7W7hS6E=
+		</data>
+		<data>
+		Iv24riyAjVGJpYje9UUc9inENIM=
+		</data>
+	</array>
+</dict>
+</plist>

@@ -1,0 +1,40 @@
+{
+ "BuildMachineOSBuild": "25G83",
+ "CFBundleDevelopmentRegion": "en",
+ "CFBundleDisplayName": "艾思",
+ "CFBundleExecutable": "AScriptBroadcast",
+ "CFBundleIdentifier": "com.aojoy.ascript.ios.AScriptBroadcast",
+ "CFBundleInfoDictionaryVersion": "6.0",
+ "CFBundleName": "AScriptBroadcast",
+ "CFBundlePackageType": "XPC!",
+ "CFBundleShortVersionString": "1.26",
+ "CFBundleSupportedPlatforms": [
+  "iPhoneOS"
+ ],
+ "CFBundleVersion": "4011",
+ "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+ "DTPlatformBuild": "23F81a",
+ "DTPlatformName": "iphoneos",
+ "DTPlatformVersion": "26.5",
+ "DTSDKBuild": "23F81a",
+ "DTSDKName": "iphoneos26.5",
+ "DTXcode": "2660",
+ "DTXcodeBuild": "17F113",
+ "MinimumOSVersion": "12.2",
+ "NSAppTransportSecurity": {
+  "NSAllowsLocalNetworking": true
+ },
+ "NSExtension": {
+  "NSExtensionPointIdentifier": "com.apple.broadcast-services-upload",
+  "NSExtensionPrincipalClass": "SampleHandler",
+  "RPBroadcastProcessMode": "RPBroadcastProcessModeSampleBuffer"
+ },
+ "NSHumanReadableCopyright": "Copyright © 2026 Thomas. All rights reserved.",
+ "UIDeviceFamily": [
+  1,
+  2
+ ],
+ "UIRequiredDeviceCapabilities": [
+  "arm64"
+ ]
+}

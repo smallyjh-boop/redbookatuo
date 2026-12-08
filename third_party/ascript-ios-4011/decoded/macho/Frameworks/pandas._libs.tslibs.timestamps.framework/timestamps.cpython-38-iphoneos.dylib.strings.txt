@@ -1,0 +1,3456 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__const
+__TEXT
+__cstring
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__const
+__DATA
+__data
+__DATA
+__common
+__DATA
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.8/pandas/_libs/tslibs/timestamps.cpython-38-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+h"@9i&@9(
+4h*@9H
++ih8J	
+*qA9_M
+Lii8k	
+kki8J	
+Lkh8k	
++ji8J	
++ih8J	
+T*pA9?
+tA9+tA9_
+T)pA9?!
+B9Im06(m
+B9H506	
+Ti"C)4y
+i"C)(y
+i"C)(y
+B9)q86	
+TI%(7`
+B9((06	
+B9Ic06
+B9	(86	
+B9h'06
+Lii8k	
+Lii8k	
+Ti"C)(y
+i"C)(y
+Ti"C)(y
+Ti"C)(y
+i"C)(y
+i"C)(y
+T)#C):y
+)#C)(y
+T)#C):y
+)#C)(y
+TI#C)(y
+TI#C))y
+TI#C)<y
+I#C)(y
+I#C)(y
+I#C)(y
+T	#C)7y
+	#C)(y
+B9Ho 6
+Lii8k	
++ih8J	
+Lyixk	
+'C)Iy	
+T	#C)(y
+	#C)(y
+$C)Iy	
+$C)Iy	
+Lii8k	
+$C)Iy	
+Ti"C)(y
+i"C)(y
+Lii8k	
++yhxJ	
++ih8J	
+h&A)j2B)m.C)
+-COjhfdb`^\ZX
+ +6ALWb
+_Timestamp is a c-defined subclass of datetime.datetime
+_Timestamp is PITA. Because we inherit from datetime, which has very specific
+construction requirements, we need to do object instantiation in python
+(see Timestamp class below). This will serve as a C extension type that
+shadows the python class, where we do any heavy lifting.
+pandas._libs.tslibs.timestamps
+pandas/_libs/tslibs/timestamps.pyx
+stringsource
+__reduce__
+__module__
+__doc__
+__name__
+__qualname__
+__dict__
+Addition between Timestamp and Timedelta with mismatched resolutions is not allowed when casting to the lower resolution would require lossy rounding.
+Addition/subtraction of integers and integer-arrays with 
+        Alias for tzinfo.
+        Examples
+        --------
+        >>> ts = pd.Timestamp(1584226800, unit='s', tz='Europe/Stockholm')
+        >>> ts.tz
+        <DstTzInfo 'Europe/Stockholm' CET+1:00:00 STD>
+        
+AttributeError
+Buffer view does not expose strides
+Can only create a buffer that is contiguous in memory.
+Can provide at most one of tz, tzinfo
+Cannot assign to read-only memoryview
+Cannot cast 
+Cannot compare tz-naive and tz-aware timestamps
+Cannot convert tz-naive Timestamp, use tz_localize to localize
+Cannot create writable memory view from read-only memoryview
+Cannot directly set timezone. Use tz_localize() or tz_convert() as appropriate
+Cannot index with type '%s'
+Cannot infer offset with only one time.
+Cannot localize tz-aware Timestamp, use tz_convert for conversions
+Cannot pass a date attribute keyword argument when passing a date string
+Cannot pass a datetime or Timestamp with tzinfo with the tz parameter. Use tz_convert instead.
+Cannot pass fold with possibly unambiguous input: int, float, numpy.datetime64, str, or timezone-aware datetime-like. Pass naive datetime-like or build Timestamp from components.
+Cannot subtract tz-naive and tz-aware datetime-like objects.
+Comparison of Timestamp with datetime.date is deprecated in order to match the standard library behavior. In a future version these will be considered non-comparable. Use 'ts == pd.Timestamp(date)' or 'ts.date() == date' instead.
+        Construct a timestamp from a a proleptic Gregorian ordinal.
+        Parameters
+        ----------
+        ordinal : int
+            Date corresponding to a proleptic Gregorian ordinal.
+        freq : str, DateOffset
+            Offset to apply to the Timestamp.
+        tz : str, pytz.timezone, dateutil.tz.tzfile or None
+            Time zone for the Timestamp.
+        Notes
+        -----
+        By definition there cannot be any tz info on the ordinal itself.
+        Examples
+        --------
+        >>> pd.Timestamp.fromordinal(737425)
+        Timestamp('2020-01-01 00:00:00')
+        
+        Convert TimeStamp to a Julian Date.
+        0 Julian date is noon January 1, 4713 BC.
+        Examples
+        --------
+        >>> ts = pd.Timestamp('2020-03-14T15:32:52')
+        >>> ts.to_julian_date()
+        2458923.147824074
+        
+        Convert a Timestamp object to a native Python datetime object.
+        If warn=True, issue a warning if nanoseconds is nonzero.
+        Examples
+        --------
+        >>> ts = pd.Timestamp('2020-03-14T15:32:52.192548')
+        >>> ts.to_pydatetime()
+        datetime.datetime(2020, 3, 14, 15, 32, 52, 192548)
+        Analogous for ``pd.NaT``:
+        >>> pd.NaT.to_pydatetime()
+        NaT
+        
+        Convert the Timestamp to a NumPy datetime64.
+        .. versionadded:: 0.25.0
+        This is an alias method for `Timestamp.to_datetime64()`. The dtype and
+        copy parameters are available here only for compatibility. Their values
+        will not affect the return value.
+        Returns
+        -------
+        numpy.datetime64
+        See Also
+        --------
+        DatetimeIndex.to_numpy : Similar method for DatetimeIndex.
+        Examples
+        --------
+        >>> ts = pd.Timestamp('2020-03-14T15:32:52.192548651')
+        >>> ts.to_numpy()
+        numpy.datetime64('2020-03-14T15:32:52.192548651')
+        Analogous for ``pd.NaT``:
+        >>> pd.NaT.to_numpy()
+        numpy.datetime64('NaT')
+        
+        Convert timezone-aware Timestamp to another time zone.
+        Parameters
+        ----------
+        tz : str, pytz.timezone, dateutil.tz.tzfile or None
+            Time zone for time which Timestamp will be converted to.
+            None will remove timezone holding UTC time.
+        Returns
+        -------
+        converted : Timestamp
+        Raises
+        ------
+        TypeError
+            If Timestamp is tz-naive.
+        Examples
+        --------
+        Create a timestamp object with UTC timezone:
+        >>> ts = pd.Timestamp('2020-03-14T15:32:52.192548651', tz='UTC')
+        >>> ts
+        Timestamp('2020-03-14 15:32:52.192548651+0000', tz='UTC')
+        Change to Tokyo timezone:
+        >>> ts.tz_convert(tz='Asia/Tokyo')
+        Timestamp('2020-03-15 00:32:52.192548651+0900', tz='Asia/Tokyo')
+        Can also use ``astimezone``:
+        >>> ts.astimezone(tz='Asia/Tokyo')
+        Timestamp('2020-03-15 00:32:52.192548651+0900', tz='Asia/Tokyo')
+        Analogous for ``pd.NaT``:
+        >>> pd.NaT.tz_convert(tz='Asia/Tokyo')
+        NaT
+        
+Converting to Period representation will drop timezone information.
+Discarding nonzero nanoseconds in conversion.
+Ellipsis
+Empty shape tuple for cython.array
+Format string allocated too short, see comment in numpy.pxd
+Format string allocated too short.
+FutureWarning
+        Implements datetime.replace, handles nanoseconds.
+        Parameters
+        ----------
+        year : int, optional
+        month : int, optional
+        day : int, optional
+        hour : int, optional
+        minute : int, optional
+        second : int, optional
+        microsecond : int, optional
+        nanosecond : int, optional
+        tzinfo : tz-convertible, optional
+        fold : int, optional
+        Returns
+        -------
+        Timestamp with fields replaced
+        Examples
+        --------
+        Create a timestamp object:
+        >>> ts = pd.Timestamp('2020-03-14T15:32:52.192548651', tz='UTC')
+        >>> ts
+        Timestamp('2020-03-14 15:32:52.192548651+0000', tz='UTC')
+        Replace year and the hour:
+        >>> ts.replace(year=1999, hour=10)
+        Timestamp('1999-03-14 10:32:52.192548651+0000', tz='UTC')
+        Replace timezone (not a conversion):
+        >>> import pytz
+        >>> ts.replace(tzinfo=pytz.timezone('US/Pacific'))
+        Timestamp('2020-03-14 15:32:52.192548651-0700', tz='US/Pacific')
+        Analogous for ``pd.NaT``:
+        >>> pd.NaT.replace(tzinfo=pytz.timezone('US/Pacific'))
+        NaT
+        
+ImportError
+In a future version, calling 'Timestamp.to_period()' without passing a 'freq' will raise an exception.
+In a future version, when passing a np.datetime64 object and a timezone to Timestamp, the datetime64 will be interpreted as a wall time, not a UTC time.  To interpret as a UTC time, use `Timestamp(dt64).tz_localize('UTC').tz_convert(tz)`
+Incompatible checksums (0x%x vs (0xb068931, 0x82a3537, 0x6ae9995) = (name))
+IndexError
+Indirect dimensions not supported
+Invalid mode, expected 'c' or 'fortran', got %s
+Invalid shape in axis %d: %d.
+        Localize the Timestamp to a timezone.
+        Convert naive Timestamp to local time zone or remove
+        timezone from timezone-aware Timestamp.
+        Parameters
+        ----------
+        tz : str, pytz.timezone, dateutil.tz.tzfile or None
+            Time zone for time which Timestamp will be converted to.
+            None will remove timezone holding local time.
+        ambiguous : bool, 'NaT', default 'raise'
+            When clocks moved backward due to DST, ambiguous times may arise.
+            For example in Central European Time (UTC+01), when going from
+            03:00 DST to 02:00 non-DST, 02:30:00 local time occurs both at
+            00:30:00 UTC and at 01:30:00 UTC. In such a situation, the
+            `ambiguous` parameter dictates how ambiguous times should be
+            handled.
+            The behavior is as follows:
+            * bool contains flags to determine if time is dst or not (note
+              that this flag is only applicable for ambiguous fall dst dates).
+            * 'NaT' will return NaT for an ambiguous time.
+            * 'raise' will raise an AmbiguousTimeError for an ambiguous time.
+        nonexistent : 'shift_forward', 'shift_backward, 'NaT', timedelta, default 'raise'
+            A nonexistent time does not exist in a particular timezone
+            where clocks moved forward due to DST.
+            The behavior is as follows:
+            * 'shift_forward' will shift the nonexistent time forward to the
+              closest existing time.
+            * 'shift_backward' will shift the nonexistent time backward to the
+              closest existing time.
+            * 'NaT' will return NaT where there are nonexistent times.
+            * timedelta objects will shift nonexistent times by the timedelta.
+            * 'raise' will raise an NonExistentTimeError if there are
+              nonexistent times.
+        Returns
+        -------
+        localized : Timestamp
+        Raises
+        ------
+        TypeError
+            If the Timestamp is tz-aware and tz is not None.
+        Examples
+        --------
+        Create a naive timestamp object:
+        >>> ts = pd.Timestamp('2020-03-14T15:32:52.192548651')
+        >>> ts
+        Timestamp('2020-03-14 15:32:52.192548651')
+        Add 'Europe/Stockholm' as timezone:
+        >>> ts.tz_localize(tz='Europe/Stockholm')
+        Timestamp('2020-03-14 15:32:52.192548651+0100', tz='Europe/Stockholm')
+        Analogous for ``pd.NaT``:
+        >>> pd.NaT.tz_localize()
+        NaT
+        
+MINUS_INFTY
+MemoryError
+<MemoryView of %r at 0x%x>
+<MemoryView of %r object>
+MinMaxReso
+MinMaxReso.__get__
+MinMaxReso.__init__
+MinMaxReso.__set__
+NEAREST_HALF_EVEN
+Non-native byte order not supported
+        Normalize Timestamp to midnight, preserving tz information.
+        Examples
+        --------
+        >>> ts = pd.Timestamp(2020, 3, 14, 15, 30)
+        >>> ts.normalize()
+        Timestamp('2020-03-14 00:00:00')
+        
+NotImplemented
+NotImplementedError
+Only resolutions 's', 'ms', 'us', 'ns' are supported.
+OutOfBoundsDatetime
+OutOfBoundsTimedelta
+Out of bounds nanosecond timestamp: 
+Out of bounds on buffer access (axis %d)
+OverflowError
+PLUS_INFTY
+    Pandas replacement for python datetime.datetime object.
+    Timestamp is the pandas equivalent of python's Datetime
+    and is interchangeable with it in most cases. It's the type used
+    for the entries that make up a DatetimeIndex, and other timeseries
+    oriented data structures in pandas.
+    Parameters
+    ----------
+    ts_input : datetime-like, str, int, float
+        Value to be converted to Timestamp.
+    freq : str, DateOffset
+        Offset which Timestamp will have.
+    tz : str, pytz.timezone, dateutil.tz.tzfile or None
+        Time zone for time which Timestamp will have.
+    unit : str
+        Unit used for conversion if ts_input is of type int or float. The
+        valid values are 'D', 'h', 'm', 's', 'ms', 'us', and 'ns'. For
+        example, 's' means seconds and 'ms' means milliseconds.
+    year, month, day : int
+    hour, minute, second, microsecond : int, optional, default 0
+    nanosecond : int, optional, default 0
+    tzinfo : datetime.tzinfo, optional, default None
+    fold : {0, 1}, default None, keyword-only
+        Due to daylight saving time, one wall clock time can occur twice
+        when shifting from summer to winter time; fold describes whether the
+        datetime-like corresponds  to the first (0) or the second time (1)
+        the wall clock hits the ambiguous time.
+        .. versionadded:: 1.1.0
+    Notes
+    -----
+    There are essentially three calling conventions for the constructor. The
+    primary form accepts four parameters. They can be passed by position or
+    keyword.
+    The other two forms mimic the parameters from ``datetime.datetime``. They
+    can be passed by either position or keyword, but not both mixed together.
+    Examples
+    --------
+    Using the primary calling convention:
+    This converts a datetime-like string
+    >>> pd.Timestamp('2017-01-01T12')
+    Timestamp('2017-01-01 12:00:00')
+    This converts a float representing a Unix epoch in units of seconds
+    >>> pd.Timestamp(1513393355.5, unit='s')
+    Timestamp('2017-12-16 03:02:35.500000')
+    This converts an int representing a Unix-epoch in units of seconds
+    and for a particular timezone
+    >>> pd.Timestamp(1513393355, unit='s', tz='US/Pacific')
+    Timestamp('2017-12-15 19:02:35-0800', tz='US/Pacific')
+    Using the other two forms that mimic the API for ``datetime.datetime``:
+    >>> pd.Timestamp(2017, 1, 1, 12)
+    Timestamp('2017-01-01 12:00:00')
+    >>> pd.Timestamp(year=2017, month=1, day=1, hour=12)
+    Timestamp('2017-01-01 12:00:00')
+Period
+PickleError
+Result is too large for pandas.Timedelta. Convert inputs to datetime.datetime with 'Timestamp.to_pydatetime()' before subtracting.
+        Return POSIX timestamp as float.
+        Examples
+        --------
+        >>> ts = pd.Timestamp('2020-03-14T15:32:52.192548')
+        >>> ts.timestamp()
+        1584199972.192548
+        
+        Return a formatted string of the Timestamp.
+        Parameters
+        ----------
+        format : str
+            Format string to convert Timestamp to string.
+            See strftime documentation for more information on the format string:
+            https://docs.python.org/3/library/datetime.html#strftime-and-strptime-behavior.
+        Examples
+        --------
+        >>> ts = pd.Timestamp('2020-03-14T15:32:52.192548651')
+        >>> ts.strftime('%Y-%m-%d %X')
+        '2020-03-14 15:32:52'
+        
+        Return a new Timestamp ceiled to this resolution.
+        Parameters
+        ----------
+        freq : str
+            Frequency string indicating the ceiling resolution.
+        ambiguous : bool or {'raise', 'NaT'}, default 'raise'
+            The behavior is as follows:
+            * bool contains flags to determine if time is dst or not (note
+              that this flag is only applicable for ambiguous fall dst dates).
+            * 'NaT' will return NaT for an ambiguous time.
+            * 'raise' will raise an AmbiguousTimeError for an ambiguous time.
+        nonexistent : {'raise', 'shift_forward', 'shift_backward, 'NaT', timedelta}, default 'raise'
+            A nonexistent time does not exist in a particular timezone
+            where clocks moved forward due to DST.
+            * 'shift_forward' will shift the nonexistent time forward to the
+              closest existing time.
+            * 'shift_backward' will shift the nonexistent time backward to the
+              closest existing time.
+            * 'NaT' will return NaT where there are nonexistent times.
+            * timedelta objects will shift nonexistent times by the timedelta.
+            * 'raise' will raise an NonExistentTimeError if there are
+              nonexistent times.
+        Raises
+        ------
+        ValueError if the freq cannot be converted.
+        Notes
+        -----
+        If the Timestamp has a timezone, ceiling will take place relative to the
+        local ("wall") time and re-localized to the same timezone. When ceiling
+        near daylight savings time, use ``nonexistent`` and ``ambiguous`` to
+        control the re-localization behavior.
+        Examples
+        --------
+        Create a timestamp object:
+        >>> ts = pd.Timestamp('2020-03-14T15:32:52.192548651')
+        A timestamp can be ceiled using multiple frequency units:
+        >>> ts.ceil(freq='H') # hour
+        Timestamp('2020-03-14 16:00:00')
+        >>> ts.ceil(freq='T') # minute
+        Timestamp('2020-03-14 15:33:00')
+        >>> ts.ceil(freq='S') # seconds
+        Timestamp('2020-03-14 15:32:53')
+        >>> ts.ceil(freq='U') # microseconds
+        Timestamp('2020-03-14 15:32:52.192549')
+        ``freq`` can also be a multiple of a single unit, like '5T' (i.e.  5 minutes):
+        >>> ts.ceil(freq='5T')
+        Timestamp('2020-03-14 15:35:00')
+        or a combination of multiple units, like '1H30T' (i.e. 1 hour and 30 minutes):
+        >>> ts.ceil(freq='1H30T')
+        Timestamp('2020-03-14 16:30:00')
+        Analogous for ``pd.NaT``:
+        >>> pd.NaT.ceil()
+        NaT
+        When rounding near a daylight savings time transition, use ``ambiguous`` or
+        ``nonexistent`` to control how the timestamp should be re-localized.
+        >>> ts_tz = pd.Timestamp("2021-10-31 01:30:00").tz_localize("Europe/Amsterdam")
+        >>> ts_tz.ceil("H", ambiguous=False)
+        Timestamp('2021-10-31 02:00:00+0100', tz='Europe/Amsterdam')
+        >>> ts_tz.ceil("H", ambiguous=True)
+        Timestamp('2021-10-31 02:00:00+0200', tz='Europe/Amsterdam')
+        
+        Return a new Timestamp floored to this resolution.
+        Parameters
+        ----------
+        freq : str
+            Frequency string indicating the flooring resolution.
+        ambiguous : bool or {'raise', 'NaT'}, default 'raise'
+            The behavior is as follows:
+            * bool contains flags to determine if time is dst or not (note
+              that this flag is only applicable for ambiguous fall dst dates).
+            * 'NaT' will return NaT for an ambiguous time.
+            * 'raise' will raise an AmbiguousTimeError for an ambiguous time.
+        nonexistent : {'raise', 'shift_forward', 'shift_backward, 'NaT', timedelta}, default 'raise'
+            A nonexistent time does not exist in a particular timezone
+            where clocks moved forward due to DST.
+            * 'shift_forward' will shift the nonexistent time forward to the
+              closest existing time.
+            * 'shift_backward' will shift the nonexistent time backward to the
+              closest existing time.
+            * 'NaT' will return NaT where there are nonexistent times.
+            * timedelta objects will shift nonexistent times by the timedelta.
+            * 'raise' will raise an NonExistentTimeError if there are
+              nonexistent times.
+        Raises
+        ------
+        ValueError if the freq cannot be converted.
+        Notes
+        -----
+        If the Timestamp has a timezone, flooring will take place relative to the
+        local ("wall") time and re-localized to the same timezone. When flooring
+        near daylight savings time, use ``nonexistent`` and ``ambiguous`` to
+        control the re-localization behavior.
+        Examples
+        --------
+        Create a timestamp object:
+        >>> ts = pd.Timestamp('2020-03-14T15:32:52.192548651')
+        A timestamp can be floored using multiple frequency units:
+        >>> ts.floor(freq='H') # hour
+        Timestamp('2020-03-14 15:00:00')
+        >>> ts.floor(freq='T') # minute
+        Timestamp('2020-03-14 15:32:00')
+        >>> ts.floor(freq='S') # seconds
+        Timestamp('2020-03-14 15:32:52')
+        >>> ts.floor(freq='N') # nanoseconds
+        Timestamp('2020-03-14 15:32:52.192548651')
+        ``freq`` can also be a multiple of a single unit, like '5T' (i.e.  5 minutes):
+        >>> ts.floor(freq='5T')
+        Timestamp('2020-03-14 15:30:00')
+        or a combination of multiple units, like '1H30T' (i.e. 1 hour and 30 minutes):
+        >>> ts.floor(freq='1H30T')
+        Timestamp('2020-03-14 15:00:00')
+        Analogous for ``pd.NaT``:
+        >>> pd.NaT.floor()
+        NaT
+        When rounding near a daylight savings time transition, use ``ambiguous`` or
+        ``nonexistent`` to control how the timestamp should be re-localized.
+        >>> ts_tz = pd.Timestamp("2021-10-31 03:30:00").tz_localize("Europe/Amsterdam")
+        >>> ts_tz.floor("2H", ambiguous=False)
+        Timestamp('2021-10-31 02:00:00+0100', tz='Europe/Amsterdam')
+        >>> ts_tz.floor("2H", ambiguous=True)
+        Timestamp('2021-10-31 02:00:00+0200', tz='Europe/Amsterdam')
+        
+        Return an period of which this timestamp is an observation.
+        Examples
+        --------
+        >>> ts = pd.Timestamp('2020-03-14T15:32:52.192548651')
+        >>> # Year end frequency
+        >>> ts.to_period(freq='Y')
+        Period('2020', 'A-DEC')
+        >>> # Month end frequency
+        >>> ts.to_period(freq='M')
+        Period('2020-03', 'M')
+        >>> # Weekly frequency
+        >>> ts.to_period(freq='W')
+        Period('2020-03-09/2020-03-15', 'W-SUN')
+        >>> # Quarter end frequency
+        >>> ts.to_period(freq='Q')
+        Period('2020Q1', 'Q-DEC')
+        
+        Return new Timestamp object representing current time local to tz.
+        Parameters
+        ----------
+        tz : str or timezone object, default None
+            Timezone to localize to.
+        Examples
+        --------
+        >>> pd.Timestamp.now()  # doctest: +SKIP
+        Timestamp('2020-11-16 22:06:16.378782')
+        Analogous for ``pd.NaT``:
+        >>> pd.NaT.now()
+        NaT
+        
+        Return the current time in the local timezone.
+        This differs from datetime.today() in that it can be localized to a
+        passed timezone.
+        Parameters
+        ----------
+        tz : str or timezone object, default None
+            Timezone to localize to.
+        Examples
+        --------
+        >>> pd.Timestamp.today()    # doctest: +SKIP
+        Timestamp('2020-11-16 22:37:39.969883')
+        Analogous for ``pd.NaT``:
+        >>> pd.NaT.today()
+        NaT
+        
+        Return the day name of the Timestamp with specified locale.
+        Parameters
+        ----------
+        locale : str, default None (English locale)
+            Locale determining the language in which to return the day name.
+        Returns
+        -------
+        str
+        Examples
+        --------
+        >>> ts = pd.Timestamp('2020-03-14T15:32:52.192548651')
+        >>> ts.day_name()
+        'Saturday'
+        Analogous for ``pd.NaT``:
+        >>> pd.NaT.day_name()
+        nan
+        
+        Return the month name of the Timestamp with specified locale.
+        Parameters
+        ----------
+        locale : str, default None (English locale)
+            Locale determining the language in which to return the month name.
+        Returns
+        -------
+        str
+        Examples
+        --------
+        >>> ts = pd.Timestamp('2020-03-14T15:32:52.192548651')
+        >>> ts.month_name()
+        'March'
+        Analogous for ``pd.NaT``:
+        >>> pd.NaT.month_name()
+        nan
+        
+        Return the time formatted according to ISO 8610.
+        The full format looks like 'YYYY-MM-DD HH:MM:SS.mmmmmmnnn'.
+        By default, the fractional part is omitted if self.microsecond == 0
+        and self.nanosecond == 0.
+        If self.tzinfo is not None, the UTC offset is also attached, giving
+        giving a full format of 'YYYY-MM-DD HH:MM:SS.mmmmmmnnn+HH:MM'.
+        Parameters
+        ----------
+        sep : str, default 'T'
+            String used as the separator between the date and time.
+        timespec : str, default 'auto'
+            Specifies the number of additional terms of the time to include.
+            The valid values are 'auto', 'hours', 'minutes', 'seconds',
+            'milliseconds', 'microseconds', and 'nanoseconds'.
+        Returns
+        -------
+        str
+        Examples
+        --------
+        >>> ts = pd.Timestamp('2020-03-14T15:32:52.192548651')
+        >>> ts.isoformat()
+        '2020-03-14T15:32:52.192548651'
+        >>> ts.isoformat(timespec='microseconds')
+        '2020-03-14T15:32:52.192548'
+        
+RoundTo
+        Round the Timestamp to the specified resolution.
+        Parameters
+        ----------
+        freq : str
+            Frequency string indicating the rounding resolution.
+        ambiguous : bool or {'raise', 'NaT'}, default 'raise'
+            The behavior is as follows:
+            * bool contains flags to determine if time is dst or not (note
+              that this flag is only applicable for ambiguous fall dst dates).
+            * 'NaT' will return NaT for an ambiguous time.
+            * 'raise' will raise an AmbiguousTimeError for an ambiguous time.
+        nonexistent : {'raise', 'shift_forward', 'shift_backward, 'NaT', timedelta}, default 'raise'
+            A nonexistent time does not exist in a particular timezone
+            where clocks moved forward due to DST.
+            * 'shift_forward' will shift the nonexistent time forward to the
+              closest existing time.
+            * 'shift_backward' will shift the nonexistent time backward to the
+              closest existing time.
+            * 'NaT' will return NaT where there are nonexistent times.
+            * timedelta objects will shift nonexistent times by the timedelta.
+            * 'raise' will raise an NonExistentTimeError if there are
+              nonexistent times.
+        Returns
+        -------
+        a new Timestamp rounded to the given resolution of `freq`
+        Raises
+        ------
+        ValueError if the freq cannot be converted
+        Notes
+        -----
+        If the Timestamp has a timezone, rounding will take place relative to the
+        local ("wall") time and re-localized to the same timezone. When rounding
+        near daylight savings time, use ``nonexistent`` and ``ambiguous`` to
+        control the re-localization behavior.
+        Examples
+        --------
+        Create a timestamp object:
+        >>> ts = pd.Timestamp('2020-03-14T15:32:52.192548651')
+        A timestamp can be rounded using multiple frequency units:
+        >>> ts.round(freq='H') # hour
+        Timestamp('2020-03-14 16:00:00')
+        >>> ts.round(freq='T') # minute
+        Timestamp('2020-03-14 15:33:00')
+        >>> ts.round(freq='S') # seconds
+        Timestamp('2020-03-14 15:32:52')
+        >>> ts.round(freq='L') # milliseconds
+        Timestamp('2020-03-14 15:32:52.193000')
+        ``freq`` can also be a multiple of a single unit, like '5T' (i.e.  5 minutes):
+        >>> ts.round(freq='5T')
+        Timestamp('2020-03-14 15:35:00')
+        or a combination of multiple units, like '1H30T' (i.e. 1 hour and 30 minutes):
+        >>> ts.round(freq='1H30T')
+        Timestamp('2020-03-14 15:00:00')
+        Analogous for ``pd.NaT``:
+        >>> pd.NaT.round()
+        NaT
+        When rounding near a daylight savings time transition, use ``ambiguous`` or
+        ``nonexistent`` to control how the timestamp should be re-localized.
+        >>> ts_tz = pd.Timestamp("2021-10-31 01:30:00").tz_localize("Europe/Amsterdam")
+        >>> ts_tz.round("H", ambiguous=False)
+        Timestamp('2021-10-31 02:00:00+0100', tz='Europe/Amsterdam')
+        >>> ts_tz.round("H", ambiguous=True)
+        Timestamp('2021-10-31 02:00:00+0200', tz='Europe/Amsterdam')
+        
+RuntimeError
+The behavior of Timestamp.utcfromtimestamp is deprecated, in a future version will return a timezone-aware Timestamp with UTC timezone. To keep the old behavior, use Timestamp.utcfromtimestamp(ts).tz_localize(None). To get the future behavior, use Timestamp.fromtimestamp(ts, 'UTC')
+The 'freq' argument in Timestamp is deprecated and will be removed in a future version.
+The nonexistent argument must be one of 'raise', 'NaT', 'shift_forward', 'shift_backward' or a timedelta object
+Timedelta
+Timestamp
+Timestamp('
+_Timestamp
+Timestamp.__new__
+Timestamp.__new__.<locals>.genexpr
+Timestamp._freqstr
+Timestamp._round
+Timestamp addition with mismatched resolutions is not allowed when casting to the lower resolution would require lossy rounding.
+_Timestamp.asm8.__get__ (line 1130)
+Timestamp.ceil
+Timestamp.ceil (line 1925)
+Timestamp.combine
+        Timestamp.combine(date, time)
+        Combine date, time into datetime with same date and time fields.
+        Examples
+        --------
+        >>> from datetime import date, time
+        >>> pd.Timestamp.combine(date(2020, 3, 14), time(15, 30, 15))
+        Timestamp('2020-03-14 15:30:15')
+        
+Timestamp.combine (line 1512)
+_Timestamp.day_name (line 813)
+_Timestamp.day_of_week.__get__ (line 879)
+_Timestamp.day_of_year.__get__ (line 892)
+_Timestamp.days_in_month.__get__ (line 931)
+Timestamp.floor
+Timestamp.floor (line 1836)
+Timestamp.freq is deprecated and will be removed in a future version.
+Timestamp.freq is deprecated and will be removed in a future version. When you have a freq, use freq.
+Timestamp.freqstr
+Timestamp.freqstr is deprecated and will be removed in a future version.
+Timestamp.fromordinal
+Timestamp.fromordinal (line 1350)
+Timestamp.fromtimestamp
+Timestamp.fromtimestamp (line 1463)
+        Timestamp.fromtimestamp(ts)
+        Transform timestamp[, tz] to tz's local time from POSIX timestamp.
+        Examples
+        --------
+        >>> pd.Timestamp.fromtimestamp(1584199972)
+        Timestamp('2020-03-14 15:32:52')
+        Note that the output may change depending on your local time.
+        
+_Timestamp.is_leap_year.__get__ (line 866)
+_Timestamp.is_month_end.__get__ (line 697)
+_Timestamp.is_month_start.__get__ (line 676)
+_Timestamp.is_quarter_end.__get__ (line 739)
+_Timestamp.is_quarter_start.__get__ (line 718)
+_Timestamp.is_year_end.__get__ (line 781)
+_Timestamp.is_year_start.__get__ (line 760)
+_Timestamp.isoformat (line 995)
+Timestamp.isoweekday
+_Timestamp.month_name (line 839)
+_Timestamp.normalize (line 946)
+Timestamp.now
+Timestamp.now (line 1376)
+_Timestamp.quarter.__get__ (line 905)
+Timestamp.replace
+Timestamp.replace (line 2212)
+Timestamp.replace.<locals>.validate
+Timestamp.round
+Timestamp.round (line 1741)
+Timestamp.strftime
+Timestamp.strftime (line 1479)
+Timestamp.strptime
+Timestamp.strptime() is not implemented. Use to_datetime() to parse date strings.
+Timestamp subtraction with mismatched resolutions is not allowed when casting to the lower resolution would require lossy rounding.
+_Timestamp.timestamp (line 1142)
+Timestamp.to_julian_date
+Timestamp.to_julian_date (line 2343)
+Timestamp.to_numpy dtype and copy arguments are ignored.
+_Timestamp.to_numpy (line 1192)
+_Timestamp.to_period (line 1227)
+_Timestamp.to_pydatetime (line 1159)
+Timestamp.today
+Timestamp.today (line 1400)
+Timestamp.tz
+Timestamp.tz_convert
+Timestamp.tz_convert (line 2155)
+Timestamp.tz (line 2015)
+Timestamp.tz_localize
+Timestamp.tz_localize (line 2051)
+Timestamp.utcfromtimestamp
+Timestamp.utcfromtimestamp (line 1439)
+        Timestamp.utcfromtimestamp(ts)
+        Construct a naive UTC datetime from a POSIX timestamp.
+        Examples
+        --------
+        >>> pd.Timestamp.utcfromtimestamp(1584199972)
+        Timestamp('2020-03-14 15:32:52')
+        
+Timestamp.utcnow
+        Timestamp.utcnow()
+        Return a new Timestamp representing UTC day and time.
+        Examples
+        --------
+        >>> pd.Timestamp.utcnow()   # doctest: +SKIP
+        Timestamp('2020-11-16 22:50:18.092888+0000', tz='UTC')
+        
+Timestamp.utcnow (line 1425)
+_Timestamp.week.__get__ (line 918)
+Timestamp.weekday
+TypeError
+Unable to convert item to object
+UserWarning
+Valid values for the fold argument are None, 0, or 1.
+ValueError
+View.MemoryView
+    We need to define min/max/resolution on both the Timestamp _instance_
+    and Timestamp class.  On an instance, these depend on the object's _reso.
+    On the class, we default to the values we would get with nanosecond _reso.
+    See also: timedeltas.MinMaxReso
+__add__
+allocate_buffer
+ambiguous
+__array_priority__
+asarray
+astimezone
+__class__
+cline_in_traceback
+<contiguous and direct>
+<contiguous and indirect>
+date_string
+datetime64
+datetime_kwargs
+dayofyear
+daysinmonth
+dtype_is_object
+encode
+enumerate
+find_stack_level
+float64
+, freq='
+get_date_name_field
+get_start_end_field
+__getstate__
+got differing extents in dimension %d (got %d and %d)
+__hash__
+__import__
+int_addsub_msg
+is_dst
+ is no longer supported.  Instead of adding/subtracting `n`, use `n * obj.freq`
+ is not settable.
+itemsize <= 0 for cython.array
+kwargs
+locale
+localize
+__main__
+__metaclass__
+microsecond
+microseconds
+minute
+nanoseconds
+ndarray is not C contiguous
+ndarray is not Fortran contiguous
+no default __reduce__ due to non-trivial __cinit__
+_no_input
+nonexistent
+nonexistent_options
+numpy.core.multiarray failed to import
+numpy.core.umath failed to import
+object
+ordinal
+pandas
+pandas._libs.tslibs.fields
+pandas.util._exceptions
+pickle
+__prepare__
+property
+pytz timezones do not support fold. Please use dateutil timezones.
+__pyx_PickleError
+__pyx_checksum
+__pyx_getbuffer
+__pyx_result
+__pyx_state
+__pyx_type
+__pyx_vtable__
+resolution
+result
+return
+round_nsint64
+round_ok
+second
+setter
+shift_backward
+shift_forward
+stacklevel
+startingMonth
+startswith
+<strided and direct>
+<strided and direct or indirect>
+<strided and indirect>
+struct
+__test__
+timedelta64
+(timestamp) instead.
+ to unit='
+ts_input
+, tz='
+unable to allocate array data.
+unable to allocate shape and strides.
+unknown dtype code in numpy.pxd (%d)
+unpack
+update
+value must be an integer, received 
+warnings
+weekofyear
+' without overflow.
+_zero_time
+to_pydatetime
+_set_freq
+_from_value_and_reso
+_from_dt64
+day_name
+month_name
+__reduce_ex__
+__setstate__
+isoformat
+to_datetime64
+timespec
+is_month_start
+        Return True if date is first day of month.
+        Examples
+        --------
+        >>> ts = pd.Timestamp(2020, 3, 14)
+        >>> ts.is_month_start
+        False
+        >>> ts = pd.Timestamp(2020, 1, 1)
+        >>> ts.is_month_start
+        True
+        
+is_month_end
+        Return True if date is last day of month.
+        Examples
+        --------
+        >>> ts = pd.Timestamp(2020, 3, 14)
+        >>> ts.is_month_end
+        False
+        >>> ts = pd.Timestamp(2020, 12, 31)
+        >>> ts.is_month_end
+        True
+        
+is_quarter_start
+        Return True if date is first day of the quarter.
+        Examples
+        --------
+        >>> ts = pd.Timestamp(2020, 3, 14)
+        >>> ts.is_quarter_start
+        False
+        >>> ts = pd.Timestamp(2020, 4, 1)
+        >>> ts.is_quarter_start
+        True
+        
+is_quarter_end
+        Return True if date is last day of the quarter.
+        Examples
+        --------
+        >>> ts = pd.Timestamp(2020, 3, 14)
+        >>> ts.is_quarter_end
+        False
+        >>> ts = pd.Timestamp(2020, 3, 31)
+        >>> ts.is_quarter_end
+        True
+        
+is_year_start
+        Return True if date is first day of the year.
+        Examples
+        --------
+        >>> ts = pd.Timestamp(2020, 3, 14)
+        >>> ts.is_year_start
+        False
+        >>> ts = pd.Timestamp(2020, 1, 1)
+        >>> ts.is_year_start
+        True
+        
+is_year_end
+        Return True if date is last day of the year.
+        Examples
+        --------
+        >>> ts = pd.Timestamp(2020, 3, 14)
+        >>> ts.is_year_end
+        False
+        >>> ts = pd.Timestamp(2020, 12, 31)
+        >>> ts.is_year_end
+        True
+        
+        Return True if year is a leap year.
+        Examples
+        --------
+        >>> ts = pd.Timestamp(2020, 3, 14)
+        >>> ts.is_leap_year
+        True
+        
+day_of_week
+        Return day of the week.
+        Examples
+        --------
+        >>> ts = pd.Timestamp(2020, 3, 14)
+        >>> ts.day_of_week
+        5
+        
+day_of_year
+        Return the day of the year.
+        Examples
+        --------
+        >>> ts = pd.Timestamp(2020, 3, 14)
+        >>> ts.day_of_year
+        74
+        
+        Return the quarter of the year.
+        Examples
+        --------
+        >>> ts = pd.Timestamp(2020, 3, 14)
+        >>> ts.quarter
+        1
+        
+        Return the week number of the year.
+        Examples
+        --------
+        >>> ts = pd.Timestamp(2020, 3, 14)
+        >>> ts.week
+        11
+        
+days_in_month
+        Return the number of days in the month.
+        Examples
+        --------
+        >>> ts = pd.Timestamp(2020, 3, 14)
+        >>> ts.days_in_month
+        31
+        
+_repr_base
+_date_repr
+_time_repr
+        Return numpy datetime64 format in nanoseconds.
+        Examples
+        --------
+        >>> ts = pd.Timestamp(2020, 3, 14, 15)
+        >>> ts.asm8
+        numpy.datetime64('2020-03-14T15:00:00.000000000')
+        
+nanosecond
+__reduce_cython__
+__setstate_cython__
+memview
+format
+__init__
+fortran
+itemsize
+tzinfo
+pandas._libs.tslibs.timedeltas
+pandas._libs.tslibs.np_datetime
+dayofweek
+_unpickle_timestamp
+integer_op_not_supported
+__get__
+__set__
+fromordinal
+utcnow
+utcfromtimestamp
+fromtimestamp
+strftime
+strptime
+combine
+__new__
+_date_attributes
+genexpr
+_round
+_freqstr
+freqstr
+tz_localize
+tz_convert
+replace
+validate
+to_julian_date
+isoweekday
+weekday
+__pyx_unpickle_Enum
+")2DPft
+timestamps
+pandas/_libs/tslibs/timestamps.c
+loader
+__loader__
+origin
+__file__
+parent
+__package__
+submodule_search_locations
+__path__
+Interpreter change detected - this module can only be loaded into one interpreter per process.
+Module 'timestamps' has already been imported. Re-initialisation is not supported.
+builtins
+cython_runtime
+__builtins__
+getbuffer(obj, view, flags)
+init pandas._libs.tslibs.timestamps
+compiletime version %s of module '%.100s' does not match runtime version %s
+pandas/_libs/tslibs/timestamps.pxd
+venv3.8-ios_12_0_iphoneos_arm64/build/lib/python3.8/site-packages/Cython/Includes/numpy/__init__.pxd
+_cython_0_29_36
+Shared Cython type %.200s is not a type object
+Shared Cython type %.200s has the wrong size, try recompiling
+cython_function_or_method
+<cyfunction %U at %p>
+unbound method %.200S() needs an argument
+%.200s() takes no arguments (%zd given)
+%.200s() takes exactly one argument (%zd given)
+Bad call flags in __Pyx_CyFunction_Call. METH_OLDARGS is no longer supported!
+%.200s() takes no keyword arguments
+func_doc
+func_name
+__self__
+func_dict
+func_globals
+__globals__
+func_closure
+__closure__
+func_code
+__code__
+func_defaults
+__defaults__
+__kwdefaults__
+__annotations__
+__name__ must be set to a string object
+__qualname__ must be set to a string object
+function's dictionary may not be deleted
+setting function's dictionary to a non-dict
+__defaults__ must be set to a tuple object
+__kwdefaults__ must be set to a dict object
+__annotations__ must be set to a dict object
+generator
+generator already executing
+can't send non-None value to a just-started generator
+send(arg) -> send 'arg' into generator,
+return next yielded value or raise StopIteration.
+throw(typ[,val[,tb]]) -> raise exception in generator,
+return next yielded value or raise StopIteration.
+close() -> raise GeneratorExit inside generator.
+'%.50s' object has no attribute '%U'
+generator ignored GeneratorExit
+raise: arg 3 must be a traceback or None
+instance exception may not have a separate value
+calling %R should have returned an instance of BaseException, not %R
+raise: exception class must be a subclass of BaseException
+exception causes must derive from BaseException
+gi_running
+gi_yieldfrom
+object being iterated by 'yield from', or None
+gi_code
+name of the generator
+qualified name of the generator
+gi_frame
+Frame of the generator
+create_timestamp_from_ts
+struct __pyx_obj_6pandas_5_libs_6tslibs_10timestamps__Timestamp *(__pyx_t_5numpy_int64_t, npy_datetimestruct, PyDateTime_TZInfo *, struct __pyx_obj_6pandas_5_libs_6tslibs_7offsets_BaseOffset *, int, struct __pyx_opt_args_6pandas_5_libs_6tslibs_10timestamps_create_timestamp_from_ts *__pyx_optional_args)
+__pyx_capi__
+pandas._libs.tslibs.timestamps.create_timestamp_from_ts
+Missing type object
+Cannot convert %.200s to %.200s
+pandas._libs.tslibs.base
+ABCTimestamp
+%.200s.%.200s is not a type object
+%.200s.%.200s size changed, may indicate binary incompatibility. Expected %zd from C header, got %zd from PyObject
+%s.%s size changed, may indicate binary incompatibility. Expected %zd from C header, got %zd from PyObject
+Expected %.16s, got %.200s
+'NoneType' object has no attribute '%.30s'
+pandas._libs.tslibs.timestamps._Timestamp._get_start_end_field
+value too large to convert to int
+an integer is required
+__int__ returned non-int (type %.200s).  The ability to return an instance of a strict subclass of int is deprecated, and may be removed in a future version of Python.
+__%.4s__ returned non-%.4s (type %.200s)
+ while calling a Python object
+Buffer has wrong number of dimensions (expected %d, got %d)
+Item size of buffer (%zd byte%s) does not match size of '%s' (%zd byte%s)
+buffer dtype
+Big-endian buffer not supported on little-endian compiler
+Buffer acquisition: Expected '{' after 'T'
+Buffer dtype mismatch, expected %s%s%s but got %s
+Buffer dtype mismatch, expected '%s' but got %s in '%s.%s'
+'bool'
+'char'
+'signed char'
+'unsigned char'
+'short'
+'unsigned short'
+'unsigned int'
+'long'
+'unsigned long'
+'long long'
+'unsigned long long'
+'complex float'
+'float'
+'complex double'
+'double'
+'complex long double'
+'long double'
+a struct
+Python object
+a pointer
+a string
+unparseable format string
+Expected a dimension of size %zu, got %zu
+Expected %d dimensions, got %d
+Buffer dtype mismatch; next field is at offset %zd but %zd expected
+Python does not define a standard format string size for long double ('g')..
+Unexpected format string character: '%c'
+Cannot handle repeated arrays in format string
+Expected a dimension of size %zu, got %d
+Expected a comma in format string, got '%c'
+Expected %d dimension(s), got %d
+Unexpected end of format string, expected ')'
+Does not understand character buffer dtype format string ('%c')
+uint8_t
+pandas._libs.tslibs.timestamps._Timestamp._get_date_name_field
+Item size of buffer (%zu byte%s) does not match size of '%s' (%zu byte%s)
+View.MemoryView.memoryview_cwrapper
+Buffer and memoryview are not contiguous in the same dimension.
+Buffer exposes suboffsets but no strides
+Buffer not compatible with direct access in dimension %d.
+Buffer not C contiguous.
+memviewslice is already initialized!
+Acquisition count is %d (line %d)
+pandas._libs.tslibs.timestamps._Timestamp._maybe_convert_value_to_local
+pandas._libs.tslibs.timestamps._Timestamp._can_compare
+pandas._libs.tslibs.timestamps._Timestamp.to_datetime64
+pandas._libs.tslibs.timestamps._Timestamp.to_pydatetime
+%.200s() keywords must be strings
+%s() got an unexpected keyword argument '%U'
+%s() got multiple values for keyword argument '%U'
+at least
+at most
+exactly
+%.200s() takes %.8s %zd positional argument%.1s (%zd given)
+pandas._libs.tslibs.timestamps._Timestamp._compare_outside_nanorange
+pandas._libs.tslibs.timestamps._Timestamp._set_freq
+pandas._libs.tslibs.timestamps._Timestamp._warn_on_field_deprecation
+join() result is too long for a Python string
+pandas._libs.tslibs.timestamps._Timestamp._as_reso
+pandas._libs.tslibs.timestamps._Timestamp
+pandas._libs.tslibs.timestamps._Timestamp.__repr__
+pandas._libs.tslibs.timestamps._Timestamp.__add__
+value too large to convert to NPY_DATETIMEUNIT
+pandas._libs.tslibs.timestamps._Timestamp.__sub__
+pandas._libs.tslibs.timestamps._Timestamp.__hash__
+pandas._libs.tslibs.timestamps._Timestamp.__richcmp__
+__radd__
+__rsub__
+normalize
+_as_unit
+timestamp
+to_numpy
+to_period
+pandas._libs.tslibs.timestamps._Timestamp._from_value_and_reso
+Argument '%.200s' has incorrect type (expected %.200s, got %.200s)
+pandas._libs.tslibs.timestamps._Timestamp._from_dt64
+pandas._libs.tslibs.timestamps._Timestamp.__radd__
+pandas._libs.tslibs.timestamps._Timestamp.__rsub__
+pandas._libs.tslibs.timestamps._Timestamp.day_name
+unicode
+pandas._libs.tslibs.timestamps._Timestamp.month_name
+pandas._libs.tslibs.timestamps._Timestamp.normalize
+integer division or modulo by zero
+pandas._libs.tslibs.timestamps.normalize_i8_stamp
+pandas._libs.tslibs.timestamps._Timestamp.__reduce_ex__
+pandas._libs.tslibs.timestamps._Timestamp.__setstate__
+pandas._libs.tslibs.timestamps._Timestamp.__reduce__
+pandas._libs.tslibs.timestamps._Timestamp.isoformat
+'%.200s' object is unsliceable
+pandas._libs.tslibs.timestamps._Timestamp._as_unit
+pandas._libs.tslibs.timestamps._Timestamp.timestamp
+pandas._libs.tslibs.timestamps._Timestamp.to_numpy
+pandas._libs.tslibs.timestamps._Timestamp.to_period
+is_leap_year
+quarter
+_short_repr
+pandas._libs.tslibs.timestamps._Timestamp.freq.__get__
+pandas._libs.tslibs.timestamps._Timestamp.is_month_start.__get__
+pandas._libs.tslibs.timestamps._Timestamp.is_month_end.__get__
+pandas._libs.tslibs.timestamps._Timestamp.is_quarter_start.__get__
+pandas._libs.tslibs.timestamps._Timestamp.is_quarter_end.__get__
+pandas._libs.tslibs.timestamps._Timestamp.is_year_start.__get__
+pandas._libs.tslibs.timestamps._Timestamp.is_year_end.__get__
+pandas._libs.tslibs.timestamps._Timestamp.day_of_week.__get__
+pandas._libs.tslibs.timestamps._Timestamp.day_of_year.__get__
+pandas._libs.tslibs.timestamps._Timestamp.quarter.__get__
+pandas._libs.tslibs.timestamps._Timestamp.week.__get__
+pandas._libs.tslibs.timestamps._Timestamp.days_in_month.__get__
+pandas._libs.tslibs.timestamps._Timestamp._repr_base.__get__
+pandas._libs.tslibs.timestamps._Timestamp._date_repr.__get__
+pandas._libs.tslibs.timestamps._Timestamp._time_repr.__get__
+pandas._libs.tslibs.timestamps._Timestamp._short_repr.__get__
+pandas._libs.tslibs.timestamps._Timestamp.asm8.__get__
+pandas._libs.tslibs.timestamps._Timestamp.value.__get__
+pandas._libs.tslibs.timestamps._Timestamp.nanosecond.__get__
+pandas._libs.tslibs.timestamps._Timestamp.year.__get__
+pandas._libs.tslibs.timestamps._Timestamp._reso.__get__
+pandas._libs.tslibs.timestamps.__pyx_scope_struct____new__
+pandas._libs.tslibs.timestamps.__pyx_scope_struct_1_genexpr
+View.MemoryView.array.get_memview
+pandas._libs.tslibs.timestamps.array
+View.MemoryView.array.__getitem__
+'%.200s' object is not subscriptable
+cannot fit '%.200s' into an index-sized integer
+Subscript deletion not supported by %.200s
+View.MemoryView.array.__setitem__
+View.MemoryView.array.__getattr__
+__getattr__
+View.MemoryView.array.__reduce_cython__
+View.MemoryView.array.__setstate_cython__
+View.MemoryView.array.memview.__get__
+__cinit__
+View.MemoryView.array.__cinit__
+Argument '%.200s' must not be None
+object of type 'NoneType' has no len()
+expected bytes, NoneType found
+value too large to perform division
+Unable to initialize pickling for %s
+pandas._libs.tslibs.timestamps.Enum
+View.MemoryView.Enum.__reduce_cython__
+View.MemoryView.Enum.__setstate_cython__
+'NoneType' object is not subscriptable
+View.MemoryView.__pyx_unpickle_Enum__set_state
+hasattr(): attribute name must be string
+View.MemoryView.Enum.__init__
+View.MemoryView.memoryview.get_item_pointer
+View.MemoryView.pybuffer_index
+View.MemoryView.memoryview.is_slice
+View.MemoryView.memoryview.setitem_slice_assignment
+View.MemoryView.get_slice_from_memview
+Dimension %d is not direct
+View.MemoryView.memoryview_copy_contents
+View.MemoryView._err_extents
+View.MemoryView._err_dim
+c-string too long to convert to Python
+View.MemoryView.copy_data_to_temp
+View.MemoryView._err
+Cannot transpose memoryview with indirect dimensions
+View.MemoryView.transpose_memslice
+View.MemoryView.memoryview.setitem_slice_assign_scalar
+View.MemoryView.assert_direct_dimensions
+View.MemoryView.memoryview.setitem_indexed
+View.MemoryView.memoryview.convert_item_to_object
+'NoneType' is not iterable
+View.MemoryView.memoryview.assign_item_from_object
+pandas._libs.tslibs.timestamps.memoryview
+View.MemoryView.memoryview.__repr__
+View.MemoryView.memoryview.__getitem__
+View.MemoryView._unellipsify
+too many values to unpack (expected %zd)
+need more than %zd value%.1s to unpack
+'NoneType' object is not iterable
+memviewsliceobj
+View.MemoryView.memview_slice
+Index out of bounds (axis %d)
+Step may not be zero (axis %d)
+All dimensions preceding dimension %d must be indexed and not sliced
+View.MemoryView.slice_memviewslice
+local variable '%s' referenced before assignment
+View.MemoryView.memoryview_fromslice
+View.MemoryView.memoryview.__setitem__
+View.MemoryView.memoryview.__str__
+is_c_contig
+is_f_contig
+copy_fortran
+View.MemoryView.memoryview.is_c_contig
+View.MemoryView.memoryview.is_f_contig
+View.MemoryView.memoryview.copy
+Cannot copy memoryview slice with indirect dimensions (axis %d)
+View.MemoryView.array_cwrapper
+View.MemoryView.memoryview_copy_from_slice
+View.MemoryView.memoryview.copy_fortran
+View.MemoryView.memoryview.__reduce_cython__
+View.MemoryView.memoryview.__setstate_cython__
+strides
+suboffsets
+nbytes
+View.MemoryView.memoryview.T.__get__
+View.MemoryView.memoryview_copy
+View.MemoryView.memoryview.shape.__get__
+View.MemoryView.memoryview.strides.__get__
+View.MemoryView.memoryview.suboffsets.__get__
+View.MemoryView.memoryview.ndim.__get__
+View.MemoryView.memoryview.itemsize.__get__
+View.MemoryView.memoryview.nbytes.__get__
+View.MemoryView.memoryview.size.__get__
+View.MemoryView.memoryview.__cinit__
+View.MemoryView._memoryviewslice.convert_item_to_object
+View.MemoryView._memoryviewslice.assign_item_from_object
+pandas._libs.tslibs.timestamps._memoryviewslice
+Internal class for passing memoryview slices to Python
+View.MemoryView._memoryviewslice.__reduce_cython__
+View.MemoryView._memoryviewslice.__setstate_cython__
+datetime
+timedelta
+flatiter
+broadcast
+ndarray
+pandas._libs.tslibs.offsets
+BaseOffset
+pandas._libs.tslibs.conversion
+_TSObject
+pandas._libs.tslibs.dtypes
+PeriodDtypeBase
+pandas._libs.tslibs.nattype
+_Timedelta
+pandas._libs.tslibs.tzconversion
+Localizer
+invalid vtable found for imported type
+pandas._libs.tslibs.ccalendar
+c_MONTH_NUMBERS
+PyObject *
+month_offset
+__pyx_t_5numpy_int32_t *
+attrname_to_abbrevs
+NPY_NAT
+__pyx_t_5numpy_int64_t
+c_nat_strings
+struct __pyx_obj_6pandas_5_libs_6tslibs_7nattype__NaT *
+pandas._libs.tslibs.timezones
+utc_pytz
+PyDateTime_TZInfo *
+%.200s does not export expected C variable %.200s
+C variable %.200s.%.200s has wrong signature (expected %.500s, got %.500s)
+cmp_scalar
+int (__pyx_t_5numpy_int64_t, __pyx_t_5numpy_int64_t, int)
+pydatetime_to_dtstruct
+void (PyDateTime_DateTime *, npy_datetimestruct *)
+get_datetime64_value
+npy_datetime (PyObject *)
+get_datetime64_unit
+NPY_DATETIMEUNIT (PyObject *)
+get_unit_from_dtype
+NPY_DATETIMEUNIT (PyArray_Descr *)
+get_conversion_factor
+__pyx_t_5numpy_int64_t (NPY_DATETIMEUNIT, NPY_DATETIMEUNIT)
+cmp_dtstructs
+int (npy_datetimestruct *, npy_datetimestruct *, int)
+convert_reso
+__pyx_t_5numpy_int64_t (__pyx_t_5numpy_int64_t, NPY_DATETIMEUNIT, NPY_DATETIMEUNIT, int)
+to_offset
+PyObject *(PyObject *, int __pyx_skip_dispatch)
+is_offset_object
+int (PyObject *)
+int (int, int, int)
+is_leapyear
+int (__pyx_t_5numpy_int64_t)
+get_days_in_month
+__pyx_t_5numpy_int32_t (int, Py_ssize_t, int __pyx_skip_dispatch)
+get_week_of_year
+__pyx_t_5numpy_int32_t (int, int, int, int __pyx_skip_dispatch)
+get_day_of_year
+convert_to_tsobject
+struct __pyx_obj_6pandas_5_libs_6tslibs_10conversion__TSObject *(PyObject *, PyDateTime_TZInfo *, PyObject *, int, int, struct __pyx_opt_args_6pandas_5_libs_6tslibs_10conversion_convert_to_tsobject *__pyx_optional_args)
+convert_datetime_to_tsobject
+struct __pyx_obj_6pandas_5_libs_6tslibs_10conversion__TSObject *(PyDateTime_DateTime *, PyDateTime_TZInfo *, struct __pyx_opt_args_6pandas_5_libs_6tslibs_10conversion_convert_datetime_to_tsobject *__pyx_optional_args)
+maybe_localize_tso
+PyObject *(struct __pyx_obj_6pandas_5_libs_6tslibs_10conversion__TSObject *, PyDateTime_TZInfo *, NPY_DATETIMEUNIT)
+npy_unit_to_abbrev
+PyObject *(NPY_DATETIMEUNIT, int __pyx_skip_dispatch)
+periods_per_day
+__pyx_t_5numpy_int64_t (int __pyx_skip_dispatch, struct __pyx_opt_args_6pandas_5_libs_6tslibs_6dtypes_periods_per_day *__pyx_optional_args)
+periods_per_second
+__pyx_t_5numpy_int64_t (NPY_DATETIMEUNIT, int __pyx_skip_dispatch)
+delta_to_nanoseconds
+__pyx_t_5numpy_int64_t (PyObject *, int __pyx_skip_dispatch, struct __pyx_opt_args_6pandas_5_libs_6tslibs_10timedeltas_delta_to_nanoseconds *__pyx_optional_args)
+is_any_td_scalar
+ensure_td64ns
+PyObject *(PyObject *)
+is_utc
+int (PyDateTime_TZInfo *, int __pyx_skip_dispatch)
+treat_tz_as_pytz
+int (PyDateTime_TZInfo *)
+tz_compare
+int (PyDateTime_TZInfo *, PyDateTime_TZInfo *, int __pyx_skip_dispatch)
+get_timezone
+PyObject *(PyDateTime_TZInfo *, int __pyx_skip_dispatch)
+maybe_get_tz
+PyDateTime_TZInfo *(PyObject *, int __pyx_skip_dispatch)
+tz_convert_from_utc_single
+__pyx_t_5numpy_int64_t (__pyx_t_5numpy_int64_t, PyDateTime_TZInfo *, int __pyx_skip_dispatch, struct __pyx_opt_args_6pandas_5_libs_6tslibs_12tzconversion_tz_convert_from_utc_single *__pyx_optional_args)
+tz_localize_to_utc_single
+__pyx_t_5numpy_int64_t (__pyx_t_5numpy_int64_t, PyDateTime_TZInfo *, struct __pyx_opt_args_6pandas_5_libs_6tslibs_12tzconversion_tz_localize_to_utc_single *__pyx_optional_args)
+%.200s does not export expected C function %.200s
+C function %.200s.%.200s has wrong signature (expected %.500s, got %.500s)
+collections.abc
+Cython module failed to register with collections.abc module
+backports_abc
+if _cython_generator_type is not None:
+    try: Generator = _module.Generator
+    except AttributeError: pass
+    else: Generator.register(_cython_generator_type)
+if _cython_coroutine_type is not None:
+    try: Coroutine = _module.Coroutine
+    except AttributeError: pass
+    else: Coroutine.register(_cython_coroutine_type)
+_cython_coroutine_type
+_cython_generator_type
+_module
+Cython module failed to patch module with custom type
+numpy.import_array
+numpy.core._multiarray_umath
+_ARRAY_API
+_ARRAY_API not found
+_ARRAY_API is not PyCapsule object
+_ARRAY_API is NULL pointer
+module compiled against ABI version 0x%x but this version of numpy is 0x%x
+module compiled against API version 0x%x but this version of numpy is 0x%x
+FATAL: module compiled as unknown endian
+FATAL: module compiled as little endian, but detected different endianness at runtime
+datetime.datetime_CAPI
+cannot import name %S
+NULL result without error in PyObject_Call
+pandas._libs.tslibs.timestamps._unpickle_timestamp
+pandas._libs.tslibs.timestamps.integer_op_not_supported
+pandas._libs.tslibs.timestamps.MinMaxReso.__init__
+pandas._libs.tslibs.timestamps.MinMaxReso.__get__
+pandas._libs.tslibs.timestamps.MinMaxReso.__set__
+name '%U' is not defined
+metaclass conflict: the metaclass of a derived class must be a (non-strict) subclass of the metaclasses of all its bases
+pandas._libs.tslibs.timestamps.Timestamp.fromordinal
+pandas._libs.tslibs.timestamps.Timestamp.now
+pandas._libs.tslibs.timestamps.Timestamp.today
+pandas._libs.tslibs.timestamps.Timestamp.utcnow
+pandas._libs.tslibs.timestamps.Timestamp.utcfromtimestamp
+pandas._libs.tslibs.timestamps.Timestamp.fromtimestamp
+pandas._libs.tslibs.timestamps.Timestamp.strftime
+pandas._libs.tslibs.timestamps.Timestamp.strptime
+pandas._libs.tslibs.timestamps.Timestamp.combine
+pandas._libs.tslibs.timestamps.Timestamp.__new__
+pandas._libs.tslibs.timestamps.Timestamp.__new__.genexpr
+free variable '%s' referenced before assignment in enclosing scope
+value too large to convert to npy_int32
+pandas._libs.tslibs.timestamps.__defaults__
+pandas._libs.tslibs.timestamps.Timestamp._round
+pandas._libs.tslibs.timestamps.Timestamp.round
+pandas._libs.tslibs.timestamps.Timestamp.floor
+pandas._libs.tslibs.timestamps.Timestamp.ceil
+pandas._libs.tslibs.timestamps.Timestamp.tz
+pandas._libs.tslibs.timestamps.Timestamp._freqstr
+pandas._libs.tslibs.timestamps.Timestamp.freqstr
+pandas._libs.tslibs.timestamps.Timestamp.tz_localize
+pandas._libs.tslibs.timestamps.Timestamp.tz_convert
+pandas._libs.tslibs.timestamps.Timestamp.replace
+pandas._libs.tslibs.timestamps.Timestamp.replace.validate
+pandas._libs.tslibs.timestamps.Timestamp.to_julian_date
+pandas._libs.tslibs.timestamps.Timestamp.isoweekday
+pandas._libs.tslibs.timestamps.Timestamp.weekday
+PyObject_GetBuffer: view==NULL argument is obsolete
+View.MemoryView.array.__getbuffer__
+View.MemoryView.memoryview.__getbuffer__
+View.MemoryView.__pyx_unpickle_Enum
+%s (%s:%d)
+tzinfo
+utcoffset
+minute
+second
+microsecond
+total_seconds
+NumPy datetime metadata with corrupt unit value
+NumPy datetime metadata is corrupted with invalid base unit
+NumPy timedelta metadata is corrupted with invalid base unit
+        Return the day name of the Timestamp with specified locale.
+        Parameters
+        ----------
+        locale : str, default None (English locale)
+            Locale determining the language in which to return the day name.
+        Returns
+        -------
+        str
+        Examples
+        --------
+        >>> ts = pd.Timestamp('2020-03-14T15:32:52.192548651')
+        >>> ts.day_name()
+        'Saturday'
+        Analogous for ``pd.NaT``:
+        >>> pd.NaT.day_name()
+        nan
+        
+        Return the month name of the Timestamp with specified locale.
+        Parameters
+        ----------
+        locale : str, default None (English locale)
+            Locale determining the language in which to return the month name.
+        Returns
+        -------
+        str
+        Examples
+        --------
+        >>> ts = pd.Timestamp('2020-03-14T15:32:52.192548651')
+        >>> ts.month_name()
+        'March'
+        Analogous for ``pd.NaT``:
+        >>> pd.NaT.month_name()
+        nan
+        
+        Normalize Timestamp to midnight, preserving tz information.
+        Examples
+        --------
+        >>> ts = pd.Timestamp(2020, 3, 14, 15, 30)
+        >>> ts.normalize()
+        Timestamp('2020-03-14 00:00:00')
+        
+        Return the time formatted according to ISO 8610.
+        The full format looks like 'YYYY-MM-DD HH:MM:SS.mmmmmmnnn'.
+        By default, the fractional part is omitted if self.microsecond == 0
+        and self.nanosecond == 0.
+        If self.tzinfo is not None, the UTC offset is also attached, giving
+        giving a full format of 'YYYY-MM-DD HH:MM:SS.mmmmmmnnn+HH:MM'.
+        Parameters
+        ----------
+        sep : str, default 'T'
+            String used as the separator between the date and time.
+        timespec : str, default 'auto'
+            Specifies the number of additional terms of the time to include.
+            The valid values are 'auto', 'hours', 'minutes', 'seconds',
+            'milliseconds', 'microseconds', and 'nanoseconds'.
+        Returns
+        -------
+        str
+        Examples
+        --------
+        >>> ts = pd.Timestamp('2020-03-14T15:32:52.192548651')
+        >>> ts.isoformat()
+        '2020-03-14T15:32:52.192548651'
+        >>> ts.isoformat(timespec='microseconds')
+        '2020-03-14T15:32:52.192548'
+        
+        Return POSIX timestamp as float.
+        Examples
+        --------
+        >>> ts = pd.Timestamp('2020-03-14T15:32:52.192548')
+        >>> ts.timestamp()
+        1584199972.192548
+        
+        Convert a Timestamp object to a native Python datetime object.
+        If warn=True, issue a warning if nanoseconds is nonzero.
+        Examples
+        --------
+        >>> ts = pd.Timestamp('2020-03-14T15:32:52.192548')
+        >>> ts.to_pydatetime()
+        datetime.datetime(2020, 3, 14, 15, 32, 52, 192548)
+        Analogous for ``pd.NaT``:
+        >>> pd.NaT.to_pydatetime()
+        NaT
+        
+        Return a numpy.datetime64 object with 'ns' precision.
+        
+        Convert the Timestamp to a NumPy datetime64.
+        .. versionadded:: 0.25.0
+        This is an alias method for `Timestamp.to_datetime64()`. The dtype and
+        copy parameters are available here only for compatibility. Their values
+        will not affect the return value.
+        Returns
+        -------
+        numpy.datetime64
+        See Also
+        --------
+        DatetimeIndex.to_numpy : Similar method for DatetimeIndex.
+        Examples
+        --------
+        >>> ts = pd.Timestamp('2020-03-14T15:32:52.192548651')
+        >>> ts.to_numpy()
+        numpy.datetime64('2020-03-14T15:32:52.192548651')
+        Analogous for ``pd.NaT``:
+        >>> pd.NaT.to_numpy()
+        numpy.datetime64('NaT')
+        
+        Return an period of which this timestamp is an observation.
+        Examples
+        --------
+        >>> ts = pd.Timestamp('2020-03-14T15:32:52.192548651')
+        >>> # Year end frequency
+        >>> ts.to_period(freq='Y')
+        Period('2020', 'A-DEC')
+        >>> # Month end frequency
+        >>> ts.to_period(freq='M')
+        Period('2020-03', 'M')
+        >>> # Weekly frequency
+        >>> ts.to_period(freq='W')
+        Period('2020-03-09/2020-03-15', 'W-SUN')
+        >>> # Quarter end frequency
+        >>> ts.to_period(freq='Q')
+        Period('2020Q1', 'Q-DEC')
+        
+        Construct a timestamp from a a proleptic Gregorian ordinal.
+        Parameters
+        ----------
+        ordinal : int
+            Date corresponding to a proleptic Gregorian ordinal.
+        freq : str, DateOffset
+            Offset to apply to the Timestamp.
+        tz : str, pytz.timezone, dateutil.tz.tzfile or None
+            Time zone for the Timestamp.
+        Notes
+        -----
+        By definition there cannot be any tz info on the ordinal itself.
+        Examples
+        --------
+        >>> pd.Timestamp.fromordinal(737425)
+        Timestamp('2020-01-01 00:00:00')
+        
+        Return new Timestamp object representing current time local to tz.
+        Parameters
+        ----------
+        tz : str or timezone object, default None
+            Timezone to localize to.
+        Examples
+        --------
+        >>> pd.Timestamp.now()  # doctest: +SKIP
+        Timestamp('2020-11-16 22:06:16.378782')
+        Analogous for ``pd.NaT``:
+        >>> pd.NaT.now()
+        NaT
+        
+        Return the current time in the local timezone.
+        This differs from datetime.today() in that it can be localized to a
+        passed timezone.
+        Parameters
+        ----------
+        tz : str or timezone object, default None
+            Timezone to localize to.
+        Examples
+        --------
+        >>> pd.Timestamp.today()    # doctest: +SKIP
+        Timestamp('2020-11-16 22:37:39.969883')
+        Analogous for ``pd.NaT``:
+        >>> pd.NaT.today()
+        NaT
+        
+        Timestamp.utcnow()
+        Return a new Timestamp representing UTC day and time.
+        Examples
+        --------
+        >>> pd.Timestamp.utcnow()   # doctest: +SKIP
+        Timestamp('2020-11-16 22:50:18.092888+0000', tz='UTC')
+        
+        Timestamp.utcfromtimestamp(ts)
+        Construct a naive UTC datetime from a POSIX timestamp.
+        Examples
+        --------
+        >>> pd.Timestamp.utcfromtimestamp(1584199972)
+        Timestamp('2020-03-14 15:32:52')
+        
+        Timestamp.fromtimestamp(ts)
+        Transform timestamp[, tz] to tz's local time from POSIX timestamp.
+        Examples
+        --------
+        >>> pd.Timestamp.fromtimestamp(1584199972)
+        Timestamp('2020-03-14 15:32:52')
+        Note that the output may change depending on your local time.
+        
+        Return a formatted string of the Timestamp.
+        Parameters
+        ----------
+        format : str
+            Format string to convert Timestamp to string.
+            See strftime documentation for more information on the format string:
+            https://docs.python.org/3/library/datetime.html#strftime-and-strptime-behavior.
+        Examples
+        --------
+        >>> ts = pd.Timestamp('2020-03-14T15:32:52.192548651')
+        >>> ts.strftime('%Y-%m-%d %X')
+        '2020-03-14 15:32:52'
+        
+        Timestamp.strptime(string, format)
+        Function is not implemented. Use pd.to_datetime().
+        
+        Timestamp.combine(date, time)
+        Combine date, time into datetime with same date and time fields.
+        Examples
+        --------
+        >>> from datetime import date, time
+        >>> pd.Timestamp.combine(date(2020, 3, 14), time(15, 30, 15))
+        Timestamp('2020-03-14 15:30:15')
+        
+        Round the Timestamp to the specified resolution.
+        Parameters
+        ----------
+        freq : str
+            Frequency string indicating the rounding resolution.
+        ambiguous : bool or {'raise', 'NaT'}, default 'raise'
+            The behavior is as follows:
+            * bool contains flags to determine if time is dst or not (note
+              that this flag is only applicable for ambiguous fall dst dates).
+            * 'NaT' will return NaT for an ambiguous time.
+            * 'raise' will raise an AmbiguousTimeError for an ambiguous time.
+        nonexistent : {'raise', 'shift_forward', 'shift_backward, 'NaT', timedelta}, default 'raise'
+            A nonexistent time does not exist in a particular timezone
+            where clocks moved forward due to DST.
+            * 'shift_forward' will shift the nonexistent time forward to the
+              closest existing time.
+            * 'shift_backward' will shift the nonexistent time backward to the
+              closest existing time.
+            * 'NaT' will return NaT where there are nonexistent times.
+            * timedelta objects will shift nonexistent times by the timedelta.
+            * 'raise' will raise an NonExistentTimeError if there are
+              nonexistent times.
+        Returns
+        -------
+        a new Timestamp rounded to the given resolution of `freq`
+        Raises
+        ------
+        ValueError if the freq cannot be converted
+        Notes
+        -----
+        If the Timestamp has a timezone, rounding will take place relative to the
+        local ("wall") time and re-localized to the same timezone. When rounding
+        near daylight savings time, use ``nonexistent`` and ``ambiguous`` to
+        control the re-localization behavior.
+        Examples
+        --------
+        Create a timestamp object:
+        >>> ts = pd.Timestamp('2020-03-14T15:32:52.192548651')
+        A timestamp can be rounded using multiple frequency units:
+        >>> ts.round(freq='H') # hour
+        Timestamp('2020-03-14 16:00:00')
+        >>> ts.round(freq='T') # minute
+        Timestamp('2020-03-14 15:33:00')
+        >>> ts.round(freq='S') # seconds
+        Timestamp('2020-03-14 15:32:52')
+        >>> ts.round(freq='L') # milliseconds
+        Timestamp('2020-03-14 15:32:52.193000')
+        ``freq`` can also be a multiple of a single unit, like '5T' (i.e.  5 minutes):
+        >>> ts.round(freq='5T')
+        Timestamp('2020-03-14 15:35:00')
+        or a combination of multiple units, like '1H30T' (i.e. 1 hour and 30 minutes):
+        >>> ts.round(freq='1H30T')
+        Timestamp('2020-03-14 15:00:00')
+        Analogous for ``pd.NaT``:
+        >>> pd.NaT.round()
+        NaT
+        When rounding near a daylight savings time transition, use ``ambiguous`` or
+        ``nonexistent`` to control how the timestamp should be re-localized.
+        >>> ts_tz = pd.Timestamp("2021-10-31 01:30:00").tz_localize("Europe/Amsterdam")
+        >>> ts_tz.round("H", ambiguous=False)
+        Timestamp('2021-10-31 02:00:00+0100', tz='Europe/Amsterdam')
+        >>> ts_tz.round("H", ambiguous=True)
+        Timestamp('2021-10-31 02:00:00+0200', tz='Europe/Amsterdam')
+        
+        Return a new Timestamp floored to this resolution.
+        Parameters
+        ----------
+        freq : str
+            Frequency string indicating the flooring resolution.
+        ambiguous : bool or {'raise', 'NaT'}, default 'raise'
+            The behavior is as follows:
+            * bool contains flags to determine if time is dst or not (note
+              that this flag is only applicable for ambiguous fall dst dates).
+            * 'NaT' will return NaT for an ambiguous time.
+            * 'raise' will raise an AmbiguousTimeError for an ambiguous time.
+        nonexistent : {'raise', 'shift_forward', 'shift_backward, 'NaT', timedelta}, default 'raise'
+            A nonexistent time does not exist in a particular timezone
+            where clocks moved forward due to DST.
+            * 'shift_forward' will shift the nonexistent time forward to the
+              closest existing time.
+            * 'shift_backward' will shift the nonexistent time backward to the
+              closest existing time.
+            * 'NaT' will return NaT where there are nonexistent times.
+            * timedelta objects will shift nonexistent times by the timedelta.
+            * 'raise' will raise an NonExistentTimeError if there are
+              nonexistent times.
+        Raises
+        ------
+        ValueError if the freq cannot be converted.
+        Notes
+        -----
+        If the Timestamp has a timezone, flooring will take place relative to the
+        local ("wall") time and re-localized to the same timezone. When flooring
+        near daylight savings time, use ``nonexistent`` and ``ambiguous`` to
+        control the re-localization behavior.
+        Examples
+        --------
+        Create a timestamp object:
+        >>> ts = pd.Timestamp('2020-03-14T15:32:52.192548651')
+        A timestamp can be floored using multiple frequency units:
+        >>> ts.floor(freq='H') # hour
+        Timestamp('2020-03-14 15:00:00')
+        >>> ts.floor(freq='T') # minute
+        Timestamp('2020-03-14 15:32:00')
+        >>> ts.floor(freq='S') # seconds
+        Timestamp('2020-03-14 15:32:52')
+        >>> ts.floor(freq='N') # nanoseconds
+        Timestamp('2020-03-14 15:32:52.192548651')
+        ``freq`` can also be a multiple of a single unit, like '5T' (i.e.  5 minutes):
+        >>> ts.floor(freq='5T')
+        Timestamp('2020-03-14 15:30:00')
+        or a combination of multiple units, like '1H30T' (i.e. 1 hour and 30 minutes):
+        >>> ts.floor(freq='1H30T')
+        Timestamp('2020-03-14 15:00:00')
+        Analogous for ``pd.NaT``:
+        >>> pd.NaT.floor()
+        NaT
+        When rounding near a daylight savings time transition, use ``ambiguous`` or
+        ``nonexistent`` to control how the timestamp should be re-localized.
+        >>> ts_tz = pd.Timestamp("2021-10-31 03:30:00").tz_localize("Europe/Amsterdam")
+        >>> ts_tz.floor("2H", ambiguous=False)
+        Timestamp('2021-10-31 02:00:00+0100', tz='Europe/Amsterdam')
+        >>> ts_tz.floor("2H", ambiguous=True)
+        Timestamp('2021-10-31 02:00:00+0200', tz='Europe/Amsterdam')
+        
+        Return a new Timestamp ceiled to this resolution.
+        Parameters
+        ----------
+        freq : str
+            Frequency string indicating the ceiling resolution.
+        ambiguous : bool or {'raise', 'NaT'}, default 'raise'
+            The behavior is as follows:
+            * bool contains flags to determine if time is dst or not (note
+              that this flag is only applicable for ambiguous fall dst dates).
+            * 'NaT' will return NaT for an ambiguous time.
+            * 'raise' will raise an AmbiguousTimeError for an ambiguous time.
+        nonexistent : {'raise', 'shift_forward', 'shift_backward, 'NaT', timedelta}, default 'raise'
+            A nonexistent time does not exist in a particular timezone
+            where clocks moved forward due to DST.
+            * 'shift_forward' will shift the nonexistent time forward to the
+              closest existing time.
+            * 'shift_backward' will shift the nonexistent time backward to the
+              closest existing time.
+            * 'NaT' will return NaT where there are nonexistent times.
+            * timedelta objects will shift nonexistent times by the timedelta.
+            * 'raise' will raise an NonExistentTimeError if there are
+              nonexistent times.
+        Raises
+        ------
+        ValueError if the freq cannot be converted.
+        Notes
+        -----
+        If the Timestamp has a timezone, ceiling will take place relative to the
+        local ("wall") time and re-localized to the same timezone. When ceiling
+        near daylight savings time, use ``nonexistent`` and ``ambiguous`` to
+        control the re-localization behavior.
+        Examples
+        --------
+        Create a timestamp object:
+        >>> ts = pd.Timestamp('2020-03-14T15:32:52.192548651')
+        A timestamp can be ceiled using multiple frequency units:
+        >>> ts.ceil(freq='H') # hour
+        Timestamp('2020-03-14 16:00:00')
+        >>> ts.ceil(freq='T') # minute
+        Timestamp('2020-03-14 15:33:00')
+        >>> ts.ceil(freq='S') # seconds
+        Timestamp('2020-03-14 15:32:53')
+        >>> ts.ceil(freq='U') # microseconds
+        Timestamp('2020-03-14 15:32:52.192549')
+        ``freq`` can also be a multiple of a single unit, like '5T' (i.e.  5 minutes):
+        >>> ts.ceil(freq='5T')
+        Timestamp('2020-03-14 15:35:00')
+        or a combination of multiple units, like '1H30T' (i.e. 1 hour and 30 minutes):
+        >>> ts.ceil(freq='1H30T')
+        Timestamp('2020-03-14 16:30:00')
+        Analogous for ``pd.NaT``:
+        >>> pd.NaT.ceil()
+        NaT
+        When rounding near a daylight savings time transition, use ``ambiguous`` or
+        ``nonexistent`` to control how the timestamp should be re-localized.
+        >>> ts_tz = pd.Timestamp("2021-10-31 01:30:00").tz_localize("Europe/Amsterdam")
+        >>> ts_tz.ceil("H", ambiguous=False)
+        Timestamp('2021-10-31 02:00:00+0100', tz='Europe/Amsterdam')
+        >>> ts_tz.ceil("H", ambiguous=True)
+        Timestamp('2021-10-31 02:00:00+0200', tz='Europe/Amsterdam')
+        
+        Alias for tzinfo.
+        Examples
+        --------
+        >>> ts = pd.Timestamp(1584226800, unit='s', tz='Europe/Stockholm')
+        >>> ts.tz
+        <DstTzInfo 'Europe/Stockholm' CET+1:00:00 STD>
+        
+        Return the total number of days in the month.
+        
+        Localize the Timestamp to a timezone.
+        Convert naive Timestamp to local time zone or remove
+        timezone from timezone-aware Timestamp.
+        Parameters
+        ----------
+        tz : str, pytz.timezone, dateutil.tz.tzfile or None
+            Time zone for time which Timestamp will be converted to.
+            None will remove timezone holding local time.
+        ambiguous : bool, 'NaT', default 'raise'
+            When clocks moved backward due to DST, ambiguous times may arise.
+            For example in Central European Time (UTC+01), when going from
+            03:00 DST to 02:00 non-DST, 02:30:00 local time occurs both at
+            00:30:00 UTC and at 01:30:00 UTC. In such a situation, the
+            `ambiguous` parameter dictates how ambiguous times should be
+            handled.
+            The behavior is as follows:
+            * bool contains flags to determine if time is dst or not (note
+              that this flag is only applicable for ambiguous fall dst dates).
+            * 'NaT' will return NaT for an ambiguous time.
+            * 'raise' will raise an AmbiguousTimeError for an ambiguous time.
+        nonexistent : 'shift_forward', 'shift_backward, 'NaT', timedelta, default 'raise'
+            A nonexistent time does not exist in a particular timezone
+            where clocks moved forward due to DST.
+            The behavior is as follows:
+            * 'shift_forward' will shift the nonexistent time forward to the
+              closest existing time.
+            * 'shift_backward' will shift the nonexistent time backward to the
+              closest existing time.
+            * 'NaT' will return NaT where there are nonexistent times.
+            * timedelta objects will shift nonexistent times by the timedelta.
+            * 'raise' will raise an NonExistentTimeError if there are
+              nonexistent times.
+        Returns
+        -------
+        localized : Timestamp
+        Raises
+        ------
+        TypeError
+            If the Timestamp is tz-aware and tz is not None.
+        Examples
+        --------
+        Create a naive timestamp object:
+        >>> ts = pd.Timestamp('2020-03-14T15:32:52.192548651')
+        >>> ts
+        Timestamp('2020-03-14 15:32:52.192548651')
+        Add 'Europe/Stockholm' as timezone:
+        >>> ts.tz_localize(tz='Europe/Stockholm')
+        Timestamp('2020-03-14 15:32:52.192548651+0100', tz='Europe/Stockholm')
+        Analogous for ``pd.NaT``:
+        >>> pd.NaT.tz_localize()
+        NaT
+        
+        Convert timezone-aware Timestamp to another time zone.
+        Parameters
+        ----------
+        tz : str, pytz.timezone, dateutil.tz.tzfile or None
+            Time zone for time which Timestamp will be converted to.
+            None will remove timezone holding UTC time.
+        Returns
+        -------
+        converted : Timestamp
+        Raises
+        ------
+        TypeError
+            If Timestamp is tz-naive.
+        Examples
+        --------
+        Create a timestamp object with UTC timezone:
+        >>> ts = pd.Timestamp('2020-03-14T15:32:52.192548651', tz='UTC')
+        >>> ts
+        Timestamp('2020-03-14 15:32:52.192548651+0000', tz='UTC')
+        Change to Tokyo timezone:
+        >>> ts.tz_convert(tz='Asia/Tokyo')
+        Timestamp('2020-03-15 00:32:52.192548651+0900', tz='Asia/Tokyo')
+        Can also use ``astimezone``:
+        >>> ts.astimezone(tz='Asia/Tokyo')
+        Timestamp('2020-03-15 00:32:52.192548651+0900', tz='Asia/Tokyo')
+        Analogous for ``pd.NaT``:
+        >>> pd.NaT.tz_convert(tz='Asia/Tokyo')
+        NaT
+        
+        Implements datetime.replace, handles nanoseconds.
+        Parameters
+        ----------
+        year : int, optional
+        month : int, optional
+        day : int, optional
+        hour : int, optional
+        minute : int, optional
+        second : int, optional
+        microsecond : int, optional
+        nanosecond : int, optional
+        tzinfo : tz-convertible, optional
+        fold : int, optional
+        Returns
+        -------
+        Timestamp with fields replaced
+        Examples
+        --------
+        Create a timestamp object:
+        >>> ts = pd.Timestamp('2020-03-14T15:32:52.192548651', tz='UTC')
+        >>> ts
+        Timestamp('2020-03-14 15:32:52.192548651+0000', tz='UTC')
+        Replace year and the hour:
+        >>> ts.replace(year=1999, hour=10)
+        Timestamp('1999-03-14 10:32:52.192548651+0000', tz='UTC')
+        Replace timezone (not a conversion):
+        >>> import pytz
+        >>> ts.replace(tzinfo=pytz.timezone('US/Pacific'))
+        Timestamp('2020-03-14 15:32:52.192548651-0700', tz='US/Pacific')
+        Analogous for ``pd.NaT``:
+        >>> pd.NaT.replace(tzinfo=pytz.timezone('US/Pacific'))
+        NaT
+        
+ validate integers 
+        Convert TimeStamp to a Julian Date.
+        0 Julian date is noon January 1, 4713 BC.
+        Examples
+        --------
+        >>> ts = pd.Timestamp('2020-03-14T15:32:52')
+        >>> ts.to_julian_date()
+        2458923.147824074
+        
+        Return the day of the week represented by the date.
+        Monday == 1 ... Sunday == 7.
+        
+        Return the day of the week represented by the date.
+        Monday == 0 ... Sunday == 6.
+        
+ARCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCR0
+RFpHSBSBSBSBSBRCSBSBRCRCRCRCRCRCSBSBSBSGRASASAp p p
+RITATARAppp`p
+RBRBRBRBRBRASASASBRBRBRASBRASASASASAp RCRAp
+RCRCRCRCRAp
+RCRCRCRCR0
+p0TARBRBRFRHUARBRFp
+p0TARBRBRBRBRBRFRCRCRCRCRCRCRCRCRHSARBRFRHTARASAS0
+RARBRBRBRBRBRASASASASASASASASASBRBRASASASASBRBRASASASASASASASBRATA[Dp
+p p p0RDSBp
+p RBp8SCp
+p pXRDp8p
+>@_PyBaseObject_Type
+@_PyBool_Type
+@_PyBytes_Type
+@_PyCFunction_Type
+@_PyCapsule_Type
+@_PyCoro_Type
+@_PyDict_Type
+@_PyExc_AssertionError
+@_PyExc_AttributeError
+@_PyExc_BufferError
+@_PyExc_DeprecationWarning
+@_PyExc_Exception
+@_PyExc_GeneratorExit
+@_PyExc_ImportError
+@_PyExc_IndexError
+@_PyExc_NameError
+@_PyExc_NotImplementedError
+@_PyExc_OverflowError
+@_PyExc_RuntimeError
+@_PyExc_RuntimeWarning
+@_PyExc_StopIteration
+@_PyExc_SystemError
+@_PyExc_TypeError
+@_PyExc_UnboundLocalError
+@_PyExc_ValueError
+@_PyExc_ZeroDivisionError
+@_PyFloat_Type
+@_PyFrame_Type
+@_PyFunction_Type
+@_PyGen_Type
+@_PyList_Type
+@_PyLong_Type
+@_PyMethodDescr_Type
+@_PyMethod_Type
+@_PyObject_GenericGetAttr
+@_PyObject_SelfIter
+@_PySlice_Type
+@_PyTraceBack_Type
+@_PyTuple_Type
+@_PyType_Type
+@_PyUnicode_Type
+@_Py_OptimizeFlag
+@__Py_CheckRecursionLimit
+@__Py_FalseStruct
+@__Py_NoneStruct
+@__Py_TrueStruct
+@__Py_tracemalloc_config
+@___stack_chk_guard
+@dyld_stub_binder
+>@_PyArg_UnpackTuple
+>@_PyBuffer_Release
+>@_PyBytes_FromString
+>@_PyBytes_FromStringAndSize
+>@_PyCFunction_NewEx
+>@_PyCapsule_GetName
+>@_PyCapsule_GetPointer
+>@_PyCapsule_Import
+>@_PyCapsule_IsValid
+>@_PyCapsule_New
+>@_PyClassMethod_New
+>@_PyCode_New
+>@_PyCode_NewEmpty
+>@_PyDescr_NewClassMethod
+>@_PyDict_Copy
+>@_PyDict_DelItem
+>@_PyDict_GetItemString
+>@_PyDict_GetItemWithError
+>@_PyDict_New
+>@_PyDict_Next
+>@_PyDict_SetItem
+>@_PyDict_SetItemString
+>@_PyDict_Size
+>@_PyErr_Clear
+>@_PyErr_ExceptionMatches
+>@_PyErr_Fetch
+>@_PyErr_Format
+>@_PyErr_GivenExceptionMatches
+>@_PyErr_NoMemory
+>@_PyErr_NormalizeException
+>@_PyErr_Occurred
+>@_PyErr_PrintEx
+>@_PyErr_Restore
+>@_PyErr_SetNone
+>@_PyErr_SetObject
+>@_PyErr_SetString
+>@_PyErr_WarnEx
+>@_PyErr_WarnFormat
+>@_PyErr_WriteUnraisable
+>@_PyEval_EvalCodeEx
+>@_PyEval_EvalFrameEx
+>@_PyException_SetCause
+>@_PyException_SetTraceback
+>@_PyFloat_FromDouble
+>@_PyFrame_New
+>@_PyGILState_Ensure
+>@_PyGILState_Release
+>@_PyImport_AddModule
+>@_PyImport_GetModuleDict
+>@_PyImport_ImportModule
+>@_PyImport_ImportModuleLevelObject
+>@_PyInterpreterState_GetID
+>@_PyList_Append
+>@_PyList_AsTuple
+>@_PyList_New
+>@_PyLong_AsDouble
+>@_PyLong_AsLong
+>@_PyLong_AsSsize_t
+>@_PyLong_FromLong
+>@_PyLong_FromSsize_t
+>@_PyMem_Free
+>@_PyMem_Malloc
+>@_PyMem_Realloc
+>@_PyMethod_New
+>@_PyModuleDef_Init
+>@_PyModule_AddObject
+>@_PyModule_GetDict
+>@_PyModule_GetName
+>@_PyModule_NewObject
+>@_PyNumber_Add
+>@_PyNumber_FloorDivide
+>@_PyNumber_InPlaceAdd
+>@_PyNumber_InPlaceMultiply
+>@_PyNumber_InPlaceSubtract
+>@_PyNumber_Index
+>@_PyNumber_Long
+>@_PyNumber_Multiply
+>@_PyNumber_Negative
+>@_PyNumber_Remainder
+>@_PyNumber_Subtract
+>@_PyNumber_TrueDivide
+>@_PyOS_snprintf
+>@_PyObject_Call
+>@_PyObject_CallFinalizerFromDealloc
+>@_PyObject_CallFunctionObjArgs
+>@_PyObject_CallMethod
+>@_PyObject_CallObject
+>@_PyObject_ClearWeakRefs
+>@_PyObject_Format
+>@_PyObject_Free
+>@_PyObject_GC_Del
+>@_PyObject_GC_Track
+>@_PyObject_GC_UnTrack
+>@_PyObject_GenericGetAttr
+>@_PyObject_GetAttr
+	>@_PyObject_GetAttrString
+	>@_PyObject_GetBuffer
+	>@_PyObject_GetItem
+	>@_PyObject_GetIter
+	>@_PyObject_HasAttrString
+	>@_PyObject_Hash
+	>@_PyObject_IsSubclass
+	>@_PyObject_IsTrue
+	>@_PyObject_Malloc
+	>@_PyObject_Not
+	>@_PyObject_RichCompare
+	>@_PyObject_RichCompareBool
+	>@_PyObject_SetAttr
+	>@_PyObject_SetAttrString
+	>@_PyObject_SetItem
+	>@_PyObject_Size
+>@_PyRun_StringFlags
+>@_PySequence_Contains
+>@_PySequence_Tuple
+>@_PySlice_New
+>@_PyThreadState_Get
+>@_PyThread_allocate_lock
+>@_PyThread_free_lock
+>@_PyTraceBack_Here
+>@_PyTuple_GetItem
+>@_PyTuple_GetSlice
+>@_PyTuple_New
+>@_PyTuple_Pack
+>@_PyType_GetFlags
+>@_PyType_IsSubtype
+>@_PyType_Modified
+>@_PyType_Ready
+>@_PyUnicode_AsUTF8
+>@_PyUnicode_Compare
+>@_PyUnicode_Concat
+>@_PyUnicode_Decode
+>@_PyUnicode_DecodeASCII
+>@_PyUnicode_Format
+>@_PyUnicode_FromFormat
+>@_PyUnicode_FromString
+>@_PyUnicode_FromStringAndSize
+>@_PyUnicode_InternFromString
+>@_PyUnicode_New
+>@_Py_FatalError
+>@_Py_GetVersion
+>@__PyDict_GetItem_KnownHash
+>@__PyDict_NewPresized
+>@__PyDict_SetItem_KnownHash
+>@__PyFloat_FormatAdvancedWriter
+>@__PyGen_Send
+>@__PyList_Extend
+>@__PyLong_FormatAdvancedWriter
+>@__PyObject_CallFunction_SizeT
+>@__PyObject_GC_New
+>@__PyObject_GenericGetAttrWithDict
+>@__PyObject_GetDictPtr
+>@__PyThreadState_UncheckedGet
+>@__PyTraceMalloc_NewReference
+>@__PyType_Lookup
+>@__PyUnicodeWriter_Dealloc
+>@__PyUnicodeWriter_Finish
+>@__PyUnicodeWriter_Init
+>@__PyUnicode_FastCopyCharacters
+>@__PyUnicode_Ready
+>@__Py_CheckRecursiveCall
+>@__Py_Dealloc
+@___stack_chk_fail
+@_free
+@_malloc
+@_memcmp
+@_memcpy
+@_memmove
+@_memset_pattern16
+@_strlen
+@_vsnprintf
+AX_DTS
+IN_DTS
+AX_DTS
+-IN_DTS
+AX_DTS
+KIN_DTS
+AX_DTS
+iIN_DTS
+AX_DTS
+IN_DTS
+AX_DTS
+IN_DTS
+AX_DTS
+IN_DTS
+AX_DTS
+IN_DTS
+_pyx_module_is_main_pandas___libs__tslibs__timestamps
+har_to_string
+mp_npy_datetimestruct
+onvert_pydatetime_to_datetimestruct
+tc_offset
+_metadata_from_dtype
+struct_days
+datetime_to_datetimestruct
+timedelta_to_timedeltastruct
+PyInit_timestamps
+add_minutes_to_datetimestruct
+days_per_month_table
+extract_u
+get_datetime
+is_leapyear
+npy_datetimestruct_to_datetime
+pandas_
+_PyInit_timestamps
+__AS_MAX_DTS
+__AS_MIN_DTS
+__FS_MAX_DTS
+__FS_MIN_DTS
+__MS_MAX_DTS
+__MS_MIN_DTS
+__M_MAX_DTS
+__M_MIN_DTS
+__NS_MAX_DTS
+__NS_MIN_DTS
+__PS_MAX_DTS
+__PS_MIN_DTS
+__S_MAX_DTS
+__S_MIN_DTS
+__US_MAX_DTS
+__US_MIN_DTS
+___pyx_module_is_main_pandas___libs__tslibs__timestamps
+_add_minutes_to_datetimestruct
+_char_to_string
+_cmp_npy_datetimestruct
+_convert_pydatetime_to_datetimestruct
+_days_per_month_table
+_extract_unit
+_extract_utc_offset
+_get_datetime_metadata_from_dtype
+_get_datetimestruct_days
+_is_leapyear
+_npy_datetimestruct_to_datetime
+_pandas_datetime_to_datetimestruct
+_pandas_timedelta_to_timedeltastruct
+_PyArg_UnpackTuple
+_PyBaseObject_Type
+_PyBool_Type
+_PyBuffer_Release
+_PyBytes_FromString
+_PyBytes_FromStringAndSize
+_PyBytes_Type
+_PyCFunction_NewEx
+_PyCFunction_Type
+_PyCapsule_GetName
+_PyCapsule_GetPointer
+_PyCapsule_Import
+_PyCapsule_IsValid
+_PyCapsule_New
+_PyCapsule_Type
+_PyClassMethod_New
+_PyCode_New
+_PyCode_NewEmpty
+_PyCoro_Type
+_PyDescr_NewClassMethod
+_PyDict_Copy
+_PyDict_DelItem
+_PyDict_GetItemString
+_PyDict_GetItemWithError
+_PyDict_New
+_PyDict_Next
+_PyDict_SetItem
+_PyDict_SetItemString
+_PyDict_Size
+_PyDict_Type
+_PyErr_Clear
+_PyErr_ExceptionMatches
+_PyErr_Fetch
+_PyErr_Format
+_PyErr_GivenExceptionMatches
+_PyErr_NoMemory
+_PyErr_NormalizeException
+_PyErr_Occurred
+_PyErr_PrintEx
+_PyErr_Restore
+_PyErr_SetNone
+_PyErr_SetObject
+_PyErr_SetString
+_PyErr_WarnEx
+_PyErr_WarnFormat
+_PyErr_WriteUnraisable
+_PyEval_EvalCodeEx
+_PyEval_EvalFrameEx
+_PyExc_AssertionError
+_PyExc_AttributeError
+_PyExc_BufferError
+_PyExc_DeprecationWarning
+_PyExc_Exception
+_PyExc_GeneratorExit
+_PyExc_ImportError
+_PyExc_IndexError
+_PyExc_NameError
+_PyExc_NotImplementedError
+_PyExc_OverflowError
+_PyExc_RuntimeError
+_PyExc_RuntimeWarning
+_PyExc_StopIteration
+_PyExc_SystemError
+_PyExc_TypeError
+_PyExc_UnboundLocalError
+_PyExc_ValueError
+_PyExc_ZeroDivisionError
+_PyException_SetCause
+_PyException_SetTraceback
+_PyFloat_FromDouble
+_PyFloat_Type
+_PyFrame_New
+_PyFrame_Type
+_PyFunction_Type
+_PyGILState_Ensure
+_PyGILState_Release
+_PyGen_Type
+_PyImport_AddModule
+_PyImport_GetModuleDict
+_PyImport_ImportModule
+_PyImport_ImportModuleLevelObject
+_PyInterpreterState_GetID
+_PyList_Append
+_PyList_AsTuple
+_PyList_New
+_PyList_Type
+_PyLong_AsDouble
+_PyLong_AsLong
+_PyLong_AsSsize_t
+_PyLong_FromLong
+_PyLong_FromSsize_t
+_PyLong_Type
+_PyMem_Free
+_PyMem_Malloc
+_PyMem_Realloc
+_PyMethodDescr_Type
+_PyMethod_New
+_PyMethod_Type
+_PyModuleDef_Init
+_PyModule_AddObject
+_PyModule_GetDict
+_PyModule_GetName
+_PyModule_NewObject
+_PyNumber_Add
+_PyNumber_FloorDivide
+_PyNumber_InPlaceAdd
+_PyNumber_InPlaceMultiply
+_PyNumber_InPlaceSubtract
+_PyNumber_Index
+_PyNumber_Long
+_PyNumber_Multiply
+_PyNumber_Negative
+_PyNumber_Remainder
+_PyNumber_Subtract
+_PyNumber_TrueDivide
+_PyOS_snprintf
+_PyObject_Call
+_PyObject_CallFinalizerFromDealloc
+_PyObject_CallFunctionObjArgs
+_PyObject_CallMethod
+_PyObject_CallObject
+_PyObject_ClearWeakRefs
+_PyObject_Format
+_PyObject_Free
+_PyObject_GC_Del
+_PyObject_GC_Track
+_PyObject_GC_UnTrack
+_PyObject_GenericGetAttr
+_PyObject_GetAttr
+_PyObject_GetAttrString
+_PyObject_GetBuffer
+_PyObject_GetItem
+_PyObject_GetIter
+_PyObject_HasAttrString
+_PyObject_Hash
+_PyObject_IsSubclass
+_PyObject_IsTrue
+_PyObject_Malloc
+_PyObject_Not
+_PyObject_RichCompare
+_PyObject_RichCompareBool
+_PyObject_SelfIter
+_PyObject_SetAttr
+_PyObject_SetAttrString
+_PyObject_SetItem
+_PyObject_Size
+_PyRun_StringFlags
+_PySequence_Contains
+_PySequence_Tuple
+_PySlice_New
+_PySlice_Type
+_PyThreadState_Get
+_PyThread_allocate_lock
+_PyThread_free_lock
+_PyTraceBack_Here
+_PyTraceBack_Type
+_PyTuple_GetItem
+_PyTuple_GetSlice
+_PyTuple_New
+_PyTuple_Pack
+_PyTuple_Type
+_PyType_GetFlags
+_PyType_IsSubtype
+_PyType_Modified
+_PyType_Ready
+_PyType_Type
+_PyUnicode_AsUTF8
+_PyUnicode_Compare
+_PyUnicode_Concat
+_PyUnicode_Decode
+_PyUnicode_DecodeASCII
+_PyUnicode_Format
+_PyUnicode_FromFormat
+_PyUnicode_FromString
+_PyUnicode_FromStringAndSize
+_PyUnicode_InternFromString
+_PyUnicode_New
+_PyUnicode_Type
+_Py_FatalError
+_Py_GetVersion
+_Py_OptimizeFlag
+__PyDict_GetItem_KnownHash
+__PyDict_NewPresized
+__PyDict_SetItem_KnownHash
+__PyFloat_FormatAdvancedWriter
+__PyGen_Send
+__PyList_Extend
+__PyLong_FormatAdvancedWriter
+__PyObject_CallFunction_SizeT
+__PyObject_GC_New
+__PyObject_GenericGetAttrWithDict
+__PyObject_GetDictPtr
+__PyThreadState_UncheckedGet
+__PyTraceMalloc_NewReference
+__PyType_Lookup
+__PyUnicodeWriter_Dealloc
+__PyUnicodeWriter_Finish
+__PyUnicodeWriter_Init
+__PyUnicode_FastCopyCharacters
+__PyUnicode_Ready
+__Py_CheckRecursionLimit
+__Py_CheckRecursiveCall
+__Py_Dealloc
+__Py_FalseStruct
+__Py_NoneStruct
+__Py_TrueStruct
+__Py_tracemalloc_config
+___stack_chk_fail
+___stack_chk_guard
+_malloc
+_memcmp
+_memcpy
+_memmove
+_memset_pattern16
+_strlen
+_vsnprintf
+dyld_stub_binder
+___pyx_pymod_create
+___pyx_pymod_exec_timestamps
+___Pyx_InitCachedBuiltins
+___Pyx_InitCachedConstants
+___Pyx_modinit_function_export_code
+___Pyx_modinit_type_init_code
+___Pyx_modinit_type_import_code
+___Pyx_modinit_variable_import_code
+___Pyx_modinit_function_import_code
+___Pyx_patch_abc
+___Pyx_Import
+___pyx_f_5numpy_import_array
+___Pyx_ImportFrom
+___Pyx_PyObject_Call
+___Pyx_PyObject_CallNoArg
+___Pyx_Py3MetaclassPrepare
+___Pyx_CyFunction_New
+___Pyx_Py3ClassCreate
+___Pyx_GetBuiltinName
+___Pyx__GetModuleGlobalName
+___Pyx_PyObject_Call2Args
+___Pyx_PyObject_CallOneArg
+___Pyx__GetNameInClass
+___Pyx_Method_ClassMethod
+___Pyx_CalculateMetaclass
+___Pyx_CyFunction_InitDefaults
+___pyx_pf_6pandas_5_libs_6tslibs_10timestamps_4__defaults__
+___pyx_array_getbuffer
+___pyx_memoryview_getbuffer
+___Pyx_AddTraceback
+___Pyx_FetchCommonType
+___Pyx_CyFunction_dealloc
+___Pyx_CyFunction_repr
+___Pyx_CyFunction_CallAsMethod
+___Pyx_CyFunction_traverse
+___Pyx_CyFunction_clear
+___Pyx_CyFunction_descr_get
+___Pyx_CyFunction_CallMethod
+___Pyx_CyFunction_reduce
+___Pyx_CyFunction_get_doc
+___Pyx_CyFunction_set_doc
+___Pyx_CyFunction_get_name
+___Pyx_CyFunction_set_name
+___Pyx_CyFunction_get_qualname
+___Pyx_CyFunction_set_qualname
+___Pyx_CyFunction_get_self
+___Pyx_CyFunction_get_dict
+___Pyx_CyFunction_set_dict
+___Pyx_CyFunction_get_globals
+___Pyx_CyFunction_get_closure
+___Pyx_CyFunction_get_code
+___Pyx_CyFunction_get_defaults
+___Pyx_CyFunction_set_defaults
+___Pyx_CyFunction_get_kwdefaults
+___Pyx_CyFunction_set_kwdefaults
+___Pyx_CyFunction_get_annotations
+___Pyx_CyFunction_set_annotations
+___Pyx_CyFunction_init_defaults
+___Pyx_Coroutine_dealloc
+___Pyx_Coroutine_traverse
+___Pyx_Generator_Next
+___Pyx_Coroutine_del
+___Pyx_Coroutine_clear
+___Pyx_Coroutine_FinishDelegation
+___Pyx_Coroutine_SendEx
+___Pyx_PyErr_GivenExceptionMatches
+___Pyx_ErrRestoreInState
+___Pyx_inner_PyErr_GivenExceptionMatches2
+___Pyx_PyErr_GivenExceptionMatchesTuple
+___Pyx_Coroutine_Send
+___Pyx_Coroutine_Throw
+___Pyx_Coroutine_Close_Method
+___Pyx__Coroutine_Throw
+___Pyx_Coroutine_CloseIter
+___Pyx_Raise
+___Pyx_Coroutine_Close
+___Pyx_Coroutine_get_name
+___Pyx_Coroutine_set_name
+___Pyx_Coroutine_get_qualname
+___Pyx_Coroutine_set_qualname
+___Pyx_Coroutine_get_frame
+___pyx_f_6pandas_5_libs_6tslibs_10timestamps_create_timestamp_from_ts
+___Pyx_TypeTest
+___Pyx_ImportType_0_29_36
+___pyx_f_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp__get_start_end_field
+___pyx_f_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp__get_date_name_field
+___pyx_f_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp__maybe_convert_value_to_local
+___pyx_f_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp__can_compare
+___pyx_f_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_to_datetime64
+___pyx_f_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_to_pydatetime
+___pyx_f_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp__compare_outside_nanorange
+___pyx_f_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp__set_freq
+___pyx_f_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp__warn_on_field_deprecation
+___pyx_f_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp__compare_mismatched_resos
+___pyx_f_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp__as_reso
+___Pyx_SetVtable
+___pyx_array_get_memview
+___Pyx_setup_reduce
+___pyx_memoryview_get_item_pointer
+___pyx_memoryview_is_slice
+___pyx_memoryview_setitem_slice_assignment
+___pyx_memoryview_setitem_slice_assign_scalar
+___pyx_memoryview_setitem_indexed
+___pyx_memoryview_convert_item_to_object
+___pyx_memoryview_assign_item_from_object
+___pyx_memoryviewslice_convert_item_to_object
+___pyx_memoryviewslice_assign_item_from_object
+___Pyx_PyInt_As_int
+___Pyx_PyFunction_FastCallDict
+___Pyx_PyCFunction_FastCall
+___Pyx_WriteUnraisable
+___Pyx_PyNumber_IntOrLong
+___Pyx_PyNumber_IntOrLongWrongResultType
+___Pyx_BufFmt_CheckString
+___Pyx_BufFmt_RaiseExpected
+___Pyx_BufFmt_ProcessTypeChunk
+___Pyx_BufFmt_DescribeTypeChar
+___pyx_typeinfo_cmp
+___pyx_memoryview_new
+___Pyx_init_memviewslice
+___pyx_fatalerror
+___Pyx_object_dict_version_matches
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_41to_datetime64
+___Pyx_get_object_dict_version
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_39to_pydatetime
+___Pyx_ParseOptionalKeywords
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_1_set_freq
+___Pyx_PyUnicode_Join
+___pyx_tp_dealloc_6pandas_5_libs_6tslibs_10timestamps__Timestamp
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_33__repr__
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_7__hash__
+___pyx_tp_traverse_6pandas_5_libs_6tslibs_10timestamps__Timestamp
+___pyx_tp_clear_6pandas_5_libs_6tslibs_10timestamps__Timestamp
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_9__richcmp__
+___pyx_tp_new_6pandas_5_libs_6tslibs_10timestamps__Timestamp
+___Pyx_call_next_tp_dealloc
+___Pyx_PyErr_ExceptionMatchesInState
+___Pyx__GetException
+___Pyx__ExceptionReset
+___Pyx_PyErr_ExceptionMatchesTuple
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_11__add__
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_15__sub__
+___pyx_pf_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_10__add__
+___Pyx_PyInt_As_NPY_DATETIMEUNIT
+___Pyx_PyUnicode_Equals
+___Pyx_GetItemInt_Fast
+___Pyx_GetItemInt_Generic
+___Pyx_call_next_tp_traverse
+___Pyx_call_next_tp_clear
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_3_from_value_and_reso
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_5_from_dt64
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_13__radd__
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_17__rsub__
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_19day_name
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_21month_name
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_23normalize
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_25__reduce_ex__
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_27__setstate__
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_29__reduce__
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_31isoformat
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_35_as_unit
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_37timestamp
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_43to_numpy
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_45to_period
+___Pyx_PyInt_As_npy_int64
+___Pyx__ArgTypeTest
+___Pyx_PyObject_Format
+___pyx_getprop_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_freq
+___pyx_getprop_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_is_month_start
+___pyx_getprop_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_is_month_end
+___pyx_getprop_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_is_quarter_start
+___pyx_getprop_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_is_quarter_end
+___pyx_getprop_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_is_year_start
+___pyx_getprop_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_is_year_end
+___pyx_getprop_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_is_leap_year
+___pyx_getprop_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_day_of_week
+___pyx_getprop_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_day_of_year
+___pyx_getprop_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_quarter
+___pyx_getprop_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_week
+___pyx_getprop_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_days_in_month
+___pyx_getprop_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp__repr_base
+___pyx_getprop_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp__date_repr
+___pyx_getprop_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp__time_repr
+___pyx_getprop_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp__short_repr
+___pyx_getprop_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_asm8
+___pyx_getprop_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_value
+___pyx_getprop_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_nanosecond
+___pyx_getprop_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_year
+___pyx_getprop_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp__freq
+___pyx_getprop_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp__reso
+___pyx_tp_dealloc_6pandas_5_libs_6tslibs_10timestamps___pyx_scope_struct____new__
+___pyx_tp_traverse_6pandas_5_libs_6tslibs_10timestamps___pyx_scope_struct____new__
+___pyx_tp_clear_6pandas_5_libs_6tslibs_10timestamps___pyx_scope_struct____new__
+___pyx_tp_new_6pandas_5_libs_6tslibs_10timestamps___pyx_scope_struct____new__
+___pyx_tp_dealloc_6pandas_5_libs_6tslibs_10timestamps___pyx_scope_struct_1_genexpr
+___pyx_tp_traverse_6pandas_5_libs_6tslibs_10timestamps___pyx_scope_struct_1_genexpr
+___pyx_tp_new_6pandas_5_libs_6tslibs_10timestamps___pyx_scope_struct_1_genexpr
+___pyx_tp_dealloc_array
+___pyx_tp_getattro_array
+___pyx_tp_new_array
+___pyx_memoryview_refcount_objects_in_slice
+___pyx_array___len__
+___pyx_sq_item_array
+___pyx_array___getitem__
+___pyx_mp_ass_subscript_array
+___Pyx_PyObject_GetIndex
+___pyx_array___getattr__
+___pyx_pw___pyx_array_1__reduce_cython__
+___pyx_pw___pyx_array_3__setstate_cython__
+___pyx_getprop___pyx_array_memview
+___Pyx_PyObject_GetAttrStr_ClearAttributeError
+___pyx_tp_dealloc_Enum
+___pyx_MemviewEnum___repr__
+___pyx_tp_traverse_Enum
+___pyx_tp_clear_Enum
+___pyx_MemviewEnum___init__
+___pyx_tp_new_Enum
+___pyx_pw___pyx_MemviewEnum_1__reduce_cython__
+___pyx_pw___pyx_MemviewEnum_3__setstate_cython__
+___Pyx_GetAttr3Default
+___pyx_unpickle_Enum__set_state
+___pyx_memoryview_get_slice_from_memoryview
+___pyx_memoryview_copy_contents
+___pyx_memoryview_err_dim
+___pyx_memslice_transpose
+___Pyx_decode_c_string
+___pyx_memoryview_err
+__copy_strided_to_strided
+___pyx_memoryview__slice_assign_scalar
+___pyx_tp_dealloc_memoryview
+___pyx_memoryview___repr__
+___pyx_memoryview___str__
+___pyx_tp_traverse_memoryview
+___pyx_tp_clear_memoryview
+___pyx_tp_new_memoryview
+___pyx_memoryview___len__
+___pyx_sq_item_memoryview
+___pyx_memoryview___getitem__
+___pyx_mp_ass_subscript_memoryview
+__unellipsify
+___pyx_memoryview_fromslice
+___pyx_memoryview_is_c_contig
+___pyx_memoryview_is_f_contig
+___pyx_memoryview_copy
+___pyx_memoryview_copy_fortran
+___pyx_pw___pyx_memoryview_1__reduce_cython__
+___pyx_pw___pyx_memoryview_3__setstate_cython__
+___pyx_memoryview_copy_new_contig
+___pyx_getprop___pyx_memoryview_T
+___pyx_getprop___pyx_memoryview_base
+___pyx_getprop___pyx_memoryview_shape
+___pyx_getprop___pyx_memoryview_strides
+___pyx_getprop___pyx_memoryview_suboffsets
+___pyx_getprop___pyx_memoryview_ndim
+___pyx_getprop___pyx_memoryview_itemsize
+___pyx_getprop___pyx_memoryview_nbytes
+___pyx_getprop___pyx_memoryview_size
+___pyx_tp_dealloc__memoryviewslice
+___pyx_tp_traverse__memoryviewslice
+___pyx_tp_clear__memoryviewslice
+___pyx_tp_new__memoryviewslice
+___pyx_pw___pyx_memoryviewslice_1__reduce_cython__
+___pyx_pw___pyx_memoryviewslice_3__setstate_cython__
+___pyx_getprop___pyx_memoryviewslice_base
+___Pyx_GetVtable
+___Pyx_ImportVoidPtr_0_29_36
+___Pyx_ImportFunction_0_29_36
+___Pyx_patch_abc_module
+___Pyx_PyObject_CallMethO
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_1_unpickle_timestamp
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_3integer_op_not_supported
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10MinMaxReso_1__init__
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10MinMaxReso_3__get__
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10MinMaxReso_5__set__
+___Pyx__PyObject_CallOneArg
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_1fromordinal
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_3now
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_5today
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_7utcnow
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_9utcfromtimestamp
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_11fromtimestamp
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_13strftime
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_15strptime
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_17combine
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_19__new__
+___pyx_pf_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_18__new__
+___Pyx_PyInt_As_npy_int32
+___pyx_gb_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_7__new___2generator
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_21_round
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_23round
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_25floor
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_27ceil
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_29tz
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_31tz
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_33_freqstr
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_35freqstr
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_37tz_localize
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_39tz_convert
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_41replace
+___pyx_pf_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_7replace_validate
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_7replace_1validate
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_43to_julian_date
+___Pyx_PyInt_TrueDivideObjC
+___Pyx_PyFloat_TrueDivideObjC
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_45isoweekday
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_47weekday
+___pyx_pw_15View_dot_MemoryView_1__pyx_unpickle_Enum
+___Pyx_PyInt_As_long
+_add_seconds_to_datetimestruct
+_set_datetimestruct_days
+___pyx_k_Timestamp_is_a_c_defined_subcl
+___pyx_k_02d
+___pyx_k_03d
+___pyx_k_06d
+___pyx_k_09d
+___pyx_k_ASCII
+___pyx_k_Addition_between_Timestamp_and_T
+___pyx_k_Addition_subtraction_of_integers
+___pyx_k_Alias_for_tzinfo_Examples_ts_pd
+___pyx_k_AttributeError
+___pyx_k_B
+___pyx_k_Buffer_view_does_not_expose_stri
+___pyx_k_Can_only_create_a_buffer_that_is
+___pyx_k_Can_provide_at_most_one_of_tz_tz
+___pyx_k_Cannot_assign_to_read_only_memor
+___pyx_k_Cannot_cast
+___pyx_k_Cannot_compare_tz_naive_and_tz_a
+___pyx_k_Cannot_convert_tz_naive_Timestam
+___pyx_k_Cannot_create_writable_memory_vi
+___pyx_k_Cannot_directly_set_timezone_Use
+___pyx_k_Cannot_index_with_type_s
+___pyx_k_Cannot_infer_offset_with_only_on
+___pyx_k_Cannot_localize_tz_aware_Timesta
+___pyx_k_Cannot_pass_a_date_attribute_key
+___pyx_k_Cannot_pass_a_datetime_or_Timest
+___pyx_k_Cannot_pass_fold_with_possibly_u
+___pyx_k_Cannot_subtract_tz_naive_and_tz
+___pyx_k_Comparison_of_Timestamp_with_dat
+___pyx_k_Construct_a_timestamp_from_a_a
+___pyx_k_Convert_TimeStamp_to_a_Julian_D
+___pyx_k_Convert_a_Timestamp_object_to_a
+___pyx_k_Convert_the_Timestamp_to_a_NumP
+___pyx_k_Convert_timezone_aware_Timestam
+___pyx_k_Converting_to_Period_representat
+___pyx_k_Discarding_nonzero_nanoseconds_i
+___pyx_k_Ellipsis
+___pyx_k_Empty_shape_tuple_for_cython_arr
+___pyx_k_Format_string_allocated_too_shor
+___pyx_k_Format_string_allocated_too_shor_2
+___pyx_k_FutureWarning
+___pyx_k_Implements_datetime_replace_han
+___pyx_k_ImportError
+___pyx_k_In_a_future_version_calling_Time
+___pyx_k_In_a_future_version_when_passing
+___pyx_k_Incompatible_checksums_0x_x_vs_0
+___pyx_k_IndexError
+___pyx_k_Indirect_dimensions_not_supporte
+___pyx_k_Invalid_mode_expected_c_or_fortr
+___pyx_k_Invalid_shape_in_axis_d_d
+___pyx_k_Localize_the_Timestamp_to_a_tim
+___pyx_k_M
+___pyx_k_M8
+___pyx_k_MINUS_INFTY
+___pyx_k_MemoryError
+___pyx_k_MemoryView_of_r_at_0x_x
+___pyx_k_MemoryView_of_r_object
+___pyx_k_MinMaxReso
+___pyx_k_MinMaxReso___get
+___pyx_k_MinMaxReso___init
+___pyx_k_MinMaxReso___set
+___pyx_k_NEAREST_HALF_EVEN
+___pyx_k_NaT
+___pyx_k_Non_native_byte_order_not_suppor
+___pyx_k_None
+___pyx_k_Normalize_Timestamp_to_midnight
+___pyx_k_NotImplemented
+___pyx_k_NotImplementedError
+___pyx_k_O
+___pyx_k_Only_resolutions_s_ms_us_ns_are
+___pyx_k_OutOfBoundsDatetime
+___pyx_k_OutOfBoundsTimedelta
+___pyx_k_Out_of_bounds_nanosecond_timesta
+___pyx_k_Out_of_bounds_on_buffer_access_a
+___pyx_k_OverflowError
+___pyx_k_PLUS_INFTY
+___pyx_k_Pandas_replacement_for_python_d
+___pyx_k_Period
+___pyx_k_PickleError
+___pyx_k_Result_is_too_large_for_pandas_T
+___pyx_k_Return_POSIX_timestamp_as_float
+___pyx_k_Return_a_formatted_string_of_th
+___pyx_k_Return_a_new_Timestamp_ceiled_t
+___pyx_k_Return_a_new_Timestamp_floored
+___pyx_k_Return_an_period_of_which_this
+___pyx_k_Return_new_Timestamp_object_rep
+___pyx_k_Return_the_current_time_in_the
+___pyx_k_Return_the_day_name_of_the_Time
+___pyx_k_Return_the_month_name_of_the_Ti
+___pyx_k_Return_the_time_formatted_accor
+___pyx_k_RoundTo
+___pyx_k_Round_the_Timestamp_to_the_spec
+___pyx_k_RuntimeError
+___pyx_k_The_behavior_of_Timestamp_utcfro
+___pyx_k_The_freq_argument_in_Timestamp_i
+___pyx_k_The_nonexistent_argument_must_be
+___pyx_k_Timedelta
+___pyx_k_Timestamp
+___pyx_k_Timestamp_2
+___pyx_k_Timestamp_3
+___pyx_k_Timestamp___new
+___pyx_k_Timestamp___new___locals_genexpr
+___pyx_k_Timestamp__freqstr
+___pyx_k_Timestamp__round
+___pyx_k_Timestamp_addition_with_mismatch
+___pyx_k_Timestamp_asm8___get___line_113
+___pyx_k_Timestamp_ceil
+___pyx_k_Timestamp_ceil_line_1925
+___pyx_k_Timestamp_combine
+___pyx_k_Timestamp_combine_date_time_Com
+___pyx_k_Timestamp_combine_line_1512
+___pyx_k_Timestamp_day_name_line_813
+___pyx_k_Timestamp_day_of_week___get___l
+___pyx_k_Timestamp_day_of_year___get___l
+___pyx_k_Timestamp_days_in_month___get
+___pyx_k_Timestamp_floor
+___pyx_k_Timestamp_floor_line_1836
+___pyx_k_Timestamp_freq_is_deprecated_and
+___pyx_k_Timestamp_freq_is_deprecated_and_2
+___pyx_k_Timestamp_freqstr
+___pyx_k_Timestamp_freqstr_is_deprecated
+___pyx_k_Timestamp_fromordinal
+___pyx_k_Timestamp_fromordinal_line_1350
+___pyx_k_Timestamp_fromtimestamp
+___pyx_k_Timestamp_fromtimestamp_line_146
+___pyx_k_Timestamp_fromtimestamp_ts_Tran
+___pyx_k_Timestamp_is_leap_year___get
+___pyx_k_Timestamp_is_month_end___get
+___pyx_k_Timestamp_is_month_start___get
+___pyx_k_Timestamp_is_quarter_end___get
+___pyx_k_Timestamp_is_quarter_start___ge
+___pyx_k_Timestamp_is_year_end___get___l
+___pyx_k_Timestamp_is_year_start___get
+___pyx_k_Timestamp_isoformat_line_995
+___pyx_k_Timestamp_isoweekday
+___pyx_k_Timestamp_month_name_line_839
+___pyx_k_Timestamp_normalize_line_946
+___pyx_k_Timestamp_now
+___pyx_k_Timestamp_now_line_1376
+___pyx_k_Timestamp_quarter___get___line
+___pyx_k_Timestamp_replace
+___pyx_k_Timestamp_replace_line_2212
+___pyx_k_Timestamp_replace_locals_validat
+___pyx_k_Timestamp_round
+___pyx_k_Timestamp_round_line_1741
+___pyx_k_Timestamp_strftime
+___pyx_k_Timestamp_strftime_line_1479
+___pyx_k_Timestamp_strptime
+___pyx_k_Timestamp_strptime_is_not_implem
+___pyx_k_Timestamp_subtraction_with_misma
+___pyx_k_Timestamp_timestamp_line_1142
+___pyx_k_Timestamp_to_julian_date
+___pyx_k_Timestamp_to_julian_date_line_23
+___pyx_k_Timestamp_to_numpy_dtype_and_cop
+___pyx_k_Timestamp_to_numpy_line_1192
+___pyx_k_Timestamp_to_period_line_1227
+___pyx_k_Timestamp_to_pydatetime_line_11
+___pyx_k_Timestamp_today
+___pyx_k_Timestamp_today_line_1400
+___pyx_k_Timestamp_tz
+___pyx_k_Timestamp_tz_convert
+___pyx_k_Timestamp_tz_convert_line_2155
+___pyx_k_Timestamp_tz_line_2015
+___pyx_k_Timestamp_tz_localize
+___pyx_k_Timestamp_tz_localize_line_2051
+___pyx_k_Timestamp_utcfromtimestamp
+___pyx_k_Timestamp_utcfromtimestamp_line
+___pyx_k_Timestamp_utcfromtimestamp_ts_C
+___pyx_k_Timestamp_utcnow
+___pyx_k_Timestamp_utcnow_Return_a_new_T
+___pyx_k_Timestamp_utcnow_line_1425
+___pyx_k_Timestamp_week___get___line_918
+___pyx_k_Timestamp_weekday
+___pyx_k_TypeError
+___pyx_k_Unable_to_convert_item_to_object
+___pyx_k_UserWarning
+___pyx_k_Valid_values_for_the_fold_argume
+___pyx_k_ValueError
+___pyx_k_View_MemoryView
+___pyx_k_We_need_to_define_min_max_resol
+___pyx_k_Z
+___pyx_k__12
+___pyx_k__17
+___pyx_k__19
+___pyx_k__20
+___pyx_k__21
+___pyx_k__22
+___pyx_k_add
+___pyx_k_allocate_buffer
+___pyx_k_ambiguous
+___pyx_k_args
+___pyx_k_array
+___pyx_k_array_priority
+___pyx_k_asarray
+___pyx_k_astimezone
+___pyx_k_auto
+___pyx_k_bool
+___pyx_k_class
+___pyx_k_cline_in_traceback
+___pyx_k_cls
+___pyx_k_contiguous_and_direct
+___pyx_k_contiguous_and_indirect
+___pyx_k_date_string
+___pyx_k_datetime64
+___pyx_k_datetime_kwargs
+___pyx_k_day
+___pyx_k_dayofyear
+___pyx_k_daysinmonth
+___pyx_k_dts
+___pyx_k_dtype_is_object
+___pyx_k_encode
+___pyx_k_enumerate
+___pyx_k_error
+___pyx_k_find_stack_level
+___pyx_k_fix
+___pyx_k_flags
+___pyx_k_float64
+___pyx_k_fold
+___pyx_k_for
+___pyx_k_freq_3
+___pyx_k_get_date_name_field
+___pyx_k_get_start_end_field
+___pyx_k_getstate
+___pyx_k_got_differing_extents_in_dimensi
+___pyx_k_hash
+___pyx_k_hour
+___pyx_k_i
+___pyx_k_i8
+___pyx_k_id
+___pyx_k_iinfo
+___pyx_k_import
+___pyx_k_infer
+___pyx_k_int64
+___pyx_k_int_addsub_msg
+___pyx_k_is_dst
+___pyx_k_is_no_longer_supported_Instead
+___pyx_k_is_not_settable
+___pyx_k_itemsize_0_for_cython_array
+___pyx_k_k
+___pyx_k_kind
+___pyx_k_kwargs
+___pyx_k_kwds
+___pyx_k_locale
+___pyx_k_localize
+___pyx_k_m
+___pyx_k_main
+___pyx_k_max
+___pyx_k_metaclass
+___pyx_k_microsecond
+___pyx_k_microseconds
+___pyx_k_min
+___pyx_k_minute
+___pyx_k_mode
+___pyx_k_month
+___pyx_k_name_3
+___pyx_k_nanos
+___pyx_k_nanoseconds
+___pyx_k_ndarray_is_not_C_contiguous
+___pyx_k_ndarray_is_not_Fortran_contiguou
+___pyx_k_no_default___reduce___due_to_non
+___pyx_k_no_input
+___pyx_k_nonexistent
+___pyx_k_nonexistent_options
+___pyx_k_np
+___pyx_k_ns
+___pyx_k_numpy_core_multiarray_failed_to
+___pyx_k_numpy_core_umath_failed_to_impor
+___pyx_k_obj
+___pyx_k_object
+___pyx_k_ones
+___pyx_k_ordinal
+___pyx_k_out
+___pyx_k_pack
+___pyx_k_pandas
+___pyx_k_pandas__libs_tslibs_fields
+___pyx_k_pandas_util__exceptions
+___pyx_k_pickle
+___pyx_k_prepare
+___pyx_k_property
+___pyx_k_pytz_timezones_do_not_support_fo
+___pyx_k_pyx_PickleError
+___pyx_k_pyx_checksum
+___pyx_k_pyx_getbuffer
+___pyx_k_pyx_result
+___pyx_k_pyx_state
+___pyx_k_pyx_type
+___pyx_k_pyx_vtable
+___pyx_k_r
+___pyx_k_raise
+___pyx_k_range
+___pyx_k_reso
+___pyx_k_resolution
+___pyx_k_result
+___pyx_k_return
+___pyx_k_round_nsint64
+___pyx_k_round_ok
+___pyx_k_second
+___pyx_k_self
+___pyx_k_setter
+___pyx_k_shift_backward
+___pyx_k_shift_forward
+___pyx_k_split
+___pyx_k_stacklevel
+___pyx_k_start
+___pyx_k_startingMonth
+___pyx_k_startswith
+___pyx_k_step
+___pyx_k_stop
+___pyx_k_strided_and_direct
+___pyx_k_strided_and_direct_or_indirect
+___pyx_k_strided_and_indirect
+___pyx_k_struct
+___pyx_k_super
+___pyx_k_test
+___pyx_k_timedelta64
+___pyx_k_timestamp_instead
+___pyx_k_to_unit
+___pyx_k_ts
+___pyx_k_ts_input
+___pyx_k_tz_2
+___pyx_k_tzobj
+___pyx_k_u
+___pyx_k_unable_to_allocate_array_data
+___pyx_k_unable_to_allocate_shape_and_str
+___pyx_k_unknown_dtype_code_in_numpy_pxd
+___pyx_k_unpack
+___pyx_k_update
+___pyx_k_v
+___pyx_k_val
+___pyx_k_value_must_be_an_integer_receive
+___pyx_k_view
+___pyx_k_warn
+___pyx_k_warnings
+___pyx_k_weekofyear
+___pyx_k_without_overflow
+___pyx_k_z
+___pyx_k_zero_time
+___pyx_k_zeros
+___pyx_string_tab
+__dyld_private
+___pyx_moduledef
+___pyx_moduledef_slots
+___Pyx_check_single_interpreter.main_interpreter_id
+___pyx_CyFunction_methods
+___pyx_CyFunction_members
+___pyx_CyFunction_getsets
+___pyx_Generator_methods
+___pyx_Generator_memberlist
+___pyx_Generator_getsets
+___Pyx_minusones
+___Pyx_TypeInfo_object
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_39to_pydatetime.__pyx_pyargnames
+___pyx_tp_as_number__Timestamp
+___pyx_methods_6pandas_5_libs_6tslibs_10timestamps__Timestamp
+___pyx_getsets_6pandas_5_libs_6tslibs_10timestamps__Timestamp
+___pyx_doc_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_18day_name
+___pyx_doc_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_20month_name
+___pyx_doc_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_22normalize
+___pyx_doc_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_30isoformat
+___pyx_doc_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_36timestamp
+___pyx_doc_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_38to_pydatetime
+___pyx_doc_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_40to_datetime64
+___pyx_doc_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_42to_numpy
+___pyx_doc_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_44to_period
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_3_from_value_and_reso.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_19day_name.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_21month_name.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_35_as_unit.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_43to_numpy.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10_Timestamp_45to_period.__pyx_pyargnames
+___pyx_tp_as_sequence_array
+___pyx_tp_as_mapping_array
+___pyx_tp_as_buffer_array
+___pyx_methods_array
+___pyx_getsets_array
+___pyx_array___cinit__.__pyx_pyargnames
+___pyx_methods_Enum
+___pyx_MemviewEnum___init__.__pyx_pyargnames
+___pyx_tp_as_sequence_memoryview
+___pyx_tp_as_mapping_memoryview
+___pyx_tp_as_buffer_memoryview
+___pyx_methods_memoryview
+___pyx_getsets_memoryview
+___pyx_memoryview___cinit__.__pyx_pyargnames
+___pyx_methods__memoryviewslice
+___pyx_getsets__memoryviewslice
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_1_unpickle_timestamp.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10MinMaxReso_1__init__.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10MinMaxReso_3__get__.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_10MinMaxReso_5__set__.__pyx_pyargnames
+___pyx_doc_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_fromordinal
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_1fromordinal.__pyx_pyargnames
+___pyx_doc_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_2now
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_3now.__pyx_pyargnames
+___pyx_doc_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_4today
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_5today.__pyx_pyargnames
+___pyx_doc_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_6utcnow
+___pyx_doc_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_8utcfromtimestamp
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_9utcfromtimestamp.__pyx_pyargnames
+___pyx_doc_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_10fromtimestamp
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_11fromtimestamp.__pyx_pyargnames
+___pyx_doc_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_12strftime
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_13strftime.__pyx_pyargnames
+___pyx_doc_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_14strptime
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_15strptime.__pyx_pyargnames
+___pyx_doc_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_16combine
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_17combine.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_19__new__.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_21_round.__pyx_pyargnames
+___pyx_doc_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_22round
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_23round.__pyx_pyargnames
+___pyx_doc_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_24floor
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_25floor.__pyx_pyargnames
+___pyx_doc_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_26ceil
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_27ceil.__pyx_pyargnames
+___pyx_doc_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_28tz
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_31tz.__pyx_pyargnames
+___pyx_doc_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_34freqstr
+___pyx_doc_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_36tz_localize
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_37tz_localize.__pyx_pyargnames
+___pyx_doc_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_38tz_convert
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_39tz_convert.__pyx_pyargnames
+___pyx_doc_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_40replace
+___pyx_doc_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_7replace_validate
+___pyx_pw_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_7replace_1validate.__pyx_pyargnames
+___pyx_doc_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_42to_julian_date
+___pyx_doc_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_44isoweekday
+___pyx_doc_6pandas_5_libs_6tslibs_10timestamps_9Timestamp_46weekday
+__MergedGlobals
+__MergedGlobals.848
+___pyx_methods
+___pyx_n_s_args
+___pyx_n_s_import
+___pyx_n_s_memview
+___pyx_n_s_metaclass
+___pyx_n_s_size
+___pyx_kp_u_unknown_dtype_code_in_numpy_pxd
+___Pyx_patch_abc.abc_patched
+__MergedGlobals.849
+__MergedGlobals.850
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/pandas/_libs/tslibs/
+timestamps.c
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/build/temp.ios-12.0-iphoneos-arm64-3.8/pandas/_libs/tslibs/timestamps.o
+___pyx_pymod_create
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/pandas/_libs/tslibs/src/datetime/
+np_datetime.c
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/build/temp.ios-12.0-iphoneos-arm64-3.8/pandas/_libs/tslibs/src/datetime/np_datetime.o
+com.aojoy.ascript.ios.pandas.-libs.tslibs.timestamps
+WJ34MKGGVD
+BU=eTs
+o(O#l?
+?G0,)0!
+69*U^s
+>q3[v;
+8:$N)T j
+4com.aojoy.ascript.ios.pandas.-libs.tslibs.timestamps
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.pandas.-libs.tslibs.timestamps
+WJ34MKGGVD
+EFCfr/8S;b
+% ($Db61
+0gj90kk
+t.y~,E
+8JT?Dy 
+O$gykN
+@o8-w9
+MN^z/U(
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		x/4skdeh04+VMOvwt0eVcu8VZeI=
+		</data>
+		<data>
+		QLhegnMKma0+GxQ4I/9nkys4XpM=
+		</data>
+	</array>
+</dict>
+</plist>

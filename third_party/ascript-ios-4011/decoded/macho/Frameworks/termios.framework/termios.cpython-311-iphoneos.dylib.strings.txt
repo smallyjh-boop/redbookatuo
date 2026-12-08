@@ -1,0 +1,396 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__cstring
+__TEXT
+__const
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__const
+__DATA
+__data
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.11/termios.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+termios
+tcgetattr
+tcsetattr
+tcsendbreak
+tcdrain
+tcflush
+tcflow
+tcgetwinsize
+tcsetwinsize
+tcsetattr, arg 3: must be 7 element list
+tcsetattr: attributes[6] must be %d element list
+tcsetattr: elements of attributes must be characters or integers
+tcsetwinsize, arg 2: must be a two-item sequence
+winsize value(s) out of range.
+termios.error
+B19200
+B38400
+B57600
+B115200
+B230400
+TCSANOW
+TCSADRAIN
+TCSAFLUSH
+TCSASOFT
+TCIFLUSH
+TCOFLUSH
+TCIOFLUSH
+TCOOFF
+TCIOFF
+IGNBRK
+BRKINT
+IGNPAR
+PARMRK
+ISTRIP
+IMAXBEL
+ONLRET
+TABDLY
+CSTOPB
+PARENB
+PARODD
+CLOCAL
+CRTSCTS
+ICANON
+ECHONL
+ECHOCTL
+ECHOPRT
+ECHOKE
+FLUSHO
+NOFLSH
+TOSTOP
+PENDIN
+IEXTEN
+VERASE
+VSTART
+VREPRINT
+VDISCARD
+VWERASE
+VLNEXT
+CDSUSP
+CERASE
+CFLUSH
+CLNEXT
+CRPRNT
+CSTART
+CWERASE
+FIOASYNC
+FIOCLEX
+FIONBIO
+FIONCLEX
+FIONREAD
+TIOCCONS
+TIOCEXCL
+TIOCGETD
+TIOCGPGRP
+TIOCGSIZE
+TIOCGWINSZ
+TIOCMBIC
+TIOCMBIS
+TIOCMGET
+TIOCMSET
+TIOCM_CAR
+TIOCM_CD
+TIOCM_CTS
+TIOCM_DSR
+TIOCM_DTR
+TIOCM_LE
+TIOCM_RI
+TIOCM_RNG
+TIOCM_RTS
+TIOCM_SR
+TIOCM_ST
+TIOCNOTTY
+TIOCNXCL
+TIOCOUTQ
+TIOCPKT
+TIOCPKT_DATA
+TIOCPKT_DOSTOP
+TIOCPKT_FLUSHREAD
+TIOCPKT_FLUSHWRITE
+TIOCPKT_NOSTOP
+TIOCPKT_START
+TIOCPKT_STOP
+TIOCSCTTY
+TIOCSETD
+TIOCSPGRP
+TIOCSSIZE
+TIOCSTI
+TIOCSWINSZ
+This module provides an interface to the Posix calls for tty I/O control.
+For a complete description of these calls, see the Posix or Unix manual
+pages. It is only available for those Unix versions that support Posix
+termios style tty I/O control.
+All functions in this module take a file descriptor fd as their first
+argument. This can be an integer file descriptor, such as returned by
+sys.stdin.fileno(), or a file object, such as sys.stdin itself.
+tcgetattr($module, fd, /)
+Get the tty attributes for file descriptor fd.
+Returns a list [iflag, oflag, cflag, lflag, ispeed, ospeed, cc]
+where cc is a list of the tty special characters (each a string of
+length 1, except the items with indices VMIN and VTIME, which are
+integers when these fields are defined).  The interpretation of the
+flags and the speeds as well as the indexing in the cc array must be
+done using the symbolic constants defined in this module.
+tcsetattr($module, fd, when, attributes, /)
+Set the tty attributes for file descriptor fd.
+The attributes to be set are taken from the attributes argument, which
+is a list like the one returned by tcgetattr(). The when argument
+determines when the attributes are changed: termios.TCSANOW to
+change immediately, termios.TCSADRAIN to change after transmitting all
+queued output, or termios.TCSAFLUSH to change after transmitting all
+queued output and discarding all queued input.
+tcsendbreak($module, fd, duration, /)
+Send a break on file descriptor fd.
+A zero duration sends a break for 0.25-0.5 seconds; a nonzero duration
+has a system dependent meaning.
+tcdrain($module, fd, /)
+Wait until all output written to file descriptor fd has been transmitted.
+tcflush($module, fd, queue, /)
+Discard queued data on file descriptor fd.
+The queue selector specifies which queue: termios.TCIFLUSH for the input
+queue, termios.TCOFLUSH for the output queue, or termios.TCIOFLUSH for
+both queues.
+tcflow($module, fd, action, /)
+Suspend or resume input or output on file descriptor fd.
+The action argument can be termios.TCOOFF to suspend output,
+termios.TCOON to restart output, termios.TCIOFF to suspend input,
+or termios.TCION to restart input.
+tcgetwinsize($module, fd, /)
+Get the tty winsize for file descriptor fd.
+Returns a tuple (ws_row, ws_col).
+tcsetwinsize($module, fd, winsize, /)
+Set the tty winsize for file descriptor fd.
+The winsize to be set is taken from the winsize argument, which
+is a two-item tuple (ws_row, ws_col) like the one returned by tcgetwinsize().
+pHRAWASASASASASASASAp(Q
+>@_PyExc_OverflowError
+@_PyExc_TypeError
+@__Py_NoneStruct
+@___stack_chk_guard
+@dyld_stub_binder
+q(>@_PyBytes_AsString
+q0>@_PyBytes_FromStringAndSize
+q8>@_PyBytes_Size
+q@>@_PyErr_Format
+qH>@_PyErr_NewException
+qP>@_PyErr_Occurred
+qX>@_PyErr_SetFromErrno
+q`>@_PyErr_SetString
+qh>@_PyEval_RestoreThread
+qp>@_PyEval_SaveThread
+qx>@_PyList_GetItem
+>@_PyList_New
+>@_PyList_SetItem
+>@_PyList_Size
+>@_PyLong_AsLong
+>@_PyLong_FromLong
+>@_PyModuleDef_Init
+>@_PyModule_AddIntConstant
+>@_PyModule_AddObject
+>@_PyModule_GetState
+>@_PySequence_Check
+>@_PySequence_GetItem
+>@_PySequence_Size
+>@_PyTuple_New
+>@_PyTuple_SetItem
+>@__PyArg_CheckPositional
+>@__PyLong_AsInt
+>@__PyLong_FileDescriptor_Converter
+>@__Py_Dealloc
+@___stack_chk_fail
+@_cfgetispeed
+@_cfgetospeed
+@_cfsetispeed
+@_cfsetospeed
+@_ioctl
+@_tcdrain
+@_tcflow
+@_tcflush
+@_tcgetattr
+@_tcsendbreak
+@_tcsetattr
+_PyInit_termios
+_PyInit_termios
+_PyBytes_AsString
+_PyBytes_FromStringAndSize
+_PyBytes_Size
+_PyErr_Format
+_PyErr_NewException
+_PyErr_Occurred
+_PyErr_SetFromErrno
+_PyErr_SetString
+_PyEval_RestoreThread
+_PyEval_SaveThread
+_PyExc_OverflowError
+_PyExc_TypeError
+_PyList_GetItem
+_PyList_New
+_PyList_SetItem
+_PyList_Size
+_PyLong_AsLong
+_PyLong_FromLong
+_PyModuleDef_Init
+_PyModule_AddIntConstant
+_PyModule_AddObject
+_PyModule_GetState
+_PySequence_Check
+_PySequence_GetItem
+_PySequence_Size
+_PyTuple_New
+_PyTuple_SetItem
+__PyArg_CheckPositional
+__PyLong_AsInt
+__PyLong_FileDescriptor_Converter
+__Py_Dealloc
+__Py_NoneStruct
+___stack_chk_fail
+___stack_chk_guard
+_cfgetispeed
+_cfgetospeed
+_cfsetispeed
+_cfsetospeed
+_ioctl
+_tcdrain
+_tcflow
+_tcflush
+_tcgetattr
+_tcsendbreak
+_tcsetattr
+dyld_stub_binder
+_termiosmodule_traverse
+_termiosmodule_clear
+_termiosmodule_free
+_termios_tcgetattr
+_termios_tcsetattr
+_termios_tcsendbreak
+_termios_tcdrain
+_termios_tcflush
+_termios_tcflow
+_termios_tcgetwinsize
+_termios_tcsetwinsize
+_termios_tcsetattr_impl
+_termios_exec
+_termios__doc__
+_termios_tcgetattr__doc__
+_termios_tcsetattr__doc__
+_termios_tcsendbreak__doc__
+_termios_tcdrain__doc__
+_termios_tcflush__doc__
+_termios_tcflow__doc__
+_termios_tcgetwinsize__doc__
+_termios_tcsetwinsize__doc__
+_termios_constants
+__dyld_private
+_termiosmodule
+_termios_methods
+_termios_slots
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/
+termios.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/termios.o
+_PyInit_termios
+_termiosmodule_traverse
+_termiosmodule_clear
+_termiosmodule_free
+_termios_tcgetattr
+_termios_tcsetattr
+_termios_tcsendbreak
+_termios_tcdrain
+_termios_tcflush
+_termios_tcflow
+_termios_tcgetwinsize
+_termios_tcsetwinsize
+_termios_tcsetattr_impl
+_termios_exec
+_termios__doc__
+_termios_tcgetattr__doc__
+_termios_tcsetattr__doc__
+_termios_tcsendbreak__doc__
+_termios_tcdrain__doc__
+_termios_tcflush__doc__
+_termios_tcflow__doc__
+_termios_tcgetwinsize__doc__
+_termios_tcsetwinsize__doc__
+_termios_constants
+_termiosmodule
+_termios_methods
+_termios_slots
+com.aojoy.ascript.ios.termios
+WJ34MKGGVD
+OU9p7V
+com.aojoy.ascript.ios.termios
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.termios
+WJ34MKGGVD
+sg{mrnPy
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		eg9pXG14u8JsNCOAEh9z7Yh41fA=
+		</data>
+		<data>
+		D36OsNF5dNvFPHET2J/o1+Qtjpg=
+		</data>
+	</array>
+</dict>
+</plist>
+ohoGV$

@@ -1,0 +1,2485 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__const
+__TEXT
+__cstring
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__const
+__DATA
+__data
+__DATA
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.11/_decimal.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
++ih8J	
++ih8J	
++ih8J	
++ih8J	
++ih8J	
+TiN@9	
+TiR@9	
+TiV@9	
+TiZ@9	
+Ti^@9	
+Tib@9		
+Tif@9	
+TiN@9	
+TiR@9	
+TiV@9	
+TiZ@9	
+Ti^@9	
+Tib@9		
+Tif@9	
+7V	 76
++yhxJ	
++ih8J	
++ih8J	
+	@z 	@z
+	@z 	@z
+	@z 	@z
++yhxJ	
+	 7h*D
+	 7h*D
++ih8J	
++ih8J	
++ih8J	
++ih8J	
++ih8J	
++ih8J	
+"%'*-Decimal(value="0", context=None)
+Construct a new Decimal object. 'value' can be an integer, string, tuple,
+or another Decimal object. If no value is given, return Decimal('0'). The
+context does not affect the conversion and is only passed to determine if
+the InvalidOperation trap is active.
+exp($self, /, context=None)
+Return the value of the (natural) exponential function e**x at the given
+number.  The function always uses the ROUND_HALF_EVEN mode and the result
+is correctly rounded.
+ln($self, /, context=None)
+Return the natural (base e) logarithm of the operand. The function always
+uses the ROUND_HALF_EVEN mode and the result is correctly rounded.
+log10($self, /, context=None)
+Return the base ten logarithm of the operand. The function always uses the
+ROUND_HALF_EVEN mode and the result is correctly rounded.
+next_minus($self, /, context=None)
+Return the largest number representable in the given context (or in the
+current default context if no context is given) that is smaller than the
+given operand.
+next_plus($self, /, context=None)
+Return the smallest number representable in the given context (or in the
+current default context if no context is given) that is larger than the
+given operand.
+normalize($self, /, context=None)
+Normalize the number by stripping the rightmost trailing zeros and
+converting any result equal to Decimal('0') to Decimal('0e0').  Used
+for producing canonical values for members of an equivalence class.
+For example, Decimal('32.100') and Decimal('0.321000e+2') both normalize
+to the equivalent value Decimal('32.1').
+to_integral($self, /, rounding=None, context=None)
+Identical to the to_integral_value() method.  The to_integral() name has been
+kept for compatibility with older versions.
+to_integral_exact($self, /, rounding=None, context=None)
+Round to the nearest integer, signaling Inexact or Rounded as appropriate if
+rounding occurs.  The rounding mode is determined by the rounding parameter
+if given, else by the given context. If neither parameter is given, then the
+rounding mode of the current default context is used.
+to_integral_value($self, /, rounding=None, context=None)
+Round to the nearest integer without signaling Inexact or Rounded.  The
+rounding mode is determined by the rounding parameter if given, else by
+the given context. If neither parameter is given, then the rounding mode
+of the current default context is used.
+sqrt($self, /, context=None)
+Return the square root of the argument to full precision. The result is
+correctly rounded using the ROUND_HALF_EVEN rounding mode.
+compare($self, /, other, context=None)
+Compare self to other.  Return a decimal value:
+    a or b is a NaN ==> Decimal('NaN')
+    a < b           ==> Decimal('-1')
+    a == b          ==> Decimal('0')
+    a > b           ==> Decimal('1')
+compare_signal($self, /, other, context=None)
+Identical to compare, except that all NaNs signal.
+max($self, /, other, context=None)
+Maximum of self and other.  If one operand is a quiet NaN and the other is
+numeric, the numeric operand is returned.
+max_mag($self, /, other, context=None)
+Similar to the max() method, but the comparison is done using the absolute
+values of the operands.
+min($self, /, other, context=None)
+Minimum of self and other. If one operand is a quiet NaN and the other is
+numeric, the numeric operand is returned.
+min_mag($self, /, other, context=None)
+Similar to the min() method, but the comparison is done using the absolute
+values of the operands.
+next_toward($self, /, other, context=None)
+If the two operands are unequal, return the number closest to the first
+operand in the direction of the second operand.  If both operands are
+numerically equal, return a copy of the first operand with the sign set
+to be the same as the sign of the second operand.
+quantize($self, /, exp, rounding=None, context=None)
+Return a value equal to the first operand after rounding and having the
+exponent of the second operand.
+    >>> Decimal('1.41421356').quantize(Decimal('1.000'))
+    Decimal('1.414')
+Unlike other operations, if the length of the coefficient after the quantize
+operation would be greater than precision, then an InvalidOperation is signaled.
+This guarantees that, unless there is an error condition, the quantized exponent
+is always equal to that of the right-hand operand.
+Also unlike other operations, quantize never signals Underflow, even if the
+result is subnormal and inexact.
+If the exponent of the second operand is larger than that of the first, then
+rounding may be necessary. In this case, the rounding mode is determined by the
+rounding argument if given, else by the given context argument; if neither
+argument is given, the rounding mode of the current thread's context is used.
+remainder_near($self, /, other, context=None)
+Return the remainder from dividing self by other.  This differs from
+self % other in that the sign of the remainder is chosen so as to minimize
+its absolute value. More precisely, the return value is self - n * other
+where n is the integer nearest to the exact value of self / other, and
+if two integers are equally near then the even one is chosen.
+If the result is zero then its sign will be the sign of self.
+fma($self, /, other, third, context=None)
+Fused multiply-add.  Return self*other+third with no rounding of the
+intermediate product self*other.
+    >>> Decimal(2).fma(3, 5)
+    Decimal('11')
+is_canonical($self, /)
+Return True if the argument is canonical and False otherwise.  Currently,
+a Decimal instance is always canonical, so this operation always returns
+is_finite($self, /)
+Return True if the argument is a finite number, and False if the argument
+is infinite or a NaN.
+is_infinite($self, /)
+Return True if the argument is either positive or negative infinity and
+False otherwise.
+is_nan($self, /)
+Return True if the argument is a (quiet or signaling) NaN and False
+otherwise.
+is_qnan($self, /)
+Return True if the argument is a quiet NaN, and False otherwise.
+is_snan($self, /)
+Return True if the argument is a signaling NaN and False otherwise.
+is_signed($self, /)
+Return True if the argument has a negative sign and False otherwise.
+Note that both zeros and NaNs can carry signs.
+is_zero($self, /)
+Return True if the argument is a (positive or negative) zero and False
+otherwise.
+is_normal($self, /, context=None)
+Return True if the argument is a normal finite non-zero number with an
+adjusted exponent greater than or equal to Emin. Return False if the
+argument is zero, subnormal, infinite or a NaN.
+is_subnormal($self, /, context=None)
+Return True if the argument is subnormal, and False otherwise. A number is
+subnormal if it is non-zero, finite, and has an adjusted exponent less
+than Emin.
+adjusted($self, /)
+Return the adjusted exponent of the number.  Defined as exp + digits - 1.
+canonical($self, /)
+Return the canonical encoding of the argument.  Currently, the encoding
+of a Decimal instance is always canonical, so this operation returns its
+argument unchanged.
+conjugate($self, /)
+Return self.
+radix($self, /)
+Return Decimal(10), the radix (base) in which the Decimal class does
+all its arithmetic. Included for compatibility with the specification.
+copy_abs($self, /)
+Return the absolute value of the argument.  This operation is unaffected by
+context and is quiet: no flags are changed and no rounding is performed.
+copy_negate($self, /)
+Return the negation of the argument.  This operation is unaffected by context
+and is quiet: no flags are changed and no rounding is performed.
+logb($self, /, context=None)
+For a non-zero number, return the adjusted exponent of the operand as a
+Decimal instance.  If the operand is a zero, then Decimal('-Infinity') is
+returned and the DivisionByZero condition is raised. If the operand is
+an infinity then Decimal('Infinity') is returned.
+logical_invert($self, /, context=None)
+Return the digit-wise inversion of the (logical) operand.
+number_class($self, /, context=None)
+Return a string describing the class of the operand.  The returned value
+is one of the following ten strings:
+    * '-Infinity', indicating that the operand is negative infinity.
+    * '-Normal', indicating that the operand is a negative normal number.
+    * '-Subnormal', indicating that the operand is negative and subnormal.
+    * '-Zero', indicating that the operand is a negative zero.
+    * '+Zero', indicating that the operand is a positive zero.
+    * '+Subnormal', indicating that the operand is positive and subnormal.
+    * '+Normal', indicating that the operand is a positive normal number.
+    * '+Infinity', indicating that the operand is positive infinity.
+    * 'NaN', indicating that the operand is a quiet NaN (Not a Number).
+    * 'sNaN', indicating that the operand is a signaling NaN.
+to_eng_string($self, /, context=None)
+Convert to an engineering-type string.  Engineering notation has an exponent
+which is a multiple of 3, so there are up to 3 digits left of the decimal
+place. For example, Decimal('123E+1') is converted to Decimal('1.23E+3').
+The value of context.capitals determines whether the exponent sign is lower
+or upper case. Otherwise, the context does not affect the operation.
+compare_total($self, /, other, context=None)
+Compare two operands using their abstract representation rather than
+their numerical value.  Similar to the compare() method, but the result
+gives a total ordering on Decimal instances.  Two Decimal instances with
+the same numeric value but different representations compare unequal
+in this ordering:
+    >>> Decimal('12.0').compare_total(Decimal('12'))
+    Decimal('-1')
+Quiet and signaling NaNs are also included in the total ordering. The result
+of this function is Decimal('0') if both operands have the same representation,
+Decimal('-1') if the first operand is lower in the total order than the second,
+and Decimal('1') if the first operand is higher in the total order than the
+second operand. See the specification for details of the total order.
+This operation is unaffected by context and is quiet: no flags are changed
+and no rounding is performed. As an exception, the C version may raise
+InvalidOperation if the second operand cannot be converted exactly.
+compare_total_mag($self, /, other, context=None)
+Compare two operands using their abstract representation rather than their
+value as in compare_total(), but ignoring the sign of each operand.
+x.compare_total_mag(y) is equivalent to x.copy_abs().compare_total(y.copy_abs()).
+This operation is unaffected by context and is quiet: no flags are changed
+and no rounding is performed. As an exception, the C version may raise
+InvalidOperation if the second operand cannot be converted exactly.
+copy_sign($self, /, other, context=None)
+Return a copy of the first operand with the sign set to be the same as the
+sign of the second operand. For example:
+    >>> Decimal('2.3').copy_sign(Decimal('-1.5'))
+    Decimal('-2.3')
+This operation is unaffected by context and is quiet: no flags are changed
+and no rounding is performed. As an exception, the C version may raise
+InvalidOperation if the second operand cannot be converted exactly.
+same_quantum($self, /, other, context=None)
+Test whether self and other have the same exponent or whether both are NaN.
+This operation is unaffected by context and is quiet: no flags are changed
+and no rounding is performed. As an exception, the C version may raise
+InvalidOperation if the second operand cannot be converted exactly.
+logical_and($self, /, other, context=None)
+Return the digit-wise 'and' of the two (logical) operands.
+logical_or($self, /, other, context=None)
+Return the digit-wise 'or' of the two (logical) operands.
+logical_xor($self, /, other, context=None)
+Return the digit-wise 'exclusive or' of the two (logical) operands.
+rotate($self, /, other, context=None)
+Return the result of rotating the digits of the first operand by an amount
+specified by the second operand.  The second operand must be an integer in
+the range -precision through precision. The absolute value of the second
+operand gives the number of places to rotate. If the second operand is
+positive then rotation is to the left; otherwise rotation is to the right.
+The coefficient of the first operand is padded on the left with zeros to
+length precision if necessary. The sign and exponent of the first operand are
+unchanged.
+scaleb($self, /, other, context=None)
+Return the first operand with the exponent adjusted the second.  Equivalently,
+return the first operand multiplied by 10**other. The second operand must be
+an integer.
+shift($self, /, other, context=None)
+Return the result of shifting the digits of the first operand by an amount
+specified by the second operand.  The second operand must be an integer in
+the range -precision through precision. The absolute value of the second
+operand gives the number of places to shift. If the second operand is
+positive, then the shift is to the left; otherwise the shift is to the
+right. Digits shifted into the coefficient are zeros. The sign and exponent
+of the first operand are unchanged.
+from_float($type, f, /)
+Class method that converts a float to a decimal number, exactly.
+Since 0.1 is not exactly representable in binary floating point,
+Decimal.from_float(0.1) is not the same as Decimal('0.1').
+    >>> Decimal.from_float(0.1)
+    Decimal('0.1000000000000000055511151231257827021181583404541015625')
+    >>> Decimal.from_float(float('nan'))
+    Decimal('NaN')
+    >>> Decimal.from_float(float('inf'))
+    Decimal('Infinity')
+    >>> Decimal.from_float(float('-inf'))
+    Decimal('-Infinity')
+as_tuple($self, /)
+Return a tuple representation of the number.
+as_integer_ratio($self, /)
+Decimal.as_integer_ratio() -> (int, int)
+Return a pair of integers, whose ratio is exactly equal to the original
+Decimal and with a positive denominator. The ratio is in lowest terms.
+Raise OverflowError on infinities and a ValueError on NaNs.
+Context(prec=None, rounding=None, Emin=None, Emax=None, capitals=None, clamp=None, flags=None, traps=None)
+The context affects almost all operations and controls rounding,
+Over/Underflow, raising of exceptions and much more.  A new context
+can be constructed as follows:
+    >>> c = Context(prec=28, Emin=-425000000, Emax=425000000,
+    ...             rounding=ROUND_HALF_EVEN, capitals=1, clamp=1,
+    ...             traps=[InvalidOperation, DivisionByZero, Overflow],
+    ...             flags=[])
+    >>>
+abs($self, x, /)
+Return the absolute value of x.
+exp($self, x, /)
+Return e ** x.
+ln($self, x, /)
+Return the natural (base e) logarithm of x.
+log10($self, x, /)
+Return the base 10 logarithm of x.
+minus($self, x, /)
+Minus corresponds to the unary prefix minus operator in Python, but applies
+the context to the result.
+next_minus($self, x, /)
+Return the largest representable number smaller than x.
+next_plus($self, x, /)
+Return the smallest representable number larger than x.
+normalize($self, x, /)
+Reduce x to its simplest form. Alias for reduce(x).
+plus($self, x, /)
+Plus corresponds to the unary prefix plus operator in Python, but applies
+the context to the result.
+to_integral($self, x, /)
+Identical to to_integral_value(x).
+to_integral_exact($self, x, /)
+Round to an integer. Signal if the result is rounded or inexact.
+to_integral_value($self, x, /)
+Round to an integer.
+sqrt($self, x, /)
+Square root of a non-negative number to context precision.
+add($self, x, y, /)
+Return the sum of x and y.
+compare($self, x, y, /)
+Compare x and y numerically.
+compare_signal($self, x, y, /)
+Compare x and y numerically.  All NaNs signal.
+divide($self, x, y, /)
+Return x divided by y.
+divide_int($self, x, y, /)
+Return x divided by y, truncated to an integer.
+divmod($self, x, y, /)
+Return quotient and remainder of the division x / y.
+max($self, x, y, /)
+Compare the values numerically and return the maximum.
+max_mag($self, x, y, /)
+Compare the values numerically with their sign ignored.
+min($self, x, y, /)
+Compare the values numerically and return the minimum.
+min_mag($self, x, y, /)
+Compare the values numerically with their sign ignored.
+multiply($self, x, y, /)
+Return the product of x and y.
+next_toward($self, x, y, /)
+Return the number closest to x, in the direction towards y.
+quantize($self, x, y, /)
+Return a value equal to x (rounded), having the exponent of y.
+remainder($self, x, y, /)
+Return the remainder from integer division.  The sign of the result,
+if non-zero, is the same as that of the original dividend.
+remainder_near($self, x, y, /)
+Return x - y * n, where n is the integer nearest the exact value of x / y
+(if the result is 0 then its sign will be the sign of x).
+subtract($self, x, y, /)
+Return the difference between x and y.
+power($self, /, a, b, modulo=None)
+Compute a**b. If 'a' is negative, then 'b' must be integral. The result
+will be inexact unless 'a' is integral and the result is finite and can
+be expressed exactly in 'precision' digits.  In the Python version the
+result is always correctly rounded, in the C version the result is almost
+always correctly rounded.
+If modulo is given, compute (a**b) % modulo. The following restrictions
+    * all three arguments must be integral
+    * 'b' must be nonnegative
+    * at least one of 'a' or 'b' must be nonzero
+    * modulo must be nonzero and less than 10**prec in absolute value
+fma($self, x, y, z, /)
+Return x multiplied by y, plus z.
+Etiny($self, /)
+Return a value equal to Emin - prec + 1, which is the minimum exponent value
+for subnormal results.  When underflow occurs, the exponent is set to Etiny.
+Etop($self, /)
+Return a value equal to Emax - prec + 1.  This is the maximum exponent
+if the _clamp field of the context is set to 1 (IEEE clamp mode).  Etop()
+must not be negative.
+radix($self, /)
+Return 10.
+is_canonical($self, x, /)
+Return True if x is canonical, False otherwise.
+is_finite($self, x, /)
+Return True if x is finite, False otherwise.
+is_infinite($self, x, /)
+Return True if x is infinite, False otherwise.
+is_nan($self, x, /)
+Return True if x is a qNaN or sNaN, False otherwise.
+is_normal($self, x, /)
+Return True if x is a normal number, False otherwise.
+is_qnan($self, x, /)
+Return True if x is a quiet NaN, False otherwise.
+is_signed($self, x, /)
+Return True if x is negative, False otherwise.
+is_snan($self, x, /)
+Return True if x is a signaling NaN, False otherwise.
+is_subnormal($self, x, /)
+Return True if x is subnormal, False otherwise.
+is_zero($self, x, /)
+Return True if x is a zero, False otherwise.
+canonical($self, x, /)
+Return a new instance of x.
+copy_abs($self, x, /)
+Return a copy of x with the sign set to 0.
+copy_decimal($self, x, /)
+Return a copy of Decimal x.
+copy_negate($self, x, /)
+Return a copy of x with the sign inverted.
+logb($self, x, /)
+Return the exponent of the magnitude of the operand's MSD.
+logical_invert($self, x, /)
+Invert all digits of x.
+number_class($self, x, /)
+Return an indication of the class of x.
+to_sci_string($self, x, /)
+Convert a number to a string using scientific notation.
+to_eng_string($self, x, /)
+Convert a number to a string, using engineering notation.
+compare_total($self, x, y, /)
+Compare x and y using their abstract representation.
+compare_total_mag($self, x, y, /)
+Compare x and y using their abstract representation, ignoring sign.
+copy_sign($self, x, y, /)
+Copy the sign from y to x.
+logical_and($self, x, y, /)
+Digit-wise and of x and y.
+logical_or($self, x, y, /)
+Digit-wise or of x and y.
+logical_xor($self, x, y, /)
+Digit-wise xor of x and y.
+rotate($self, x, y, /)
+Return a copy of x, rotated by y places.
+same_quantum($self, x, y, /)
+Return True if the two operands have the same exponent.
+scaleb($self, x, y, /)
+Return the first operand after adding the second value to its exp.
+shift($self, x, y, /)
+Return a copy of x, shifted by y places.
+clear_flags($self, /)
+Reset all flags to False.
+clear_traps($self, /)
+Set all traps to False.
+copy($self, /)
+Return a duplicate of the context with all flags cleared.
+create_decimal($self, num="0", /)
+Create a new Decimal instance from num, using self as the context. Unlike the
+Decimal constructor, this function observes the context limits.
+create_decimal_from_float($self, f, /)
+Create a new Decimal instance from float f.  Unlike the Decimal.from_float()
+class method, this function observes the context limits.
+C decimal arithmetic module
+getcontext($module, /)
+Get the current default context.
+setcontext($module, context, /)
+Set a new default context.
+localcontext($module, /, ctx=None, **kwargs)
+Return a context manager that will set the default context to a copy of ctx
+on entry to the with-statement and restore the previous default context when
+exiting the with-statement. If no context is specified, a copy of the current
+default context is used.
+RwZsj_2
+as_integer_ratio
+bit_length
+decimal
+__module__
+numbers
+Number
+register
+Rational
+collections
+namedtuple
+DecimalTuple
+sign digits exponent
+collections.abc
+MutableMapping
+s(OO){}
+SignalDict
+Decimal
+Context
+decimal.DecimalException
+DecimalException
+DefaultContext
+decimal_context
+HAVE_CONTEXTVAR
+HAVE_THREADS
+BasicContext
+ExtendedContext
+__version__
+__libmpdec_version__
+internal error: could not find method %s
+decimal.Decimal
+Decimal('%s')
+conversion from %s to Decimal is not supported
+argument must be an integer
+internal error in flags_as_exception
+cannot convert NaN to integer
+cannot convert Infinity to integer
+cannot convert signaling NaN to float
+Cannot hash a signaling NaN value
+dec_hash: internal error: please report
+argument must be int or float
+numerator
+denominator
+exact conversion for comparison failed
+next_minus
+next_plus
+normalize
+to_integral
+to_integral_exact
+to_integral_value
+compare
+compare_signal
+max_mag
+min_mag
+next_toward
+quantize
+remainder_near
+is_canonical
+is_finite
+is_infinite
+is_nan
+is_qnan
+is_snan
+is_signed
+is_zero
+is_normal
+is_subnormal
+adjusted
+canonical
+conjugate
+copy_abs
+copy_negate
+logical_invert
+number_class
+to_eng_string
+compare_total
+compare_total_mag
+copy_sign
+same_quantum
+logical_and
+logical_or
+logical_xor
+rotate
+scaleb
+from_float
+as_tuple
+__copy__
+__deepcopy__
+__format__
+__reduce__
+__round__
+__ceil__
+__floor__
+__trunc__
+__complex__
+__sizeof__
+context
+optional argument must be a context
+rounding
+internal error in PyDec_ToIntegralValue
+valid values for rounding are:
+  [ROUND_CEILING, ROUND_FLOOR, ROUND_UP, ROUND_DOWN,
+   ROUND_HALF_UP, ROUND_HALF_DOWN, ROUND_HALF_EVEN,
+   ROUND_05UP]
+internal error in PyDec_ToIntegralExact
+internal error in dec_mpd_qquantize
+cannot convert NaN to integer ratio
+cannot convert Infinity to integer ratio
+format arg must be str
+invalid format string
+optional argument must be a dict
+decimal_point
+thousands_sep
+grouping
+invalid override dict
+unexpected error when rounding
+format specification exceeds internal limits of _decimal
+invalid decimal point or unsupported combination of LC_CTYPE and LC_NUMERIC
+optional arg must be an integer
+argument must be a tuple or list
+argument must be a sequence of length 3
+sign must be an integer with the value 0 or 1
+string argument in the third position must be 'F', 'n' or 'N'
+exponent must be an integer
+coefficient must be a tuple of digits
+internal error in dec_sequence_as_str
+decimal.Context
+internal error in context_repr
+Context(prec=%zd, rounding=%s, Emin=%zd, Emax=%zd, capitals=%d, clamp=%d, flags=%s, traps=%s)
+Clamped
+InvalidOperation
+DivisionByZero
+Inexact
+FloatOperation
+Overflow
+Rounded
+Subnormal
+Underflow
+context attributes cannot be deleted
+internal error in context_settraps_dict
+argument must be a signal dict
+invalid signal dict
+internal error in context_setstatus_dict
+divide
+divide_int
+divmod
+multiply
+remainder
+subtract
+_apply
+copy_decimal
+to_sci_string
+clear_flags
+clear_traps
+create_decimal
+create_decimal_from_float
+modulo
+argument must be a Decimal
+O(nsnniiOO)
+capitals
+valid range for prec is [1, MAX_PREC]
+valid range for Emax is [0, MAX_EMAX]
+valid range for Emin is [MIN_EMIN, 0]
+internal error in context_setround
+valid values for capitals are 0 or 1
+valid values for clamp are 0 or 1
+|OOOOOOOO
+internal error in context_settraps_list
+valid values for signals are:
+  [InvalidOperation, FloatOperation, DivisionByZero,
+   Overflow, Underflow, Subnormal, Inexact, Rounded,
+   Clamped]
+internal error in context_setstatus_list
+decimal.ContextManager
+__enter__
+__exit__
+argument must be a context
+decimal.SignalDictMixin
+{<class '%s'>:%s, <class '%s'>:%s, <class '%s'>:%s, <class '%s'>:%s, <class '%s'>:%s, <class '%s'>:%s, <class '%s'>:%s, <class '%s'>:%s, <class '%s'>:%s}
+signal keys cannot be deleted
+getcontext
+setcontext
+localcontext
+|OOOOOOOOO
+decimal.InvalidOperation
+decimal.FloatOperation
+decimal.DivisionByZero
+decimal.Overflow
+decimal.Underflow
+decimal.Subnormal
+decimal.Inexact
+decimal.Rounded
+decimal.Clamped
+ConversionSyntax
+decimal.ConversionSyntax
+DivisionImpossible
+decimal.DivisionImpossible
+DivisionUndefined
+decimal.DivisionUndefined
+InvalidContext
+decimal.InvalidContext
+MAX_PREC
+MAX_EMAX
+MIN_EMIN
+MIN_ETINY
+sub_size_t(): overflow: check the context
+ROUND_UP
+ROUND_DOWN
+ROUND_CEILING
+ROUND_FLOOR
+ROUND_HALF_UP
+ROUND_HALF_DOWN
+ROUND_HALF_EVEN
+ROUND_05UP
+ROUND_TRUNC
+CLAMP_DEFAULT
+CLAMP_IEEE_754
+./Modules/_decimal/libmpdec/context.c
+mpd_setminalloc: ignoring request to set MPD_MINALLOC a second time
+illegal value for MPD_MINALLOC
+mpd_fprint: output error
+Infinity
+Conversion_syntax
+Division_by_zero
+Division_impossible
+Division_undefined
+Fpu_error
+Invalid_context
+Invalid_operation
+Malloc_error
+Not_implemented
+IEEE_Invalid_operation
++Infinity
++Normal
++Subnormal
+-Infinity
+-Normal
+-Subnormal
+%s:%d: warning: 
+./Modules/_decimal/libmpdec/mpdecimal.c
+libmpdec: internal error in _mpd_base_ndivmod: please report
+%s:%d: error: 
+./Modules/_decimal/libmpdec/typearith.h
+add_size_t(): overflow: check the context
+mul_size_t(): overflow: check the context
+pPRERASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASBRBRBRBRBRBRBRBRBRFRCRHRASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASBRASASASASASASASASASASASASASASASASASASASASASBRBRASASAp SBSBSBSBSBSG`
+ARBRFUFRASASAp 
+RARARARARARARARARARARARARARARARARARARARARASASASAYFRAp RBRBRBRBRFRBRBRBRBRBRBRBRBRIp
+p p0RBp0p
+>@_PyBaseObject_Type
+@_PyComplex_Type
+@_PyExc_ArithmeticError
+@_PyExc_AttributeError
+@_PyExc_KeyError
+@_PyExc_OverflowError
+@_PyExc_RuntimeError
+@_PyExc_TypeError
+@_PyExc_ValueError
+@_PyExc_ZeroDivisionError
+@_PyFloat_Type
+@_PyLong_Type
+@_PyMem_Free
+@_PyMem_Malloc
+@_PyMem_Realloc
+@_PyObject_Free
+@_PyObject_GenericGetAttr
+@_PyObject_HashNotImplemented
+@_PyTuple_Type
+@_PyType_GenericNew
+@_PyType_Type
+@__Py_FalseStruct
+@__Py_NoneStruct
+@__Py_NotImplementedStruct
+@__Py_TrueStruct
+@__Py_ascii_whitespace
+@__DefaultRuneLocale
+@___stack_chk_guard
+@___stderrp
+@_calloc
+@_free
+@_malloc
+@_realloc
+@dyld_stub_binder
+>@_PyArg_ParseTuple
+>@_PyArg_ParseTupleAndKeywords
+>@_PyBool_FromLong
+>@_PyComplex_AsCComplex
+>@_PyComplex_FromDoubles
+>@_PyContextVar_Get
+>@_PyContextVar_New
+>@_PyContextVar_Set
+>@_PyDict_GetItemWithError
+>@_PyDict_New
+>@_PyDict_SetItem
+>@_PyDict_SetItemString
+>@_PyDict_Size
+>@_PyErr_Clear
+>@_PyErr_Format
+>@_PyErr_NewException
+>@_PyErr_NoMemory
+>@_PyErr_Occurred
+>@_PyErr_SetObject
+>@_PyErr_SetString
+>@_PyFloat_AsDouble
+>@_PyFloat_FromDouble
+>@_PyFloat_FromString
+>@_PyImport_ImportModule
+>@_PyList_Append
+>@_PyList_AsTuple
+>@_PyList_GetItem
+>@_PyList_New
+>@_PyList_Size
+>@_PyLong_AsLong
+>@_PyLong_AsSsize_t
+>@_PyLong_FromLong
+>@_PyLong_FromSsize_t
+>@_PyLong_FromUnsignedLong
+>@_PyMem_Free
+>@_PyMem_Malloc
+>@_PyModule_AddObject
+>@_PyModule_AddObjectRef
+>@_PyModule_AddStringConstant
+>@_PyModule_Create2
+>@_PyObject_CallFunction
+>@_PyObject_CallFunctionObjArgs
+>@_PyObject_CallMethod
+>@_PyObject_CallObject
+>@_PyObject_Free
+>@_PyObject_GenericGetAttr
+>@_PyObject_GenericSetAttr
+>@_PyObject_GetAttrString
+>@_PyObject_IsInstance
+>@_PyObject_IsTrue
+>@_PyTuple_New
+>@_PyTuple_Pack
+>@_PyTuple_Size
+>@_PyType_IsSubtype
+>@_PyType_Ready
+>@_PyUnicode_AsUTF8AndSize
+>@_PyUnicode_AsUTF8String
+>@_PyUnicode_Compare
+>@_PyUnicode_CompareWithASCIIString
+>@_PyUnicode_DecodeUTF8
+>@_PyUnicode_FromFormat
+>@_PyUnicode_FromString
+>@_PyUnicode_FromWideChar
+>@_PyUnicode_InternFromString
+>@_PyUnicode_New
+>@_Py_BuildValue
+>@__PyLong_GCD
+>@__PyLong_New
+>@__PyObject_New
+>@__PyUnicode_IsWhitespace
+>@__PyUnicode_Ready
+>@__PyUnicode_ToDecimalDigit
+>@__Py_Dealloc
+>@__Py_HashPointer
+@___error
+@___maskrune
+@___memcpy_chk
+@___stack_chk_fail
+@___strcat_chk
+@___tolower
+@___udivti3
+@___umodti3
+@_abort
+@_bzero
+@_fprintf
+@_fputc
+@_fputs
+@_fwrite
+@_localeconv
+@_log10
+@_mbstowcs
+@_memchr
+@_memcpy
+@_memmove
+@_memset
+@_memset_pattern16
+@_puts
+@_raise
+@_snprintf
+@_strcmp
+@_strlen
+@_strtoll
+_PyInit__decimal
+	<<<<<<<<
+<0(D<l
+``PPPPPPPPPP
+_PyInit__decimal
+_PyArg_ParseTuple
+_PyArg_ParseTupleAndKeywords
+_PyBaseObject_Type
+_PyBool_FromLong
+_PyComplex_AsCComplex
+_PyComplex_FromDoubles
+_PyComplex_Type
+_PyContextVar_Get
+_PyContextVar_New
+_PyContextVar_Set
+_PyDict_GetItemWithError
+_PyDict_New
+_PyDict_SetItem
+_PyDict_SetItemString
+_PyDict_Size
+_PyErr_Clear
+_PyErr_Format
+_PyErr_NewException
+_PyErr_NoMemory
+_PyErr_Occurred
+_PyErr_SetObject
+_PyErr_SetString
+_PyExc_ArithmeticError
+_PyExc_AttributeError
+_PyExc_KeyError
+_PyExc_OverflowError
+_PyExc_RuntimeError
+_PyExc_TypeError
+_PyExc_ValueError
+_PyExc_ZeroDivisionError
+_PyFloat_AsDouble
+_PyFloat_FromDouble
+_PyFloat_FromString
+_PyFloat_Type
+_PyImport_ImportModule
+_PyList_Append
+_PyList_AsTuple
+_PyList_GetItem
+_PyList_New
+_PyList_Size
+_PyLong_AsLong
+_PyLong_AsSsize_t
+_PyLong_FromLong
+_PyLong_FromSsize_t
+_PyLong_FromUnsignedLong
+_PyLong_Type
+_PyMem_Free
+_PyMem_Malloc
+_PyMem_Realloc
+_PyModule_AddObject
+_PyModule_AddObjectRef
+_PyModule_AddStringConstant
+_PyModule_Create2
+_PyObject_CallFunction
+_PyObject_CallFunctionObjArgs
+_PyObject_CallMethod
+_PyObject_CallObject
+_PyObject_Free
+_PyObject_GenericGetAttr
+_PyObject_GenericSetAttr
+_PyObject_GetAttrString
+_PyObject_HashNotImplemented
+_PyObject_IsInstance
+_PyObject_IsTrue
+_PyTuple_New
+_PyTuple_Pack
+_PyTuple_Size
+_PyTuple_Type
+_PyType_GenericNew
+_PyType_IsSubtype
+_PyType_Ready
+_PyType_Type
+_PyUnicode_AsUTF8AndSize
+_PyUnicode_AsUTF8String
+_PyUnicode_Compare
+_PyUnicode_CompareWithASCIIString
+_PyUnicode_DecodeUTF8
+_PyUnicode_FromFormat
+_PyUnicode_FromString
+_PyUnicode_FromWideChar
+_PyUnicode_InternFromString
+_PyUnicode_New
+_Py_BuildValue
+__DefaultRuneLocale
+__PyLong_GCD
+__PyLong_New
+__PyObject_New
+__PyUnicode_IsWhitespace
+__PyUnicode_Ready
+__PyUnicode_ToDecimalDigit
+__Py_Dealloc
+__Py_FalseStruct
+__Py_HashPointer
+__Py_NoneStruct
+__Py_NotImplementedStruct
+__Py_TrueStruct
+__Py_ascii_whitespace
+___error
+___maskrune
+___memcpy_chk
+___stack_chk_fail
+___stack_chk_guard
+___stderrp
+___strcat_chk
+___tolower
+___udivti3
+___umodti3
+_abort
+_bzero
+_calloc
+_fprintf
+_fputc
+_fputs
+_fwrite
+_localeconv
+_log10
+_malloc
+_mbstowcs
+_memchr
+_memcpy
+_memmove
+_memset
+_memset_pattern16
+_raise
+_realloc
+_snprintf
+_strcmp
+_strlen
+_strtoll
+dyld_stub_binder
+_dec_traphandler
+_dec_dealloc
+_dec_repr
+_dec_hash
+_dec_str
+_dec_richcompare
+_dec_new
+_context_copy
+_nm_mpd_qadd
+_nm_mpd_qsub
+_nm_mpd_qmul
+_nm_mpd_qrem
+_nm_mpd_qdivmod
+_nm_mpd_qpow
+_nm_mpd_qminus
+_nm_mpd_qplus
+_nm_mpd_qabs
+_nm_nonzero
+_nm_dec_as_long
+_PyDec_AsFloat
+_nm_mpd_qdivint
+_nm_mpd_qdiv
+_dec_addstatus
+_PyDecType_FromLongExact
+_dec_from_long
+_dec_as_long
+_PyDecType_FromFloatExact
+_dec_mpd_qexp
+_dec_mpd_qln
+_dec_mpd_qlog10
+_dec_mpd_qnext_minus
+_dec_mpd_qnext_plus
+_dec_mpd_qreduce
+_PyDec_ToIntegralValue
+_PyDec_ToIntegralExact
+_dec_mpd_qsqrt
+_dec_mpd_qcompare
+_dec_mpd_qcompare_signal
+_dec_mpd_qmax
+_dec_mpd_qmax_mag
+_dec_mpd_qmin
+_dec_mpd_qmin_mag
+_dec_mpd_qnext_toward
+_dec_mpd_qquantize
+_dec_mpd_qrem_near
+_dec_mpd_qfma
+_dec_mpd_iscanonical
+_dec_mpd_isfinite
+_dec_mpd_isinfinite
+_dec_mpd_isnan
+_dec_mpd_isqnan
+_dec_mpd_issnan
+_dec_mpd_issigned
+_dec_mpd_iszero
+_dec_mpd_isnormal
+_dec_mpd_issubnormal
+_dec_mpd_adjexp
+_dec_canonical
+_dec_conjugate
+_dec_mpd_radix
+_dec_mpd_qcopy_abs
+_dec_mpd_qcopy_negate
+_dec_mpd_qlogb
+_dec_mpd_qinvert
+_dec_mpd_class
+_dec_mpd_to_eng
+_dec_mpd_compare_total
+_dec_mpd_compare_total_mag
+_dec_mpd_qcopy_sign
+_dec_mpd_same_quantum
+_dec_mpd_qand
+_dec_mpd_qor
+_dec_mpd_qxor
+_dec_mpd_qrotate
+_dec_mpd_qscaleb
+_dec_mpd_qshift
+_dec_from_float
+_PyDec_AsTuple
+_dec_as_integer_ratio
+_dec_copy
+_dec_format
+_dec_reduce
+_PyDec_Round
+_dec_ceil
+_dec_floor
+_dec_trunc
+_dec_complex
+_dec_sizeof
+_getround
+__mpd_round
+_dec_real
+_dec_imag
+_numeric_as_ascii
+_PyDecType_FromCStringExact
+_dectuple_as_str
+_context_dealloc
+_context_repr
+_context_getattr
+_context_setattr
+_context_init
+_context_new
+_dict_as_flags
+_ctx_mpd_qabs
+_ctx_mpd_qexp
+_ctx_mpd_qln
+_ctx_mpd_qlog10
+_ctx_mpd_qminus
+_ctx_mpd_qnext_minus
+_ctx_mpd_qnext_plus
+_ctx_mpd_qreduce
+_ctx_mpd_qplus
+_ctx_mpd_qround_to_int
+_ctx_mpd_qround_to_intx
+_ctx_mpd_qsqrt
+_ctx_mpd_qadd
+_ctx_mpd_qcompare
+_ctx_mpd_qcompare_signal
+_ctx_mpd_qdiv
+_ctx_mpd_qdivint
+_ctx_mpd_qdivmod
+_ctx_mpd_qmax
+_ctx_mpd_qmax_mag
+_ctx_mpd_qmin
+_ctx_mpd_qmin_mag
+_ctx_mpd_qmul
+_ctx_mpd_qnext_toward
+_ctx_mpd_qquantize
+_ctx_mpd_qrem
+_ctx_mpd_qrem_near
+_ctx_mpd_qsub
+_ctx_mpd_qpow
+_ctx_mpd_qfma
+_context_getetiny
+_context_getetop
+_ctx_mpd_radix
+_ctx_iscanonical
+_ctx_mpd_isfinite
+_ctx_mpd_isinfinite
+_ctx_mpd_isnan
+_ctx_mpd_isnormal
+_ctx_mpd_isqnan
+_ctx_mpd_issigned
+_ctx_mpd_issnan
+_ctx_mpd_issubnormal
+_ctx_mpd_iszero
+_PyDecContext_Apply
+_ctx_canonical
+_ctx_mpd_qcopy_abs
+_ctx_copy_decimal
+_ctx_mpd_qcopy_negate
+_ctx_mpd_qlogb
+_ctx_mpd_qinvert
+_ctx_mpd_class
+_ctx_mpd_to_sci
+_ctx_mpd_to_eng
+_ctx_mpd_compare_total
+_ctx_mpd_compare_total_mag
+_ctx_mpd_qcopy_sign
+_ctx_mpd_qand
+_ctx_mpd_qor
+_ctx_mpd_qxor
+_ctx_mpd_qrotate
+_ctx_mpd_same_quantum
+_ctx_mpd_qscaleb
+_ctx_mpd_qshift
+_context_clear_flags
+_context_clear_traps
+_context_reduce
+_ctx_create_decimal
+_ctx_from_float
+_dec_apply
+_context_getprec
+_context_setprec
+_context_getemax
+_context_setemax
+_context_getemin
+_context_setemin
+_context_getround
+_context_setround
+_context_getcapitals
+_context_setcapitals
+_context_getclamp
+_context_setclamp
+_context_setattrs
+_ctxmanager_dealloc
+_ctxmanager_set_local
+_ctxmanager_restore_global
+_PyDec_SetCurrentContext
+_signaldict_repr
+_signaldict_richcompare
+_signaldict_iter
+_signaldict_init
+_signaldict_len
+_signaldict_getitem
+_signaldict_setitem
+_signaldict_copy
+_PyDec_GetCurrentContext
+_ctxmanager_new
+__mpd_baseadd
+__mpd_baseaddto
+__mpd_shortadd
+__mpd_baseincr
+__mpd_basesub
+__mpd_basesubfrom
+__mpd_shortmul
+__mpd_basemul
+__mpd_shortdiv
+__mpd_basedivmod
+__mpd_baseshiftl
+__mpd_divmod_pow10
+__mpd_baseshiftr
+__mpd_shortadd_b
+__mpd_shortmul_c
+__mpd_shortmul_b
+__mpd_shortdiv_b
+_mpd_dflt_traphandler
+_mpd_setminalloc
+_mpd_init
+_mpd_defaultcontext
+_mpd_qsetprec
+_mpd_addstatus_raise
+_mpd_maxcontext
+_mpd_basiccontext
+_mpd_ieee_context
+_mpd_getprec
+_mpd_getemax
+_mpd_getemin
+_mpd_getround
+_mpd_gettraps
+_mpd_getstatus
+_mpd_getclamp
+_mpd_getcr
+_mpd_qsetemax
+_mpd_qsetemin
+_mpd_qsetround
+_mpd_qsettraps
+_mpd_qsetstatus
+_mpd_qsetclamp
+_mpd_qsetcr
+_fnt_convolute
+_fnt_autoconvolute
+_x64_mulmod
+_fnt_dif2
+_std_fnt
+_std_inv_fnt
+_four_step_fnt
+_inv_four_step_fnt
+_mpd_qset_string
+_mpd_qset_string_exact
+_mpd_to_sci
+__mpd_to_string
+_mpd_to_eng
+_mpd_to_sci_size
+_mpd_to_eng_size
+_mpd_validate_lconv
+_mpd_parse_fmt_str
+_mpd_qformat_spec
+_mpd_qformat
+_mpd_snprint_flags
+_mpd_lsnprint_flags
+_mpd_lsnprint_signals
+_mpd_fprint
+_mpd_print
+_word_to_string
+__mpd_add_sep_dot
+_mpd_callocfunc_em
+_mpd_alloc
+_mpd_calloc
+_mpd_realloc
+_mpd_sh_alloc
+_mpd_qnew_size
+_mpd_qnew
+_mpd_new
+_mpd_switch_to_dyn
+_mpd_switch_to_dyn_zero
+_mpd_realloc_dyn
+_mpd_switch_to_dyn_cxx
+_mpd_realloc_dyn_cxx
+_mpd_version
+_mpd_word_digits
+_mpd_adjexp
+_mpd_etiny
+_mpd_etop
+_mpd_msword
+_mpd_msd
+_mpd_lsd
+_mpd_digits_to_size
+_mpd_exp_digits
+_mpd_iscanonical
+_mpd_isfinite
+_mpd_isinfinite
+_mpd_isnan
+_mpd_isnegative
+_mpd_ispositive
+_mpd_isqnan
+_mpd_issigned
+_mpd_issnan
+_mpd_isspecial
+_mpd_iszero
+_mpd_iszerocoeff
+_mpd_isnormal
+_mpd_issubnormal
+_mpd_isoddword
+_mpd_isoddcoeff
+_mpd_sign
+_mpd_arith_sign
+_mpd_radix
+_mpd_isdynamic
+_mpd_isstatic
+_mpd_isdynamic_data
+_mpd_isstatic_data
+_mpd_isshared_data
+_mpd_isconst_data
+_mpd_uint_zero
+_mpd_del
+_mpd_qresize
+_mpd_qresize_zero
+_mpd_minalloc
+_mpd_resize
+_mpd_resize_zero
+_mpd_setdigits
+_mpd_set_sign
+_mpd_signcpy
+_mpd_set_infinity
+_mpd_set_qnan
+_mpd_set_snan
+_mpd_set_negative
+_mpd_set_positive
+_mpd_set_dynamic
+_mpd_set_static
+_mpd_set_dynamic_data
+_mpd_set_static_data
+_mpd_set_shared_data
+_mpd_set_const_data
+_mpd_clear_flags
+_mpd_set_flags
+_mpd_copy_flags
+_mpd_zerocoeff
+_mpd_qmaxcoeff
+_mpd_trail_zeros
+_mpd_isinteger
+_mpd_isodd
+_mpd_iseven
+_mpd_setspecial
+_mpd_seterror
+_mpd_qsset_ssize
+__ssettriple
+_mpd_qfinalize
+_mpd_qsset_uint
+_mpd_qsset_i32
+_mpd_qsset_u32
+_mpd_qsset_i64
+_mpd_qsset_u64
+_mpd_qset_ssize
+_mpd_qset_uint
+__settriple
+_mpd_qset_i32
+_mpd_qset_u32
+_mpd_qset_i64
+_mpd_qset_i64_exact
+_mpd_qset_u64
+_mpd_qset_u64_exact
+_mpd_qget_uint
+__mpd_qget_uint
+_mpd_qabs_uint
+_mpd_qget_ssize
+_mpd_qget_u64
+_mpd_qget_i64
+_mpd_qget_u32
+_mpd_qget_i32
+_mpd_qcheck_nan
+_mpd_qcopy
+__mpd_fix_nan
+_mpd_qcheck_nans
+__mpd_check_exp
+_mpd_qcopy_cxx
+_mpd_qncopy
+_mpd_qcopy_abs
+_mpd_qcopy_negate
+_mpd_qcopy_sign
+_mpd_qcmp
+__mpd_cmp
+_mpd_qcompare
+_mpd_qcompare_signal
+_mpd_cmp_total
+__mpd_cmp_abs
+_mpd_compare_total
+_mpd_cmp_total_mag
+_mpd_compare_total_mag
+_mpd_qshiftl
+_mpd_qshiftr_inplace
+__mpd_get_rnd
+_mpd_qshiftr
+_mpd_qand
+__mpd_cap
+_mpd_class
+_mpd_qinvert
+_mpd_qlogb
+_mpd_qor
+_mpd_qrotate
+_mpd_qscaleb
+_mpd_qshiftn
+_mpd_qshift
+_mpd_qxor
+_mpd_qabs
+_mpd_qminus
+_mpd_qplus
+_mpd_qadd
+__mpd_qaddsub
+_mpd_qsub
+_mpd_qadd_ssize
+_mpd_qadd_uint
+_mpd_qsub_ssize
+_mpd_qsub_uint
+_mpd_qadd_i32
+_mpd_qadd_u32
+_mpd_qadd_i64
+_mpd_qadd_u64
+_mpd_qsub_i32
+_mpd_qsub_u32
+_mpd_qsub_i64
+_mpd_qsub_u64
+_mpd_qdiv
+__mpd_qdiv
+_mpd_qdivmod
+__mpd_qdivmod
+_mpd_qdivint
+_mpd_qdiv_ssize
+_mpd_qdiv_uint
+_mpd_qdiv_i32
+_mpd_qdiv_u32
+_mpd_qdiv_i64
+_mpd_qdiv_u64
+_mpd_qexp
+__mpd_qexp
+_mpd_qfma
+__mpd_qmul
+_mpd_qln10
+_mpd_qmul
+_mpd_qln
+__mpd_qln
+_mpd_qlog10
+__mpd_qlog10
+_mpd_qmax
+_mpd_qmax_mag
+_mpd_qmin
+_mpd_qmin_mag
+_mpd_qmul_ssize
+_mpd_qmul_uint
+_mpd_qmul_i32
+_mpd_qmul_u32
+_mpd_qmul_i64
+_mpd_qmul_u64
+_mpd_qnext_minus
+_mpd_qnext_plus
+_mpd_qnext_toward
+_mpd_qpow
+_mpd_qpowmod
+_mpd_qrescale
+_mpd_qround_to_int
+_mpd_qrem
+_mpd_qquantize
+_mpd_qreduce
+_mpd_qrem_near
+__mpd_qrescale
+_mpd_qrescale_fmt
+_mpd_qround_to_intx
+__mpd_qround_to_integral
+_mpd_qtrunc
+_mpd_qfloor
+_mpd_qceil
+_mpd_same_quantum
+_mpd_qinvroot
+_mpd_qsqrt
+__mpd_qsqrt
+_mpd_sizeinbase
+_mpd_qexport_u16
+_mpd_qexport_u32
+_mpd_qimport_u16
+_mpd_qimport_u32
+_mpd_from_uint128_triple
+__set_uint128_coeff_exp
+_mpd_as_uint128_triple
+__mpd_basecmp
+__mpd_base_ndivmod
+__mpd_qpow_uint
+__mpd_fntmul
+__kmul_worksize
+__karatsuba_rec
+__karatsuba_rec_fnt
+_OUTLINED_FUNCTION_0
+_OUTLINED_FUNCTION_1
+__mpd_getkernel
+__mpd_init_fnt_params
+__mpd_init_w3table
+_six_step_fnt
+_inv_six_step_fnt
+_std_trans
+_transpose_pow2
+_squaretrans_pow2
+_swap_halfrows_pow2
+__mpd_basedivmod.cold.1
+_mpd_setminalloc.cold.1
+__mpd_qmul.cold.1
+__mpd_qmul.cold.2
+__mpd_qmul.cold.3
+__mpd_qmul.cold.4
+__mpd_qmul.cold.5
+__mpd_fntmul.cold.1
+__kmul_worksize.cold.1
+__kmul_worksize.cold.2
+_transpose_pow2.cold.1
+_transpose_pow2.cold.2
+_transpose_pow2.cold.3
+_doc_decimal
+_doc_exp
+_doc_ln
+_doc_log10
+_doc_next_minus
+_doc_next_plus
+_doc_normalize
+_doc_to_integral
+_doc_to_integral_exact
+_doc_to_integral_value
+_doc_sqrt
+_doc_compare
+_doc_compare_signal
+_doc_max
+_doc_max_mag
+_doc_min
+_doc_min_mag
+_doc_next_toward
+_doc_quantize
+_doc_remainder_near
+_doc_fma
+_doc_is_canonical
+_doc_is_finite
+_doc_is_infinite
+_doc_is_nan
+_doc_is_qnan
+_doc_is_snan
+_doc_is_signed
+_doc_is_zero
+_doc_is_normal
+_doc_is_subnormal
+_doc_adjusted
+_doc_canonical
+_doc_conjugate
+_doc_radix
+_doc_copy_abs
+_doc_copy_negate
+_doc_logb
+_doc_logical_invert
+_doc_number_class
+_doc_to_eng_string
+_doc_compare_total
+_doc_compare_total_mag
+_doc_copy_sign
+_doc_same_quantum
+_doc_logical_and
+_doc_logical_or
+_doc_logical_xor
+_doc_rotate
+_doc_scaleb
+_doc_shift
+_doc_from_float
+_doc_as_tuple
+_doc_as_integer_ratio
+_doc_context
+_doc_ctx_abs
+_doc_ctx_exp
+_doc_ctx_ln
+_doc_ctx_log10
+_doc_ctx_minus
+_doc_ctx_next_minus
+_doc_ctx_next_plus
+_doc_ctx_normalize
+_doc_ctx_plus
+_doc_ctx_to_integral
+_doc_ctx_to_integral_exact
+_doc_ctx_to_integral_value
+_doc_ctx_sqrt
+_doc_ctx_add
+_doc_ctx_compare
+_doc_ctx_compare_signal
+_doc_ctx_divide
+_doc_ctx_divide_int
+_doc_ctx_divmod
+_doc_ctx_max
+_doc_ctx_max_mag
+_doc_ctx_min
+_doc_ctx_min_mag
+_doc_ctx_multiply
+_doc_ctx_next_toward
+_doc_ctx_quantize
+_doc_ctx_remainder
+_doc_ctx_remainder_near
+_doc_ctx_subtract
+_doc_ctx_power
+_doc_ctx_fma
+_doc_ctx_Etiny
+_doc_ctx_Etop
+_doc_ctx_radix
+_doc_ctx_is_canonical
+_doc_ctx_is_finite
+_doc_ctx_is_infinite
+_doc_ctx_is_nan
+_doc_ctx_is_normal
+_doc_ctx_is_qnan
+_doc_ctx_is_signed
+_doc_ctx_is_snan
+_doc_ctx_is_subnormal
+_doc_ctx_is_zero
+_doc_ctx_canonical
+_doc_ctx_copy_abs
+_doc_ctx_copy_decimal
+_doc_ctx_copy_negate
+_doc_ctx_logb
+_doc_ctx_logical_invert
+_doc_ctx_number_class
+_doc_ctx_to_sci_string
+_doc_ctx_to_eng_string
+_doc_ctx_compare_total
+_doc_ctx_compare_total_mag
+_doc_ctx_copy_sign
+_doc_ctx_logical_and
+_doc_ctx_logical_or
+_doc_ctx_logical_xor
+_doc_ctx_rotate
+_doc_ctx_same_quantum
+_doc_ctx_scaleb
+_doc_ctx_shift
+_doc_ctx_clear_flags
+_doc_ctx_clear_traps
+_doc_ctx_copy
+_doc_ctx_create_decimal
+_doc_ctx_create_decimal_from_float
+_dflt_ctx
+_doc__decimal
+_doc_getcontext
+_doc_setcontext
+_doc_localcontext
+_mpd_moduli
+_mpd_roots
+_INV_P1_MOD_P2
+_INV_P1P2_MOD_P3
+_LH_P1P2
+_UH_P1P2
+_mpd_bits
+_mpd_pow10
+_mprime_rdx
+_mpd_from_uint128_triple.maxcontext
+_mpd_ln10_data
+_lnapprox
+_mpd_round_string
+_mpd_clamp_string
+_mpd_flag_string
+_mpd_signal_string
+__mpd_ln10
+_minus_one
+__coeff_as_uint128.uint128_max
+__dyld_private
+_dec_number_methods
+_dec_methods
+_dec_getsets
+_context_methods
+_context_getsets
+_dec_signal_string
+_context_init.kwlist
+_ctxmanager_methods
+_signaldict_as_mapping
+_signaldict_methods
+__decimal_methods
+__MergedGlobals
+_mpd_traphandler
+_MPD_MINALLOC
+_mpd_mallocfunc
+_mpd_reallocfunc
+_mpd_callocfunc
+_mpd_free
+_data_one
+__coeff_as_uint128.uint128_max_data
+__MergedGlobals.264
+_mpd_setminalloc.minalloc_is_set
+_data_zero
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_decimal/
+_decimal.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_decimal/_decimal.o
+_PyInit__decimal
+_dec_traphandler
+_dec_dealloc
+_dec_repr
+_dec_hash
+_dec_str
+_dec_richcompare
+_dec_new
+_context_copy
+_nm_mpd_qadd
+_nm_mpd_qsub
+_nm_mpd_qmul
+_nm_mpd_qrem
+_nm_mpd_qdivmod
+_nm_mpd_qpow
+_nm_mpd_qminus
+_nm_mpd_qplus
+_nm_mpd_qabs
+_nm_nonzero
+_nm_dec_as_long
+_PyDec_AsFloat
+_nm_mpd_qdivint
+_nm_mpd_qdiv
+_dec_addstatus
+_PyDecType_FromLongExact
+_dec_from_long
+_dec_as_long
+_PyDecType_FromFloatExact
+_dec_mpd_qexp
+_dec_mpd_qln
+_dec_mpd_qlog10
+_dec_mpd_qnext_minus
+_dec_mpd_qnext_plus
+_dec_mpd_qreduce
+_PyDec_ToIntegralValue
+_PyDec_ToIntegralExact
+_dec_mpd_qsqrt
+_dec_mpd_qcompare
+_dec_mpd_qcompare_signal
+_dec_mpd_qmax
+_dec_mpd_qmax_mag
+_dec_mpd_qmin
+_dec_mpd_qmin_mag
+_dec_mpd_qnext_toward
+_dec_mpd_qquantize
+_dec_mpd_qrem_near
+_dec_mpd_qfma
+_dec_mpd_iscanonical
+_dec_mpd_isfinite
+_dec_mpd_isinfinite
+_dec_mpd_isnan
+_dec_mpd_isqnan
+_dec_mpd_issnan
+_dec_mpd_issigned
+_dec_mpd_iszero
+_dec_mpd_isnormal
+_dec_mpd_issubnormal
+_dec_mpd_adjexp
+_dec_canonical
+_dec_conjugate
+_dec_mpd_radix
+_dec_mpd_qcopy_abs
+_dec_mpd_qcopy_negate
+_dec_mpd_qlogb
+_dec_mpd_qinvert
+_dec_mpd_class
+_dec_mpd_to_eng
+_dec_mpd_compare_total
+_dec_mpd_compare_total_mag
+_dec_mpd_qcopy_sign
+_dec_mpd_same_quantum
+_dec_mpd_qand
+_dec_mpd_qor
+_dec_mpd_qxor
+_dec_mpd_qrotate
+_dec_mpd_qscaleb
+_dec_mpd_qshift
+_dec_from_float
+_PyDec_AsTuple
+_dec_as_integer_ratio
+_dec_copy
+_dec_format
+_dec_reduce
+_PyDec_Round
+_dec_ceil
+_dec_floor
+_dec_trunc
+_dec_complex
+_dec_sizeof
+_getround
+__mpd_round
+_dec_real
+_dec_imag
+_numeric_as_ascii
+_PyDecType_FromCStringExact
+_dectuple_as_str
+_context_dealloc
+_context_repr
+_context_getattr
+_context_setattr
+_context_init
+_context_new
+_dict_as_flags
+_ctx_mpd_qabs
+_ctx_mpd_qexp
+_ctx_mpd_qln
+_ctx_mpd_qlog10
+_ctx_mpd_qminus
+_ctx_mpd_qnext_minus
+_ctx_mpd_qnext_plus
+_ctx_mpd_qreduce
+_ctx_mpd_qplus
+_ctx_mpd_qround_to_int
+_ctx_mpd_qround_to_intx
+_ctx_mpd_qsqrt
+_ctx_mpd_qadd
+_ctx_mpd_qcompare
+_ctx_mpd_qcompare_signal
+_ctx_mpd_qdiv
+_ctx_mpd_qdivint
+_ctx_mpd_qdivmod
+_ctx_mpd_qmax
+_ctx_mpd_qmax_mag
+_ctx_mpd_qmin
+_ctx_mpd_qmin_mag
+_ctx_mpd_qmul
+_ctx_mpd_qnext_toward
+_ctx_mpd_qquantize
+_ctx_mpd_qrem
+_ctx_mpd_qrem_near
+_ctx_mpd_qsub
+_ctx_mpd_qpow
+_ctx_mpd_qfma
+_context_getetiny
+_context_getetop
+_ctx_mpd_radix
+_ctx_iscanonical
+_ctx_mpd_isfinite
+_ctx_mpd_isinfinite
+_ctx_mpd_isnan
+_ctx_mpd_isnormal
+_ctx_mpd_isqnan
+_ctx_mpd_issigned
+_ctx_mpd_issnan
+_ctx_mpd_issubnormal
+_ctx_mpd_iszero
+_PyDecContext_Apply
+_ctx_canonical
+_ctx_mpd_qcopy_abs
+_ctx_copy_decimal
+_ctx_mpd_qcopy_negate
+_ctx_mpd_qlogb
+_ctx_mpd_qinvert
+_ctx_mpd_class
+_ctx_mpd_to_sci
+_ctx_mpd_to_eng
+_ctx_mpd_compare_total
+_ctx_mpd_compare_total_mag
+_ctx_mpd_qcopy_sign
+_ctx_mpd_qand
+_ctx_mpd_qor
+_ctx_mpd_qxor
+_ctx_mpd_qrotate
+_ctx_mpd_same_quantum
+_ctx_mpd_qscaleb
+_ctx_mpd_qshift
+_context_clear_flags
+_context_clear_traps
+_context_reduce
+_ctx_create_decimal
+_ctx_from_float
+_dec_apply
+_context_getprec
+_context_setprec
+_context_getemax
+_context_setemax
+_context_getemin
+_context_setemin
+_context_getround
+_context_setround
+_context_getcapitals
+_context_setcapitals
+_context_getclamp
+_context_setclamp
+_context_setattrs
+_ctxmanager_dealloc
+_ctxmanager_set_local
+_ctxmanager_restore_global
+_PyDec_SetCurrentContext
+_signaldict_repr
+_signaldict_richcompare
+_signaldict_iter
+_signaldict_init
+_signaldict_len
+_signaldict_getitem
+_signaldict_setitem
+_signaldict_copy
+_PyDec_GetCurrentContext
+_ctxmanager_new
+_doc_decimal
+_doc_exp
+_doc_ln
+_doc_log10
+_doc_next_minus
+_doc_next_plus
+_doc_normalize
+_doc_to_integral
+_doc_to_integral_exact
+_doc_to_integral_value
+_doc_sqrt
+_doc_compare
+_doc_compare_signal
+_doc_max
+_doc_max_mag
+_doc_min
+_doc_min_mag
+_doc_next_toward
+_doc_quantize
+_doc_remainder_near
+_doc_fma
+_doc_is_canonical
+_doc_is_finite
+_doc_is_infinite
+_doc_is_nan
+_doc_is_qnan
+_doc_is_snan
+_doc_is_signed
+_doc_is_zero
+_doc_is_normal
+_doc_is_subnormal
+_doc_adjusted
+_doc_canonical
+_doc_conjugate
+_doc_radix
+_doc_copy_abs
+_doc_copy_negate
+_doc_logb
+_doc_logical_invert
+_doc_number_class
+_doc_to_eng_string
+_doc_compare_total
+_doc_compare_total_mag
+_doc_copy_sign
+_doc_same_quantum
+_doc_logical_and
+_doc_logical_or
+_doc_logical_xor
+_doc_rotate
+_doc_scaleb
+_doc_shift
+_doc_from_float
+_doc_as_tuple
+_doc_as_integer_ratio
+_doc_context
+_doc_ctx_abs
+_doc_ctx_exp
+_doc_ctx_ln
+_doc_ctx_log10
+_doc_ctx_minus
+_doc_ctx_next_minus
+_doc_ctx_next_plus
+_doc_ctx_normalize
+_doc_ctx_plus
+_doc_ctx_to_integral
+_doc_ctx_to_integral_exact
+_doc_ctx_to_integral_value
+_doc_ctx_sqrt
+_doc_ctx_add
+_doc_ctx_compare
+_doc_ctx_compare_signal
+_doc_ctx_divide
+_doc_ctx_divide_int
+_doc_ctx_divmod
+_doc_ctx_max
+_doc_ctx_max_mag
+_doc_ctx_min
+_doc_ctx_min_mag
+_doc_ctx_multiply
+_doc_ctx_next_toward
+_doc_ctx_quantize
+_doc_ctx_remainder
+_doc_ctx_remainder_near
+_doc_ctx_subtract
+_doc_ctx_power
+_doc_ctx_fma
+_doc_ctx_Etiny
+_doc_ctx_Etop
+_doc_ctx_radix
+_doc_ctx_is_canonical
+_doc_ctx_is_finite
+_doc_ctx_is_infinite
+_doc_ctx_is_nan
+_doc_ctx_is_normal
+_doc_ctx_is_qnan
+_doc_ctx_is_signed
+_doc_ctx_is_snan
+_doc_ctx_is_subnormal
+_doc_ctx_is_zero
+_doc_ctx_canonical
+_doc_ctx_copy_abs
+_doc_ctx_copy_decimal
+_doc_ctx_copy_negate
+_doc_ctx_logb
+_doc_ctx_logical_invert
+_doc_ctx_number_class
+_doc_ctx_to_sci_string
+_doc_ctx_to_eng_string
+_doc_ctx_compare_total
+_doc_ctx_compare_total_mag
+_doc_ctx_copy_sign
+_doc_ctx_logical_and
+_doc_ctx_logical_or
+_doc_ctx_logical_xor
+_doc_ctx_rotate
+_doc_ctx_same_quantum
+_doc_ctx_scaleb
+_doc_ctx_shift
+_doc_ctx_clear_flags
+_doc_ctx_clear_traps
+_doc_ctx_copy
+_doc_ctx_create_decimal
+_doc_ctx_create_decimal_from_float
+_dflt_ctx
+_doc__decimal
+_doc_getcontext
+_doc_setcontext
+_doc_localcontext
+_dec_number_methods
+_dec_methods
+_dec_getsets
+_context_methods
+_context_getsets
+_dec_signal_string
+_context_init.kwlist
+_ctxmanager_methods
+_signaldict_as_mapping
+_signaldict_methods
+__decimal_methods
+__MergedGlobals
+__MergedGlobals.264
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_decimal/libmpdec/
+basearith.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_decimal/libmpdec/libmpdec.a(basearith.o)
+__mpd_baseadd
+__mpd_baseaddto
+__mpd_shortadd
+__mpd_baseincr
+__mpd_basesub
+__mpd_basesubfrom
+__mpd_shortmul
+__mpd_basemul
+__mpd_shortdiv
+__mpd_basedivmod
+__mpd_baseshiftl
+__mpd_divmod_pow10
+__mpd_baseshiftr
+__mpd_shortadd_b
+__mpd_shortmul_c
+__mpd_shortmul_b
+__mpd_shortdiv_b
+__mpd_basedivmod.cold.1
+constants.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_decimal/libmpdec/libmpdec.a(constants.o)
+_mpd_moduli
+_mpd_roots
+_INV_P1_MOD_P2
+_INV_P1P2_MOD_P3
+_LH_P1P2
+_UH_P1P2
+_mpd_bits
+_mpd_pow10
+_mprime_rdx
+_mpd_round_string
+_mpd_clamp_string
+context.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_decimal/libmpdec/libmpdec.a(context.o)
+_mpd_dflt_traphandler
+_mpd_setminalloc
+_mpd_init
+_mpd_defaultcontext
+_mpd_qsetprec
+_mpd_addstatus_raise
+_mpd_maxcontext
+_mpd_basiccontext
+_mpd_ieee_context
+_mpd_getprec
+_mpd_getemax
+_mpd_getemin
+_mpd_getround
+_mpd_gettraps
+_mpd_getstatus
+_mpd_getclamp
+_mpd_getcr
+_mpd_qsetemax
+_mpd_qsetemin
+_mpd_qsetround
+_mpd_qsettraps
+_mpd_qsetstatus
+_mpd_qsetclamp
+_mpd_qsetcr
+_mpd_setminalloc.cold.1
+_mpd_traphandler
+_mpd_setminalloc.minalloc_is_set
+convolute.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_decimal/libmpdec/libmpdec.a(convolute.o)
+_fnt_convolute
+_fnt_autoconvolute
+_x64_mulmod
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_decimal/libmpdec/libmpdec.a(crt.o)
+_x64_mulmod
+difradix2.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_decimal/libmpdec/libmpdec.a(difradix2.o)
+_fnt_dif2
+_x64_mulmod
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_decimal/libmpdec/libmpdec.a(fnt.o)
+_std_fnt
+_std_inv_fnt
+fourstep.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_decimal/libmpdec/libmpdec.a(fourstep.o)
+_four_step_fnt
+_x64_mulmod
+_inv_four_step_fnt
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_decimal/libmpdec/libmpdec.a(io.o)
+_mpd_qset_string
+_mpd_qset_string_exact
+_mpd_to_sci
+__mpd_to_string
+_mpd_to_eng
+_mpd_to_sci_size
+_mpd_to_eng_size
+_mpd_validate_lconv
+_mpd_parse_fmt_str
+_mpd_qformat_spec
+_mpd_qformat
+_mpd_snprint_flags
+_mpd_lsnprint_flags
+_mpd_lsnprint_signals
+_mpd_fprint
+_mpd_print
+_word_to_string
+__mpd_add_sep_dot
+_mpd_flag_string
+_mpd_signal_string
+mpalloc.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_decimal/libmpdec/libmpdec.a(mpalloc.o)
+_mpd_callocfunc_em
+_mpd_alloc
+_mpd_calloc
+_mpd_realloc
+_mpd_sh_alloc
+_mpd_qnew_size
+_mpd_qnew
+_mpd_new
+_mpd_switch_to_dyn
+_mpd_switch_to_dyn_zero
+_mpd_realloc_dyn
+_mpd_switch_to_dyn_cxx
+_mpd_realloc_dyn_cxx
+_MPD_MINALLOC
+_mpd_mallocfunc
+_mpd_reallocfunc
+_mpd_callocfunc
+_mpd_free
+mpdecimal.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_decimal/libmpdec/libmpdec.a(mpdecimal.o)
+_mpd_version
+_mpd_word_digits
+_mpd_adjexp
+_mpd_etiny
+_mpd_etop
+_mpd_msword
+_mpd_msd
+_mpd_lsd
+_mpd_digits_to_size
+_mpd_exp_digits
+_mpd_iscanonical
+_mpd_isfinite
+_mpd_isinfinite
+_mpd_isnan
+_mpd_isnegative
+_mpd_ispositive
+_mpd_isqnan
+_mpd_issigned
+_mpd_issnan
+_mpd_isspecial
+_mpd_iszero
+_mpd_iszerocoeff
+_mpd_isnormal
+_mpd_issubnormal
+_mpd_isoddword
+_mpd_isoddcoeff
+_mpd_sign
+_mpd_arith_sign
+_mpd_radix
+_mpd_isdynamic
+_mpd_isstatic
+_mpd_isdynamic_data
+_mpd_isstatic_data
+_mpd_isshared_data
+_mpd_isconst_data
+_mpd_uint_zero
+_mpd_del
+_mpd_qresize
+_mpd_qresize_zero
+_mpd_minalloc
+_mpd_resize
+_mpd_resize_zero
+_mpd_setdigits
+_mpd_set_sign
+_mpd_signcpy
+_mpd_set_infinity
+_mpd_set_qnan
+_mpd_set_snan
+_mpd_set_negative
+_mpd_set_positive
+_mpd_set_dynamic
+_mpd_set_static
+_mpd_set_dynamic_data
+_mpd_set_static_data
+_mpd_set_shared_data
+_mpd_set_const_data
+_mpd_clear_flags
+_mpd_set_flags
+_mpd_copy_flags
+_mpd_zerocoeff
+_mpd_qmaxcoeff
+_mpd_trail_zeros
+_mpd_isinteger
+_mpd_isodd
+_mpd_iseven
+_mpd_setspecial
+_mpd_seterror
+_mpd_qsset_ssize
+__ssettriple
+_mpd_qfinalize
+_mpd_qsset_uint
+_mpd_qsset_i32
+_mpd_qsset_u32
+_mpd_qsset_i64
+_mpd_qsset_u64
+_mpd_qset_ssize
+_mpd_qset_uint
+__settriple
+_mpd_qset_i32
+_mpd_qset_u32
+_mpd_qset_i64
+_mpd_qset_i64_exact
+_mpd_qset_u64
+_mpd_qset_u64_exact
+_mpd_qget_uint
+__mpd_qget_uint
+_mpd_qabs_uint
+_mpd_qget_ssize
+_mpd_qget_u64
+_mpd_qget_i64
+_mpd_qget_u32
+_mpd_qget_i32
+_mpd_qcheck_nan
+_mpd_qcopy
+__mpd_fix_nan
+_mpd_qcheck_nans
+__mpd_check_exp
+_mpd_qcopy_cxx
+_mpd_qncopy
+_mpd_qcopy_abs
+_mpd_qcopy_negate
+_mpd_qcopy_sign
+_mpd_qcmp
+__mpd_cmp
+_mpd_qcompare
+_mpd_qcompare_signal
+_mpd_cmp_total
+__mpd_cmp_abs
+_mpd_compare_total
+_mpd_cmp_total_mag
+_mpd_compare_total_mag
+_mpd_qshiftl
+_mpd_qshiftr_inplace
+__mpd_get_rnd
+_mpd_qshiftr
+_mpd_qand
+__mpd_cap
+_mpd_class
+_mpd_qinvert
+_mpd_qlogb
+_mpd_qor
+_mpd_qrotate
+_mpd_qscaleb
+_mpd_qshiftn
+_mpd_qshift
+_mpd_qxor
+_mpd_qabs
+_mpd_qminus
+_mpd_qplus
+_mpd_qadd
+__mpd_qaddsub
+_mpd_qsub
+_mpd_qadd_ssize
+_mpd_qadd_uint
+_mpd_qsub_ssize
+_mpd_qsub_uint
+_mpd_qadd_i32
+_mpd_qadd_u32
+_mpd_qadd_i64
+_mpd_qadd_u64
+_mpd_qsub_i32
+_mpd_qsub_u32
+_mpd_qsub_i64
+_mpd_qsub_u64
+_mpd_qdiv
+__mpd_qdiv
+_mpd_qdivmod
+__mpd_qdivmod
+_mpd_qdivint
+_mpd_qdiv_ssize
+_mpd_qdiv_uint
+_mpd_qdiv_i32
+_mpd_qdiv_u32
+_mpd_qdiv_i64
+_mpd_qdiv_u64
+_mpd_qexp
+__mpd_qexp
+_mpd_qfma
+__mpd_qmul
+_mpd_qln10
+_mpd_qmul
+_mpd_qln
+__mpd_qln
+_mpd_qlog10
+__mpd_qlog10
+_mpd_qmax
+_mpd_qmax_mag
+_mpd_qmin
+_mpd_qmin_mag
+_mpd_qmul_ssize
+_mpd_qmul_uint
+_mpd_qmul_i32
+_mpd_qmul_u32
+_mpd_qmul_i64
+_mpd_qmul_u64
+_mpd_qnext_minus
+_mpd_qnext_plus
+_mpd_qnext_toward
+_mpd_qpow
+_mpd_qpowmod
+_mpd_qrescale
+_mpd_qround_to_int
+_mpd_qrem
+_mpd_qquantize
+_mpd_qreduce
+_mpd_qrem_near
+__mpd_qrescale
+_mpd_qrescale_fmt
+_mpd_qround_to_intx
+__mpd_qround_to_integral
+_mpd_qtrunc
+_mpd_qfloor
+_mpd_qceil
+_mpd_same_quantum
+_mpd_qinvroot
+_mpd_qsqrt
+__mpd_qsqrt
+_mpd_sizeinbase
+_mpd_qexport_u16
+_mpd_qexport_u32
+_mpd_qimport_u16
+_mpd_qimport_u32
+_mpd_from_uint128_triple
+__set_uint128_coeff_exp
+_mpd_as_uint128_triple
+__mpd_basecmp
+__mpd_divmod_pow10
+__mpd_base_ndivmod
+__mpd_qpow_uint
+__mpd_fntmul
+__kmul_worksize
+__karatsuba_rec
+__karatsuba_rec_fnt
+_OUTLINED_FUNCTION_0
+_OUTLINED_FUNCTION_1
+__mpd_qmul.cold.1
+__mpd_qmul.cold.2
+__mpd_qmul.cold.3
+__mpd_qmul.cold.4
+__mpd_qmul.cold.5
+__mpd_fntmul.cold.1
+__kmul_worksize.cold.1
+__kmul_worksize.cold.2
+_mpd_from_uint128_triple.maxcontext
+_mpd_ln10_data
+_lnapprox
+__mpd_ln10
+_minus_one
+__coeff_as_uint128.uint128_max
+_data_one
+__coeff_as_uint128.uint128_max_data
+_data_zero
+numbertheory.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_decimal/libmpdec/libmpdec.a(numbertheory.o)
+__mpd_getkernel
+__mpd_init_fnt_params
+_x64_mulmod
+__mpd_init_w3table
+sixstep.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_decimal/libmpdec/libmpdec.a(sixstep.o)
+_six_step_fnt
+_x64_mulmod
+_inv_six_step_fnt
+transpose.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_decimal/libmpdec/libmpdec.a(transpose.o)
+_std_trans
+_transpose_pow2
+_squaretrans_pow2
+_swap_halfrows_pow2
+_OUTLINED_FUNCTION_0
+_OUTLINED_FUNCTION_1
+_transpose_pow2.cold.1
+_transpose_pow2.cold.2
+_transpose_pow2.cold.3
+com.aojoy.ascript.ios.-decimal
+WJ34MKGGVD
+dDf_tX
+P ~Wh<5
+com.aojoy.ascript.ios.-decimal
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.-decimal
+WJ34MKGGVD
+F8:M jU
+zqaYX[#p
+/5vXSJ
+PyfG"t
+8:@o_/
+@v_!Ea
+l@}H=o
+}qT1+u
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		DwYNf11ABBlp6cg/WXaWVPXvnWI=
+		</data>
+		<data>
+		LjjkUtoW+SBeeyKXbTLv4E+4o0E=
+		</data>
+	</array>
+</dict>
+</plist>

@@ -1,0 +1,7 @@
+{
+ "UIViewControllerIdentifiersToNibNames": {
+  "UIViewController-launch-view-controller": "UIViewController-launch-view-controller"
+ },
+ "UIStoryboardDesignatedEntryPointIdentifier": "UIViewController-launch-view-controller",
+ "UIStoryboardVersion": 1
+}

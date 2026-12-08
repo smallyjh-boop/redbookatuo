@@ -1,0 +1,442 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__cstring
+__TEXT
+__const
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__data
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.11/audioop.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+a^Fia|
+a^cil|c
+TCii|c
+@8Kykx
+@8lylx
+@8lylx
+T?!-k"
+T_!.k"
+T?!-k"
+T?!-k"
+@8Kykx
+@8lylx
+@8lylx
+kihxl=
+@9k	@9k
+@9k	@9,]
+Kii8k]
+Kiixk=
+;)? @q
+;)? @q
++;)_!@q
+;)? @q
+3Kii8M
+a^Dii|
+h.xmi.x)
+TCii|c
+@9k	@9
+ii8Li(8)
+@9*i(8
+@yJ	@9J
+'audioop' is deprecated and slated for removal in Python 3.13
+audioop
+minmax
+findfit
+findmax
+findfactor
+ulaw2lin
+lin2ulaw
+alaw2lin
+lin2alaw
+lin2lin
+adpcm2lin
+lin2adpcm
+tomono
+tostereo
+getsample
+reverse
+byteswap
+ratecv
+argument 1
+contiguous buffer
+not a whole number of frames
+Size should be 1, 2, 3 or 4
+argument 2
+Strings should be even-sized
+First sample should be longer
+Input sample should be longer
+Samples should be same size
+Lengths should be the same
+not enough memory for output buffer
+state must be a tuple or None
+ii;adpcm2lin(): illegal state argument
+bad state
+(O(ii))
+ii;lin2adpcm(): illegal state argument
+Index out of range
+# of channels should be >= 1
+width * nchannels too big for a C int
+weightA should be >= 1, weightB should be >= 0
+sampling rate not > 0
+iO!;ratecv(): illegal state argument
+illegal state argument
+ratecv(): illegal state argument
+ii;ratecv(): illegal state argument
+(O(iO))
+audioop.error
+max($module, fragment, width, /)
+Return the maximum of the absolute value of all samples in a fragment.
+minmax($module, fragment, width, /)
+Return the minimum and maximum values of all samples in the sound fragment.
+avg($module, fragment, width, /)
+Return the average over all samples in the fragment.
+maxpp($module, fragment, width, /)
+Return the maximum peak-peak value in the sound fragment.
+avgpp($module, fragment, width, /)
+Return the average peak-peak value over all samples in the fragment.
+rms($module, fragment, width, /)
+Return the root-mean-square of the fragment, i.e. sqrt(sum(S_i^2)/n).
+findfit($module, fragment, reference, /)
+Try to match reference as well as possible to a portion of fragment.
+findmax($module, fragment, length, /)
+Search fragment for a slice of specified number of samples with maximum energy.
+findfactor($module, fragment, reference, /)
+Return a factor F such that rms(add(fragment, mul(reference, -F))) is minimal.
+cross($module, fragment, width, /)
+Return the number of zero crossings in the fragment passed as an argument.
+mul($module, fragment, width, factor, /)
+Return a fragment that has all samples in the original fragment multiplied by the floating-point value factor.
+add($module, fragment1, fragment2, width, /)
+Return a fragment which is the addition of the two samples passed as parameters.
+bias($module, fragment, width, bias, /)
+Return a fragment that is the original fragment with a bias added to each sample.
+ulaw2lin($module, fragment, width, /)
+Convert sound fragments in u-LAW encoding to linearly encoded sound fragments.
+lin2ulaw($module, fragment, width, /)
+Convert samples in the audio fragment to u-LAW encoding.
+alaw2lin($module, fragment, width, /)
+Convert sound fragments in a-LAW encoding to linearly encoded sound fragments.
+lin2alaw($module, fragment, width, /)
+Convert samples in the audio fragment to a-LAW encoding.
+lin2lin($module, fragment, width, newwidth, /)
+Convert samples between 1-, 2-, 3- and 4-byte formats.
+adpcm2lin($module, fragment, width, state, /)
+Decode an Intel/DVI ADPCM coded fragment to a linear fragment.
+lin2adpcm($module, fragment, width, state, /)
+Convert samples to 4 bit Intel/DVI ADPCM encoding.
+tomono($module, fragment, width, lfactor, rfactor, /)
+Convert a stereo fragment to a mono fragment.
+tostereo($module, fragment, width, lfactor, rfactor, /)
+Generate a stereo fragment from a mono fragment.
+getsample($module, fragment, width, index, /)
+Return the value of sample index from the fragment.
+reverse($module, fragment, width, /)
+Reverse the samples in a fragment and returns the modified fragment.
+byteswap($module, fragment, width, /)
+Convert big-endian samples to little-endian and vice versa.
+ratecv($module, fragment, width, nchannels, inrate, outrate, state,
+       weightA=1, weightB=0, /)
+Convert the frame rate of the input fragment.
+|}|y|u|q|m|i|e|a|]|Y|U|Q|M|I|E|A|>|<|:|8|6|4|2|0|.|,|*|(|&|$|"| 
+!H` Fp
+WASASASASASASASASASASASASASASASASASASASASASASASASASAp(Q
+>@_PyExc_DeprecationWarning
+@_PyExc_MemoryError
+@_PyExc_OverflowError
+@_PyExc_TypeError
+@_PyExc_ValueError
+@_PyFloat_Type
+@_PyTuple_Type
+@__Py_NoneStruct
+@dyld_stub_binder
+qH>@_PyBuffer_IsContiguous
+qP>@_PyBuffer_Release
+qX>@_PyBytes_AsString
+q`>@_PyBytes_FromStringAndSize
+qh>@_PyErr_NewException
+qp>@_PyErr_NoMemory
+qx>@_PyErr_Occurred
+>@_PyErr_SetString
+>@_PyErr_WarnEx
+>@_PyFloat_AsDouble
+>@_PyFloat_FromDouble
+>@_PyLong_AsSsize_t
+>@_PyLong_FromLong
+>@_PyLong_FromSsize_t
+>@_PyLong_FromUnsignedLong
+>@_PyMem_Free
+>@_PyMem_Malloc
+>@_PyModuleDef_Init
+>@_PyModule_AddObject
+>@_PyModule_GetState
+>@_PyObject_GetBuffer
+>@_PyTuple_GetItem
+>@_PyTuple_New
+>@_PyTuple_SetItem
+>@_PyTuple_Size
+>@__PyArg_BadArgument
+>@__PyArg_CheckPositional
+>@__PyArg_ParseTuple_SizeT
+>@__PyLong_AsInt
+>@__PyNumber_Index
+>@__Py_BuildValue_SizeT
+>@__Py_Dealloc
+_PyInit_audioop
+_PyInit_audioop
+_PyBuffer_IsContiguous
+_PyBuffer_Release
+_PyBytes_AsString
+_PyBytes_FromStringAndSize
+_PyErr_NewException
+_PyErr_NoMemory
+_PyErr_Occurred
+_PyErr_SetString
+_PyErr_WarnEx
+_PyExc_DeprecationWarning
+_PyExc_MemoryError
+_PyExc_OverflowError
+_PyExc_TypeError
+_PyExc_ValueError
+_PyFloat_AsDouble
+_PyFloat_FromDouble
+_PyFloat_Type
+_PyLong_AsSsize_t
+_PyLong_FromLong
+_PyLong_FromSsize_t
+_PyLong_FromUnsignedLong
+_PyMem_Free
+_PyMem_Malloc
+_PyModuleDef_Init
+_PyModule_AddObject
+_PyModule_GetState
+_PyObject_GetBuffer
+_PyTuple_GetItem
+_PyTuple_New
+_PyTuple_SetItem
+_PyTuple_Size
+_PyTuple_Type
+__PyArg_BadArgument
+__PyArg_CheckPositional
+__PyArg_ParseTuple_SizeT
+__PyLong_AsInt
+__PyNumber_Index
+__Py_BuildValue_SizeT
+__Py_Dealloc
+__Py_NoneStruct
+dyld_stub_binder
+_audioop_traverse
+_audioop_clear
+_audioop_free
+_audioop_max
+_audioop_minmax
+_audioop_avg
+_audioop_maxpp
+_audioop_avgpp
+_audioop_rms
+_audioop_findfit
+_audioop_findmax
+_audioop_findfactor
+_audioop_cross
+_audioop_mul
+_audioop_add
+_audioop_bias
+_audioop_ulaw2lin
+_audioop_lin2ulaw
+_audioop_alaw2lin
+_audioop_lin2alaw
+_audioop_lin2lin
+_audioop_adpcm2lin
+_audioop_lin2adpcm
+_audioop_tomono
+_audioop_tostereo
+_audioop_getsample
+_audioop_reverse
+_audioop_byteswap
+_audioop_ratecv
+_audioop_bias_impl
+_audioop_exec
+_audioop_max__doc__
+_audioop_minmax__doc__
+_audioop_avg__doc__
+_audioop_maxpp__doc__
+_audioop_avgpp__doc__
+_audioop_rms__doc__
+_audioop_findfit__doc__
+_audioop_findmax__doc__
+_audioop_findfactor__doc__
+_audioop_cross__doc__
+_audioop_mul__doc__
+_audioop_add__doc__
+_audioop_bias__doc__
+_audioop_ulaw2lin__doc__
+_audioop_lin2ulaw__doc__
+_audioop_alaw2lin__doc__
+_audioop_lin2alaw__doc__
+_audioop_lin2lin__doc__
+_audioop_adpcm2lin__doc__
+_audioop_lin2adpcm__doc__
+_audioop_tomono__doc__
+_audioop_tostereo__doc__
+_audioop_getsample__doc__
+_audioop_reverse__doc__
+_audioop_byteswap__doc__
+_audioop_ratecv__doc__
+_maxvals
+_minvals
+_masks
+__st_ulaw2linear16
+__st_alaw2linear16
+_stepsizeTable
+_indexTable
+__dyld_private
+_audioopmodule
+_audioop_methods
+_audioop_slots
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/
+audioop.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/audioop.o
+_PyInit_audioop
+_audioop_traverse
+_audioop_clear
+_audioop_free
+_audioop_max
+_audioop_minmax
+_audioop_avg
+_audioop_maxpp
+_audioop_avgpp
+_audioop_rms
+_audioop_findfit
+_audioop_findmax
+_audioop_findfactor
+_audioop_cross
+_audioop_mul
+_audioop_add
+_audioop_bias
+_audioop_ulaw2lin
+_audioop_lin2ulaw
+_audioop_alaw2lin
+_audioop_lin2alaw
+_audioop_lin2lin
+_audioop_adpcm2lin
+_audioop_lin2adpcm
+_audioop_tomono
+_audioop_tostereo
+_audioop_getsample
+_audioop_reverse
+_audioop_byteswap
+_audioop_ratecv
+_audioop_bias_impl
+_audioop_exec
+_audioop_max__doc__
+_audioop_minmax__doc__
+_audioop_avg__doc__
+_audioop_maxpp__doc__
+_audioop_avgpp__doc__
+_audioop_rms__doc__
+_audioop_findfit__doc__
+_audioop_findmax__doc__
+_audioop_findfactor__doc__
+_audioop_cross__doc__
+_audioop_mul__doc__
+_audioop_add__doc__
+_audioop_bias__doc__
+_audioop_ulaw2lin__doc__
+_audioop_lin2ulaw__doc__
+_audioop_alaw2lin__doc__
+_audioop_lin2alaw__doc__
+_audioop_lin2lin__doc__
+_audioop_adpcm2lin__doc__
+_audioop_lin2adpcm__doc__
+_audioop_tomono__doc__
+_audioop_tostereo__doc__
+_audioop_getsample__doc__
+_audioop_reverse__doc__
+_audioop_byteswap__doc__
+_audioop_ratecv__doc__
+_maxvals
+_minvals
+_masks
+__st_ulaw2linear16
+__st_alaw2linear16
+_stepsizeTable
+_indexTable
+_audioopmodule
+_audioop_methods
+_audioop_slots
+com.aojoy.ascript.ios.audioop
+WJ34MKGGVD
+com.aojoy.ascript.ios.audioop
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.audioop
+WJ34MKGGVD
+,d$Z`t
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		JHFLSppblQgEi0riYLqaInV716c=
+		</data>
+		<data>
+		VgAW2tWZR3g4qLrJ5qr9vvIDd1U=
+		</data>
+	</array>
+</dict>
+</plist>
+=8F<e9

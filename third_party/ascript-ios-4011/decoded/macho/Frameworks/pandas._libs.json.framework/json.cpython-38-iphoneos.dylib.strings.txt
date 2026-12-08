@@ -1,0 +1,740 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__cstring
+__TEXT
+__const
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__const
+__DATA
+__data
+__DATA
+__common
+__DATA
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.8/pandas/_libs/json.cpython-38-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+-@)J}@
+Lii8k	
+fif8&	
+$jfx$%
+tit84	
+did8$)
+did8$-
++yhxJ	
+T		@9?
+T		@9?
+T		@9?
+@9&i{8
+,ij8k	
+T		@9?
+T		@9?
+T		@9?
++yhxJ	
++ih8J	
+h&A)j2B)m.C)
+numpy.core.multiarray failed to import
+numpy.core._multiarray_umath
+_ARRAY_API
+_ARRAY_API not found
+_ARRAY_API is not PyCapsule object
+_ARRAY_API is NULL pointer
+module compiled against ABI version 0x%x but this version of numpy is 0x%x
+module compiled against API version 0x%x but this version of numpy is 0x%x
+FATAL: module compiled as unknown endian
+FATAL: module compiled as little endian, but detected different endianness at runtime
+_libjson
+encode
+Converts arbitrary object recursively into JSON. Use ensure_ascii=false to output UTF-8. Pass in double_precision to alter the maximum digit precision of doubles. Set encode_html_chars=True to encode < > & as unicode escape sequences.
+decode
+Converts JSON as string to dict object structure. Use precise_float=True to use high precision float decoder.
+decimal
+Decimal
+datetime.datetime_CAPI
+pandas
+DataFrame
+Series
+pandas._libs.tslibs.nattype
+NaTType
+pandas._libs.missing
+NAType
+columns
+column_arrays
+__array__
+values
+Label array sizes do not match corresponding data shape
+Cannot cast numpy dtype %d to long
+Failed to execute default handler
+%R (0d array) is not JSON serializable at the moment
+toDict
+ensure_ascii
+double_precision
+encode_html_chars
+orient
+date_unit
+iso_dates
+default_handler
+indent
+O|OiOssOOi
+Invalid value '%d' for option 'double_precision', max is '%u'
+records
+Invalid value '%s' for option 'orient'
+Invalid value '%s' for option 'date_unit'
+Default handler is not callable
+<unknown dtype>
+%R or %R are not JSON serializable yet
+blocks
+total_seconds
+Expected date object
+isoformat
+Failed to convert time
+Could not convert datetime value to string
+Could not convert PyDateTime to numpy datetime
+tzinfo
+Could not convert timedelta value to string
+Cannot decode multidimensional arrays with variable length elements to numpy
+nesting not supported for object or variable length dtypes
+labels only supported up to 2 dimensions
+O|OiiO&
+Expected 'str' or 'bytes'
+precise_float
+labelled
+Could not reserve memory block
+0123456789abcdef
+Unterminated UTF-8 sequence when encoding string
+Overlong 2 byte UTF-8 sequence detected when encoding string
+Overlong 3 byte UTF-8 sequence detected when encoding string
+Overlong 4 byte UTF-8 sequence detected when encoding string
+Unsupported UTF-8 sequence length when encoding string
+0123456789\b\t\n\f\r\"\\\/
+Invalid Inf value when encoding double
+Invalid Nan value when encoding double
+Maximum recursion level reached
+Range error when decoding numeric as double
+Value is too big!
+Value is too small
+Unexpected character found when decoding 'NaN'
+Unexpected character found when decoding 'Infinity'
+Unexpected character found when decoding '-Infinity'
+Unexpected character found when decoding 'true'
+Unexpected character found when decoding 'false'
+Unexpected character found when decoding 'null'
+Unmatched ''"' when when decoding 'string'
+Invalid UTF-8 sequence length when decoding 'string'
+Unterminated unicode escape sequence when decoding 'string'
+Unexpected character in unicode escape sequence when decoding 'string'
+Unpaired high surrogate when decoding 'string'
+Unterminated escape sequence when decoding 'string'
+Unrecognized escape sequence when decoding 'string'
+Invalid octet in UTF-8 sequence when decoding 'string'
+Overlong 2 byte UTF-8 sequence detected when decoding 'string'
+Overlong 4 byte UTF-8 sequence detected when decoding 'string'
+Reached object decoding depth limit
+Unexpected character found when decoding array value (1)
+Unexpected character found when decoding array value (2)
+Key name of object must be 'string' when decoding 'object'
+No ':' found when decoding object value
+Unexpected character found when decoding object value
+Expected object or value
+Trailing data
+utcoffset
+minute
+second
+microsecond
+NumPy datetime metadata with corrupt unit value
+NumPy datetime metadata is corrupted with invalid base unit
+NumPy timedelta metadata is corrupted with invalid base unit
+Month out of range in datetime string "%s"
+Day out of range in datetime string "%s"
+Hours out of range in datetime string "%s"
+Minutes out of range in datetime string "%s"
+Seconds out of range in datetime string "%s"
+Timezone hours offset out of range in datetime string "%s"
+Timezone minutes offset out of range in datetime string "%s"
+Error parsing datetime string "%s" at position %d
+The string provided for NumPy ISO datetime formatting was too short, with length %d
+P%ldDT%dH%dM%d
+.%03d%03d%03dS
+.%03d%03dS
+.%03dS
+o#-:zz
+puuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+uuuuuuu
+uuuuuuuuuuuuuuuuuuuuuuuuuu
+MbP?-C
+55555555
+")2DPft
+OOOOOOOOOOOO
+p RASASASAp YAU>@_PyBool_Type
+@_PyCapsule_Type
+@_PyExc_AttributeError
+@_PyExc_ImportError
+@_PyExc_OverflowError
+@_PyExc_RuntimeError
+@_PyExc_TypeError
+@_PyExc_ValueError
+@_PyFloat_Type
+@_PyFrozenSet_Type
+@_PyObject_Free
+@_PyObject_Malloc
+@_PyObject_Realloc
+@_PySet_Type
+@__PyObject_NextNotImplemented
+@__Py_FalseStruct
+@__Py_NoneStruct
+@__Py_TrueStruct
+@__DefaultRuneLocale
+@___stack_chk_guard
+@_free
+@_malloc
+@_realloc
+@dyld_stub_binder
+>@_PyCallable_Check
+>@_PyCapsule_GetPointer
+>@_PyCapsule_Import
+>@_PyDict_New
+>@_PyDict_Next
+>@_PyDict_SetItem
+>@_PyErr_Clear
+>@_PyErr_ExceptionMatches
+>@_PyErr_Format
+>@_PyErr_NoMemory
+>@_PyErr_Occurred
+>@_PyErr_Print
+>@_PyErr_SetString
+>@_PyFloat_AsDouble
+>@_PyFloat_FromDouble
+>@_PyImport_ImportModule
+>@_PyIter_Next
+>@_PyList_Append
+>@_PyList_New
+>@_PyLong_AsLong
+>@_PyLong_AsLongLong
+>@_PyLong_AsLongLongAndOverflow
+>@_PyLong_FromLong
+>@_PyLong_FromLongLong
+>@_PyLong_FromUnsignedLongLong
+>@_PyModuleDef_Init
+>@_PyNumber_Long
+>@_PyObject_Call
+>@_PyObject_CallFunctionObjArgs
+>@_PyObject_CallMethod
+>@_PyObject_Dir
+>@_PyObject_Free
+>@_PyObject_GetAttr
+>@_PyObject_GetAttrString
+>@_PyObject_GetIter
+>@_PyObject_HasAttrString
+>@_PyObject_IsTrue
+>@_PyObject_Malloc
+>@_PyObject_Repr
+>@_PyObject_Size
+>@_PyObject_Str
+>@_PyObject_Type
+>@_PyTuple_New
+>@_PyType_IsSubtype
+>@_PyUnicode_AsUTF8
+>@_PyUnicode_AsUTF8AndSize
+>@_PyUnicode_AsUTF8String
+>@_PyUnicode_FromString
+>@_PyUnicode_FromWideChar
+>@__PyArg_ParseTupleAndKeywords_SizeT
+>@__PyObject_CallMethod_SizeT
+>@__Py_Dealloc
+@___error
+@___exp10
+@___maskrune
+@___stack_chk_fail
+@_btowc
+@_bzero
+@_free
+@_memcpy
+@_memset
+@_setlocale
+@_snprintf
+@_strcmp
+@_strdup
+@_strlen
+@_strncpy
+@_strtod
+NewlineUnchecked
+Unchecked
+tUnchecked
+DoubleUnchecked
+@LongUnchecked
+Unvalidated
+Validated
+Append
+ZEscapeString
+Realloc
+ct_iter
+r_iter
+ataFrame_iter
+DecodeObject
+EncodeObject
+encodeLabels
+freeLabels
+PassThru_iter
+leaseContext
+turnLabelled
+DateTimeToEpoch
+Object
+TypeContext
+BigNumStringValue
+DoubleValue
+LongValue
+StringValue
+nvokeDefaultHandler
+	Double
+	False
+	Integer
+Object
+PosInf
+String
+UnsignedLong
+AddItem
+ListAddItem
+Object
+Object
+ObjectAddKey
+arrayAddItem
+beginTypeContext
+objectAddKey
+_Transpose
+GetName
+PassThru_iter
+DateTimeTo
+Init_json
+dBlock
+ries_iter
+t_iter
+kipWhitespace
+AX_DTS
+IN_DTS
+AX_DTS
+IN_DTS
+AX_DTS
+IN_DTS
+AX_DTS
+IN_DTS
+AX_DTS
+IN_DTS
+AX_DTS
+IN_DTS
+AX_DTS
+IN_DTS
+AX_DTS
+IN_DTS
+ls_timedelta
+mp_npy_datetimestruct
+onvert_pydatetime_to_datetimestruct
+reateDouble
+object
+string
+PreciseFloat
+ays_per_month_table
+tc_offset
+xtract_u
+iso_8601_strlen
+metadata_from_dtype
+struct_days
+datetime
+Duration
+itObjToJSON
+t64ToIso
+s_leapyear
+datetime
+timedelta
+datetime_to_datetimestruct
+timedelta_to_timedeltastruct
+rse_iso_8601_datetime
+Buffer_
+Index_iter
+List_iter
+Object_
+Tuple_iter
+UJSON_NUMPY
+add_minutes_to_datetimestruct
+make_iso_8601_
+npy_datetimestruct_to_datetime
+objToJSON
+scaleNanosecToUnit
+_Buffer_AppendDoubleUnchecked
+_Buffer_AppendIndentNewlineUnchecked
+_Buffer_AppendIndentUnchecked
+_Buffer_AppendIntUnchecked
+_Buffer_AppendLongUnchecked
+_Buffer_EscapeStringUnvalidated
+_Buffer_EscapeStringValidated
+_Buffer_Realloc
+_DataFrame_iterBegin
+_DataFrame_iterEnd
+_DataFrame_iterGetName
+_DataFrame_iterGetValue
+_DataFrame_iterNext
+_Dict_iterBegin
+_Dict_iterEnd
+_Dict_iterGetName
+_Dict_iterGetValue
+_Dict_iterNext
+_Dir_iterBegin
+_Dir_iterEnd
+_Dir_iterGetName
+_Dir_iterGetValue
+_Dir_iterNext
+_Index_iterBegin
+_Index_iterEnd
+_Index_iterGetName
+_Index_iterGetValue
+_Index_iterNext
+_JSONToObj
+_JSON_DecodeObject
+_JSON_EncodeObject
+_List_iterBegin
+_List_iterEnd
+_List_iterGetName
+_List_iterGetValue
+_List_iterNext
+_NpyArrPassThru_iterBegin
+_NpyArrPassThru_iterEnd
+_NpyArr_encodeLabels
+_NpyArr_freeLabels
+_NpyArr_iterBegin
+_NpyArr_iterEnd
+_NpyArr_iterGetName
+_NpyArr_iterGetValue
+_NpyArr_iterNext
+_NpyArr_iterNextItem
+_NpyArr_iterNextNone
+_NpyDateTimeToEpoch
+_Npy_releaseContext
+_Npy_returnLabelled
+_Object_arrayAddItem
+_Object_beginTypeContext
+_Object_endArray
+_Object_endObject
+_Object_endTypeContext
+_Object_getBigNumStringValue
+_Object_getDoubleValue
+_Object_getLongValue
+_Object_getStringValue
+_Object_invokeDefaultHandler
+_Object_iterBegin
+_Object_iterEnd
+_Object_iterGetName
+_Object_iterGetValue
+_Object_iterNext
+_Object_newArray
+_Object_newDouble
+_Object_newFalse
+_Object_newInteger
+_Object_newLong
+_Object_newNegInf
+_Object_newNull
+_Object_newObject
+_Object_newPosInf
+_Object_newString
+_Object_newTrue
+_Object_newUnsignedLong
+_Object_npyArrayAddItem
+_Object_npyArrayListAddItem
+_Object_npyEndArray
+_Object_npyEndArrayList
+_Object_npyEndObject
+_Object_npyNewArray
+_Object_npyNewArrayList
+_Object_npyNewObject
+_Object_npyObjectAddKey
+_Object_objectAddKey
+_PdBlockPassThru_iterBegin
+_PdBlockPassThru_iterEnd
+_PdBlock_iterBegin
+_PdBlock_iterEnd
+_PdBlock_iterGetName
+_PdBlock_iterGetName_Transpose
+_PdBlock_iterNext
+_PdBlock_iterNextItem
+_PyDateTimeToEpoch
+_PyDateTimeToIso
+_PyInit_json
+_Series_iterBegin
+_Series_iterEnd
+_Series_iterGetName
+_Series_iterGetValue
+_Series_iterNext
+_Set_iterBegin
+_Set_iterEnd
+_Set_iterGetName
+_Set_iterGetValue
+_Set_iterNext
+_SkipWhitespace
+_Tuple_iterBegin
+_Tuple_iterEnd
+_Tuple_iterGetName
+_Tuple_iterGetValue
+_Tuple_iterNext
+_UJSON_NUMPY
+__AS_MAX_DTS
+__AS_MIN_DTS
+__FS_MAX_DTS
+__FS_MIN_DTS
+__MS_MAX_DTS
+__MS_MIN_DTS
+__M_MAX_DTS
+__M_MIN_DTS
+__NS_MAX_DTS
+__NS_MIN_DTS
+__PS_MAX_DTS
+__PS_MIN_DTS
+__S_MAX_DTS
+__S_MIN_DTS
+__US_MAX_DTS
+__US_MIN_DTS
+_add_minutes_to_datetimestruct
+_cls_timedelta
+_cmp_npy_datetimestruct
+_convert_pydatetime_to_datetimestruct
+_createDouble
+_days_per_month_table
+_decodePreciseFloat
+_decode_any
+_decode_array
+_decode_false
+_decode_null
+_decode_numeric
+_decode_object
+_decode_string
+_decode_true
+_encode
+_extract_unit
+_extract_utc_offset
+_get_datetime_iso_8601_strlen
+_get_datetime_metadata_from_dtype
+_get_datetimestruct_days
+_get_nat
+_initObjToJSON
+_int64ToIso
+_int64ToIsoDuration
+_is_leapyear
+_make_iso_8601_datetime
+_make_iso_8601_timedelta
+_npy_datetimestruct_to_datetime
+_objToJSON
+_pandas_datetime_to_datetimestruct
+_pandas_timedelta_to_timedeltastruct
+_parse_iso_8601_datetime
+_scaleNanosecToUnit
+_PyBool_Type
+_PyCallable_Check
+_PyCapsule_GetPointer
+_PyCapsule_Import
+_PyCapsule_Type
+_PyDict_New
+_PyDict_Next
+_PyDict_SetItem
+_PyErr_Clear
+_PyErr_ExceptionMatches
+_PyErr_Format
+_PyErr_NoMemory
+_PyErr_Occurred
+_PyErr_Print
+_PyErr_SetString
+_PyExc_AttributeError
+_PyExc_ImportError
+_PyExc_OverflowError
+_PyExc_RuntimeError
+_PyExc_TypeError
+_PyExc_ValueError
+_PyFloat_AsDouble
+_PyFloat_FromDouble
+_PyFloat_Type
+_PyFrozenSet_Type
+_PyImport_ImportModule
+_PyIter_Next
+_PyList_Append
+_PyList_New
+_PyLong_AsLong
+_PyLong_AsLongLong
+_PyLong_AsLongLongAndOverflow
+_PyLong_FromLong
+_PyLong_FromLongLong
+_PyLong_FromUnsignedLongLong
+_PyModuleDef_Init
+_PyNumber_Long
+_PyObject_Call
+_PyObject_CallFunctionObjArgs
+_PyObject_CallMethod
+_PyObject_Dir
+_PyObject_Free
+_PyObject_GetAttr
+_PyObject_GetAttrString
+_PyObject_GetIter
+_PyObject_HasAttrString
+_PyObject_IsTrue
+_PyObject_Malloc
+_PyObject_Realloc
+_PyObject_Repr
+_PyObject_Size
+_PyObject_Str
+_PyObject_Type
+_PySet_Type
+_PyTuple_New
+_PyType_IsSubtype
+_PyUnicode_AsUTF8
+_PyUnicode_AsUTF8AndSize
+_PyUnicode_AsUTF8String
+_PyUnicode_FromString
+_PyUnicode_FromWideChar
+__DefaultRuneLocale
+__PyArg_ParseTupleAndKeywords_SizeT
+__PyObject_CallMethod_SizeT
+__PyObject_NextNotImplemented
+__Py_Dealloc
+__Py_FalseStruct
+__Py_NoneStruct
+__Py_TrueStruct
+___error
+___exp10
+___maskrune
+___stack_chk_fail
+___stack_chk_guard
+_btowc
+_bzero
+_malloc
+_memcpy
+_memset
+_realloc
+_setlocale
+_snprintf
+_strcmp
+_strdup
+_strlen
+_strncpy
+_strtod
+dyld_stub_binder
+_get_values
+_is_simple_frame
+_get_long_attr
+_total_seconds
+_NpyTimeDeltaToIsoCallback
+_NpyDateTimeToIsoCallback
+_PyBytesToUTF8
+_PyUnicodeToUTF8
+_PyDateTimeToIsoCallback
+_PyTimeToJSON
+_Object_releaseObject
+_Object_releaseObject
+_add_seconds_to_datetimestruct
+_set_datetimestruct_days
+_g_hexChars
+_g_escapeChars
+_g_asciiOutputTable
+_g_pow10
+_createDouble.g_pow10
+_g_decoderLookup
+__dyld_private
+_moduledef
+_ujsonMethods
+_objToJSON.kwlist
+_g_kwlist
+__MergedGlobals
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/pandas/_libs/src/ujson/python/
+ujson.c
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/build/temp.ios-12.0-iphoneos-arm64-3.8/pandas/_libs/src/ujson/python/ujson.o
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/pandas/_libs/src/ujson/python/
+objToJSON.c
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/build/temp.ios-12.0-iphoneos-arm64-3.8/pandas/_libs/src/ujson/python/objToJSON.o
+_get_values
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/pandas/_libs/src/ujson/python/
+date_conversions.c
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/build/temp.ios-12.0-iphoneos-arm64-3.8/pandas/_libs/src/ujson/python/date_conversions.o
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/pandas/_libs/src/ujson/python/
+JSONtoObj.c
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/build/temp.ios-12.0-iphoneos-arm64-3.8/pandas/_libs/src/ujson/python/JSONtoObj.o
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/pandas/_libs/src/ujson/lib/
+ultrajsonenc.c
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/build/temp.ios-12.0-iphoneos-arm64-3.8/pandas/_libs/src/ujson/lib/ultrajsonenc.o
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/pandas/_libs/src/ujson/lib/
+ultrajsondec.c
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/build/temp.ios-12.0-iphoneos-arm64-3.8/pandas/_libs/src/ujson/lib/ultrajsondec.o
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/pandas/_libs/tslibs/src/datetime/
+np_datetime.c
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/build/temp.ios-12.0-iphoneos-arm64-3.8/pandas/_libs/tslibs/src/datetime/np_datetime.o
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/pandas/_libs/tslibs/src/datetime/
+np_datetime_strings.c
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/build/temp.ios-12.0-iphoneos-arm64-3.8/pandas/_libs/tslibs/src/datetime/np_datetime_strings.o
+com.aojoy.ascript.ios.pandas.-libs.json
+WJ34MKGGVD
+I<TgOa8
+'com.aojoy.ascript.ios.pandas.-libs.json
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.pandas.-libs.json
+WJ34MKGGVD
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		pNYlJ1v/KBtMKH3c9Ci5R5LxQfQ=
+		</data>
+		<data>
+		hy2ONkthHBRipWHuzql29kYwSPE=
+		</data>
+	</array>
+</dict>
+</plist>

@@ -1,0 +1,1081 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__const
+__TEXT
+__cstring
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__const
+__DATA
+__data
+__DATA
+__common
+__DATA
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.8/pandas/io/sas/_sas.cpython-38-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+Lii8k	
+@8Ki)8)
+	qA9?M
+T*pA9?
+tA9+tA9_
+T)pA9?!
+kki8J	
+Lkh8k	
++ji8J	
++ih8J	
+@h`8!|
+@h`8!|
+@h`8!|
+@h`8!|
+Hih8i}	
+	ii8j}
+@8Ki)8)
+T	#C)7y
+	#C)(y
+T)#C):y
+)#C)(y
+T)#C):y
+)#C)(y
+TI#C)(y
+TI#C))y
+TI#C)<y
+I#C)(y
+I#C)(y
+I#C)(y
+Lii8k	
+stringsource
+Buffer view does not expose strides
+Can only create a buffer that is contiguous in memory.
+Cannot assign to read-only memoryview
+Cannot create writable memory view from read-only memoryview
+Cannot index with type '%s'
+Ellipsis
+Empty shape tuple for cython.array
+Incompatible checksums (0x%x vs (0xb068931, 0x82a3537, 0x6ae9995) = (name))
+IndexError
+Indirect dimensions not supported
+Invalid mode, expected 'c' or 'fortran', got %s
+Invalid shape in axis %d: %d.
+MemoryError
+<MemoryView of %r at 0x%x>
+<MemoryView of %r object>
+Out of bounds on buffer access (axis %d)
+Parser
+PickleError
+TypeError
+Unable to convert item to object
+ValueError
+View.MemoryView
+allocate_buffer
+asarray
+_byte_chunk
+byte_order
+_cached_page
+__class__
+cline_in_traceback
+column_count
+column_data_lengths
+column_data_offsets
+column_types
+columns
+compression
+<contiguous and direct>
+<contiguous and indirect>
+_current_page_block_count
+_current_page_data_subheader_pointers
+_current_page_subheaders_count
+_current_page_type
+_current_row_in_chunk_index
+_current_row_in_file_index
+_current_row_on_page_index
+__dict__
+dtype_is_object
+encode
+enumerate
+frombuffer
+__getstate__
+got differing extents in dimension %d (got %d and %d)
+header_length
+__import__
+itemsize <= 0 for cython.array
+length
+__main__
+_mix_page_row_count
+__name__
+__new__
+no default __reduce__ due to non-trivial __cinit__
+offset
+_page_bit_offset
+page_data_type
+page_meta_types
+page_mix_type
+pandas.io.sas.sas_constants
+parser
+_path_or_buf
+pickle
+__pyx_PickleError
+__pyx_checksum
+__pyx_getbuffer
+__pyx_result
+__pyx_state
+__pyx_type
+__pyx_vtable__
+rdc_compression
+_read_next_page
+__reduce__
+__reduce_ex__
+rle_compression
+row_count
+row_length
+self.decompress cannot be converted to a Python object for pickling
+__setstate__
+<strided and direct>
+<strided and direct or indirect>
+<strided and indirect>
+_string_chunk
+struct
+_subheader_pointer_length
+subheader_pointers_offset
+__test__
+unable to allocate array data.
+unable to allocate shape and strides.
+unknown column type: 
+unknown control byte: 
+unknown page type: 
+unpack
+update
+00010203040506070809101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354555657585960616263646566676869707172737475767778798081828384858687888990919293949596979899
+__reduce_cython__
+__setstate_cython__
+memview
+format
+fortran
+itemsize
+__pyx_unpickle_Enum
+pandas/io/sas/sas.c
+loader
+__loader__
+origin
+__file__
+parent
+__package__
+submodule_search_locations
+__path__
+Interpreter change detected - this module can only be loaded into one interpreter per process.
+Module '_sas' has already been imported. Re-initialisation is not supported.
+builtins
+cython_runtime
+__builtins__
+pandas.io.sas._sas
+getbuffer(obj, view, flags)
+init pandas.io.sas._sas
+compiletime version %s of module '%.100s' does not match runtime version %s
+pandas/io/sas/sas.pyx
+pandas.io.sas._sas.Parser.read_next_page
+ while calling a Python object
+NULL result without error in PyObject_Call
+pandas.io.sas._sas.Parser.update_next_page
+pandas.io.sas._sas.Parser.readline
+calling %R should have returned an instance of BaseException, not %R
+raise: exception class must be a subclass of BaseException
+pandas.io.sas._sas.Parser.process_byte_array_with_data
+Buffer has wrong number of dimensions (expected %d, got %d)
+Item size of buffer (%zu byte%s) does not match size of '%s' (%zu byte%s)
+View.MemoryView.memoryview_cwrapper
+buffer dtype
+Big-endian buffer not supported on little-endian compiler
+Buffer acquisition: Expected '{' after 'T'
+Buffer dtype mismatch, expected %s%s%s but got %s
+Buffer dtype mismatch, expected '%s' but got %s in '%s.%s'
+'bool'
+'char'
+'signed char'
+'unsigned char'
+'short'
+'unsigned short'
+'unsigned int'
+'long'
+'unsigned long'
+'long long'
+'unsigned long long'
+'complex float'
+'float'
+'complex double'
+'double'
+'complex long double'
+'long double'
+a struct
+Python object
+a pointer
+a string
+unparseable format string
+Expected a dimension of size %zu, got %zu
+Expected %d dimensions, got %d
+Buffer dtype mismatch; next field is at offset %zd but %zd expected
+Python does not define a standard format string size for long double ('g')..
+Unexpected format string character: '%c'
+Cannot handle repeated arrays in format string
+Expected a dimension of size %zu, got %d
+Expected a comma in format string, got '%c'
+Expected %d dimension(s), got %d
+Unexpected end of format string, expected ')'
+Does not understand character buffer dtype format string ('%c')
+Buffer is not indirectly contiguous in dimension %d.
+Buffer and memoryview are not contiguous in the same dimension.
+C-contiguous buffer is not contiguous in dimension %d
+C-contiguous buffer is not indirect in dimension %d
+Buffer exposes suboffsets but no strides
+Buffer not compatible with direct access in dimension %d.
+Buffer is not indirectly accessible in dimension %d.
+memviewslice is already initialized!
+const uint8_t
+Acquisition count is %d (line %d)
+pandas.io.sas._sas.Parser
+pandas.io.sas._sas.Parser.read
+pandas.io.sas._sas.Parser.__reduce_cython__
+pandas.io.sas._sas.Parser.__setstate_cython__
+__init__
+pandas.io.sas._sas.Parser.__init__
+%.200s() keywords must be strings
+%s() got an unexpected keyword argument '%U'
+%s() got multiple values for keyword argument '%U'
+at least
+at most
+exactly
+%.200s() takes %.8s %zd positional argument%.1s (%zd given)
+int64_t
+uint8_t
+pandas.io.sas._sas.rle_decompress
+join() result is too long for a Python string
+View.MemoryView.memoryview_fromslice
+value too large to convert to unsigned char
+can't convert negative value to unsigned char
+an integer is required
+__int__ returned non-int (type %.200s).  The ability to return an instance of a strict subclass of int is deprecated, and may be removed in a future version of Python.
+__%.4s__ returned non-%.4s (type %.200s)
+pandas.io.sas._sas.rdc_decompress
+Unable to initialize pickling for %s
+View.MemoryView.array.get_memview
+pandas.io.sas._sas.array
+View.MemoryView.array.__getitem__
+'%.200s' object is not subscriptable
+cannot fit '%.200s' into an index-sized integer
+Subscript deletion not supported by %.200s
+View.MemoryView.array.__setitem__
+View.MemoryView.array.__getattr__
+__getattr__
+View.MemoryView.array.__reduce_cython__
+View.MemoryView.array.__setstate_cython__
+View.MemoryView.array.memview.__get__
+__cinit__
+View.MemoryView.array.__cinit__
+Argument '%.200s' must not be None
+Missing type object
+Argument '%.200s' has incorrect type (expected %.200s, got %.200s)
+object of type 'NoneType' has no len()
+Expected %.16s, got %.200s
+expected bytes, NoneType found
+integer division or modulo by zero
+value too large to perform division
+pandas.io.sas._sas.Enum
+View.MemoryView.Enum.__reduce_cython__
+View.MemoryView.Enum.__setstate_cython__
+'NoneType' object is not subscriptable
+View.MemoryView.__pyx_unpickle_Enum__set_state
+hasattr(): attribute name must be string
+View.MemoryView.Enum.__init__
+View.MemoryView.memoryview.get_item_pointer
+View.MemoryView.pybuffer_index
+View.MemoryView.memoryview.is_slice
+View.MemoryView.memoryview.setitem_slice_assignment
+Cannot convert %.200s to %.200s
+View.MemoryView.get_slice_from_memview
+Dimension %d is not direct
+View.MemoryView.memoryview_copy_contents
+View.MemoryView._err_extents
+View.MemoryView._err_dim
+c-string too long to convert to Python
+View.MemoryView.copy_data_to_temp
+View.MemoryView._err
+Cannot transpose memoryview with indirect dimensions
+View.MemoryView.transpose_memslice
+View.MemoryView.memoryview.setitem_slice_assign_scalar
+View.MemoryView.assert_direct_dimensions
+View.MemoryView.memoryview.setitem_indexed
+View.MemoryView.memoryview.convert_item_to_object
+'NoneType' is not iterable
+View.MemoryView.memoryview.assign_item_from_object
+pandas.io.sas._sas.memoryview
+View.MemoryView.memoryview.__repr__
+View.MemoryView.memoryview.__getitem__
+View.MemoryView._unellipsify
+too many values to unpack (expected %zd)
+need more than %zd value%.1s to unpack
+'NoneType' object is not iterable
+memviewsliceobj
+View.MemoryView.memview_slice
+Index out of bounds (axis %d)
+Step may not be zero (axis %d)
+All dimensions preceding dimension %d must be indexed and not sliced
+View.MemoryView.slice_memviewslice
+local variable '%s' referenced before assignment
+View.MemoryView.memoryview.__setitem__
+View.MemoryView.memoryview.__str__
+is_c_contig
+is_f_contig
+copy_fortran
+View.MemoryView.memoryview.is_c_contig
+View.MemoryView.memoryview.is_f_contig
+View.MemoryView.memoryview.copy
+Cannot copy memoryview slice with indirect dimensions (axis %d)
+View.MemoryView.array_cwrapper
+View.MemoryView.memoryview_copy_from_slice
+View.MemoryView.memoryview.copy_fortran
+View.MemoryView.memoryview.__reduce_cython__
+View.MemoryView.memoryview.__setstate_cython__
+strides
+suboffsets
+nbytes
+View.MemoryView.memoryview.T.__get__
+View.MemoryView.memoryview_copy
+View.MemoryView.memoryview.shape.__get__
+View.MemoryView.memoryview.strides.__get__
+View.MemoryView.memoryview.suboffsets.__get__
+View.MemoryView.memoryview.ndim.__get__
+View.MemoryView.memoryview.itemsize.__get__
+View.MemoryView.memoryview.nbytes.__get__
+View.MemoryView.memoryview.size.__get__
+View.MemoryView.memoryview.__cinit__
+View.MemoryView._memoryviewslice.convert_item_to_object
+View.MemoryView._memoryviewslice.assign_item_from_object
+pandas.io.sas._sas._memoryviewslice
+Internal class for passing memoryview slices to Python
+View.MemoryView._memoryviewslice.__reduce_cython__
+View.MemoryView._memoryviewslice.__setstate_cython__
+name '%U' is not defined
+value too large to convert to int
+PyObject_GetBuffer: view==NULL argument is obsolete
+View.MemoryView.array.__getbuffer__
+View.MemoryView.memoryview.__getbuffer__
+View.MemoryView.__pyx_unpickle_Enum
+cannot import name %S
+%s (%s:%d)
+CRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCR0
+RBRBRFp
+p0TARBRBRFRHUARBRFp
+p0TARBRBRBRBRBRFRCRCRCRCRCRCRCRCRHSARBRFRHp
+p pXRDp8p
+>@_PyBaseObject_Type
+@_PyByteArray_Type
+@_PyBytes_Type
+@_PyCFunction_Type
+@_PyExc_AssertionError
+@_PyExc_AttributeError
+@_PyExc_BufferError
+@_PyExc_DeprecationWarning
+@_PyExc_ImportError
+@_PyExc_IndexError
+@_PyExc_NameError
+@_PyExc_NotImplementedError
+@_PyExc_OverflowError
+@_PyExc_RuntimeError
+@_PyExc_StopIteration
+@_PyExc_SystemError
+@_PyExc_TypeError
+@_PyExc_UnboundLocalError
+@_PyExc_ValueError
+@_PyExc_ZeroDivisionError
+@_PyFloat_Type
+@_PyFrame_Type
+@_PyFunction_Type
+@_PyList_Type
+@_PyLong_Type
+@_PyMethod_Type
+@_PyObject_GenericGetAttr
+@_PySlice_Type
+@_PyTuple_Type
+@_PyUnicode_Type
+@_Py_OptimizeFlag
+@__PyByteArray_empty_string
+@__Py_CheckRecursionLimit
+@__Py_FalseStruct
+@__Py_NoneStruct
+@__Py_TrueStruct
+@___stack_chk_guard
+@dyld_stub_binder
+>@_PyBuffer_Release
+>@_PyBytes_AsStringAndSize
+>@_PyBytes_FromString
+>@_PyBytes_FromStringAndSize
+>@_PyCFunction_NewEx
+>@_PyCapsule_New
+>@_PyCode_New
+>@_PyCode_NewEmpty
+>@_PyDict_DelItem
+>@_PyDict_GetItemString
+>@_PyDict_New
+>@_PyDict_Next
+>@_PyDict_SetItem
+>@_PyDict_SetItemString
+>@_PyDict_Size
+>@_PyErr_Clear
+>@_PyErr_ExceptionMatches
+>@_PyErr_Fetch
+>@_PyErr_Format
+>@_PyErr_GivenExceptionMatches
+>@_PyErr_NoMemory
+>@_PyErr_NormalizeException
+>@_PyErr_Occurred
+>@_PyErr_Restore
+>@_PyErr_SetNone
+>@_PyErr_SetObject
+>@_PyErr_SetString
+>@_PyErr_WarnEx
+>@_PyErr_WarnFormat
+>@_PyEval_EvalCodeEx
+>@_PyEval_EvalFrameEx
+>@_PyException_SetTraceback
+>@_PyFloat_FromDouble
+>@_PyFrame_New
+>@_PyGILState_Ensure
+>@_PyGILState_Release
+>@_PyImport_AddModule
+>@_PyImport_GetModuleDict
+>@_PyImport_ImportModuleLevelObject
+>@_PyInterpreterState_GetID
+>@_PyList_Append
+>@_PyList_AsTuple
+>@_PyList_New
+>@_PyLong_AsLong
+>@_PyLong_AsSsize_t
+>@_PyLong_AsUnsignedLong
+>@_PyLong_FromLong
+>@_PyLong_FromSsize_t
+>@_PyMem_Free
+>@_PyMem_Malloc
+>@_PyMem_Realloc
+>@_PyModuleDef_Init
+>@_PyModule_GetDict
+>@_PyModule_NewObject
+>@_PyNumber_Add
+>@_PyNumber_InPlaceAdd
+>@_PyNumber_InPlaceMultiply
+>@_PyNumber_Index
+>@_PyNumber_Multiply
+>@_PyNumber_Remainder
+>@_PyOS_snprintf
+>@_PyObject_Call
+>@_PyObject_CallFinalizerFromDealloc
+>@_PyObject_Format
+>@_PyObject_Free
+>@_PyObject_GC_Track
+>@_PyObject_GC_UnTrack
+>@_PyObject_GenericGetAttr
+>@_PyObject_GetAttr
+>@_PyObject_GetAttrString
+>@_PyObject_GetBuffer
+>@_PyObject_GetItem
+>@_PyObject_GetIter
+>@_PyObject_Hash
+>@_PyObject_IsTrue
+>@_PyObject_Malloc
+>@_PyObject_Not
+>@_PyObject_RichCompare
+>@_PyObject_RichCompareBool
+>@_PyObject_SetAttr
+>@_PyObject_SetAttrString
+>@_PyObject_SetItem
+>@_PyObject_Size
+>@_PySequence_Contains
+>@_PySequence_Tuple
+>@_PySlice_New
+>@_PyThreadState_Get
+>@_PyThread_allocate_lock
+>@_PyThread_free_lock
+>@_PyTraceBack_Here
+>@_PyTuple_New
+>@_PyTuple_Pack
+>@_PyType_IsSubtype
+>@_PyType_Modified
+>@_PyType_Ready
+>@_PyUnicode_AsUTF8
+>@_PyUnicode_Compare
+>@_PyUnicode_Concat
+>@_PyUnicode_Decode
+>@_PyUnicode_DecodeASCII
+>@_PyUnicode_Format
+>@_PyUnicode_FromFormat
+>@_PyUnicode_FromOrdinal
+>@_PyUnicode_FromStringAndSize
+>@_PyUnicode_InternFromString
+>@_PyUnicode_New
+	>@_Py_FatalError
+	>@_Py_GetVersion
+	>@__PyDict_GetItem_KnownHash
+	>@__PyList_Extend
+	>@__PyObject_GenericGetAttrWithDict
+	>@__PyObject_GetDictPtr
+	>@__PyThreadState_UncheckedGet
+	>@__PyType_Lookup
+	>@__PyUnicode_FastCopyCharacters
+	>@__PyUnicode_Ready
+	>@__Py_CheckRecursiveCall
+	>@__Py_Dealloc
+@___stack_chk_fail
+@_free
+@_malloc
+@_memcmp
+@_memcpy
+@_memmove
+@_memset
+@_memset_pattern16
+@_strlen
+@_vsnprintf
+PyInit__sas
+	__pyx_module_is_main_pandas__io__sas___sas
+_PyInit__sas
+___pyx_module_is_main_pandas__io__sas___sas
+_PyBaseObject_Type
+_PyBuffer_Release
+_PyByteArray_Type
+_PyBytes_AsStringAndSize
+_PyBytes_FromString
+_PyBytes_FromStringAndSize
+_PyBytes_Type
+_PyCFunction_NewEx
+_PyCFunction_Type
+_PyCapsule_New
+_PyCode_New
+_PyCode_NewEmpty
+_PyDict_DelItem
+_PyDict_GetItemString
+_PyDict_New
+_PyDict_Next
+_PyDict_SetItem
+_PyDict_SetItemString
+_PyDict_Size
+_PyErr_Clear
+_PyErr_ExceptionMatches
+_PyErr_Fetch
+_PyErr_Format
+_PyErr_GivenExceptionMatches
+_PyErr_NoMemory
+_PyErr_NormalizeException
+_PyErr_Occurred
+_PyErr_Restore
+_PyErr_SetNone
+_PyErr_SetObject
+_PyErr_SetString
+_PyErr_WarnEx
+_PyErr_WarnFormat
+_PyEval_EvalCodeEx
+_PyEval_EvalFrameEx
+_PyExc_AssertionError
+_PyExc_AttributeError
+_PyExc_BufferError
+_PyExc_DeprecationWarning
+_PyExc_ImportError
+_PyExc_IndexError
+_PyExc_NameError
+_PyExc_NotImplementedError
+_PyExc_OverflowError
+_PyExc_RuntimeError
+_PyExc_StopIteration
+_PyExc_SystemError
+_PyExc_TypeError
+_PyExc_UnboundLocalError
+_PyExc_ValueError
+_PyExc_ZeroDivisionError
+_PyException_SetTraceback
+_PyFloat_FromDouble
+_PyFloat_Type
+_PyFrame_New
+_PyFrame_Type
+_PyFunction_Type
+_PyGILState_Ensure
+_PyGILState_Release
+_PyImport_AddModule
+_PyImport_GetModuleDict
+_PyImport_ImportModuleLevelObject
+_PyInterpreterState_GetID
+_PyList_Append
+_PyList_AsTuple
+_PyList_New
+_PyList_Type
+_PyLong_AsLong
+_PyLong_AsSsize_t
+_PyLong_AsUnsignedLong
+_PyLong_FromLong
+_PyLong_FromSsize_t
+_PyLong_Type
+_PyMem_Free
+_PyMem_Malloc
+_PyMem_Realloc
+_PyMethod_Type
+_PyModuleDef_Init
+_PyModule_GetDict
+_PyModule_NewObject
+_PyNumber_Add
+_PyNumber_InPlaceAdd
+_PyNumber_InPlaceMultiply
+_PyNumber_Index
+_PyNumber_Multiply
+_PyNumber_Remainder
+_PyOS_snprintf
+_PyObject_Call
+_PyObject_CallFinalizerFromDealloc
+_PyObject_Format
+_PyObject_Free
+_PyObject_GC_Track
+_PyObject_GC_UnTrack
+_PyObject_GenericGetAttr
+_PyObject_GetAttr
+_PyObject_GetAttrString
+_PyObject_GetBuffer
+_PyObject_GetItem
+_PyObject_GetIter
+_PyObject_Hash
+_PyObject_IsTrue
+_PyObject_Malloc
+_PyObject_Not
+_PyObject_RichCompare
+_PyObject_RichCompareBool
+_PyObject_SetAttr
+_PyObject_SetAttrString
+_PyObject_SetItem
+_PyObject_Size
+_PySequence_Contains
+_PySequence_Tuple
+_PySlice_New
+_PySlice_Type
+_PyThreadState_Get
+_PyThread_allocate_lock
+_PyThread_free_lock
+_PyTraceBack_Here
+_PyTuple_New
+_PyTuple_Pack
+_PyTuple_Type
+_PyType_IsSubtype
+_PyType_Modified
+_PyType_Ready
+_PyUnicode_AsUTF8
+_PyUnicode_Compare
+_PyUnicode_Concat
+_PyUnicode_Decode
+_PyUnicode_DecodeASCII
+_PyUnicode_Format
+_PyUnicode_FromFormat
+_PyUnicode_FromOrdinal
+_PyUnicode_FromStringAndSize
+_PyUnicode_InternFromString
+_PyUnicode_New
+_PyUnicode_Type
+_Py_FatalError
+_Py_GetVersion
+_Py_OptimizeFlag
+__PyByteArray_empty_string
+__PyDict_GetItem_KnownHash
+__PyList_Extend
+__PyObject_GenericGetAttrWithDict
+__PyObject_GetDictPtr
+__PyThreadState_UncheckedGet
+__PyType_Lookup
+__PyUnicode_FastCopyCharacters
+__PyUnicode_Ready
+__Py_CheckRecursionLimit
+__Py_CheckRecursiveCall
+__Py_Dealloc
+__Py_FalseStruct
+__Py_NoneStruct
+__Py_TrueStruct
+___stack_chk_fail
+___stack_chk_guard
+_malloc
+_memcmp
+_memcpy
+_memmove
+_memset
+_memset_pattern16
+_strlen
+_vsnprintf
+dyld_stub_binder
+___pyx_pymod_create
+___pyx_pymod_exec__sas
+___Pyx_modinit_type_init_code
+___Pyx_Import
+___Pyx_GetBuiltinName
+___Pyx__GetModuleGlobalName
+___Pyx_GetItemInt_Fast
+___Pyx_PyInt_As_int
+___pyx_array_getbuffer
+___Pyx_PyObject_Call
+___pyx_memoryview_getbuffer
+___Pyx_AddTraceback
+___pyx_f_6pandas_2io_3sas_4_sas_6Parser_read_next_page
+___pyx_f_6pandas_2io_3sas_4_sas_6Parser_update_next_page
+___pyx_f_6pandas_2io_3sas_4_sas_6Parser_readline
+___pyx_f_6pandas_2io_3sas_4_sas_6Parser_process_byte_array_with_data
+___Pyx_SetVtable
+___Pyx_setup_reduce
+___pyx_array_get_memview
+___pyx_memoryview_get_item_pointer
+___pyx_memoryview_is_slice
+___pyx_memoryview_setitem_slice_assignment
+___pyx_memoryview_setitem_slice_assign_scalar
+___pyx_memoryview_setitem_indexed
+___pyx_memoryview_convert_item_to_object
+___pyx_memoryview_assign_item_from_object
+___pyx_memoryviewslice_convert_item_to_object
+___pyx_memoryviewslice_assign_item_from_object
+___Pyx_PyObject_CallOneArg
+___Pyx_PyFunction_FastCallDict
+___Pyx_PyObject_CallMethO
+___Pyx_PyCFunction_FastCall
+___Pyx__PyObject_CallOneArg
+___Pyx_PyObject_Call2Args
+___Pyx_PyUnicode_From_int
+___Pyx_Raise
+___Pyx_ValidateAndInit_memviewslice
+___pyx_typeinfo_cmp
+___pyx_memoryview_new
+___Pyx_BufFmt_CheckString
+___Pyx_init_memviewslice
+___Pyx_BufFmt_RaiseExpected
+___Pyx_BufFmt_ProcessTypeChunk
+___Pyx_BufFmt_DescribeTypeChar
+___pyx_fatalerror
+___pyx_tp_dealloc_6pandas_2io_3sas_4_sas_Parser
+___pyx_tp_traverse_6pandas_2io_3sas_4_sas_Parser
+___pyx_tp_clear_6pandas_2io_3sas_4_sas_Parser
+___pyx_pw_6pandas_2io_3sas_4_sas_6Parser_1__init__
+___pyx_tp_new_6pandas_2io_3sas_4_sas_Parser
+___pyx_pw_6pandas_2io_3sas_4_sas_6Parser_3read
+___pyx_pw_6pandas_2io_3sas_4_sas_6Parser_5__reduce_cython__
+___pyx_pw_6pandas_2io_3sas_4_sas_6Parser_7__setstate_cython__
+___Pyx_ParseOptionalKeywords
+___pyx_f_6pandas_2io_3sas_4_sas_rle_decompress
+___pyx_f_6pandas_2io_3sas_4_sas_rdc_decompress
+___Pyx_PyUnicode_From_size_t
+___Pyx_PyUnicode_Join
+___pyx_memoryview_fromslice
+___pyx_memview_get_nn___pyx_t_6pandas_2io_3sas_4_sas_uint8_t
+___pyx_memview_set_nn___pyx_t_6pandas_2io_3sas_4_sas_uint8_t
+___Pyx_PyInt_As_unsigned_char
+___Pyx_PyNumber_IntOrLong
+___Pyx_PyNumber_IntOrLongWrongResultType
+___Pyx_PyObject_GetAttrStr_ClearAttributeError
+___Pyx_PyErr_ExceptionMatchesInState
+___Pyx_ErrRestoreInState
+___Pyx_PyErr_ExceptionMatchesTuple
+___Pyx_PyErr_GivenExceptionMatches
+___Pyx_inner_PyErr_GivenExceptionMatches2
+___Pyx_PyErr_GivenExceptionMatchesTuple
+___pyx_tp_dealloc_array
+___pyx_tp_getattro_array
+___pyx_tp_new_array
+___pyx_memoryview_refcount_objects_in_slice
+___pyx_array___len__
+___pyx_sq_item_array
+___pyx_array___getitem__
+___pyx_mp_ass_subscript_array
+___Pyx_PyObject_GetIndex
+___pyx_array___getattr__
+___pyx_pw___pyx_array_1__reduce_cython__
+___pyx_pw___pyx_array_3__setstate_cython__
+___pyx_getprop___pyx_array_memview
+___Pyx_PyUnicode_Equals
+___pyx_tp_dealloc_Enum
+___pyx_MemviewEnum___repr__
+___pyx_tp_traverse_Enum
+___pyx_tp_clear_Enum
+___pyx_MemviewEnum___init__
+___pyx_tp_new_Enum
+___pyx_pw___pyx_MemviewEnum_1__reduce_cython__
+___pyx_pw___pyx_MemviewEnum_3__setstate_cython__
+___pyx_unpickle_Enum__set_state
+___Pyx__GetException
+___Pyx__ExceptionReset
+___pyx_memoryview_get_slice_from_memoryview
+___pyx_memoryview_copy_contents
+___pyx_memoryview_err_dim
+___pyx_memslice_transpose
+___Pyx_decode_c_string
+___pyx_memoryview_err
+__copy_strided_to_strided
+___pyx_memoryview__slice_assign_scalar
+___pyx_tp_dealloc_memoryview
+___pyx_memoryview___repr__
+___pyx_memoryview___str__
+___pyx_tp_traverse_memoryview
+___pyx_tp_clear_memoryview
+___pyx_tp_new_memoryview
+___pyx_memoryview___len__
+___pyx_sq_item_memoryview
+___pyx_memoryview___getitem__
+___pyx_mp_ass_subscript_memoryview
+__unellipsify
+___pyx_memoryview_is_c_contig
+___pyx_memoryview_is_f_contig
+___pyx_memoryview_copy
+___pyx_memoryview_copy_fortran
+___pyx_pw___pyx_memoryview_1__reduce_cython__
+___pyx_pw___pyx_memoryview_3__setstate_cython__
+___pyx_memoryview_copy_new_contig
+___pyx_getprop___pyx_memoryview_T
+___pyx_getprop___pyx_memoryview_base
+___pyx_getprop___pyx_memoryview_shape
+___pyx_getprop___pyx_memoryview_strides
+___pyx_getprop___pyx_memoryview_suboffsets
+___pyx_getprop___pyx_memoryview_ndim
+___pyx_getprop___pyx_memoryview_itemsize
+___pyx_getprop___pyx_memoryview_nbytes
+___pyx_getprop___pyx_memoryview_size
+___pyx_tp_dealloc__memoryviewslice
+___pyx_tp_traverse__memoryviewslice
+___pyx_tp_clear__memoryviewslice
+___pyx_tp_new__memoryviewslice
+___pyx_pw___pyx_memoryviewslice_1__reduce_cython__
+___pyx_pw___pyx_memoryviewslice_3__setstate_cython__
+___pyx_getprop___pyx_memoryviewslice_base
+___pyx_pw_15View_dot_MemoryView_1__pyx_unpickle_Enum
+___Pyx_PyInt_As_long
+___pyx_k_
+___pyx_k_ASCII
+___pyx_k_Buffer_view_does_not_expose_stri
+___pyx_k_Can_only_create_a_buffer_that_is
+___pyx_k_Cannot_assign_to_read_only_memor
+___pyx_k_Cannot_create_writable_memory_vi
+___pyx_k_Cannot_index_with_type_s
+___pyx_k_Ellipsis
+___pyx_k_Empty_shape_tuple_for_cython_arr
+___pyx_k_Incompatible_checksums_0x_x_vs_0
+___pyx_k_IndexError
+___pyx_k_Indirect_dimensions_not_supporte
+___pyx_k_Invalid_mode_expected_c_or_fortr
+___pyx_k_Invalid_shape_in_axis_d_d
+___pyx_k_MemoryError
+___pyx_k_MemoryView_of_r_at_0x_x
+___pyx_k_MemoryView_of_r_object
+___pyx_k_O
+___pyx_k_Out_of_bounds_on_buffer_access_a
+___pyx_k_Parser
+___pyx_k_PickleError
+___pyx_k_RDC
+___pyx_k_RLE
+___pyx_k_TypeError
+___pyx_k_Unable_to_convert_item_to_object
+___pyx_k_ValueError
+___pyx_k_View_MemoryView
+___pyx_k__2
+___pyx_k__25
+___pyx_k__3
+___pyx_k_allocate_buffer
+___pyx_k_asarray
+___pyx_k_byte_chunk
+___pyx_k_byte_order
+___pyx_k_cached_page
+___pyx_k_class
+___pyx_k_cline_in_traceback
+___pyx_k_column_count
+___pyx_k_column_data_lengths
+___pyx_k_column_data_offsets
+___pyx_k_column_types
+___pyx_k_columns
+___pyx_k_compression
+___pyx_k_const
+___pyx_k_contiguous_and_direct
+___pyx_k_contiguous_and_indirect
+___pyx_k_ctype
+___pyx_k_current_page_block_count
+___pyx_k_current_page_data_subheader_poi
+___pyx_k_current_page_subheaders_count
+___pyx_k_current_page_type
+___pyx_k_current_row_in_chunk_index
+___pyx_k_current_row_in_file_index
+___pyx_k_current_row_on_page_index
+___pyx_k_dict
+___pyx_k_dtype
+___pyx_k_dtype_is_object
+___pyx_k_empty
+___pyx_k_encode
+___pyx_k_enumerate
+___pyx_k_error
+___pyx_k_flags
+___pyx_k_frombuffer
+___pyx_k_getstate
+___pyx_k_got_differing_extents_in_dimensi
+___pyx_k_header_length
+___pyx_k_id
+___pyx_k_import
+___pyx_k_int64
+___pyx_k_itemsize_0_for_cython_array
+___pyx_k_length
+___pyx_k_main
+___pyx_k_mix_page_row_count
+___pyx_k_mode
+___pyx_k_name_2
+___pyx_k_new
+___pyx_k_no_default___reduce___due_to_non
+___pyx_k_np
+___pyx_k_numpy
+___pyx_k_obj
+___pyx_k_offset
+___pyx_k_pack
+___pyx_k_page_bit_offset
+___pyx_k_page_data_type
+___pyx_k_page_meta_types
+___pyx_k_page_mix_type
+___pyx_k_pandas_io_sas_sas_constants
+___pyx_k_parser
+___pyx_k_path_or_buf
+___pyx_k_pickle
+___pyx_k_pyx_PickleError
+___pyx_k_pyx_checksum
+___pyx_k_pyx_getbuffer
+___pyx_k_pyx_result
+___pyx_k_pyx_state
+___pyx_k_pyx_type
+___pyx_k_pyx_vtable
+___pyx_k_range
+___pyx_k_rdc_compression
+___pyx_k_read_next_page
+___pyx_k_reduce
+___pyx_k_reduce_ex
+___pyx_k_rle_compression
+___pyx_k_row_count
+___pyx_k_row_length
+___pyx_k_seek
+___pyx_k_self_decompress_cannot_be_conver
+___pyx_k_setstate
+___pyx_k_start
+___pyx_k_step
+___pyx_k_stop
+___pyx_k_strided_and_direct
+___pyx_k_strided_and_direct_or_indirect
+___pyx_k_strided_and_indirect
+___pyx_k_string_chunk
+___pyx_k_struct
+___pyx_k_subheader_pointer_length
+___pyx_k_subheader_pointers_offset
+___pyx_k_test
+___pyx_k_uint8
+___pyx_k_unable_to_allocate_array_data
+___pyx_k_unable_to_allocate_shape_and_str
+___pyx_k_unknown_column_type
+___pyx_k_unknown_control_byte
+___pyx_k_unknown_page_type
+___pyx_k_unpack
+___pyx_k_update
+___pyx_k_zeros
+_DIGIT_PAIRS_10
+___pyx_string_tab
+__dyld_private
+___pyx_moduledef
+___pyx_moduledef_slots
+___Pyx_check_single_interpreter.main_interpreter_id
+___pyx_methods_6pandas_2io_3sas_4_sas_Parser
+___pyx_tp_as_sequence_array
+___pyx_tp_as_mapping_array
+___pyx_tp_as_buffer_array
+___pyx_methods_array
+___pyx_getsets_array
+___pyx_array___cinit__.__pyx_pyargnames
+___pyx_methods_Enum
+___pyx_MemviewEnum___init__.__pyx_pyargnames
+___pyx_tp_as_sequence_memoryview
+___pyx_tp_as_mapping_memoryview
+___pyx_tp_as_buffer_memoryview
+___pyx_methods_memoryview
+___pyx_getsets_memoryview
+___pyx_memoryview___cinit__.__pyx_pyargnames
+___pyx_methods__memoryviewslice
+___pyx_getsets__memoryviewslice
+__MergedGlobals
+___pyx_methods
+___pyx_n_s_import
+___pyx_n_s_memview
+___pyx_n_s_name
+___pyx_n_s_size
+__MergedGlobals.315
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/pandas/io/sas/
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/build/temp.ios-12.0-iphoneos-arm64-3.8/pandas/io/sas/sas.o
+___pyx_pymod_create
+com.aojoy.ascript.ios.pandas.io.sas.-sas
+WJ34MKGGVD
+{J,dG+
+(com.aojoy.ascript.ios.pandas.io.sas.-sas
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.pandas.io.sas.-sas
+WJ34MKGGVD
+Z=6oE[
+C4ixB'
+	232&=5
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		gCeQHmNgt0mIt4IBYf4hLisiyis=
+		</data>
+		<data>
+		pyC59+gSMoy+XZ42Uhomv7ZtDho=
+		</data>
+	</array>
+</dict>
+</plist>

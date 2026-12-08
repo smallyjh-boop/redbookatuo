@@ -1,0 +1,13 @@
+{
+ "CFBundleDevelopmentRegion": "en",
+ "CFBundleExecutable": "Utility5sr",
+ "CFBundleIdentifier": "com.aojoy.ascript.ios.embedded.utility5sr",
+ "CFBundleInfoDictionaryVersion": "6.0",
+ "CFBundleName": "Utility5sr",
+ "CFBundlePackageType": "FMWK",
+ "CFBundleShortVersionString": "1.0",
+ "CFBundleSupportedPlatforms": [
+  "iPhoneOS"
+ ],
+ "CFBundleVersion": "1"
+}

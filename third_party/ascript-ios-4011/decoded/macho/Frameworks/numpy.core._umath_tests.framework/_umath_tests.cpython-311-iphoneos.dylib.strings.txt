@@ -1,0 +1,358 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__const
+__TEXT
+__cstring
+__TEXT
+__unwind_info
+__TEXT
+__eh_frame
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__const
+__DATA
+__data
+__DATA
+__DATA
+__LINKEDIT
+numpy/core/_umath_tests.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+R)kh8i
+(i),(i)->()
+(i),(i),(i)->()
+(m,n),(n,p)->(m,p)
+(m?,n),(n,p?)->(m?,p?)
+(3),(3)->(3)
+(n,d)->(p)
+(i)->(i)
+numpy.core.multiarray failed to import
+numpy.core.umath failed to import
+__version__
+cannot load _umath_tests module.
+_umath_tests
+test_signature
+Test signature parsing of ufunc. 
+Arguments: nin nout signature 
+If fails, it returns NULL. Otherwise it returns a tuple of ufunc internals. 
+test_dispatch
+signature should be a string
+no name
+doc:none
+nobase
+func_xb
+var_xb
+numpy.core._multiarray_umath
+_ARRAY_API
+_ARRAY_API not found
+_ARRAY_API is not PyCapsule object
+_ARRAY_API is NULL pointer
+module compiled against ABI version 0x%x but this version of numpy is 0x%x
+module compiled against API version 0x%x but this version of numpy is 0x%x . Check the section C-API incompatibility at the Troubleshooting ImportError section at https://numpy.org/devdocs/user/troubleshooting-importerror.html#c-api-incompatibility for indications on how to solve this problem .
+FATAL: module compiled as unknown endian
+FATAL: module compiled as little endian, but detected different endianness at runtime
+numpy.core._multiarray_umath failed to import
+_UFUNC_API
+_UFUNC_API not found
+_UFUNC_API is not PyCapsule object
+_UFUNC_API is NULL pointer
+always_error
+simply, broken, ufunc that sets an error (but releases the GIL).
+always_error_gufunc
+simply, broken, gufunc that sets an error (but releases the GIL).
+(i),()->()
+inner1d
+inner on the last dimension and broadcast on the rest 
+     "(i),(i)->()" 
+innerwt
+inner1d with a weight argument 
+     "(i),(i),(i)->()" 
+matrix_multiply
+matrix multiplication on last two dimensions 
+     "(m,n),(n,p)->(m,p)" 
+matmul
+matmul on last two dimensions, with some being optional
+     "(m?,n),(n,p?)->(m?,p?)" 
+euclidean_pdist
+pairwise euclidean distance on last two dimensions 
+     "(n,d)->(p)" 
+cumsum
+Cumulative sum of the input (n)->(n)
+inner1d_no_doc
+cross1d
+cross product on the last dimension and broadcast on the rest 
+     "(3),(3)->(3)" 
+_pickleable_module_global.ufunc
+A dotted name for pickle testing, does nothing.
+_pickleable_module_global_ufunc
+How unexpected :)!
+indexed_negative
+negative_indexed_loop
+_get_experimental_dtype_api
+experimental_dtype_api_table
+Critical error, dtype API not imported
+NPY_ENABLE_CPU_FEATURES
+NPY_DISABLE_CPU_FEATURES
+Both NPY_DISABLE_CPU_FEATURES and NPY_ENABLE_CPU_FEATURES environment variables cannot be set simultaneously.
+NEON_FP16
+NEON_VFPV4
+ASIMDHP
+ASIMDFHM
+POPCNT
+AVX512F
+AVX512CD
+AVX512ER
+AVX512PF
+AVX5124FMAPS
+AVX5124VNNIW
+AVX512VPOPCNTDQ
+AVX512VL
+AVX512BW
+AVX512DQ
+AVX512VNNI
+AVX512IFMA
+AVX512VBMI
+AVX512VBMI2
+AVX512BITALG
+AVX512FP16
+AVX512_KNL
+AVX512_KNM
+AVX512_SKX
+AVX512_CLX
+AVX512_CNL
+AVX512_ICL
+AVX512_SPR
+ASIMDDP
+enable
+disable
+During parsing environment variable: 'NPY_ENABLE_CPU_FEATURES':
+During parsing environment variable: 'NPY_DISABLE_CPU_FEATURES':
+Length of environment variable '%s' is %d, only %d accepted
+%sYou cannot disable CPU feature '%s', since it is part of the baseline optimizations:
+(NEON NEON_FP16 NEON_VFPV4 ASIMD).
+%sYou cannot %s CPU features (%s), since they are not part of the dispatched optimizations
+(ASIMDHP ASIMDFHM).
+%sYou cannot %s CPU features (%s), since they are not supported by your machine.
+var_ASIMDHP
+func_ASIMDHP
+!X` Ap
+WAYASIp
+>@_PyCapsule_Type
+@_PyExc_AttributeError
+@_PyExc_ImportError
+@_PyExc_ImportWarning
+@_PyExc_RuntimeError
+@_PyExc_ValueError
+@__Py_FalseStruct
+@__Py_NoneStruct
+@__Py_TrueStruct
+@___stack_chk_guard
+@dyld_stub_binder
+qX>@_PyCapsule_GetPointer
+q`>@_PyDict_New
+qh>@_PyDict_SetItemString
+qp>@_PyErr_Format
+qx>@_PyErr_Occurred
+>@_PyErr_Print
+>@_PyErr_SetString
+>@_PyErr_WarnFormat
+>@_PyGILState_Ensure
+>@_PyGILState_Release
+>@_PyImport_ImportModule
+>@_PyList_Append
+>@_PyList_New
+>@_PyLong_FromLong
+>@_PyModule_Create2
+>@_PyModule_GetDict
+>@_PyObject_GetAttrString
+>@_PyTuple_New
+>@_PyUnicode_AsUTF8String
+>@_PyUnicode_FromString
+>@__PyArg_ParseTuple_SizeT
+>@__PyObject_CallMethod_SizeT
+>@__Py_BuildValue_SizeT
+>@__Py_Dealloc
+@___memcpy_chk
+@___stack_chk_fail
+@_getenv
+@_memcpy
+@_puts
+@_strcmp
+@_strlen
+@_strtok
+_ASIMDHP
+_ASIMDHP
+_ASIMDHP
+attach
+PyInit__umath_tests
+	_umath_tests_dispatch_
+_PyInit__umath_tests
+__umath_tests_dispatch_attach
+__umath_tests_dispatch_attach_ASIMDHP
+__umath_tests_dispatch_func
+__umath_tests_dispatch_func_ASIMDHP
+__umath_tests_dispatch_var
+__umath_tests_dispatch_var_ASIMDHP
+_PyCapsule_GetPointer
+_PyCapsule_Type
+_PyDict_New
+_PyDict_SetItemString
+_PyErr_Format
+_PyErr_Occurred
+_PyErr_Print
+_PyErr_SetString
+_PyErr_WarnFormat
+_PyExc_AttributeError
+_PyExc_ImportError
+_PyExc_ImportWarning
+_PyExc_RuntimeError
+_PyExc_ValueError
+_PyGILState_Ensure
+_PyGILState_Release
+_PyImport_ImportModule
+_PyList_Append
+_PyList_New
+_PyLong_FromLong
+_PyModule_Create2
+_PyModule_GetDict
+_PyObject_GetAttrString
+_PyTuple_New
+_PyUnicode_AsUTF8String
+_PyUnicode_FromString
+__PyArg_ParseTuple_SizeT
+__PyObject_CallMethod_SizeT
+__Py_BuildValue_SizeT
+__Py_Dealloc
+__Py_FalseStruct
+__Py_NoneStruct
+__Py_TrueStruct
+___memcpy_chk
+___stack_chk_fail
+___stack_chk_guard
+_getenv
+_memcpy
+_strcmp
+_strlen
+_strtok
+dyld_stub_binder
+_UMath_Tests_test_signature
+_UMath_Tests_test_dispatch
+_always_error_loop
+_LONG_inner1d
+_DOUBLE_inner1d
+_LONG_innerwt
+_DOUBLE_innerwt
+_LONG_matrix_multiply
+_FLOAT_matrix_multiply
+_DOUBLE_matrix_multiply
+_FLOAT_euclidean_pdist
+_DOUBLE_euclidean_pdist
+_LONG_cumsum
+_DOUBLE_cumsum
+_LONG_cross1d
+_DOUBLE_cross1d
+_INT32_negative_indexed
+_INT32_negative
+___not_imported
+_npy_cpu_have
+_npy_cpu_init
+_npy_cpu_features_dict
+_npy_cpu_baseline_list
+_npy_cpu_dispatch_list
+_features
+_npy__cpu_check_env.names
+__dyld_private
+_inner1d_signature
+_innerwt_signature
+_matrix_multiply_signature
+_matmul_signature
+_cross1d_signature
+_euclidean_pdist_signature
+_cumsum_signature
+_UMath_TestsMethods
+__MergedGlobals
+__MergedGlobals.77
+_npy__cpu_have
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/core/_umath_tests.cpython-311-iphoneos.dylib.p/
+_umath_tests.c
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/core/_umath_tests.cpython-311-iphoneos.dylib.p/meson-generated__umath_tests.c.o
+_UMath_Tests_test_signature
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/../../numpy/core/src/common/
+npy_cpu_features.c
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/core/_umath_tests.cpython-311-iphoneos.dylib.p/src_common_npy_cpu_features.c.o
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/../../numpy/core/src/umath/
+_umath_tests.dispatch.c
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/core/lib_umath_tests_mtargets.a(src_umath__umath_tests.dispatch.c.o)
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/../../numpy/core/src/umath/
+_umath_tests.dispatch.c
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/core/lib_umath_tests_mtargets.a(src_umath__umath_tests.dispatch.c.o)
+com.aojoy.ascript.ios.numpy.core.-umath-tests
+WJ34MKGGVD
+-com.aojoy.ascript.ios.numpy.core.-umath-tests
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.numpy.core.-umath-tests
+WJ34MKGGVD
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		Rw0sODxsQD/4QzjFQHs944g1CFU=
+		</data>
+		<data>
+		trSDF5aVLrfrVsOuzC0NGQPftO4=
+		</data>
+	</array>
+</dict>
+</plist>

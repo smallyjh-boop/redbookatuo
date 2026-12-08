@@ -1,0 +1,415 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__cstring
+__TEXT
+__const
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__const
+__DATA
+__data
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.11/mmap.cpython-311-iphoneos.dylib
+(l_j$2
+/usr/lib/libSystem.B.dylib
+@9*i(8
+kii8Ki(8)
+PROT_EXEC
+PROT_READ
+PROT_WRITE
+MAP_SHARED
+MAP_PRIVATE
+MAP_ANON
+MAP_ANONYMOUS
+PAGESIZE
+ALLOCATIONGRANULARITY
+ACCESS_DEFAULT
+ACCESS_READ
+ACCESS_WRITE
+ACCESS_COPY
+MADV_NORMAL
+MADV_RANDOM
+MADV_SEQUENTIAL
+MADV_WILLNEED
+MADV_DONTNEED
+MADV_FREE
+MADV_FREE_REUSABLE
+MADV_FREE_REUSE
+mmap.mmap
+fileno
+length
+access
+offset
+in|iiil
+memory mapped length must be positive
+memory mapped offset must be positive
+mmap can't specify both access and flags, prot.
+mmap invalid access parameter.
+mmap.__new__
+cannot mmap an empty file
+mmap offset is greater than file size
+mmap length is greater than file size
+<%s closed=True>
+<%s closed=False, access=%s, length=%zd, pos=%zd, offset=%ld>
+madvise
+read_byte
+readline
+resize
+write_byte
+__enter__
+__exit__
+cannot close exported pointers exist
+mmap closed or invalid
+y*|nn:rfind
+y*|nn:find
+|nn:flush
+flush values out of range
+i|nn:madvise
+madvise start out of bounds
+madvise length invalid
+madvise length too large
+nnn:move
+source, destination, or count out of range
+mmap can't modify a readonly memory map.
+|O&:read
+read byte out of range
+n:resize
+new size out of range
+mmap: resizing not available--no mremap()
+mmap can't resize with extant buffers exported.
+mmap can't resize a readonly or copy-on-write memory map.
+n|i:seek
+unknown seek type
+seek out of range
+y*:write
+data out of range
+b:write_byte
+write byte out of range
+__weaklistoffset__
+closed
+mmap index out of range
+mmap object doesn't support item deletion
+mmap assignment must be length-1 bytes()
+mmap indices must be integers
+mmap doesn't support item deletion
+mmap item value must be an int
+mmap item value must be in range(0, 256)
+mmap object doesn't support slice deletion
+mmap slice assignment is wrong size
+mmap indices must be integer
+Windows: mmap(fileno, length[, tagname[, access[, offset]]])
+Maps length bytes from the file specified by the file handle fileno,
+and returns a mmap object.  If length is larger than the current size
+of the file, the file is extended to contain length bytes.  If length
+is 0, the maximum length of the map is the current size of the file,
+except that if the file is empty Windows raises an exception (you cannot
+create an empty mapping on Windows).
+Unix: mmap(fileno, length[, flags[, prot[, access[, offset]]]])
+Maps length bytes from the file specified by the file descriptor fileno,
+and returns a mmap object.  If length is 0, the maximum length of the map
+will be the current size of the file when mmap is called.
+flags specifies the nature of the mapping. MAP_PRIVATE creates a
+private copy-on-write mapping, so changes to the contents of the mmap
+object will be private to this process, and MAP_SHARED creates a mapping
+that's shared with all other processes mapping the same areas of the file.
+The default value is MAP_SHARED.
+To map anonymous memory, pass -1 as the fileno (both versions).
+!X`9Fp
+RBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRFpHRHV
+>@_PyExc_BufferError
+@_PyExc_IndexError
+@_PyExc_OSError
+@_PyExc_OverflowError
+@_PyExc_SystemError
+@_PyExc_TypeError
+@_PyExc_ValueError
+@_PyObject_GenericGetAttr
+@_PySlice_Type
+@__Py_NoneStruct
+@__Py_convert_optional_to_ssize_t
+@dyld_stub_binder
+qX>@_PyBool_FromLong
+q`>@_PyBuffer_FillInfo
+qh>@_PyBuffer_Release
+qp>@_PyBytes_AsString
+qx>@_PyBytes_FromString
+>@_PyBytes_FromStringAndSize
+>@_PyBytes_Size
+>@_PyErr_Format
+>@_PyErr_NoMemory
+>@_PyErr_Occurred
+>@_PyErr_SetFromErrno
+>@_PyErr_SetString
+>@_PyEval_RestoreThread
+>@_PyEval_SaveThread
+>@_PyIndex_Check
+>@_PyLong_FromLong
+>@_PyLong_FromSize_t
+>@_PyLong_FromSsize_t
+>@_PyMem_Free
+>@_PyMem_Malloc
+>@_PyModuleDef_Init
+>@_PyModule_AddIntConstant
+>@_PyModule_AddObject
+>@_PyModule_AddType
+>@_PyModule_GetState
+>@_PyNumber_AsSsize_t
+>@_PyObject_ClearWeakRefs
+>@_PyObject_GC_UnTrack
+>@_PyObject_GetBuffer
+>@_PySlice_AdjustIndices
+>@_PySlice_Unpack
+>@_PySys_Audit
+>@_PyType_FromModuleAndSpec
+>@_PyUnicode_FromFormat
+>@__PyArg_ParseTupleAndKeywords_SizeT
+>@__PyArg_ParseTuple_SizeT
+>@__PyBytes_Find
+>@__PyBytes_ReverseFind
+>@__Py_Dealloc
+>@__Py_dup
+>@__Py_fstat
+>@__Py_fstat_noraise
+@___error
+@_close
+@_fcntl
+@_madvise
+@_memchr
+@_memcpy
+@_memmove
+@_mmap
+@_msync
+@_munmap
+@_sysconf
+_PyInit_mmap
+_PyInit_mmap
+_PyBool_FromLong
+_PyBuffer_FillInfo
+_PyBuffer_Release
+_PyBytes_AsString
+_PyBytes_FromString
+_PyBytes_FromStringAndSize
+_PyBytes_Size
+_PyErr_Format
+_PyErr_NoMemory
+_PyErr_Occurred
+_PyErr_SetFromErrno
+_PyErr_SetString
+_PyEval_RestoreThread
+_PyEval_SaveThread
+_PyExc_BufferError
+_PyExc_IndexError
+_PyExc_OSError
+_PyExc_OverflowError
+_PyExc_SystemError
+_PyExc_TypeError
+_PyExc_ValueError
+_PyIndex_Check
+_PyLong_FromLong
+_PyLong_FromSize_t
+_PyLong_FromSsize_t
+_PyMem_Free
+_PyMem_Malloc
+_PyModuleDef_Init
+_PyModule_AddIntConstant
+_PyModule_AddObject
+_PyModule_AddType
+_PyModule_GetState
+_PyNumber_AsSsize_t
+_PyObject_ClearWeakRefs
+_PyObject_GC_UnTrack
+_PyObject_GenericGetAttr
+_PyObject_GetBuffer
+_PySlice_AdjustIndices
+_PySlice_Type
+_PySlice_Unpack
+_PySys_Audit
+_PyType_FromModuleAndSpec
+_PyUnicode_FromFormat
+__PyArg_ParseTupleAndKeywords_SizeT
+__PyArg_ParseTuple_SizeT
+__PyBytes_Find
+__PyBytes_ReverseFind
+__Py_Dealloc
+__Py_NoneStruct
+__Py_convert_optional_to_ssize_t
+__Py_dup
+__Py_fstat
+__Py_fstat_noraise
+___error
+_close
+_fcntl
+_madvise
+_memchr
+_memcpy
+_memmove
+_msync
+_munmap
+_sysconf
+dyld_stub_binder
+_mmap_traverse
+_mmap_clear
+_mmap_free
+_mmap_exec
+_new_mmap_object
+_mmap_object_dealloc
+_mmap__repr__method
+_mmap_object_traverse
+_mmap_length
+_mmap_item
+_mmap_ass_item
+_mmap_subscript
+_mmap_ass_subscript
+_mmap_buffer_getbuf
+_mmap_buffer_releasebuf
+_mmap_close_method
+_mmap_find_method
+_mmap_rfind_method
+_mmap_flush_method
+_mmap_madvise_method
+_mmap_move_method
+_mmap_read_method
+_mmap_read_byte_method
+_mmap_read_line_method
+_mmap_resize_method
+_mmap_seek_method
+_mmap_size_method
+_mmap_tell_method
+_mmap_write_method
+_mmap_write_byte_method
+_mmap__enter__method
+_mmap__exit__method
+_mmap_gfind
+_mmap_closed_get
+_mmap_doc
+__dyld_private
+_mmapmodule
+_mmap_slots
+_mmap_object_spec
+_mmap_object_slots
+_mmap_object_methods
+_mmap_object_members
+_mmap_object_getset
+_new_mmap_object.keywords
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/
+mmapmodule.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/mmapmodule.o
+_PyInit_mmap
+_mmap_traverse
+_mmap_clear
+_mmap_free
+_mmap_exec
+_new_mmap_object
+_mmap_object_dealloc
+_mmap__repr__method
+_mmap_object_traverse
+_mmap_length
+_mmap_item
+_mmap_ass_item
+_mmap_subscript
+_mmap_ass_subscript
+_mmap_buffer_getbuf
+_mmap_buffer_releasebuf
+_mmap_close_method
+_mmap_find_method
+_mmap_rfind_method
+_mmap_flush_method
+_mmap_madvise_method
+_mmap_move_method
+_mmap_read_method
+_mmap_read_byte_method
+_mmap_read_line_method
+_mmap_resize_method
+_mmap_seek_method
+_mmap_size_method
+_mmap_tell_method
+_mmap_write_method
+_mmap_write_byte_method
+_mmap__enter__method
+_mmap__exit__method
+_mmap_gfind
+_mmap_closed_get
+_mmap_doc
+_mmapmodule
+_mmap_slots
+_mmap_object_spec
+_mmap_object_slots
+_mmap_object_methods
+_mmap_object_members
+_mmap_object_getset
+_new_mmap_object.keywords
+com.aojoy.ascript.ios.mmap
+WJ34MKGGVD
+com.aojoy.ascript.ios.mmap
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.mmap
+WJ34MKGGVD
+os\?-@W
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		79AO2XOrZcBsnEpwlD6xfDspEZg=
+		</data>
+		<data>
+		skW4XyGK0oEfLZAqh9tKpmTQ4Ec=
+		</data>
+	</array>
+</dict>
+</plist>

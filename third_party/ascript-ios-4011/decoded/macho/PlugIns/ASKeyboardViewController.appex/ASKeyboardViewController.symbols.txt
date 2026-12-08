@@ -1,0 +1,427 @@
+0000000100006278 t +[ASInputNotificationUtils manager]
+000000010000af28 t +[ASInputNotificationUtils manager].cold.1
+0000000100006370 t -[ASInputNotificationUtils .cxx_destruct]
+0000000100006338 t -[ASInputNotificationUtils inputQueue]
+0000000100006340 t -[ASInputNotificationUtils setInputQueue:]
+000000010000623c t -[ASKeyboardView .cxx_destruct]
+0000000100006208 t -[ASKeyboardView descLabelAS]
+00000001000061ec t -[ASKeyboardView returnClick]
+0000000100006228 t -[ASKeyboardView setDescLabelAS:]
+00000001000061fc t -[ASKeyboardView setReturnClick:]
+0000000100006164 t -[ASKeyboardView tapReturnClick:]
+00000001000060fc t -[KeyboardViewController .cxx_destruct]
+00000001000051b0 t -[KeyboardViewController bottomRowWithModeKeyTitle:]
+0000000100004114 t -[KeyboardViewController buildKeyboard]
+00000001000048e4 t -[KeyboardViewController buildLetterRows]
+0000000100004da0 t -[KeyboardViewController buildNumberRows]
+0000000100004000 t -[KeyboardViewController init]
+0000000100005f5c t -[KeyboardViewController isFullAccess]
+000000010000608c t -[KeyboardViewController kbMode]
+0000000100005644 t -[KeyboardViewController keyButton:]
+0000000100005428 t -[KeyboardViewController keyRow:trackShift:]
+000000010000603c t -[KeyboardViewController letterButtons]
+0000000100005cd4 t -[KeyboardViewController onDelete:]
+00000001000058ec t -[KeyboardViewController onLetter:]
+0000000100005c74 t -[KeyboardViewController onModeToggle:]
+0000000100005da4 t -[KeyboardViewController onNextKeyboard:]
+0000000100005d5c t -[KeyboardViewController onReturn:]
+00000001000059d0 t -[KeyboardViewController onShift:]
+0000000100005d14 t -[KeyboardViewController onSpace:]
+0000000100004584 t -[KeyboardViewController rebuildRows]
+0000000100005a10 t -[KeyboardViewController refreshCase]
+00000001000060ac t -[KeyboardViewController rowsStack]
+0000000100005f6c t -[KeyboardViewController setIsFullAccess:]
+000000010000609c t -[KeyboardViewController setKbMode:]
+000000010000604c t -[KeyboardViewController setLetterButtons:]
+00000001000060bc t -[KeyboardViewController setRowsStack:]
+0000000100005ffc t -[KeyboardViewController setShiftButton:]
+0000000100005f8c t -[KeyboardViewController setShiftOn:]
+0000000100005f4c t -[KeyboardViewController setShowNextButton:]
+0000000100005fac t -[KeyboardViewController setStatusLabel:]
+0000000100005fec t -[KeyboardViewController shiftButton]
+0000000100005f7c t -[KeyboardViewController shiftOn]
+0000000100005f3c t -[KeyboardViewController showNextButton]
+0000000100005804 t -[KeyboardViewController specialKey:action:]
+0000000100005f9c t -[KeyboardViewController statusLabel]
+0000000100005f28 t -[KeyboardViewController textDidChange:]
+0000000100005f14 t -[KeyboardViewController textWillChange:]
+000000010000407c t -[KeyboardViewController viewDidLoad]
+0000000100005db8 t -[KeyboardViewController viewWillAppear:]
+0000000100005ee8 t -[KeyboardViewController willMoveToParentViewController:]
+000000010001c2f0 b _BufferIOBuffer
+                 U _CFNotificationCenterAddObserver
+                 U _CFNotificationCenterGetDarwinNotifyCenter
+                 U _CFNotificationCenterRemoveObserver
+0000000100018988 d _CurrentVNode
+000000010001e418 s _DynamicBufferIOBuffer
+0000000100018990 d _EndVNode
+000000010001e410 s _FreeHook
+                 U _NSExtensionMain
+0000000100011940 S _OBJC_CLASS_$_ASInputNotificationUtils
+0000000100011918 S _OBJC_CLASS_$_ASKeyboardView
+00000001000118a0 S _OBJC_CLASS_$_KeyboardViewController
+                 U _OBJC_CLASS_$_NSArray
+                 U _OBJC_CLASS_$_NSDictionary
+                 U _OBJC_CLASS_$_NSJSONSerialization
+                 U _OBJC_CLASS_$_NSLayoutConstraint
+                 U _OBJC_CLASS_$_NSMutableArray
+                 U _OBJC_CLASS_$_NSObject
+                 U _OBJC_CLASS_$_NSString
+                 U _OBJC_CLASS_$_NSURL
+                 U _OBJC_CLASS_$_NSURLConnection
+                 U _OBJC_CLASS_$_NSURLRequest
+                 U _OBJC_CLASS_$_UIButton
+                 U _OBJC_CLASS_$_UIColor
+                 U _OBJC_CLASS_$_UIFont
+                 U _OBJC_CLASS_$_UIInputViewController
+                 U _OBJC_CLASS_$_UILabel
+                 U _OBJC_CLASS_$_UIStackView
+                 U _OBJC_CLASS_$_UIView
+0000000100011898 s _OBJC_IVAR_$_ASInputNotificationUtils._inputQueue
+0000000100011894 s _OBJC_IVAR_$_ASKeyboardView._descLabelAS
+0000000100011890 s _OBJC_IVAR_$_ASKeyboardView._returnClick
+0000000100011874 s _OBJC_IVAR_$_KeyboardViewController._isFullAccess
+0000000100011888 s _OBJC_IVAR_$_KeyboardViewController._kbMode
+0000000100011884 s _OBJC_IVAR_$_KeyboardViewController._letterButtons
+000000010001188c s _OBJC_IVAR_$_KeyboardViewController._rowsStack
+0000000100011880 s _OBJC_IVAR_$_KeyboardViewController._shiftButton
+0000000100011878 s _OBJC_IVAR_$_KeyboardViewController._shiftOn
+0000000100011870 s _OBJC_IVAR_$_KeyboardViewController._showNextButton
+000000010001187c s _OBJC_IVAR_$_KeyboardViewController._statusLabel
+0000000100011968 S _OBJC_METACLASS_$_ASInputNotificationUtils
+00000001000118f0 S _OBJC_METACLASS_$_ASKeyboardView
+00000001000118c8 S _OBJC_METACLASS_$_KeyboardViewController
+                 U _OBJC_METACLASS_$_NSObject
+                 U _OBJC_METACLASS_$_UIInputViewController
+                 U _OBJC_METACLASS_$_UIView
+000000010001c010 b _ProfileDumped
+000000010001c018 b _RTRecord
+0000000100018948 d _TheVPDataReader
+000000010001e420 s _VPBufferSize
+0000000100018940 d _VPMaxNumValsPerSite
+000000010001e428 s _VPMergeHook
+000000010000a920 t __GLOBAL__sub_I_InstrProfilingRuntime.cpp
+000000010001c040 b __MergedGlobals
+000000010001c050 b __MergedGlobals
+000000010001c208 b __MergedGlobals
+000000010001e2f0 b __MergedGlobals
+                 U __NSConcreteGlobalBlock
+                 U __NSConcreteStackBlock
+0000000100011350 s __OBJC_$_CLASS_METHODS_ASInputNotificationUtils
+00000001000113b8 s __OBJC_$_INSTANCE_METHODS_ASInputNotificationUtils
+0000000100011200 s __OBJC_$_INSTANCE_METHODS_ASKeyboardView
+0000000100010c30 s __OBJC_$_INSTANCE_METHODS_KeyboardViewController
+0000000100011408 s __OBJC_$_INSTANCE_VARIABLES_ASInputNotificationUtils
+0000000100011298 s __OBJC_$_INSTANCE_VARIABLES_ASKeyboardView
+0000000100010fe0 s __OBJC_$_INSTANCE_VARIABLES_KeyboardViewController
+0000000100011430 s __OBJC_$_PROP_LIST_ASInputNotificationUtils
+00000001000112e0 s __OBJC_$_PROP_LIST_ASKeyboardView
+00000001000110e8 s __OBJC_$_PROP_LIST_KeyboardViewController
+0000000100011448 s __OBJC_CLASS_RO_$_ASInputNotificationUtils
+0000000100011308 s __OBJC_CLASS_RO_$_ASKeyboardView
+0000000100011170 s __OBJC_CLASS_RO_$_KeyboardViewController
+0000000100011370 s __OBJC_METACLASS_RO_$_ASInputNotificationUtils
+00000001000111b8 s __OBJC_METACLASS_RO_$_ASKeyboardView
+0000000100010be8 s __OBJC_METACLASS_RO_$_KeyboardViewController
+00000001000062cc t ___35+[ASInputNotificationUtils manager]_block_invoke
+                 U ___CFConstantStringClassReference
+0000000100010238 s ___block_descriptor_32_e5_v8?0l
+0000000100010278 s ___block_descriptor_40_e8_32s_e5_v8?0l
+0000000100010258 s ___block_literal_global
+0000000100006948 t ___copy_helper_block_e8_32s
+00000001000203a8 s ___covrec_13A9E81E82A3C0Fu
+00000001000202b0 s ___covrec_143EB15DF1CF9F92u
+0000000100020000 s ___covrec_181F832483A77290u
+00000001000200b0 s ___covrec_1A00506A6C2AF14u
+0000000100020158 s ___covrec_1C4F3F2CB9AD512Au
+00000001000205e8 s ___covrec_243B4618AFD0214u
+0000000100020200 s ___covrec_27120F182906D96u
+0000000100020070 s ___covrec_2DA148B76E44BA36u
+0000000100020498 s ___covrec_33AB64E584DCBD0Au
+0000000100020470 s ___covrec_4F73E6D310B0959u
+0000000100020288 s ___covrec_5F7900D49B907956u
+0000000100020100 s ___covrec_68B05128E4749036u
+00000001000204f8 s ___covrec_699A2027E197BD08u
+0000000100020048 s ___covrec_715C418589A0AD5Du
+0000000100020258 s ___covrec_740221CA0095CC0Cu
+0000000100020628 s ___covrec_7D723B2F31AE3234u
+0000000100020578 s ___covrec_86B614F0B833D3C1u
+00000001000208c8 s ___covrec_8766E0A1DD387EB9u
+0000000100020650 s ___covrec_8EE849611D5604F5u
+00000001000208f8 s ___covrec_9897CC4D7284976Au
+00000001000201a8 s ___covrec_A45395E60F88F830u
+0000000100020928 s ___covrec_A7F1B5BBFC18734Cu
+0000000100020550 s ___covrec_AB11C3F9A61CC1A6u
+0000000100020310 s ___covrec_B97577D911B28DE9u
+0000000100020690 s ___covrec_BBDCD1F4202BB36Eu
+0000000100020420 s ___covrec_D613D6E26F12370Bu
+00000001000208a0 s ___covrec_D89FA726AB50957Cu
+00000001000203f8 s ___covrec_DAC85ADF4FB38F33u
+0000000100020448 s ___covrec_E22C23EEA47FD6AFu
+00000001000205a0 s ___covrec_E9A78ACBC2F4552u
+0000000100020338 s ___covrec_F7CE1A587806BC41u
+0000000100006950 t ___destroy_helper_block_e8_32s
+                 U ___error
+000000010000a8b8 t ___llvm_profile_begin_bitmap
+000000010000a8a0 t ___llvm_profile_begin_counters
+000000010000a870 t ___llvm_profile_begin_data
+000000010000a888 t ___llvm_profile_begin_names
+000000010000a900 t ___llvm_profile_begin_vnodes
+000000010000a8d0 t ___llvm_profile_begin_vtables
+000000010000a8e8 t ___llvm_profile_begin_vtabnames
+0000000100009510 t ___llvm_profile_check_compatibility
+00000001000076a4 t ___llvm_profile_counter_entry_size
+00000001000073bc t ___llvm_profile_disable_continuous_mode
+00000001000073ac t ___llvm_profile_enable_continuous_mode
+000000010000a8c4 t ___llvm_profile_end_bitmap
+000000010000a8ac t ___llvm_profile_end_counters
+000000010000a87c t ___llvm_profile_end_data
+000000010000a894 t ___llvm_profile_end_names
+000000010000a90c t ___llvm_profile_end_vnodes
+000000010000a8dc t ___llvm_profile_end_vtables
+000000010000a8f4 t ___llvm_profile_end_vtabnames
+0000000100018978 d ___llvm_profile_filename
+0000000100007710 t ___llvm_profile_get_counters_size
+0000000100007674 t ___llvm_profile_get_data_size
+00000001000069fc t ___llvm_profile_get_magic
+000000010000769c t ___llvm_profile_get_name_size
+000000010000769c t ___llvm_profile_get_num_bitmap_bytes
+00000001000076c4 t ___llvm_profile_get_num_counters
+0000000100007664 t ___llvm_profile_get_num_data
+0000000100006a10 t ___llvm_profile_get_num_padding_bytes
+0000000100007684 t ___llvm_profile_get_num_vtable
+000000010000776c t ___llvm_profile_get_padding_sizes_for_counters
+00000001000073d4 t ___llvm_profile_get_size_for_buffer
+000000010000749c t ___llvm_profile_get_size_for_buffer_internal
+0000000100006a1c t ___llvm_profile_get_version
+000000010000769c t ___llvm_profile_get_vtable_section_size
+0000000100008534 t ___llvm_profile_initialize
+0000000100006c20 t ___llvm_profile_instrument_target_value
+0000000100007390 t ___llvm_profile_is_continuous_mode_enabled
+00000001000096e4 t ___llvm_profile_merge_from_buffer
+0000000100018980 d ___llvm_profile_raw_version
+000000010000a93c t ___llvm_profile_recursive_mkdir
+000000010001c200 b ___llvm_profile_register_write_file_atexit.HasBeenRegistered
+000000010001e424 s ___llvm_profile_runtime
+00000001000073c8 t ___llvm_profile_set_page_size
+00000001000085f0 t ___llvm_profile_write_file
+000000010000a918 t ___llvm_write_binary_ids
+000000010000644c t ___notificationCallback_block_invoke
+00000001000068fc t ___notificationCallback_block_invoke_2
+                 U ___stack_chk_fail
+                 U ___stack_chk_guard
+                 U ___stderrp
+                 U __dispatch_main_q
+00000001000189a0 d __dyld_private
+0000000100000000 T __mh_execute_header
+                 U __objc_empty_cache
+                 U _atexit
+                 U _atoi
+0000000100008f50 t _binaryIdsStringWriter
+                 U _bzero
+                 U _calloc
+000000010000a16c t _createHeader
+00000001000093a4 t _createProfileDir
+                 U _dispatch_async
+                 U _dispatch_once
+                 U _dispatch_queue_create
+                 U _exit
+000000010000942c t _exitSignalHandler
+                 U _fclose
+                 U _fcntl
+                 U _fdopen
+                 U _feof
+                 U _fflush
+0000000100008e14 t _fileWriter
+                 U _fileno
+                 U _fopen
+                 U _fprintf
+                 U _fread
+                 U _free
+                 U _fseek
+                 U _ftell
+                 U _ftruncate
+                 U _fwrite
+0000000100007bdc t _getCurFilename
+00000001000078dc t _getCurFilenameLength
+0000000100006bb0 t _getFirstValueProfRecord
+00000001000071fc t _getNextNValueData
+0000000100007108 t _getNumValueDataForSiteWrapper
+0000000100007248 t _getNumValueDataRT
+0000000100007238 t _getNumValueSitesRT
+0000000100008aa0 t _getProfileFileSizeForMerging
+000000010000711c t _getValueProfDataSizeWrapper
+0000000100006a34 t _getValueProfRecordHeaderSize
+0000000100006a54 t _getValueProfRecordNext
+0000000100006a40 t _getValueProfRecordValueData
+                 U _getenv
+                 U _getpagesize
+                 U _getpid
+00000001000078cc t _initBufferWriter
+00000001000090f4 t _initializeProfileForContinuousMode
+0000000100006ef8 t _initializeValueProfRuntimeRecord
+000000010000af24 t _lprofAtExit
+0000000100009c1c t _lprofBufferIOWrite
+0000000100009bac t _lprofBufferWriter
+0000000100018998 d _lprofDirMode
+000000010000aec0 t _lprofFindFirstDirSeparator
+000000010000ac14 t _lprofGetFileContentBuffer
+000000010000a998 t _lprofGetHostName
+000000010000943c t _lprofGetLoadModuleSignature
+0000000100006eec t _lprofGetVPDataReader
+000000010000aec8 t _lprofInstallSignalHandler
+000000010000aa18 t _lprofLockFileHandle
+0000000100009ab8 t _lprofMergeValueProfData
+000000010000ab40 t _lprofOpenFileEx
+0000000100006a28 t _lprofProfileDumped
+000000010000ae1c t _lprofReleaseBuffer
+000000010000af20 t _lprofRestoreSigKill
+0000000100006bb8 t _lprofSetupValueProfiler
+000000010000a918 t _lprofSuspendSigKill
+000000010000aaac t _lprofUnlockFileHandle
+0000000100009d50 t _lprofWriteData
+0000000100009e38 t _lprofWriteDataImpl
+                 U _malloc
+000000010001c000 b _manager.inputNotificationUtils
+000000010001c008 b _manager.onceToken
+                 U _memcpy
+                 U _mkdir
+                 U _mmap
+0000000100008bb4 t _mmapForContinuousMode
+                 U _munmap
+000000010000637c T _notificationCallback
+                 U _objc_alloc
+                 U _objc_alloc_init
+                 U _objc_autoreleasePoolPop
+                 U _objc_autoreleasePoolPush
+                 U _objc_autoreleaseReturnValue
+                 U _objc_destroyWeak
+                 U _objc_enumerationMutation
+                 U _objc_loadWeakRetained
+                 U _objc_msgSend
+000000010000b540 s _objc_msgSend$CGColor
+000000010000b560 s _objc_msgSend$JSONObjectWithData:options:error:
+000000010000b580 s _objc_msgSend$URLWithString:
+000000010000b5a0 s _objc_msgSend$activateConstraints:
+000000010000b5c0 s _objc_msgSend$addObject:
+000000010000b5e0 s _objc_msgSend$addSubview:
+000000010000b600 s _objc_msgSend$addTarget:action:forControlEvents:
+000000010000b620 s _objc_msgSend$adjustTextPositionByCharacterOffset:
+000000010000b640 s _objc_msgSend$advanceToNextInputMode
+000000010000b660 s _objc_msgSend$array
+000000010000b680 s _objc_msgSend$arrayWithObjects:count:
+000000010000b6a0 s _objc_msgSend$blackColor
+000000010000b6c0 s _objc_msgSend$bottomAnchor
+000000010000b6e0 s _objc_msgSend$bottomRowWithModeKeyTitle:
+000000010000b700 s _objc_msgSend$buildKeyboard
+000000010000b720 s _objc_msgSend$buildLetterRows
+000000010000b740 s _objc_msgSend$buildNumberRows
+000000010000b760 s _objc_msgSend$buttonWithType:
+000000010000b780 s _objc_msgSend$class
+000000010000b7a0 s _objc_msgSend$colorWithRed:green:blue:alpha:
+000000010000b7c0 s _objc_msgSend$colorWithWhite:alpha:
+000000010000b7e0 s _objc_msgSend$constraintEqualToAnchor:constant:
+000000010000b800 s _objc_msgSend$constraintEqualToConstant:
+000000010000b820 s _objc_msgSend$countByEnumeratingWithState:objects:count:
+000000010000b840 s _objc_msgSend$currentTitle
+000000010000b860 s _objc_msgSend$deleteBackward
+000000010000b880 s _objc_msgSend$documentContextAfterInput
+000000010000b8a0 s _objc_msgSend$documentContextBeforeInput
+000000010000b8c0 s _objc_msgSend$grayColor
+000000010000b8e0 s _objc_msgSend$hasFullAccess
+000000010000b900 s _objc_msgSend$heightAnchor
+000000010000b920 s _objc_msgSend$initWithArrangedSubviews:
+000000010000b940 s _objc_msgSend$inputQueue
+000000010000b960 s _objc_msgSend$insertText:
+000000010000b980 s _objc_msgSend$integerValue
+000000010000b9a0 s _objc_msgSend$isKindOfClass:
+000000010000b9c0 s _objc_msgSend$kbMode
+000000010000b9e0 s _objc_msgSend$keyButton:
+000000010000ba00 s _objc_msgSend$keyRow:trackShift:
+000000010000ba20 s _objc_msgSend$layer
+000000010000ba40 s _objc_msgSend$leadingAnchor
+000000010000ba60 s _objc_msgSend$length
+000000010000ba80 s _objc_msgSend$letterButtons
+000000010000baa0 s _objc_msgSend$lowercaseString
+000000010000bac0 s _objc_msgSend$manager
+000000010000bae0 s _objc_msgSend$needsInputModeSwitchKey
+000000010000bb00 s _objc_msgSend$new
+000000010000bb20 s _objc_msgSend$objectForKeyedSubscript:
+000000010000bb40 s _objc_msgSend$rebuildRows
+000000010000bb60 s _objc_msgSend$redColor
+000000010000bb80 s _objc_msgSend$refreshCase
+000000010000bba0 s _objc_msgSend$removeAllObjects
+000000010000bbc0 s _objc_msgSend$removeFromSuperview
+000000010000bbe0 s _objc_msgSend$requestWithURL:
+000000010000bc00 s _objc_msgSend$returnClick
+000000010000bc20 s _objc_msgSend$rowsStack
+000000010000bc40 s _objc_msgSend$safeAreaLayoutGuide
+000000010000bc60 s _objc_msgSend$sendSynchronousRequest:returningResponse:error:
+000000010000bc80 s _objc_msgSend$setActive:
+000000010000bca0 s _objc_msgSend$setAxis:
+000000010000bcc0 s _objc_msgSend$setBackgroundColor:
+000000010000bce0 s _objc_msgSend$setBorderColor:
+000000010000bd00 s _objc_msgSend$setBorderWidth:
+000000010000bd20 s _objc_msgSend$setCornerRadius:
+000000010000bd40 s _objc_msgSend$setDistribution:
+000000010000bd60 s _objc_msgSend$setFont:
+000000010000bd80 s _objc_msgSend$setInputQueue:
+000000010000bda0 s _objc_msgSend$setIsFullAccess:
+000000010000bdc0 s _objc_msgSend$setKbMode:
+000000010000bde0 s _objc_msgSend$setLetterButtons:
+000000010000be00 s _objc_msgSend$setPriority:
+000000010000be20 s _objc_msgSend$setRowsStack:
+000000010000be40 s _objc_msgSend$setShiftButton:
+000000010000be60 s _objc_msgSend$setShiftOn:
+000000010000be80 s _objc_msgSend$setShowNextButton:
+000000010000bea0 s _objc_msgSend$setSpacing:
+000000010000bec0 s _objc_msgSend$setStatusLabel:
+000000010000bee0 s _objc_msgSend$setText:
+000000010000bf00 s _objc_msgSend$setTextAlignment:
+000000010000bf20 s _objc_msgSend$setTextColor:
+000000010000bf40 s _objc_msgSend$setTitle:forState:
+000000010000bf60 s _objc_msgSend$setTitleColor:forState:
+000000010000bf80 s _objc_msgSend$setTranslatesAutoresizingMaskIntoConstraints:
+000000010000bfa0 s _objc_msgSend$shiftButton
+000000010000bfc0 s _objc_msgSend$shiftOn
+000000010000bfe0 s _objc_msgSend$showNextButton
+000000010000c000 s _objc_msgSend$specialKey:action:
+000000010000c020 s _objc_msgSend$statusLabel
+000000010000c040 s _objc_msgSend$stringWithFormat:
+000000010000c060 s _objc_msgSend$systemFontOfSize:
+000000010000c080 s _objc_msgSend$textDocumentProxy
+000000010000c0a0 s _objc_msgSend$titleLabel
+000000010000c0c0 s _objc_msgSend$topAnchor
+000000010000c0e0 s _objc_msgSend$trailingAnchor
+000000010000c100 s _objc_msgSend$uppercaseString
+000000010000c120 s _objc_msgSend$view
+000000010000c140 s _objc_msgSend$whiteColor
+000000010000c160 s _objc_msgSend$widthAnchor
+                 U _objc_msgSendSuper2
+                 U _objc_release
+                 U _objc_retain
+                 U _objc_retainAutorelease
+                 U _objc_retainAutoreleasedReturnValue
+                 U _objc_setProperty_nonatomic_copy
+                 U _objc_storeStrong
+                 U _objc_storeWeak
+                 U _open
+0000000100007f90 t _parseAndSetFilename
+00000001000069b0 T _removeNotificationObserver
+                 U _setenv
+0000000100006958 T _setupNotificationObserver
+                 U _sigaction
+                 U _snprintf
+                 U _strchr
+                 U _strcmp
+                 U _strdup
+                 U _strerror
+                 U _strlen
+                 U _strncpy
+0000000100009028 t _truncateCurrentFile
+                 U _uname
+00000001000087a0 t _writeFile
+0000000100008a9c t _writeFileWithoutReturn
+000000010000a470 t _writeOneValueProfData
+000000010000a318 t _writeValueProfData
+                 U dyld_stub_binder

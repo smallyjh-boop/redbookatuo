@@ -1,0 +1,148 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__cstring
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__data
+__DATA
+__DATA
+__LINKEDIT
+numpy/core/_operand_flag_tests.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+numpy.core.multiarray failed to import
+numpy.core.umath failed to import
+inplace_add
+inplace_add_docstring
+cannot load _operand_flag_tests module.
+_operand_flag_tests
+numpy.core._multiarray_umath
+_ARRAY_API
+_ARRAY_API not found
+_ARRAY_API is not PyCapsule object
+_ARRAY_API is NULL pointer
+module compiled against ABI version 0x%x but this version of numpy is 0x%x
+module compiled against API version 0x%x but this version of numpy is 0x%x . Check the section C-API incompatibility at the Troubleshooting ImportError section at https://numpy.org/devdocs/user/troubleshooting-importerror.html#c-api-incompatibility for indications on how to solve this problem .
+FATAL: module compiled as unknown endian
+FATAL: module compiled as little endian, but detected different endianness at runtime
+numpy.core._multiarray_umath failed to import
+_UFUNC_API
+_UFUNC_API not found
+_UFUNC_API is not PyCapsule object
+_UFUNC_API is NULL pointer
+!(ZAp0p
+>@_PyCapsule_Type
+@_PyExc_AttributeError
+@_PyExc_ImportError
+@_PyExc_RuntimeError
+@dyld_stub_binder
+q(>@_PyCapsule_GetPointer
+q0>@_PyErr_Format
+q8>@_PyErr_Occurred
+q@>@_PyErr_Print
+qH>@_PyErr_SetString
+qP>@_PyImport_ImportModule
+qX>@_PyModule_AddObject
+q`>@_PyModule_Create2
+qh>@_PyObject_GetAttrString
+qp>@__Py_Dealloc
+_PyInit__operand_flag_tests
+_PyInit__operand_flag_tests
+_PyCapsule_GetPointer
+_PyCapsule_Type
+_PyErr_Format
+_PyErr_Occurred
+_PyErr_Print
+_PyErr_SetString
+_PyExc_AttributeError
+_PyExc_ImportError
+_PyExc_RuntimeError
+_PyImport_ImportModule
+_PyModule_AddObject
+_PyModule_Create2
+_PyObject_GetAttrString
+__Py_Dealloc
+dyld_stub_binder
+_inplace_add
+__dyld_private
+_funcs
+__MergedGlobals
+_TestMethods
+__MergedGlobals.22
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/../../numpy/core/src/umath/
+_operand_flag_tests.c
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/core/_operand_flag_tests.cpython-311-iphoneos.dylib.p/src_umath__operand_flag_tests.c.o
+_inplace_add
+com.aojoy.ascript.ios.numpy.core.-operand-flag-tests
+WJ34MKGGVD
+4com.aojoy.ascript.ios.numpy.core.-operand-flag-tests
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.numpy.core.-operand-flag-tests
+WJ34MKGGVD
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		UYT4n4D19j58m+HMUWPWt6Xc69A=
+		</data>
+		<data>
+		imMm3IAVWFO0VbDqnfeC0P0lNMw=
+		</data>
+	</array>
+</dict>
+</plist>
+&QNYX88

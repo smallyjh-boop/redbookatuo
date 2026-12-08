@@ -1,0 +1,4652 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__const
+__TEXT
+__cstring
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__const
+__DATA
+__data
+__DATA
+__common
+__DATA
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.8/pandas/_libs/hashtable.cpython-38-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
++ih8J	
+kaKJk}
+Jk5KJk}
+kaKJk}
+Jk5KJk}
+)aIJ)}
+J)5IJ(}
+T	 C)5y
+	 C)(y
+T	 C) y
+	 C)(y
+!H*	AH*(
+!`AJ!|	
+J!4AJ!|	
+1bQJ1~
+J16QJ1~
++ih8J	
+JaJJJ}
+JJ5JJJ}
++ysxJ	
+T	 C)6y
+T	 C) y
+	 C)(y
+	 C)(y
++ih8J	
++ih8J	
++is8J	
+T	 C)7y
+	 C)(y
++ih8J	
++is8J	
+T	 C)8y
+T	 C)9y
+	 C)(y
+	 C)(y
+	qA9?M
+T*pA9?
+tA9+tA9_
+T)pA9?!
+kki8J	
+Lkh8k	
++ji8J	
++ih8J	
+T)#C)8y
+)#C)(y
+Lii8k	
+Lii8k	
+T	 C)5y
+	 C)(y
+!H*	AH*(
+!`AJ!|	
+J!4AJ!|	
+1bQJ1~
+J16QJ1~
++ih8J	
+JaJJJ}
+JJ5JJJ}
++ysxJ	
+T	 C)6y
+T	 C) y
+	 C)(y
+	 C)(y
++ih8J	
++ih8J	
++is8J	
+T	 C)7y
+	 C)(y
++ih8J	
++is8J	
+T	 C)8y
+T	 C)9y
+	 C)(y
+	 C)(y
+kaKJk}
+Jk5KJk}
+T	 C)5y
+	 C)(y
+!H*	AH*(
+JaJJJ}
+JJ5JJJ}
+1bQJ1~
+J16QJ1~
++ih8J	
+)aIJ)}
+J)5IJ)}
++ysxJ	
+T	 C)5y
+T	 C)6y
+	 C)(y
+	 C)(y
++ih8J	
++ih8J	
++is8J	
+T	 C)7y
+	 C)(y
++ih8J	
++is8J	
+T	 C)8y
+T	 C)9y
+	 C)(y
+	 C)(y
+Lii8k	
+T	 C)5y
+	 C)(y
+!H*	AH*(
+JaJJJ}
+JJ5JJJ}
+1bQJ1~
+J16QJ1~
++ih8J	
+)aIJ)}
+J)5IJ)}
++ysxJ	
+T	 C)5y
+T	 C)6y
+	 C)(y
+	 C)(y
++ih8J	
++ih8J	
++is8J	
+T	 C)7y
+	 C)(y
++ih8J	
++is8J	
+T	 C)8y
+T	 C)9y
+	 C)(y
+	 C)(y
+T	 C)5y
+	 C)(y
+!H*	AH*(
+!`AJ!|	
+J!4AJ!|	
+kaKJk}
+Jk5KJk}
+1bQJ1~
+J16QJ1~
++ih8J	
+)aIJ)}
+J)5IJ)}
++ysxJ	
+T	 C)5y
+T	 C)6y
+	 C)(y
+	 C)(y
++ih8J	
++ih8J	
++is8J	
+T	 C)7y
+	 C)(y
++ih8J	
++is8J	
+T	 C)8y
+T	 C)9y
+	 C)(y
+	 C)(y
+T	 C)5y
+	 C)(y
+!H*	AH*(
+!`AJ!|	
+J!4AJ!|	
+kaKJk}
+Jk5KJk}
+1bQJ1~
+J16QJ1~
++ih8J	
++ysxJ	
+)aIJ)}
+J)5IJ)}
+T	 C)(y
+T	 C))y
+	 C)(y
+	 C)(y
++ih8J	
++ih8J	
++is8J	
+T	 C)7y
+	 C)(y
++ih8J	
++is8J	
+T	 C)8y
+T	 C)9y
+	 C)(y
+	 C)(y
+T	 C)5y
+	 C)(y
+!H*	AH*(
+Ih8.Xh
+1bQJ1~	
+J16QJ1~	
+1bQJ1~
+J16QJ1~
++ih8J	
+)aIJ)}
+J)5IJ)}
++ysxJ	
+T	 C)5y
+T	 C) y
+	 C)(y
+	 C)(y
++ih8J	
++ih8J	
++is8J	
+T	 C)7y
+	 C)(y
++ih8J	
++is8J	
+T	 C)8y
+T	 C)9y
+	 C)(y
+	 C)(y
+T	 C)6y
+	 C)(y
+!H*	AH*(
+Ih8.Xh
+1bQJ1~	
+J16QJ1~	
+1bQJ1~
+J16QJ1~
++ih8J	
++ysxJ	
+T	 C)9y
+)aIJ)}
+J)5IJ)}
+T	 C) y
+	 C)(y
+	 C)(y
++ih8J	
++ih8J	
++is8J	
+T	 C)8y
+	 C)(y
++ih8J	
++is8J	
+T	 C)8y
+T	 C)9y
+	 C)(y
+	 C)(y
+T	 C)4y
+	 C)(y
+JaJJJ}
+JaJJJ}
+JJ5JJJ}
+!H*	AH*(
+1bQJ1~
+J16QJ1~
+1>QJ ~
+kaKJk}
+Jk5KJk}
++ih8J	
++ysxJ	
+T	 C)4y
+JaJJJ}
+kaKJk}
+JJ5JJJ}
+JaJJJ}
+JJ5JJJ}
+T	 C)5y
+	 C)(y
+	 C)(y
++ih8J	
++ih8J	
++is8J	
+T	 C)7y
+	 C)(y
++ih8J	
++is8J	
+T	 C)8y
+T	 C)9y
+	 C)(y
+	 C)(y
+T	 C)4y
+	 C)(y
+JaJJJ}
+JJ5JJJ}
+!H*	AH*(
+1bQJ1~
+	J16QJ1~
+1>QJ ~
+kaKJk}
+Jk5KJk}
++ih8J	
++ysxJ	
+T	 C)4y
+JaJJJ}
+JJ5JJJ}
+JaJJJ}
+JJ5JJJ}
+T	 C)5y
+	 C)(y
+	 C)(y
++ih8J	
++ih8J	
++is8J	
+T	 C)7y
+	 C)(y
++ih8J	
++is8J	
+T	 C)8y
+T	 C)9y
+	 C)(y
+	 C)(y
+)aIJ)}
+J)5IJ)}
+T	 C)4y
+	 C)(y
+Jk5KJj}
+!H*	AH*(
++ih8J	
++ysxJ	
+T	 C);y
+h&AmG<
+T	 C)4y
+	 C)(y
+	 C)(y
++ih8J	
++ih8J	
++is8J	
+T	 C)7y
+	 C)(y
++ih8J	
++is8J	
+T	 C)8y
+T	 C)9y
+	 C)(y
+	 C)(y
+($Am}1
+)aIJ)}
+JaJJJ}
+J)5IJ)}
+T	 C)4y
+	 C)(y
+Jk5KJj}
+!H*	AH*(
+1bQJ1~
++ih8J	
++ysxJ	
+T	 C);y
+T	 C)4y
+	 C)(y
+	 C)(y
++ih8J	
++ih8J	
++is8J	
+T	 C)7y
+	 C)(y
++ih8J	
++is8J	
+T	 C)8y
+T	 C)9y
+	 C)(y
+	 C)(y
+T	 C)6y
+	 C)(y
+)aIJ)}
+J)5IJ(}
+!H*	AH*(
+)aIJ)}
+J)5IJ(}
++ih8J	
+T	 C)7y
+	 C)(y
++ih8J	
++ih8J	
+T)#C):y
+)#C)(y
+T	 C);y
+	 C)(y
+	qA9?M
+T	 C)5y
+	 C)(y
+!H*	AH*(
+1bQJ1~	
+J16QJ1~	
++ih8J	
+T	 C)7y
+	 C)(y
++ih8J	
++ih8J	
+T)#C):y
+)#C)(y
+T	 C);y
+	 C)(y
++ih8J	
++ih8J	
+TI#C);y
+I#C)(y
+T	#C):y
+	#C)(y
+Lii8k	
+Ti#C)7y
+i#C)(y
+kaKJk}
+Jk5KJk}
+!`AJ!|
+J!4AJ!|
+kaKJk}
+Jk5KJk}
+kaKJk}
+Jk5KJk}
+!`AJ!|
+J!4AJ!|
+kaKJk}
+Jk5KJk}
+kaKJk}
+Jk5KJk}
+!`AJ!|
+J!4AJ!|
+kaKJk}
+Jk5KJk}
+!`AJ!|
+J!4AJ!|
+kaKJk}
+Jk5KJk}
+!`AJ!|
+J!4AJ!|
+kaKJk}
+Jk5KJk}
+kaKJk}
+Jk5KJk}
+!`AJ!|
+J!4AJ!|
+kaKJk}
+Jk5KJk}
+kaKJk}
+Jk5KJk}
+!`AJ!|
+J!4AJ!|
+kaKJk}
+Jk5KJk}
+!`AJ!|
+J!4AJ!|
+JaJJJ}
+JJ5JJJ}
+kaKJk}
+Jk5KJk}
+1bQJ1~
+J16QJ1~
+1bQJ1~
+J16QJ1~
+JaJJJ}
+kaKJk}
+JJ5JJJ}
+kaKJk}
+Jk5KJk}
+1bQJ1~
+J16QJ1~
+1bQJ1~
+J16QJ1~
+s 6h	@
++ih8J	
++yhxJ	
++yhxJ	
++yhxJ	
++yhxJ	
+Ti!C))y
+i!C)(y
+Ti!C))y
+Ti!C))y
+Ti!C))y
+Ti!C))y
+i!C)(y
+i!C)(y
+i!C)(y
+i!C)(y
+kaKJk}
+Jk5KJk}
+kaKJk}
+Jk5KJk}
+T)+A)?
+kaKJk}
+Jk5KJk}
+kaKJk}
+Jk5KJk}
+kaKJk}
+Jk5KJk}
+kaKJk}
+Jk5KJk}
+T)+A)?
+kaKJk}
+Jk5KJk}
+kaKJk}
+Jk5KJk}
+kaKJk}
+Jk5KJk}
+khx('A)
+kaKJk}
+Jk5KJk}
+khx('A)
+kaKJk}
+Jk5KJk}
+kaKJk}
+Jk5KJk}
+T)+A)?
+kaKJk}
+Jk5KJk}
+kaKJk}
+Jk5KJk}
+kaKJk}
+Jk5KJk}
+kaKJk}
+Jk5KJk}
+T)+A)?
+kaKJk}
+Jk5KJk}
+kaKJk}
+Jk5KJk}
+JaJJJ}
+JJ5JJJ}
+kaKJk}
+Jk5KJk}
+JaJJJ}
+kaKJk}
+JJ5JJJ}
+kaKJk}
+Jk5KJk}
+s 6h	@
++ih8J	
++yhxJ	
++yhxJ	
++yhxJ	
++yhxJ	
+Ti!C))y
+i!C)(y
+Ti!C))y
+Ti!C))y
+Ti!C))y
+Ti!C))y
+i!C)(y
+i!C)(y
+i!C)(y
+i!C)(y
+!Xox? ,k
+kaKJk}
+Jk5KJk}
+jhxH'A)
+kaKJk}
+Jk5KJk}
+kaKJk}
+Jk5KJk}
+s 6h	@
++ih8J	
++yhxJ	
++yhxJ	
++yhxJ	
++yhxJ	
+Ti!C))y
+i!C)(y
+Ti!C))y
+Ti!C))y
+Ti!C))y
+Ti!C))y
+i!C)(y
+i!C)(y
+i!C)(y
+i!C)(y
+V 6h	@
++ih8J	
++yhxJ	
++yhxJ	
++yhxJ	
++yhxJ	
+Ti!C))y
+i!C)(y
+Ti!C))y
+Ti!C))y
+Ti!C))y
+Ti!C))y
+i!C)(y
+i!C)(y
+i!C)(y
+i!C)(y
+kaKJk}
+Jk5KJk}
+Lii8k	
+.=*PP\PP
+PPPPPPPPPPP
++:Hname
+pandas._libs.hashtable
+pandas/_libs/hashtable.pyx
+stringsource
+pandas/_libs/hashtable_func_helper.pxi
+__reduce__
+__name__
+__dict__
+Buffer view does not expose strides
+Can only create a buffer that is contiguous in memory.
+Cannot assign to read-only memoryview
+Cannot create writable memory view from read-only memoryview
+Cannot index with type '%s'
+Complex128HashTable
+Complex128Vector
+Complex64HashTable
+Complex64Vector
+Ellipsis
+Empty shape tuple for cython.array
+Expected at least %d argument%s, got %d
+Factorizer
+Float32HashTable
+Float32Vector
+Float64HashTable
+Float64Vector
+Format string allocated too short, see comment in numpy.pxd
+Format string allocated too short.
+Function call with ambiguous argument types
+HashTable
+ImportError
+Incompatible checksums (0x%x vs (0xd41d8cd, 0xe3b0c44, 0xda39a3e) = ())
+Incompatible checksums (0x%x vs (0xb068931, 0x82a3537, 0x6ae9995) = (name))
+IndexError
+Indirect dimensions not supported
+Int16HashTable
+Int16Vector
+Int32HashTable
+Int32Vector
+Int64Factorizer
+Int64Factorizer.factorize (line 148)
+Int64HashTable
+Int64Vector
+Int8HashTable
+Int8Vector
+IntpHashTable
+Invalid mode, expected 'c' or 'fortran', got %s
+Invalid shape in axis %d: %d.
+KeyError
+MemoryError
+<MemoryView of %r at 0x%x>
+<MemoryView of %r object>
+No matching signature found
+Non-native byte order not supported
+NotImplementedError
+ObjectFactorizer
+ObjectFactorizer.factorize (line 101)
+ObjectVector
+PickleError
+PyObjectHashTable
+        Returns
+        -------
+        ndarray[intp_t]
+        Examples
+        --------
+        Factorize values with nans replaced by na_sentinel
+        >>> fac = Int64Factorizer(3)
+        >>> fac.factorize(np.array([1,2,3]), na_sentinel=20)
+        array([0, 1, 2])
+        
+        Returns
+        -------
+        np.ndarray[np.intp]
+        Examples
+        --------
+        Factorize values with nans replaced by na_sentinel
+        >>> fac = ObjectFactorizer(3)
+        >>> fac.factorize(np.array([1,2,np.nan], dtype='O'), na_sentinel=20)
+        array([ 0,  1, 20])
+        
+RuntimeError
+SIZE_HINT_LIMIT
+StringHashTable
+StringVector
+TypeError
+UInt16HashTable
+UInt16Vector
+UInt32HashTable
+UInt32Vector
+UInt64HashTable
+UInt64Vector
+UInt8HashTable
+UInt8Vector
+Unable to convert item to object
+UnicodeEncodeError
+ValueError
+Vector
+View.MemoryView
+allocate_buffer
+arange
+argsort
+asarray
+__class__
+cline_in_traceback
+complex128
+complex64
+<contiguous and direct>
+<contiguous and indirect>
+count_prior
+counts
+defaults
+dropna
+dtype_is_object
+encode
+enumerate
+external reference but Vector.resize() needed
+external reference to result_mask held, but Vector.resize() needed
+external reference to uniques held, but Vector.resize() needed
+float32
+float64
+__getstate__
+got differing extents in dimension %d (got %d and %d)
+ignore_na
+__import__
+itemsize <= 0 for cython.array
+keep must be either "first", "last" or False
+kwargs
+__main__
+max_count
+n_buckets
+n_occupied
+na_sentinel
+na_string_sentinel
+na_value
+__nan__
+ndarray is not C contiguous
+ndarray is not Fortran contiguous
+__new__
+no default __reduce__ due to non-trivial __cinit__
+numpy.core.multiarray failed to import
+numpy.core.umath failed to import
+object
+pickle
+__pyx_PickleError
+__pyx_checksum
+__pyx_getbuffer
+__pyx_result
+__pyx_state
+__pyx_type
+__pyx_vtable__
+__reduce_ex__
+refcheck
+resize
+return_inverse
+self.table cannot be converted to a Python object for pickling
+__setstate__
+should have raised on append()
+signatures
+size_hint
+<strided and direct>
+<strided and direct or indirect>
+<strided and indirect>
+struct
+__test__
+uint16
+uint32
+uint64
+unable to allocate array data.
+unable to allocate shape and strides.
+unique_label_indices
+unknown dtype code in numpy.pxd (%d)
+unpack
+update
+upper_bound
+use_result_mask
+uses_mask not implemented with dropna=False
+uses_mask not implemented with object dtype
+__reduce_cython__
+__setstate_cython__
+set_item
+get_item
+_unique
+get_labels
+uniques
+labels
+uint8_t
+values
+Out of bounds on buffer access (axis %d)
+int64_t
+to_array
+memview
+format
+fortran
+itemsize
+get_hashtable_trace_domain
+object_hash
+objects_are_equal
+__pyx_fuse_0value_count
+int8_t
+__pyx_fuse_1value_count
+int16_t
+__pyx_fuse_2value_count
+int32_t
+__pyx_fuse_3value_count
+__pyx_fuse_4value_count
+__pyx_fuse_5value_count
+uint16_t
+__pyx_fuse_6value_count
+uint32_t
+__pyx_fuse_7value_count
+uint64_t
+__pyx_fuse_8value_count
+float32_t
+__pyx_fuse_9value_count
+float64_t
+__pyx_fuse_10value_count
+__pyx_fuse_11value_count
+double complex
+__pyx_fuse_12value_count
+float complex
+value_count
+__pyx_fuse_0duplicated
+__pyx_fuse_1duplicated
+__pyx_fuse_2duplicated
+__pyx_fuse_3duplicated
+__pyx_fuse_4duplicated
+__pyx_fuse_5duplicated
+__pyx_fuse_6duplicated
+__pyx_fuse_7duplicated
+__pyx_fuse_8duplicated
+__pyx_fuse_9duplicated
+__pyx_fuse_10duplicated
+__pyx_fuse_11duplicated
+__pyx_fuse_12duplicated
+duplicated
+__pyx_fuse_0ismember
+__pyx_fuse_1ismember
+__pyx_fuse_2ismember
+__pyx_fuse_3ismember
+__pyx_fuse_4ismember
+__pyx_fuse_5ismember
+__pyx_fuse_6ismember
+__pyx_fuse_7ismember
+__pyx_fuse_8ismember
+__pyx_fuse_9ismember
+__pyx_fuse_10ismember
+__pyx_fuse_11ismember
+__pyx_fuse_12ismember
+ismember
+_unique_label_indices_int64
+_unique_label_indices_int32
+__pyx_unpickle_HashTable
+__pyx_unpickle_Enum
+hashtable
+pandas/_libs/hashtable.c
+loader
+__loader__
+origin
+__file__
+parent
+__package__
+submodule_search_locations
+__path__
+Interpreter change detected - this module can only be loaded into one interpreter per process.
+Module 'hashtable' has already been imported. Re-initialisation is not supported.
+builtins
+cython_runtime
+__builtins__
+getbuffer(obj, view, flags)
+init pandas._libs.hashtable
+compiletime version %s of module '%.100s' does not match runtime version %s
+pandas/_libs/hashtable_class_helper.pxi
+venv3.8-ios_12_0_iphoneos_arm64/build/lib/python3.8/site-packages/Cython/Includes/numpy/__init__.pxd
+pandas/_libs/tslibs/util.pxd
+_cython_0_29_36
+Shared Cython type %.200s is not a type object
+Shared Cython type %.200s has the wrong size, try recompiling
+cython_function_or_method
+<cyfunction %U at %p>
+unbound method %.200S() needs an argument
+%.200s() takes no arguments (%zd given)
+%.200s() takes exactly one argument (%zd given)
+Bad call flags in __Pyx_CyFunction_Call. METH_OLDARGS is no longer supported!
+%.200s() takes no keyword arguments
+__module__
+func_doc
+__doc__
+func_name
+__qualname__
+__self__
+func_dict
+func_globals
+__globals__
+func_closure
+__closure__
+func_code
+__code__
+func_defaults
+__defaults__
+__kwdefaults__
+__annotations__
+__name__ must be set to a string object
+__qualname__ must be set to a string object
+function's dictionary may not be deleted
+setting function's dictionary to a non-dict
+__defaults__ must be set to a tuple object
+__kwdefaults__ must be set to a dict object
+__annotations__ must be set to a dict object
+fused_cython_function
+Function is not fused
+Need at least one argument, 0 given.
+First argument should be of type %.200s, got %.200s.
+__signatures__
+pandas._libs.hashtable.HashTable
+pandas._libs.hashtable.HashTable.__reduce_cython__
+Expected %.16s, got %.200s
+pandas._libs.hashtable.HashTable.__setstate_cython__
+object of type 'NoneType' has no len()
+'NoneType' object is not subscriptable
+pandas._libs.hashtable.__pyx_unpickle_HashTable__set_state
+hasattr(): attribute name must be string
+ while calling a Python object
+Unable to initialize pickling for %s
+pandas._libs.hashtable.UInt64HashTable.get_item
+can't convert negative value to npy_uint64
+an integer is required
+__int__ returned non-int (type %.200s).  The ability to return an instance of a strict subclass of int is deprecated, and may be removed in a future version of Python.
+__%.4s__ returned non-%.4s (type %.200s)
+pandas._libs.hashtable.UInt64HashTable.set_item
+at least
+at most
+exactly
+%.200s() takes %.8s %zd positional argument%.1s (%zd given)
+%.200s() keywords must be strings
+%s() got an unexpected keyword argument '%U'
+%s() got multiple values for keyword argument '%U'
+pandas._libs.hashtable.UInt64HashTable
+pandas._libs.hashtable.UInt64HashTable.__contains__
+sizeof
+get_state
+map_locations
+lookup
+unique
+factorize
+pandas._libs.hashtable.UInt64HashTable.sizeof
+pandas._libs.hashtable.UInt64HashTable.get_state
+pandas._libs.hashtable.UInt64HashTable.map_locations
+Buffer has wrong number of dimensions (expected %d, got %d)
+Item size of buffer (%zu byte%s) does not match size of '%s' (%zu byte%s)
+View.MemoryView.memoryview_cwrapper
+buffer dtype
+Big-endian buffer not supported on little-endian compiler
+Buffer acquisition: Expected '{' after 'T'
+Buffer dtype mismatch, expected %s%s%s but got %s
+Buffer dtype mismatch, expected '%s' but got %s in '%s.%s'
+'bool'
+'char'
+'signed char'
+'unsigned char'
+'short'
+'unsigned short'
+'unsigned int'
+'long'
+'unsigned long'
+'long long'
+'unsigned long long'
+'complex float'
+'float'
+'complex double'
+'double'
+'complex long double'
+'long double'
+a struct
+Python object
+a pointer
+a string
+unparseable format string
+Expected a dimension of size %zu, got %zu
+Expected %d dimensions, got %d
+Buffer dtype mismatch; next field is at offset %zd but %zd expected
+Python does not define a standard format string size for long double ('g')..
+Unexpected format string character: '%c'
+Cannot handle repeated arrays in format string
+Expected a dimension of size %zu, got %d
+Expected a comma in format string, got '%c'
+Expected %d dimension(s), got %d
+Unexpected end of format string, expected ')'
+Does not understand character buffer dtype format string ('%c')
+Buffer is not indirectly contiguous in dimension %d.
+Buffer and memoryview are not contiguous in the same dimension.
+C-contiguous buffer is not indirect in dimension %d
+Buffer exposes suboffsets but no strides
+Buffer not compatible with direct access in dimension %d.
+Buffer is not indirectly accessible in dimension %d.
+Buffer not C contiguous.
+memviewslice is already initialized!
+const uint64_t
+pandas._libs.hashtable.UInt64HashTable.lookup
+intp_t
+View.MemoryView.memoryview_fromslice
+Acquisition count is %d (line %d)
+Missing type object
+Cannot convert %.200s to %.200s
+pandas._libs.hashtable.UInt64HashTable._unique
+Argument '%.200s' has incorrect type (expected %.200s, got %.200s)
+mask_values
+NULL result without error in PyObject_Call
+local variable '%s' referenced before assignment
+pandas._libs.hashtable.UInt64HashTable.unique
+pandas._libs.hashtable.UInt64HashTable.factorize
+pandas._libs.hashtable.UInt64HashTable.get_labels
+too many values to unpack (expected %zd)
+need more than %zd value%.1s to unpack
+pandas._libs.hashtable.UInt64HashTable.__reduce_cython__
+pandas._libs.hashtable.UInt64HashTable.__setstate_cython__
+__cinit__
+pandas._libs.hashtable.UInt64HashTable.__cinit__
+pandas._libs.hashtable.Int64HashTable.get_item
+pandas._libs.hashtable.Int64HashTable.set_item
+pandas._libs.hashtable.Int64HashTable
+pandas._libs.hashtable.Int64HashTable.__contains__
+map_keys_to_values
+get_labels_groupby
+pandas._libs.hashtable.Int64HashTable.sizeof
+pandas._libs.hashtable.Int64HashTable.get_state
+pandas._libs.hashtable.Int64HashTable.map_keys_to_values
+const int64_t
+pandas._libs.hashtable.Int64HashTable.map_locations
+pandas._libs.hashtable.Int64HashTable.lookup
+pandas._libs.hashtable.Int64HashTable._unique
+pandas._libs.hashtable.Int64HashTable.unique
+pandas._libs.hashtable.Int64HashTable.factorize
+pandas._libs.hashtable.Int64HashTable.get_labels
+pandas._libs.hashtable.Int64HashTable.get_labels_groupby
+pandas._libs.hashtable.Int64HashTable.__reduce_cython__
+pandas._libs.hashtable.Int64HashTable.__setstate_cython__
+pandas._libs.hashtable.Int64HashTable.__cinit__
+pandas._libs.hashtable.UInt32HashTable.get_item
+value too large to convert to npy_uint32
+can't convert negative value to npy_uint32
+pandas._libs.hashtable.UInt32HashTable.set_item
+pandas._libs.hashtable.UInt32HashTable
+pandas._libs.hashtable.UInt32HashTable.__contains__
+pandas._libs.hashtable.UInt32HashTable.sizeof
+pandas._libs.hashtable.UInt32HashTable.get_state
+pandas._libs.hashtable.UInt32HashTable.map_locations
+const uint32_t
+pandas._libs.hashtable.UInt32HashTable.lookup
+pandas._libs.hashtable.UInt32HashTable._unique
+pandas._libs.hashtable.UInt32HashTable.unique
+pandas._libs.hashtable.UInt32HashTable.factorize
+pandas._libs.hashtable.UInt32HashTable.get_labels
+pandas._libs.hashtable.UInt32HashTable.__reduce_cython__
+pandas._libs.hashtable.UInt32HashTable.__setstate_cython__
+pandas._libs.hashtable.UInt32HashTable.__cinit__
+pandas._libs.hashtable.Int32HashTable.get_item
+value too large to convert to npy_int32
+pandas._libs.hashtable.Int32HashTable.set_item
+pandas._libs.hashtable.Int32HashTable
+pandas._libs.hashtable.Int32HashTable.__contains__
+pandas._libs.hashtable.Int32HashTable.sizeof
+pandas._libs.hashtable.Int32HashTable.get_state
+pandas._libs.hashtable.Int32HashTable.map_locations
+const int32_t
+pandas._libs.hashtable.Int32HashTable.lookup
+pandas._libs.hashtable.Int32HashTable._unique
+pandas._libs.hashtable.Int32HashTable.unique
+pandas._libs.hashtable.Int32HashTable.factorize
+pandas._libs.hashtable.Int32HashTable.get_labels
+pandas._libs.hashtable.Int32HashTable.__reduce_cython__
+pandas._libs.hashtable.Int32HashTable.__setstate_cython__
+pandas._libs.hashtable.Int32HashTable.__cinit__
+pandas._libs.hashtable.UInt16HashTable.get_item
+value too large to convert to npy_uint16
+can't convert negative value to npy_uint16
+pandas._libs.hashtable.UInt16HashTable.set_item
+pandas._libs.hashtable.UInt16HashTable
+pandas._libs.hashtable.UInt16HashTable.__contains__
+pandas._libs.hashtable.UInt16HashTable.sizeof
+pandas._libs.hashtable.UInt16HashTable.get_state
+pandas._libs.hashtable.UInt16HashTable.map_locations
+const uint16_t
+pandas._libs.hashtable.UInt16HashTable.lookup
+pandas._libs.hashtable.UInt16HashTable._unique
+pandas._libs.hashtable.UInt16HashTable.unique
+pandas._libs.hashtable.UInt16HashTable.factorize
+pandas._libs.hashtable.UInt16HashTable.get_labels
+pandas._libs.hashtable.UInt16HashTable.__reduce_cython__
+pandas._libs.hashtable.UInt16HashTable.__setstate_cython__
+pandas._libs.hashtable.UInt16HashTable.__cinit__
+pandas._libs.hashtable.Int16HashTable.get_item
+value too large to convert to npy_int16
+pandas._libs.hashtable.Int16HashTable.set_item
+pandas._libs.hashtable.Int16HashTable
+pandas._libs.hashtable.Int16HashTable.__contains__
+pandas._libs.hashtable.Int16HashTable.sizeof
+pandas._libs.hashtable.Int16HashTable.get_state
+pandas._libs.hashtable.Int16HashTable.map_locations
+const int16_t
+pandas._libs.hashtable.Int16HashTable.lookup
+pandas._libs.hashtable.Int16HashTable._unique
+pandas._libs.hashtable.Int16HashTable.unique
+pandas._libs.hashtable.Int16HashTable.factorize
+pandas._libs.hashtable.Int16HashTable.get_labels
+pandas._libs.hashtable.Int16HashTable.__reduce_cython__
+pandas._libs.hashtable.Int16HashTable.__setstate_cython__
+pandas._libs.hashtable.Int16HashTable.__cinit__
+pandas._libs.hashtable.UInt8HashTable.get_item
+value too large to convert to npy_uint8
+can't convert negative value to npy_uint8
+pandas._libs.hashtable.UInt8HashTable.set_item
+pandas._libs.hashtable.UInt8HashTable
+pandas._libs.hashtable.UInt8HashTable.__contains__
+pandas._libs.hashtable.UInt8HashTable.sizeof
+pandas._libs.hashtable.UInt8HashTable.get_state
+pandas._libs.hashtable.UInt8HashTable.map_locations
+pandas._libs.hashtable.UInt8HashTable.lookup
+pandas._libs.hashtable.UInt8HashTable._unique
+pandas._libs.hashtable.UInt8HashTable.unique
+pandas._libs.hashtable.UInt8HashTable.factorize
+pandas._libs.hashtable.UInt8HashTable.get_labels
+pandas._libs.hashtable.UInt8HashTable.__reduce_cython__
+pandas._libs.hashtable.UInt8HashTable.__setstate_cython__
+pandas._libs.hashtable.UInt8HashTable.__cinit__
+pandas._libs.hashtable.Int8HashTable.get_item
+value too large to convert to npy_int8
+pandas._libs.hashtable.Int8HashTable.set_item
+pandas._libs.hashtable.Int8HashTable
+pandas._libs.hashtable.Int8HashTable.__contains__
+pandas._libs.hashtable.Int8HashTable.sizeof
+pandas._libs.hashtable.Int8HashTable.get_state
+pandas._libs.hashtable.Int8HashTable.map_locations
+const int8_t
+pandas._libs.hashtable.Int8HashTable.lookup
+pandas._libs.hashtable.Int8HashTable._unique
+pandas._libs.hashtable.Int8HashTable.unique
+pandas._libs.hashtable.Int8HashTable.factorize
+pandas._libs.hashtable.Int8HashTable.get_labels
+pandas._libs.hashtable.Int8HashTable.__reduce_cython__
+pandas._libs.hashtable.Int8HashTable.__setstate_cython__
+pandas._libs.hashtable.Int8HashTable.__cinit__
+pandas._libs.hashtable.Float64HashTable.get_item
+pandas._libs.hashtable.Float64HashTable.set_item
+pandas._libs.hashtable.Float64HashTable
+pandas._libs.hashtable.Float64HashTable.__contains__
+pandas._libs.hashtable.Float64HashTable.sizeof
+pandas._libs.hashtable.Float64HashTable.get_state
+pandas._libs.hashtable.Float64HashTable.map_locations
+const float64_t
+pandas._libs.hashtable.Float64HashTable.lookup
+pandas._libs.hashtable.Float64HashTable._unique
+pandas._libs.hashtable.Float64HashTable.unique
+pandas._libs.hashtable.Float64HashTable.factorize
+pandas._libs.hashtable.Float64HashTable.get_labels
+pandas._libs.hashtable.Float64HashTable.__reduce_cython__
+pandas._libs.hashtable.Float64HashTable.__setstate_cython__
+pandas._libs.hashtable.Float64HashTable.__cinit__
+pandas._libs.hashtable.Float32HashTable.get_item
+pandas._libs.hashtable.Float32HashTable.set_item
+pandas._libs.hashtable.Float32HashTable
+pandas._libs.hashtable.Float32HashTable.__contains__
+pandas._libs.hashtable.Float32HashTable.sizeof
+pandas._libs.hashtable.Float32HashTable.get_state
+pandas._libs.hashtable.Float32HashTable.map_locations
+const float32_t
+pandas._libs.hashtable.Float32HashTable.lookup
+pandas._libs.hashtable.Float32HashTable._unique
+pandas._libs.hashtable.Float32HashTable.unique
+pandas._libs.hashtable.Float32HashTable.factorize
+pandas._libs.hashtable.Float32HashTable.get_labels
+pandas._libs.hashtable.Float32HashTable.__reduce_cython__
+pandas._libs.hashtable.Float32HashTable.__setstate_cython__
+pandas._libs.hashtable.Float32HashTable.__cinit__
+pandas._libs.hashtable.Complex64HashTable.get_item
+pandas._libs.hashtable.Complex64HashTable.set_item
+pandas._libs.hashtable.Complex64HashTable
+pandas._libs.hashtable.Complex64HashTable.__contains__
+pandas._libs.hashtable.Complex64HashTable.sizeof
+pandas._libs.hashtable.Complex64HashTable.get_state
+pandas._libs.hashtable.Complex64HashTable.map_locations
+const float complex
+pandas._libs.hashtable.Complex64HashTable.lookup
+pandas._libs.hashtable.Complex64HashTable._unique
+pandas._libs.hashtable.Complex64HashTable.unique
+pandas._libs.hashtable.Complex64HashTable.factorize
+pandas._libs.hashtable.Complex64HashTable.get_labels
+pandas._libs.hashtable.Complex64HashTable.__reduce_cython__
+pandas._libs.hashtable.Complex64HashTable.__setstate_cython__
+pandas._libs.hashtable.Complex64HashTable.__cinit__
+pandas._libs.hashtable.Complex128HashTable.get_item
+pandas._libs.hashtable.Complex128HashTable.set_item
+pandas._libs.hashtable.Complex128HashTable
+pandas._libs.hashtable.Complex128HashTable.__contains__
+pandas._libs.hashtable.Complex128HashTable.sizeof
+pandas._libs.hashtable.Complex128HashTable.get_state
+pandas._libs.hashtable.Complex128HashTable.map_locations
+const double complex
+pandas._libs.hashtable.Complex128HashTable.lookup
+pandas._libs.hashtable.Complex128HashTable._unique
+pandas._libs.hashtable.Complex128HashTable.unique
+pandas._libs.hashtable.Complex128HashTable.factorize
+pandas._libs.hashtable.Complex128HashTable.get_labels
+pandas._libs.hashtable.Complex128HashTable.__reduce_cython__
+pandas._libs.hashtable.Complex128HashTable.__setstate_cython__
+pandas._libs.hashtable.Complex128HashTable.__cinit__
+pandas._libs.hashtable.PyObjectHashTable.get_item
+pandas._libs.hashtable.PyObjectHashTable.set_item
+pandas._libs.hashtable.PyObjectHashTable
+pandas._libs.hashtable.PyObjectHashTable.__contains__
+pandas._libs.hashtable.PyObjectHashTable.sizeof
+pandas._libs.hashtable.PyObjectHashTable.get_state
+pandas._libs.hashtable.PyObjectHashTable.map_locations
+Item size of buffer (%zd byte%s) does not match size of '%s' (%zd byte%s)
+pandas._libs.hashtable.PyObjectHashTable.lookup
+pandas._libs.hashtable.PyObjectHashTable._unique
+pandas._libs.hashtable.PyObjectHashTable.unique
+pandas._libs.hashtable.PyObjectHashTable.factorize
+pandas._libs.hashtable.PyObjectHashTable.get_labels
+pandas._libs.hashtable.PyObjectHashTable.__reduce_cython__
+pandas._libs.hashtable.PyObjectHashTable.__setstate_cython__
+__init__
+pandas._libs.hashtable.PyObjectHashTable.__init__
+pandas._libs.hashtable.StringHashTable.get_item
+pandas._libs.tslibs.util.get_c_string
+pandas._libs.tslibs.util.get_c_string_buf_and_size
+pandas._libs.hashtable.StringHashTable.set_item
+pandas._libs.hashtable.StringHashTable
+get_indexer
+pandas._libs.hashtable.StringHashTable.sizeof
+pandas._libs.hashtable.StringHashTable.get_state
+unicode
+pandas._libs.hashtable.StringHashTable.get_indexer
+pandas._libs.hashtable.StringHashTable.lookup
+pandas._libs.hashtable.StringHashTable.map_locations
+pandas._libs.hashtable.StringHashTable._unique
+pandas._libs.hashtable.StringHashTable.unique
+pandas._libs.hashtable.StringHashTable.factorize
+pandas._libs.hashtable.StringHashTable.get_labels
+pandas._libs.hashtable.StringHashTable.__reduce_cython__
+pandas._libs.hashtable.StringHashTable.__setstate_cython__
+pandas._libs.hashtable.StringHashTable.__init__
+pandas._libs.hashtable.Vector
+pandas._libs.hashtable.Vector.__reduce_cython__
+pandas._libs.hashtable.Vector.__setstate_cython__
+pandas._libs.hashtable.Int64Vector.resize
+pandas._libs.hashtable.Int64Vector.to_array
+pandas._libs.hashtable.Int64Vector.append
+pandas._libs.hashtable.Int64Vector.extend
+pandas._libs.hashtable.Int64Vector
+pandas._libs.hashtable.Int64Vector.__reduce_cython__
+pandas._libs.hashtable.Int64Vector.__setstate_cython__
+pandas._libs.hashtable.Int64Vector.__cinit__
+pandas._libs.hashtable.Complex128Vector.resize
+pandas._libs.hashtable.Complex128Vector.to_array
+pandas._libs.hashtable.Complex128Vector.append
+pandas._libs.hashtable.Complex128Vector.extend
+pandas._libs.hashtable.Complex128Vector
+pandas._libs.hashtable.Complex128Vector.__reduce_cython__
+pandas._libs.hashtable.Complex128Vector.__setstate_cython__
+pandas._libs.hashtable.Complex128Vector.__cinit__
+pandas._libs.hashtable.Complex64Vector.resize
+pandas._libs.hashtable.Complex64Vector.to_array
+pandas._libs.hashtable.Complex64Vector.append
+pandas._libs.hashtable.Complex64Vector.extend
+pandas._libs.hashtable.Complex64Vector
+pandas._libs.hashtable.Complex64Vector.__reduce_cython__
+pandas._libs.hashtable.Complex64Vector.__setstate_cython__
+pandas._libs.hashtable.Complex64Vector.__cinit__
+pandas._libs.hashtable.Float64Vector.resize
+pandas._libs.hashtable.Float64Vector.to_array
+pandas._libs.hashtable.Float64Vector.append
+pandas._libs.hashtable.Float64Vector.extend
+pandas._libs.hashtable.Float64Vector
+pandas._libs.hashtable.Float64Vector.__reduce_cython__
+pandas._libs.hashtable.Float64Vector.__setstate_cython__
+pandas._libs.hashtable.Float64Vector.__cinit__
+pandas._libs.hashtable.UInt64Vector.resize
+pandas._libs.hashtable.UInt64Vector.to_array
+pandas._libs.hashtable.UInt64Vector.append
+pandas._libs.hashtable.UInt64Vector.extend
+pandas._libs.hashtable.UInt64Vector
+pandas._libs.hashtable.UInt64Vector.__reduce_cython__
+pandas._libs.hashtable.UInt64Vector.__setstate_cython__
+pandas._libs.hashtable.UInt64Vector.__cinit__
+pandas._libs.hashtable.Float32Vector.resize
+pandas._libs.hashtable.Float32Vector.to_array
+pandas._libs.hashtable.Float32Vector.append
+pandas._libs.hashtable.Float32Vector.extend
+pandas._libs.hashtable.Float32Vector
+pandas._libs.hashtable.Float32Vector.__reduce_cython__
+pandas._libs.hashtable.Float32Vector.__setstate_cython__
+pandas._libs.hashtable.Float32Vector.__cinit__
+pandas._libs.hashtable.UInt32Vector.resize
+pandas._libs.hashtable.UInt32Vector.to_array
+pandas._libs.hashtable.UInt32Vector.append
+pandas._libs.hashtable.UInt32Vector.extend
+pandas._libs.hashtable.UInt32Vector
+pandas._libs.hashtable.UInt32Vector.__reduce_cython__
+pandas._libs.hashtable.UInt32Vector.__setstate_cython__
+pandas._libs.hashtable.UInt32Vector.__cinit__
+pandas._libs.hashtable.Int32Vector.resize
+pandas._libs.hashtable.Int32Vector.to_array
+pandas._libs.hashtable.Int32Vector.append
+pandas._libs.hashtable.Int32Vector.extend
+pandas._libs.hashtable.Int32Vector
+pandas._libs.hashtable.Int32Vector.__reduce_cython__
+pandas._libs.hashtable.Int32Vector.__setstate_cython__
+pandas._libs.hashtable.Int32Vector.__cinit__
+pandas._libs.hashtable.UInt16Vector.resize
+pandas._libs.hashtable.UInt16Vector.to_array
+pandas._libs.hashtable.UInt16Vector.append
+pandas._libs.hashtable.UInt16Vector.extend
+pandas._libs.hashtable.UInt16Vector
+pandas._libs.hashtable.UInt16Vector.__reduce_cython__
+pandas._libs.hashtable.UInt16Vector.__setstate_cython__
+pandas._libs.hashtable.UInt16Vector.__cinit__
+pandas._libs.hashtable.Int16Vector.resize
+pandas._libs.hashtable.Int16Vector.to_array
+pandas._libs.hashtable.Int16Vector.append
+pandas._libs.hashtable.Int16Vector.extend
+pandas._libs.hashtable.Int16Vector
+pandas._libs.hashtable.Int16Vector.__reduce_cython__
+pandas._libs.hashtable.Int16Vector.__setstate_cython__
+pandas._libs.hashtable.Int16Vector.__cinit__
+pandas._libs.hashtable.UInt8Vector.resize
+pandas._libs.hashtable.UInt8Vector.to_array
+pandas._libs.hashtable.UInt8Vector.append
+pandas._libs.hashtable.UInt8Vector.extend
+pandas._libs.hashtable.UInt8Vector
+pandas._libs.hashtable.UInt8Vector.__reduce_cython__
+pandas._libs.hashtable.UInt8Vector.__setstate_cython__
+pandas._libs.hashtable.UInt8Vector.__cinit__
+pandas._libs.hashtable.Int8Vector.resize
+pandas._libs.hashtable.Int8Vector.to_array
+pandas._libs.hashtable.Int8Vector.append
+pandas._libs.hashtable.Int8Vector.extend
+pandas._libs.hashtable.Int8Vector
+pandas._libs.hashtable.Int8Vector.__reduce_cython__
+pandas._libs.hashtable.Int8Vector.__setstate_cython__
+pandas._libs.hashtable.Int8Vector.__cinit__
+pandas._libs.hashtable.StringVector.resize
+pandas._libs.hashtable.StringVector.to_array
+pandas._libs.hashtable.StringVector.append
+pandas._libs.hashtable.StringVector.extend
+pandas._libs.hashtable.StringVector
+pandas._libs.hashtable.StringVector.__reduce_cython__
+pandas._libs.hashtable.StringVector.__setstate_cython__
+pandas._libs.hashtable.StringVector.__cinit__
+pandas._libs.hashtable.ObjectVector.append
+pandas._libs.hashtable.ObjectVector.to_array
+pandas._libs.hashtable.ObjectVector.extend
+pandas._libs.hashtable.ObjectVector
+pandas._libs.hashtable.ObjectVector.__reduce_cython__
+pandas._libs.hashtable.ObjectVector.__setstate_cython__
+pandas._libs.hashtable.ObjectVector.__cinit__
+pandas._libs.hashtable.Factorizer
+get_count
+pandas._libs.hashtable.Factorizer.get_count
+pandas._libs.hashtable.Factorizer.__reduce_cython__
+pandas._libs.hashtable.Factorizer.__setstate_cython__
+pandas._libs.hashtable.Factorizer.count.__get__
+pandas._libs.hashtable.Factorizer.__cinit__
+pandas._libs.hashtable.ObjectFactorizer
+pandas._libs.hashtable.ObjectFactorizer.factorize
+Buffer acquisition failed on assignment; and then reacquiring the old buffer failed too!
+pandas._libs.hashtable.ObjectFactorizer.__reduce_cython__
+pandas._libs.hashtable.ObjectFactorizer.__setstate_cython__
+pandas._libs.hashtable.ObjectFactorizer.table.__set__
+pandas._libs.hashtable.ObjectFactorizer.uniques.__set__
+pandas._libs.hashtable.ObjectFactorizer.__cinit__
+pandas._libs.hashtable.Int64Factorizer
+pandas._libs.hashtable.Int64Factorizer.factorize
+pandas._libs.hashtable.Int64Factorizer.__reduce_cython__
+pandas._libs.hashtable.Int64Factorizer.__setstate_cython__
+pandas._libs.hashtable.Int64Factorizer.table.__set__
+pandas._libs.hashtable.Int64Factorizer.uniques.__set__
+pandas._libs.hashtable.Int64Factorizer.__cinit__
+View.MemoryView.array.get_memview
+pandas._libs.hashtable.array
+View.MemoryView.array.__getitem__
+'%.200s' object is not subscriptable
+cannot fit '%.200s' into an index-sized integer
+Subscript deletion not supported by %.200s
+View.MemoryView.array.__setitem__
+View.MemoryView.array.__getattr__
+__getattr__
+View.MemoryView.array.__reduce_cython__
+View.MemoryView.array.__setstate_cython__
+View.MemoryView.array.memview.__get__
+View.MemoryView.array.__cinit__
+Argument '%.200s' must not be None
+expected bytes, NoneType found
+integer division or modulo by zero
+value too large to perform division
+pandas._libs.hashtable.Enum
+View.MemoryView.Enum.__reduce_cython__
+View.MemoryView.Enum.__setstate_cython__
+View.MemoryView.__pyx_unpickle_Enum__set_state
+View.MemoryView.Enum.__init__
+View.MemoryView.memoryview.get_item_pointer
+View.MemoryView.pybuffer_index
+View.MemoryView.memoryview.is_slice
+View.MemoryView.memoryview.setitem_slice_assignment
+View.MemoryView.get_slice_from_memview
+value too large to convert to int
+Dimension %d is not direct
+View.MemoryView.memoryview_copy_contents
+View.MemoryView._err_extents
+View.MemoryView._err_dim
+c-string too long to convert to Python
+View.MemoryView.copy_data_to_temp
+View.MemoryView._err
+Cannot transpose memoryview with indirect dimensions
+View.MemoryView.transpose_memslice
+View.MemoryView.memoryview.setitem_slice_assign_scalar
+View.MemoryView.assert_direct_dimensions
+View.MemoryView.memoryview.setitem_indexed
+View.MemoryView.memoryview.convert_item_to_object
+'NoneType' is not iterable
+View.MemoryView.memoryview.assign_item_from_object
+pandas._libs.hashtable.memoryview
+View.MemoryView.memoryview.__repr__
+View.MemoryView.memoryview.__getitem__
+View.MemoryView._unellipsify
+'NoneType' object is not iterable
+memviewsliceobj
+View.MemoryView.memview_slice
+Index out of bounds (axis %d)
+Step may not be zero (axis %d)
+All dimensions preceding dimension %d must be indexed and not sliced
+View.MemoryView.slice_memviewslice
+View.MemoryView.memoryview.__setitem__
+View.MemoryView.memoryview.__str__
+is_c_contig
+is_f_contig
+copy_fortran
+View.MemoryView.memoryview.is_c_contig
+View.MemoryView.memoryview.is_f_contig
+View.MemoryView.memoryview.copy
+Cannot copy memoryview slice with indirect dimensions (axis %d)
+View.MemoryView.array_cwrapper
+View.MemoryView.memoryview_copy_from_slice
+View.MemoryView.memoryview.copy_fortran
+View.MemoryView.memoryview.__reduce_cython__
+View.MemoryView.memoryview.__setstate_cython__
+strides
+suboffsets
+nbytes
+View.MemoryView.memoryview.T.__get__
+View.MemoryView.memoryview_copy
+View.MemoryView.memoryview.shape.__get__
+View.MemoryView.memoryview.strides.__get__
+View.MemoryView.memoryview.suboffsets.__get__
+View.MemoryView.memoryview.ndim.__get__
+View.MemoryView.memoryview.itemsize.__get__
+View.MemoryView.memoryview.nbytes.__get__
+View.MemoryView.memoryview.size.__get__
+View.MemoryView.memoryview.__cinit__
+View.MemoryView._memoryviewslice.convert_item_to_object
+View.MemoryView._memoryviewslice.assign_item_from_object
+pandas._libs.hashtable._memoryviewslice
+Internal class for passing memoryview slices to Python
+View.MemoryView._memoryviewslice.__reduce_cython__
+View.MemoryView._memoryviewslice.__setstate_cython__
+flatiter
+broadcast
+ndarray
+pandas._libs.missing
+C_NAType
+%.200s.%.200s is not a type object
+%.200s.%.200s size changed, may indicate binary incompatibility. Expected %zd from C header, got %zd from PyObject
+%s.%s size changed, may indicate binary incompatibility. Expected %zd from C header, got %zd from PyObject
+struct __pyx_obj_6pandas_5_libs_7missing_C_NAType *
+__pyx_capi__
+%.200s does not export expected C variable %.200s
+C variable %.200s.%.200s has wrong signature (expected %.500s, got %.500s)
+checknull
+int (PyObject *, int __pyx_skip_dispatch, struct __pyx_opt_args_6pandas_5_libs_7missing_checknull *__pyx_optional_args)
+%.200s does not export expected C function %.200s
+C function %.200s.%.200s has wrong signature (expected %.500s, got %.500s)
+numpy.import_array
+numpy.core._multiarray_umath
+_ARRAY_API
+_ARRAY_API not found
+_ARRAY_API is not PyCapsule object
+_ARRAY_API is NULL pointer
+module compiled against ABI version 0x%x but this version of numpy is 0x%x
+module compiled against API version 0x%x but this version of numpy is 0x%x
+FATAL: module compiled as unknown endian
+FATAL: module compiled as little endian, but detected different endianness at runtime
+pandas._libs.hashtable.get_hashtable_trace_domain
+pandas._libs.hashtable.object_hash
+pandas._libs.hashtable.objects_are_equal
+const uint8_t
+pandas._libs.hashtable.__pyx_fuse_0value_count
+pandas._libs.hashtable.value_count
+pandas._libs.hashtable.value_count_int8
+pandas._libs.hashtable.__pyx_fuse_1value_count
+pandas._libs.hashtable.value_count_int16
+pandas._libs.hashtable.__pyx_fuse_2value_count
+pandas._libs.hashtable.value_count_int32
+pandas._libs.hashtable.__pyx_fuse_3value_count
+pandas._libs.hashtable.value_count_int64
+pandas._libs.hashtable.__pyx_fuse_4value_count
+pandas._libs.hashtable.value_count_uint8
+pandas._libs.hashtable.__pyx_fuse_5value_count
+pandas._libs.hashtable.value_count_uint16
+pandas._libs.hashtable.__pyx_fuse_6value_count
+pandas._libs.hashtable.value_count_uint32
+pandas._libs.hashtable.__pyx_fuse_7value_count
+pandas._libs.hashtable.value_count_uint64
+pandas._libs.hashtable.__pyx_fuse_8value_count
+pandas._libs.hashtable.value_count_float32
+pandas._libs.hashtable.__pyx_fuse_9value_count
+pandas._libs.hashtable.value_count_float64
+pandas._libs.hashtable.__pyx_fuse_10value_count
+pandas._libs.hashtable.value_count_object
+pandas._libs.hashtable.__pyx_fuse_11value_count
+pandas._libs.hashtable.value_count_complex128
+pandas._libs.hashtable.__pyx_fuse_12value_count
+pandas._libs.hashtable.value_count_complex64
+__pyx_fused_cpdef
+pandas._libs.hashtable.__pyx_fused_cpdef
+only single character unicode strings can be converted to Py_UCS4, got length %zd
+ord() expected string of length 1, but %.200s found
+ord() expected a character, but string of length %zd found
+dictionary changed size during iteration
+pandas._libs.hashtable.__pyx_fuse_0duplicated
+pandas._libs.hashtable.duplicated
+pandas._libs.hashtable.duplicated_int8
+pandas._libs.hashtable.__pyx_fuse_1duplicated
+pandas._libs.hashtable.duplicated_int16
+pandas._libs.hashtable.__pyx_fuse_2duplicated
+pandas._libs.hashtable.duplicated_int32
+pandas._libs.hashtable.__pyx_fuse_3duplicated
+pandas._libs.hashtable.duplicated_int64
+pandas._libs.hashtable.__pyx_fuse_4duplicated
+pandas._libs.hashtable.duplicated_uint8
+pandas._libs.hashtable.__pyx_fuse_5duplicated
+pandas._libs.hashtable.duplicated_uint16
+pandas._libs.hashtable.__pyx_fuse_6duplicated
+pandas._libs.hashtable.duplicated_uint32
+pandas._libs.hashtable.__pyx_fuse_7duplicated
+pandas._libs.hashtable.duplicated_uint64
+pandas._libs.hashtable.__pyx_fuse_8duplicated
+pandas._libs.hashtable.duplicated_float32
+pandas._libs.hashtable.__pyx_fuse_9duplicated
+pandas._libs.hashtable.duplicated_float64
+pandas._libs.hashtable.__pyx_fuse_10duplicated
+pandas._libs.hashtable.duplicated_object
+pandas._libs.hashtable.__pyx_fuse_11duplicated
+pandas._libs.hashtable.duplicated_complex128
+pandas._libs.hashtable.__pyx_fuse_12duplicated
+pandas._libs.hashtable.duplicated_complex64
+pandas._libs.hashtable.__pyx_fuse_0ismember
+pandas._libs.hashtable.ismember
+pandas._libs.hashtable.ismember_int8
+pandas._libs.hashtable.__pyx_fuse_1ismember
+pandas._libs.hashtable.ismember_int16
+pandas._libs.hashtable.__pyx_fuse_2ismember
+pandas._libs.hashtable.ismember_int32
+pandas._libs.hashtable.__pyx_fuse_3ismember
+pandas._libs.hashtable.ismember_int64
+pandas._libs.hashtable.__pyx_fuse_4ismember
+pandas._libs.hashtable.ismember_uint8
+pandas._libs.hashtable.__pyx_fuse_5ismember
+pandas._libs.hashtable.ismember_uint16
+pandas._libs.hashtable.__pyx_fuse_6ismember
+pandas._libs.hashtable.ismember_uint32
+pandas._libs.hashtable.__pyx_fuse_7ismember
+pandas._libs.hashtable.ismember_uint64
+pandas._libs.hashtable.__pyx_fuse_8ismember
+pandas._libs.hashtable.ismember_float32
+pandas._libs.hashtable.__pyx_fuse_9ismember
+pandas._libs.hashtable.ismember_float64
+pandas._libs.hashtable.__pyx_fuse_10ismember
+pandas._libs.hashtable.ismember_object
+pandas._libs.hashtable.__pyx_fuse_11ismember
+pandas._libs.hashtable.ismember_complex128
+pandas._libs.hashtable.__pyx_fuse_12ismember
+pandas._libs.hashtable.ismember_complex64
+__pyx_fuse_0mode
+pandas._libs.hashtable.mode
+pandas._libs.hashtable.__defaults__
+__pyx_fuse_1mode
+__pyx_fuse_2mode
+__pyx_fuse_3mode
+__pyx_fuse_4mode
+__pyx_fuse_5mode
+__pyx_fuse_6mode
+__pyx_fuse_7mode
+__pyx_fuse_8mode
+__pyx_fuse_9mode
+__pyx_fuse_10mode
+__pyx_fuse_11mode
+__pyx_fuse_12mode
+pandas._libs.hashtable._unique_label_indices_int64
+pandas._libs.hashtable._unique_label_indices_int32
+name '%U' is not defined
+calling %R should have returned an instance of BaseException, not %R
+raise: exception class must be a subclass of BaseException
+pandas._libs.hashtable.__pyx_unpickle_HashTable
+cannot import name %S
+PyObject_GetBuffer: view==NULL argument is obsolete
+View.MemoryView.array.__getbuffer__
+View.MemoryView.memoryview.__getbuffer__
+View.MemoryView.__pyx_unpickle_Enum
+%s (%s:%d)
+ return the size of my table in bytes 
+ returns infos about the state of the hashtable
+        Calculate unique values and labels (no sorting!)
+        Parameters
+        ----------
+        values : ndarray[uint64]
+            Array of values of which unique will be calculated
+        uniques : UInt64Vector
+            Vector into which uniques will be written
+        count_prior : Py_ssize_t, default 0
+            Number of existing entries in uniques
+        na_sentinel : Py_ssize_t, default -1
+            Sentinel value used for all NA-values in inverse
+        na_value : object, default None
+            Value to identify as missing. If na_value is None, then
+            any value "val" satisfying val != val is considered missing.
+            If na_value is not None, then _additionally_, any value "val"
+            satisfying val == na_value is considered missing.
+        ignore_na : bool, default False
+            Whether NA-values should be ignored for calculating the uniques. If
+            True, the labels corresponding to missing values will be set to
+            na_sentinel.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+            condition "val != val".
+        return_inverse : bool, default False
+            Whether the mapping of the original array values to their location
+            in the vector of uniques should be returned.
+        use_result_mask: bool, default False
+            Whether to create a result mask for the unique values. Not supported
+            with return_inverse=True.
+        Returns
+        -------
+        uniques : ndarray[uint64]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t] (if return_inverse=True)
+            The labels from values to uniques
+        result_mask: ndarray[bool], if use_result_mask is true
+            The mask for the result values.
+        
+        Calculate unique values and labels (no sorting!)
+        Parameters
+        ----------
+        values : ndarray[uint64]
+            Array of values of which unique will be calculated
+        return_inverse : bool, default False
+            Whether the mapping of the original array values to their location
+            in the vector of uniques should be returned.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+        Returns
+        -------
+        uniques : ndarray[uint64]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t] (if return_inverse)
+            The labels from values to uniques
+        result_mask: ndarray[bool], if mask is given as input
+            The mask for the result values.
+        
+        Calculate unique values and labels (no sorting!)
+        Missing values are not included in the "uniques" for this method.
+        The labels for any missing values will be set to "na_sentinel"
+        Parameters
+        ----------
+        values : ndarray[uint64]
+            Array of values of which unique will be calculated
+        na_sentinel : Py_ssize_t, default -1
+            Sentinel value used for all NA-values in inverse
+        na_value : object, default None
+            Value to identify as missing. If na_value is None, then
+            any value "val" satisfying val != val is considered missing.
+            If na_value is not None, then _additionally_, any value "val"
+            satisfying val == na_value is considered missing.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+            condition "val != val".
+        Returns
+        -------
+        uniques : ndarray[uint64]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t]
+            The labels from values to uniques
+        
+ return the size of my table in bytes 
+ returns infos about the state of the hashtable
+        Calculate unique values and labels (no sorting!)
+        Parameters
+        ----------
+        values : ndarray[int64]
+            Array of values of which unique will be calculated
+        uniques : Int64Vector
+            Vector into which uniques will be written
+        count_prior : Py_ssize_t, default 0
+            Number of existing entries in uniques
+        na_sentinel : Py_ssize_t, default -1
+            Sentinel value used for all NA-values in inverse
+        na_value : object, default None
+            Value to identify as missing. If na_value is None, then
+            any value "val" satisfying val != val is considered missing.
+            If na_value is not None, then _additionally_, any value "val"
+            satisfying val == na_value is considered missing.
+        ignore_na : bool, default False
+            Whether NA-values should be ignored for calculating the uniques. If
+            True, the labels corresponding to missing values will be set to
+            na_sentinel.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+            condition "val != val".
+        return_inverse : bool, default False
+            Whether the mapping of the original array values to their location
+            in the vector of uniques should be returned.
+        use_result_mask: bool, default False
+            Whether to create a result mask for the unique values. Not supported
+            with return_inverse=True.
+        Returns
+        -------
+        uniques : ndarray[int64]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t] (if return_inverse=True)
+            The labels from values to uniques
+        result_mask: ndarray[bool], if use_result_mask is true
+            The mask for the result values.
+        
+        Calculate unique values and labels (no sorting!)
+        Parameters
+        ----------
+        values : ndarray[int64]
+            Array of values of which unique will be calculated
+        return_inverse : bool, default False
+            Whether the mapping of the original array values to their location
+            in the vector of uniques should be returned.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+        Returns
+        -------
+        uniques : ndarray[int64]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t] (if return_inverse)
+            The labels from values to uniques
+        result_mask: ndarray[bool], if mask is given as input
+            The mask for the result values.
+        
+        Calculate unique values and labels (no sorting!)
+        Missing values are not included in the "uniques" for this method.
+        The labels for any missing values will be set to "na_sentinel"
+        Parameters
+        ----------
+        values : ndarray[int64]
+            Array of values of which unique will be calculated
+        na_sentinel : Py_ssize_t, default -1
+            Sentinel value used for all NA-values in inverse
+        na_value : object, default None
+            Value to identify as missing. If na_value is None, then
+            any value "val" satisfying val != val is considered missing.
+            If na_value is not None, then _additionally_, any value "val"
+            satisfying val == na_value is considered missing.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+            condition "val != val".
+        Returns
+        -------
+        uniques : ndarray[int64]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t]
+            The labels from values to uniques
+        
+ return the size of my table in bytes 
+ returns infos about the state of the hashtable
+        Calculate unique values and labels (no sorting!)
+        Parameters
+        ----------
+        values : ndarray[uint32]
+            Array of values of which unique will be calculated
+        uniques : UInt32Vector
+            Vector into which uniques will be written
+        count_prior : Py_ssize_t, default 0
+            Number of existing entries in uniques
+        na_sentinel : Py_ssize_t, default -1
+            Sentinel value used for all NA-values in inverse
+        na_value : object, default None
+            Value to identify as missing. If na_value is None, then
+            any value "val" satisfying val != val is considered missing.
+            If na_value is not None, then _additionally_, any value "val"
+            satisfying val == na_value is considered missing.
+        ignore_na : bool, default False
+            Whether NA-values should be ignored for calculating the uniques. If
+            True, the labels corresponding to missing values will be set to
+            na_sentinel.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+            condition "val != val".
+        return_inverse : bool, default False
+            Whether the mapping of the original array values to their location
+            in the vector of uniques should be returned.
+        use_result_mask: bool, default False
+            Whether to create a result mask for the unique values. Not supported
+            with return_inverse=True.
+        Returns
+        -------
+        uniques : ndarray[uint32]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t] (if return_inverse=True)
+            The labels from values to uniques
+        result_mask: ndarray[bool], if use_result_mask is true
+            The mask for the result values.
+        
+        Calculate unique values and labels (no sorting!)
+        Parameters
+        ----------
+        values : ndarray[uint32]
+            Array of values of which unique will be calculated
+        return_inverse : bool, default False
+            Whether the mapping of the original array values to their location
+            in the vector of uniques should be returned.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+        Returns
+        -------
+        uniques : ndarray[uint32]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t] (if return_inverse)
+            The labels from values to uniques
+        result_mask: ndarray[bool], if mask is given as input
+            The mask for the result values.
+        
+        Calculate unique values and labels (no sorting!)
+        Missing values are not included in the "uniques" for this method.
+        The labels for any missing values will be set to "na_sentinel"
+        Parameters
+        ----------
+        values : ndarray[uint32]
+            Array of values of which unique will be calculated
+        na_sentinel : Py_ssize_t, default -1
+            Sentinel value used for all NA-values in inverse
+        na_value : object, default None
+            Value to identify as missing. If na_value is None, then
+            any value "val" satisfying val != val is considered missing.
+            If na_value is not None, then _additionally_, any value "val"
+            satisfying val == na_value is considered missing.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+            condition "val != val".
+        Returns
+        -------
+        uniques : ndarray[uint32]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t]
+            The labels from values to uniques
+        
+ return the size of my table in bytes 
+ returns infos about the state of the hashtable
+        Calculate unique values and labels (no sorting!)
+        Parameters
+        ----------
+        values : ndarray[int32]
+            Array of values of which unique will be calculated
+        uniques : Int32Vector
+            Vector into which uniques will be written
+        count_prior : Py_ssize_t, default 0
+            Number of existing entries in uniques
+        na_sentinel : Py_ssize_t, default -1
+            Sentinel value used for all NA-values in inverse
+        na_value : object, default None
+            Value to identify as missing. If na_value is None, then
+            any value "val" satisfying val != val is considered missing.
+            If na_value is not None, then _additionally_, any value "val"
+            satisfying val == na_value is considered missing.
+        ignore_na : bool, default False
+            Whether NA-values should be ignored for calculating the uniques. If
+            True, the labels corresponding to missing values will be set to
+            na_sentinel.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+            condition "val != val".
+        return_inverse : bool, default False
+            Whether the mapping of the original array values to their location
+            in the vector of uniques should be returned.
+        use_result_mask: bool, default False
+            Whether to create a result mask for the unique values. Not supported
+            with return_inverse=True.
+        Returns
+        -------
+        uniques : ndarray[int32]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t] (if return_inverse=True)
+            The labels from values to uniques
+        result_mask: ndarray[bool], if use_result_mask is true
+            The mask for the result values.
+        
+        Calculate unique values and labels (no sorting!)
+        Parameters
+        ----------
+        values : ndarray[int32]
+            Array of values of which unique will be calculated
+        return_inverse : bool, default False
+            Whether the mapping of the original array values to their location
+            in the vector of uniques should be returned.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+        Returns
+        -------
+        uniques : ndarray[int32]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t] (if return_inverse)
+            The labels from values to uniques
+        result_mask: ndarray[bool], if mask is given as input
+            The mask for the result values.
+        
+        Calculate unique values and labels (no sorting!)
+        Missing values are not included in the "uniques" for this method.
+        The labels for any missing values will be set to "na_sentinel"
+        Parameters
+        ----------
+        values : ndarray[int32]
+            Array of values of which unique will be calculated
+        na_sentinel : Py_ssize_t, default -1
+            Sentinel value used for all NA-values in inverse
+        na_value : object, default None
+            Value to identify as missing. If na_value is None, then
+            any value "val" satisfying val != val is considered missing.
+            If na_value is not None, then _additionally_, any value "val"
+            satisfying val == na_value is considered missing.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+            condition "val != val".
+        Returns
+        -------
+        uniques : ndarray[int32]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t]
+            The labels from values to uniques
+        
+ return the size of my table in bytes 
+ returns infos about the state of the hashtable
+        Calculate unique values and labels (no sorting!)
+        Parameters
+        ----------
+        values : ndarray[uint16]
+            Array of values of which unique will be calculated
+        uniques : UInt16Vector
+            Vector into which uniques will be written
+        count_prior : Py_ssize_t, default 0
+            Number of existing entries in uniques
+        na_sentinel : Py_ssize_t, default -1
+            Sentinel value used for all NA-values in inverse
+        na_value : object, default None
+            Value to identify as missing. If na_value is None, then
+            any value "val" satisfying val != val is considered missing.
+            If na_value is not None, then _additionally_, any value "val"
+            satisfying val == na_value is considered missing.
+        ignore_na : bool, default False
+            Whether NA-values should be ignored for calculating the uniques. If
+            True, the labels corresponding to missing values will be set to
+            na_sentinel.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+            condition "val != val".
+        return_inverse : bool, default False
+            Whether the mapping of the original array values to their location
+            in the vector of uniques should be returned.
+        use_result_mask: bool, default False
+            Whether to create a result mask for the unique values. Not supported
+            with return_inverse=True.
+        Returns
+        -------
+        uniques : ndarray[uint16]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t] (if return_inverse=True)
+            The labels from values to uniques
+        result_mask: ndarray[bool], if use_result_mask is true
+            The mask for the result values.
+        
+        Calculate unique values and labels (no sorting!)
+        Parameters
+        ----------
+        values : ndarray[uint16]
+            Array of values of which unique will be calculated
+        return_inverse : bool, default False
+            Whether the mapping of the original array values to their location
+            in the vector of uniques should be returned.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+        Returns
+        -------
+        uniques : ndarray[uint16]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t] (if return_inverse)
+            The labels from values to uniques
+        result_mask: ndarray[bool], if mask is given as input
+            The mask for the result values.
+        
+        Calculate unique values and labels (no sorting!)
+        Missing values are not included in the "uniques" for this method.
+        The labels for any missing values will be set to "na_sentinel"
+        Parameters
+        ----------
+        values : ndarray[uint16]
+            Array of values of which unique will be calculated
+        na_sentinel : Py_ssize_t, default -1
+            Sentinel value used for all NA-values in inverse
+        na_value : object, default None
+            Value to identify as missing. If na_value is None, then
+            any value "val" satisfying val != val is considered missing.
+            If na_value is not None, then _additionally_, any value "val"
+            satisfying val == na_value is considered missing.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+            condition "val != val".
+        Returns
+        -------
+        uniques : ndarray[uint16]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t]
+            The labels from values to uniques
+        
+ return the size of my table in bytes 
+ returns infos about the state of the hashtable
+        Calculate unique values and labels (no sorting!)
+        Parameters
+        ----------
+        values : ndarray[int16]
+            Array of values of which unique will be calculated
+        uniques : Int16Vector
+            Vector into which uniques will be written
+        count_prior : Py_ssize_t, default 0
+            Number of existing entries in uniques
+        na_sentinel : Py_ssize_t, default -1
+            Sentinel value used for all NA-values in inverse
+        na_value : object, default None
+            Value to identify as missing. If na_value is None, then
+            any value "val" satisfying val != val is considered missing.
+            If na_value is not None, then _additionally_, any value "val"
+            satisfying val == na_value is considered missing.
+        ignore_na : bool, default False
+            Whether NA-values should be ignored for calculating the uniques. If
+            True, the labels corresponding to missing values will be set to
+            na_sentinel.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+            condition "val != val".
+        return_inverse : bool, default False
+            Whether the mapping of the original array values to their location
+            in the vector of uniques should be returned.
+        use_result_mask: bool, default False
+            Whether to create a result mask for the unique values. Not supported
+            with return_inverse=True.
+        Returns
+        -------
+        uniques : ndarray[int16]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t] (if return_inverse=True)
+            The labels from values to uniques
+        result_mask: ndarray[bool], if use_result_mask is true
+            The mask for the result values.
+        
+        Calculate unique values and labels (no sorting!)
+        Parameters
+        ----------
+        values : ndarray[int16]
+            Array of values of which unique will be calculated
+        return_inverse : bool, default False
+            Whether the mapping of the original array values to their location
+            in the vector of uniques should be returned.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+        Returns
+        -------
+        uniques : ndarray[int16]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t] (if return_inverse)
+            The labels from values to uniques
+        result_mask: ndarray[bool], if mask is given as input
+            The mask for the result values.
+        
+        Calculate unique values and labels (no sorting!)
+        Missing values are not included in the "uniques" for this method.
+        The labels for any missing values will be set to "na_sentinel"
+        Parameters
+        ----------
+        values : ndarray[int16]
+            Array of values of which unique will be calculated
+        na_sentinel : Py_ssize_t, default -1
+            Sentinel value used for all NA-values in inverse
+        na_value : object, default None
+            Value to identify as missing. If na_value is None, then
+            any value "val" satisfying val != val is considered missing.
+            If na_value is not None, then _additionally_, any value "val"
+            satisfying val == na_value is considered missing.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+            condition "val != val".
+        Returns
+        -------
+        uniques : ndarray[int16]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t]
+            The labels from values to uniques
+        
+ return the size of my table in bytes 
+ returns infos about the state of the hashtable
+        Calculate unique values and labels (no sorting!)
+        Parameters
+        ----------
+        values : ndarray[uint8]
+            Array of values of which unique will be calculated
+        uniques : UInt8Vector
+            Vector into which uniques will be written
+        count_prior : Py_ssize_t, default 0
+            Number of existing entries in uniques
+        na_sentinel : Py_ssize_t, default -1
+            Sentinel value used for all NA-values in inverse
+        na_value : object, default None
+            Value to identify as missing. If na_value is None, then
+            any value "val" satisfying val != val is considered missing.
+            If na_value is not None, then _additionally_, any value "val"
+            satisfying val == na_value is considered missing.
+        ignore_na : bool, default False
+            Whether NA-values should be ignored for calculating the uniques. If
+            True, the labels corresponding to missing values will be set to
+            na_sentinel.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+            condition "val != val".
+        return_inverse : bool, default False
+            Whether the mapping of the original array values to their location
+            in the vector of uniques should be returned.
+        use_result_mask: bool, default False
+            Whether to create a result mask for the unique values. Not supported
+            with return_inverse=True.
+        Returns
+        -------
+        uniques : ndarray[uint8]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t] (if return_inverse=True)
+            The labels from values to uniques
+        result_mask: ndarray[bool], if use_result_mask is true
+            The mask for the result values.
+        
+        Calculate unique values and labels (no sorting!)
+        Parameters
+        ----------
+        values : ndarray[uint8]
+            Array of values of which unique will be calculated
+        return_inverse : bool, default False
+            Whether the mapping of the original array values to their location
+            in the vector of uniques should be returned.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+        Returns
+        -------
+        uniques : ndarray[uint8]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t] (if return_inverse)
+            The labels from values to uniques
+        result_mask: ndarray[bool], if mask is given as input
+            The mask for the result values.
+        
+        Calculate unique values and labels (no sorting!)
+        Missing values are not included in the "uniques" for this method.
+        The labels for any missing values will be set to "na_sentinel"
+        Parameters
+        ----------
+        values : ndarray[uint8]
+            Array of values of which unique will be calculated
+        na_sentinel : Py_ssize_t, default -1
+            Sentinel value used for all NA-values in inverse
+        na_value : object, default None
+            Value to identify as missing. If na_value is None, then
+            any value "val" satisfying val != val is considered missing.
+            If na_value is not None, then _additionally_, any value "val"
+            satisfying val == na_value is considered missing.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+            condition "val != val".
+        Returns
+        -------
+        uniques : ndarray[uint8]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t]
+            The labels from values to uniques
+        
+ return the size of my table in bytes 
+ returns infos about the state of the hashtable
+        Calculate unique values and labels (no sorting!)
+        Parameters
+        ----------
+        values : ndarray[int8]
+            Array of values of which unique will be calculated
+        uniques : Int8Vector
+            Vector into which uniques will be written
+        count_prior : Py_ssize_t, default 0
+            Number of existing entries in uniques
+        na_sentinel : Py_ssize_t, default -1
+            Sentinel value used for all NA-values in inverse
+        na_value : object, default None
+            Value to identify as missing. If na_value is None, then
+            any value "val" satisfying val != val is considered missing.
+            If na_value is not None, then _additionally_, any value "val"
+            satisfying val == na_value is considered missing.
+        ignore_na : bool, default False
+            Whether NA-values should be ignored for calculating the uniques. If
+            True, the labels corresponding to missing values will be set to
+            na_sentinel.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+            condition "val != val".
+        return_inverse : bool, default False
+            Whether the mapping of the original array values to their location
+            in the vector of uniques should be returned.
+        use_result_mask: bool, default False
+            Whether to create a result mask for the unique values. Not supported
+            with return_inverse=True.
+        Returns
+        -------
+        uniques : ndarray[int8]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t] (if return_inverse=True)
+            The labels from values to uniques
+        result_mask: ndarray[bool], if use_result_mask is true
+            The mask for the result values.
+        
+        Calculate unique values and labels (no sorting!)
+        Parameters
+        ----------
+        values : ndarray[int8]
+            Array of values of which unique will be calculated
+        return_inverse : bool, default False
+            Whether the mapping of the original array values to their location
+            in the vector of uniques should be returned.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+        Returns
+        -------
+        uniques : ndarray[int8]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t] (if return_inverse)
+            The labels from values to uniques
+        result_mask: ndarray[bool], if mask is given as input
+            The mask for the result values.
+        
+        Calculate unique values and labels (no sorting!)
+        Missing values are not included in the "uniques" for this method.
+        The labels for any missing values will be set to "na_sentinel"
+        Parameters
+        ----------
+        values : ndarray[int8]
+            Array of values of which unique will be calculated
+        na_sentinel : Py_ssize_t, default -1
+            Sentinel value used for all NA-values in inverse
+        na_value : object, default None
+            Value to identify as missing. If na_value is None, then
+            any value "val" satisfying val != val is considered missing.
+            If na_value is not None, then _additionally_, any value "val"
+            satisfying val == na_value is considered missing.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+            condition "val != val".
+        Returns
+        -------
+        uniques : ndarray[int8]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t]
+            The labels from values to uniques
+        
+ return the size of my table in bytes 
+ returns infos about the state of the hashtable
+        Calculate unique values and labels (no sorting!)
+        Parameters
+        ----------
+        values : ndarray[float64]
+            Array of values of which unique will be calculated
+        uniques : Float64Vector
+            Vector into which uniques will be written
+        count_prior : Py_ssize_t, default 0
+            Number of existing entries in uniques
+        na_sentinel : Py_ssize_t, default -1
+            Sentinel value used for all NA-values in inverse
+        na_value : object, default None
+            Value to identify as missing. If na_value is None, then
+            any value "val" satisfying val != val is considered missing.
+            If na_value is not None, then _additionally_, any value "val"
+            satisfying val == na_value is considered missing.
+        ignore_na : bool, default False
+            Whether NA-values should be ignored for calculating the uniques. If
+            True, the labels corresponding to missing values will be set to
+            na_sentinel.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+            condition "val != val".
+        return_inverse : bool, default False
+            Whether the mapping of the original array values to their location
+            in the vector of uniques should be returned.
+        use_result_mask: bool, default False
+            Whether to create a result mask for the unique values. Not supported
+            with return_inverse=True.
+        Returns
+        -------
+        uniques : ndarray[float64]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t] (if return_inverse=True)
+            The labels from values to uniques
+        result_mask: ndarray[bool], if use_result_mask is true
+            The mask for the result values.
+        
+        Calculate unique values and labels (no sorting!)
+        Parameters
+        ----------
+        values : ndarray[float64]
+            Array of values of which unique will be calculated
+        return_inverse : bool, default False
+            Whether the mapping of the original array values to their location
+            in the vector of uniques should be returned.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+        Returns
+        -------
+        uniques : ndarray[float64]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t] (if return_inverse)
+            The labels from values to uniques
+        result_mask: ndarray[bool], if mask is given as input
+            The mask for the result values.
+        
+        Calculate unique values and labels (no sorting!)
+        Missing values are not included in the "uniques" for this method.
+        The labels for any missing values will be set to "na_sentinel"
+        Parameters
+        ----------
+        values : ndarray[float64]
+            Array of values of which unique will be calculated
+        na_sentinel : Py_ssize_t, default -1
+            Sentinel value used for all NA-values in inverse
+        na_value : object, default None
+            Value to identify as missing. If na_value is None, then
+            any value "val" satisfying val != val is considered missing.
+            If na_value is not None, then _additionally_, any value "val"
+            satisfying val == na_value is considered missing.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+            condition "val != val".
+        Returns
+        -------
+        uniques : ndarray[float64]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t]
+            The labels from values to uniques
+        
+ return the size of my table in bytes 
+ returns infos about the state of the hashtable
+        Calculate unique values and labels (no sorting!)
+        Parameters
+        ----------
+        values : ndarray[float32]
+            Array of values of which unique will be calculated
+        uniques : Float32Vector
+            Vector into which uniques will be written
+        count_prior : Py_ssize_t, default 0
+            Number of existing entries in uniques
+        na_sentinel : Py_ssize_t, default -1
+            Sentinel value used for all NA-values in inverse
+        na_value : object, default None
+            Value to identify as missing. If na_value is None, then
+            any value "val" satisfying val != val is considered missing.
+            If na_value is not None, then _additionally_, any value "val"
+            satisfying val == na_value is considered missing.
+        ignore_na : bool, default False
+            Whether NA-values should be ignored for calculating the uniques. If
+            True, the labels corresponding to missing values will be set to
+            na_sentinel.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+            condition "val != val".
+        return_inverse : bool, default False
+            Whether the mapping of the original array values to their location
+            in the vector of uniques should be returned.
+        use_result_mask: bool, default False
+            Whether to create a result mask for the unique values. Not supported
+            with return_inverse=True.
+        Returns
+        -------
+        uniques : ndarray[float32]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t] (if return_inverse=True)
+            The labels from values to uniques
+        result_mask: ndarray[bool], if use_result_mask is true
+            The mask for the result values.
+        
+        Calculate unique values and labels (no sorting!)
+        Parameters
+        ----------
+        values : ndarray[float32]
+            Array of values of which unique will be calculated
+        return_inverse : bool, default False
+            Whether the mapping of the original array values to their location
+            in the vector of uniques should be returned.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+        Returns
+        -------
+        uniques : ndarray[float32]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t] (if return_inverse)
+            The labels from values to uniques
+        result_mask: ndarray[bool], if mask is given as input
+            The mask for the result values.
+        
+        Calculate unique values and labels (no sorting!)
+        Missing values are not included in the "uniques" for this method.
+        The labels for any missing values will be set to "na_sentinel"
+        Parameters
+        ----------
+        values : ndarray[float32]
+            Array of values of which unique will be calculated
+        na_sentinel : Py_ssize_t, default -1
+            Sentinel value used for all NA-values in inverse
+        na_value : object, default None
+            Value to identify as missing. If na_value is None, then
+            any value "val" satisfying val != val is considered missing.
+            If na_value is not None, then _additionally_, any value "val"
+            satisfying val == na_value is considered missing.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+            condition "val != val".
+        Returns
+        -------
+        uniques : ndarray[float32]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t]
+            The labels from values to uniques
+        
+ return the size of my table in bytes 
+ returns infos about the state of the hashtable
+        Calculate unique values and labels (no sorting!)
+        Parameters
+        ----------
+        values : ndarray[complex64]
+            Array of values of which unique will be calculated
+        uniques : Complex64Vector
+            Vector into which uniques will be written
+        count_prior : Py_ssize_t, default 0
+            Number of existing entries in uniques
+        na_sentinel : Py_ssize_t, default -1
+            Sentinel value used for all NA-values in inverse
+        na_value : object, default None
+            Value to identify as missing. If na_value is None, then
+            any value "val" satisfying val != val is considered missing.
+            If na_value is not None, then _additionally_, any value "val"
+            satisfying val == na_value is considered missing.
+        ignore_na : bool, default False
+            Whether NA-values should be ignored for calculating the uniques. If
+            True, the labels corresponding to missing values will be set to
+            na_sentinel.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+            condition "val != val".
+        return_inverse : bool, default False
+            Whether the mapping of the original array values to their location
+            in the vector of uniques should be returned.
+        use_result_mask: bool, default False
+            Whether to create a result mask for the unique values. Not supported
+            with return_inverse=True.
+        Returns
+        -------
+        uniques : ndarray[complex64]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t] (if return_inverse=True)
+            The labels from values to uniques
+        result_mask: ndarray[bool], if use_result_mask is true
+            The mask for the result values.
+        
+        Calculate unique values and labels (no sorting!)
+        Parameters
+        ----------
+        values : ndarray[complex64]
+            Array of values of which unique will be calculated
+        return_inverse : bool, default False
+            Whether the mapping of the original array values to their location
+            in the vector of uniques should be returned.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+        Returns
+        -------
+        uniques : ndarray[complex64]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t] (if return_inverse)
+            The labels from values to uniques
+        result_mask: ndarray[bool], if mask is given as input
+            The mask for the result values.
+        
+        Calculate unique values and labels (no sorting!)
+        Missing values are not included in the "uniques" for this method.
+        The labels for any missing values will be set to "na_sentinel"
+        Parameters
+        ----------
+        values : ndarray[complex64]
+            Array of values of which unique will be calculated
+        na_sentinel : Py_ssize_t, default -1
+            Sentinel value used for all NA-values in inverse
+        na_value : object, default None
+            Value to identify as missing. If na_value is None, then
+            any value "val" satisfying val != val is considered missing.
+            If na_value is not None, then _additionally_, any value "val"
+            satisfying val == na_value is considered missing.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+            condition "val != val".
+        Returns
+        -------
+        uniques : ndarray[complex64]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t]
+            The labels from values to uniques
+        
+ return the size of my table in bytes 
+ returns infos about the state of the hashtable
+        Calculate unique values and labels (no sorting!)
+        Parameters
+        ----------
+        values : ndarray[complex128]
+            Array of values of which unique will be calculated
+        uniques : Complex128Vector
+            Vector into which uniques will be written
+        count_prior : Py_ssize_t, default 0
+            Number of existing entries in uniques
+        na_sentinel : Py_ssize_t, default -1
+            Sentinel value used for all NA-values in inverse
+        na_value : object, default None
+            Value to identify as missing. If na_value is None, then
+            any value "val" satisfying val != val is considered missing.
+            If na_value is not None, then _additionally_, any value "val"
+            satisfying val == na_value is considered missing.
+        ignore_na : bool, default False
+            Whether NA-values should be ignored for calculating the uniques. If
+            True, the labels corresponding to missing values will be set to
+            na_sentinel.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+            condition "val != val".
+        return_inverse : bool, default False
+            Whether the mapping of the original array values to their location
+            in the vector of uniques should be returned.
+        use_result_mask: bool, default False
+            Whether to create a result mask for the unique values. Not supported
+            with return_inverse=True.
+        Returns
+        -------
+        uniques : ndarray[complex128]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t] (if return_inverse=True)
+            The labels from values to uniques
+        result_mask: ndarray[bool], if use_result_mask is true
+            The mask for the result values.
+        
+        Calculate unique values and labels (no sorting!)
+        Parameters
+        ----------
+        values : ndarray[complex128]
+            Array of values of which unique will be calculated
+        return_inverse : bool, default False
+            Whether the mapping of the original array values to their location
+            in the vector of uniques should be returned.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+        Returns
+        -------
+        uniques : ndarray[complex128]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t] (if return_inverse)
+            The labels from values to uniques
+        result_mask: ndarray[bool], if mask is given as input
+            The mask for the result values.
+        
+        Calculate unique values and labels (no sorting!)
+        Missing values are not included in the "uniques" for this method.
+        The labels for any missing values will be set to "na_sentinel"
+        Parameters
+        ----------
+        values : ndarray[complex128]
+            Array of values of which unique will be calculated
+        na_sentinel : Py_ssize_t, default -1
+            Sentinel value used for all NA-values in inverse
+        na_value : object, default None
+            Value to identify as missing. If na_value is None, then
+            any value "val" satisfying val != val is considered missing.
+            If na_value is not None, then _additionally_, any value "val"
+            satisfying val == na_value is considered missing.
+        mask : ndarray[bool], optional
+            If not None, the mask is used as indicator for missing values
+            (True = missing, False = valid) instead of `na_value` or
+            condition "val != val".
+        Returns
+        -------
+        uniques : ndarray[complex128]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t]
+            The labels from values to uniques
+        
+ return the size of my table in bytes 
+        returns infos about the current state of the hashtable like size,
+        number of buckets and so on.
+        
+        Calculate unique values and labels (no sorting!)
+        Parameters
+        ----------
+        values : ndarray[object]
+            Array of values of which unique will be calculated
+        uniques : ObjectVector
+            Vector into which uniques will be written
+        count_prior : Py_ssize_t, default 0
+            Number of existing entries in uniques
+        na_sentinel : Py_ssize_t, default -1
+            Sentinel value used for all NA-values in inverse
+        na_value : object, default None
+            Value to identify as missing. If na_value is None, then None _plus_
+            any value "val" satisfying val != val is considered missing.
+            If na_value is not None, then _additionally_, any value "val"
+            satisfying val == na_value is considered missing.
+        ignore_na : bool, default False
+            Whether NA-values should be ignored for calculating the uniques. If
+            True, the labels corresponding to missing values will be set to
+            na_sentinel.
+        return_inverse : bool, default False
+            Whether the mapping of the original array values to their location
+            in the vector of uniques should be returned.
+        Returns
+        -------
+        uniques : ndarray[object]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t] (if return_inverse=True)
+            The labels from values to uniques
+        
+        Calculate unique values and labels (no sorting!)
+        Parameters
+        ----------
+        values : ndarray[object]
+            Array of values of which unique will be calculated
+        return_inverse : bool, default False
+            Whether the mapping of the original array values to their location
+            in the vector of uniques should be returned.
+        mask : ndarray[bool], optional
+            Not yet implemented for PyObjectHashTable
+        Returns
+        -------
+        uniques : ndarray[object]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t] (if return_inverse)
+            The labels from values to uniques
+        
+        Calculate unique values and labels (no sorting!)
+        Missing values are not included in the "uniques" for this method.
+        The labels for any missing values will be set to "na_sentinel"
+        Parameters
+        ----------
+        values : ndarray[object]
+            Array of values of which unique will be calculated
+        na_sentinel : Py_ssize_t, default -1
+            Sentinel value used for all NA-values in inverse
+        na_value : object, default None
+            Value to identify as missing. If na_value is None, then None _plus_
+            any value "val" satisfying val != val is considered missing.
+            If na_value is not None, then _additionally_, any value "val"
+            satisfying val == na_value is considered missing.
+        mask : ndarray[bool], optional
+            Not yet implemented for PyObjectHashTable.
+        Returns
+        -------
+        uniques : ndarray[object]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t]
+            The labels from values to uniques
+        
+ returns infos about the state of the hashtable
+        Calculate unique values and labels (no sorting!)
+        Parameters
+        ----------
+        values : ndarray[object]
+            Array of values of which unique will be calculated
+        uniques : ObjectVector
+            Vector into which uniques will be written
+        count_prior : Py_ssize_t, default 0
+            Number of existing entries in uniques
+        na_sentinel : Py_ssize_t, default -1
+            Sentinel value used for all NA-values in inverse
+        na_value : object, default None
+            Value to identify as missing. If na_value is None, then any value
+            that is not a string is considered missing. If na_value is
+            not None, then _additionally_ any value "val" satisfying
+            val == na_value is considered missing.
+        ignore_na : bool, default False
+            Whether NA-values should be ignored for calculating the uniques. If
+            True, the labels corresponding to missing values will be set to
+            na_sentinel.
+        return_inverse : bool, default False
+            Whether the mapping of the original array values to their location
+            in the vector of uniques should be returned.
+        Returns
+        -------
+        uniques : ndarray[object]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t] (if return_inverse=True)
+            The labels from values to uniques
+        
+        Calculate unique values and labels (no sorting!)
+        Parameters
+        ----------
+        values : ndarray[object]
+            Array of values of which unique will be calculated
+        return_inverse : bool, default False
+            Whether the mapping of the original array values to their location
+            in the vector of uniques should be returned.
+        mask : ndarray[bool], optional
+            Not yet implemented for StringHashTable
+        Returns
+        -------
+        uniques : ndarray[object]
+            Unique values of input, not sorted
+        labels : ndarray[intp_t] (if return_inverse)
+            The labels from values to uniques
+        
+        Calculate unique values and labels (no sorting!)
+        Missing values are not included in the "uniques" for this method.
+        The labels for any missing values will be set to "na_sentinel"
+        Parameters
+        ----------
+        values : ndarray[object]
+            Array of values of which unique will be calculated
+        na_sentinel : Py_ssize_t, default -1
+            Sentinel value used for all NA-values in inverse
+        na_value : object, default None
+            Value to identify as missing. If na_value is None, then any value
+            that is not a string is considered missing. If na_value is
+            not None, then _additionally_ any value "val" satisfying
+            val == na_value is considered missing.
+        mask : ndarray[bool], optional
+            Not yet implemented for StringHashTable.
+        Returns
+        -------
+        uniques : ndarray[object]
+            Unique values of input, not sorted
+        labels : ndarray[intp]
+            The labels from values to uniques
+        
+        Returns
+        -------
+        np.ndarray[np.intp]
+        Examples
+        --------
+        Factorize values with nans replaced by na_sentinel
+        >>> fac = ObjectFactorizer(3)
+        >>> fac.factorize(np.array([1,2,np.nan], dtype='O'), na_sentinel=20)
+        array([ 0,  1, 20])
+        
+        Returns
+        -------
+        ndarray[intp_t]
+        Examples
+        --------
+        Factorize values with nans replaced by na_sentinel
+        >>> fac = Int64Factorizer(3)
+        >>> fac.factorize(np.array([1,2,3]), na_sentinel=20)
+        array([0, 1, 2])
+        
+    Indices of the first occurrences of the unique labels
+    *excluding* -1. equivalent to:
+        np.unique(labels, return_index=True)[1]
+    Indices of the first occurrences of the unique labels
+    *excluding* -1. equivalent to:
+        np.unique(labels, return_index=True)[1]
+ARCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCR0
+RFpHSBSBSBSBSBRCSBSBRCRCRCRCRCRCSBSBSBSHp
+pHRBRFRAp0p
+RASASBRBRBRBRASASASBRBR0
+RASASBRBRBRBRBRASASASBRBRBR0
+RASASBRBRBRBRASASASBRBR0
+RASASBRBRBRBRASASASBRBR0
+RASASBRBRBRBRASASASBRBR0
+RASASBRBRBRBRASASASBRBR0
+RASASBRBRBRBRASASASBRBR0
+RASASBRBRBRBRASASASBRBR0
+RASASBRBRBRBRASASASBRBR0
+RASASBRBRBRBRASASASBRBR0
+RASASBRBRBRBRASASASBRBR0
+RASASBRBRBRBRASASASBRBR0
+RASASBRBRBRBRASASASBRBR0
+RARBRASBRBRBRBRBRASASASBRBR0
+RBRFpHp
+RBRBRFpHp
+RBRBRFpHp
+RBRBRFpHp
+RBRBRFpHp
+RBRBRFpHp
+RBRBRFpHp
+RBRBRFpHp
+RBRBRFpHp
+RBRBRFpHp
+RBRBRFpHp
+RBRBRFpHp
+RBRBRFpHp
+RBRBRFpHp
+RBRBRFRBRBRFRHp
+RASBRFSBS0
+RASBRFSBS0
+p0TARBRBRFRHUARBRFp
+p0TARBRBRBRBRBRFRCRCRCRCRCRCRCRCRHSARBRFRHRATATATAT0
+RARARARARARARARARARARARARARARARARARARARARARARARARARARARBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRBRASASBRBSASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASASATATAUAUAUAUAUAUAUAUAUAUAUAUAUAUAUAUAUAUAUAUAUAUAUAUAUAUAUAUIWAWAYAYAYAYAYAYAYAYAYAYAYAYA
+p p p0RDSBp
+p0RESAp
+p0RNpHpxp
+p0RNpHpxp
+p0RNpHpxp
+p0RNpHpxp
+p0RNpHpxp
+p0RNpHpxp
+p0RNpHpxp
+p0RNpHpxp
+p0RNpHpxp
+p0RNpHpxp
+p0RNpHpxp
+p0RNpHpxp
+p0RNp8p
+p0RHRDpHpxp
+p0RHRDpHpxp
+p0RHRDpHpxp
+p0RHRDpHpxp
+p0RHRDpHpxp
+p0RHRDpHpxp
+p0RHRDpHpxp
+p0RHRDpHpxp
+p0RHRDpHpxp
+p0RHRDpHpxp
+p0RHRDpHpxp
+p0RHRDpHpxp
+p0RNpHpxp
+p0RHRDpHpxp
+p pXRDp8p
+p8Q>@_PyBaseObject_Type
+@_PyByteArray_Type
+@_PyBytes_Type
+@_PyCFunction_Type
+@_PyCapsule_Type
+@_PyComplex_Type
+@_PyExc_AssertionError
+@_PyExc_AttributeError
+@_PyExc_BufferError
+@_PyExc_DeprecationWarning
+@_PyExc_Exception
+@_PyExc_ImportError
+@_PyExc_IndexError
+@_PyExc_KeyError
+@_PyExc_NameError
+@_PyExc_NotImplementedError
+@_PyExc_OverflowError
+@_PyExc_RuntimeError
+@_PyExc_StopIteration
+@_PyExc_SystemError
+@_PyExc_TypeError
+@_PyExc_UnboundLocalError
+@_PyExc_ValueError
+@_PyExc_ZeroDivisionError
+@_PyFloat_Type
+@_PyFrame_Type
+@_PyFunction_Type
+@_PyList_Type
+@_PyLong_Type
+@_PyMethod_Type
+@_PyObject_GenericGetAttr
+@_PySlice_Type
+@_PyTuple_Type
+@_PyType_Type
+@_PyUnicode_Type
+@_Py_OptimizeFlag
+@__PyByteArray_empty_string
+@__Py_CheckRecursionLimit
+@__Py_FalseStruct
+@__Py_NoneStruct
+@__Py_TrueStruct
+@___stack_chk_guard
+@dyld_stub_binder
+>@_PyBuffer_Release
+>@_PyBytes_AsStringAndSize
+>@_PyBytes_FromString
+>@_PyBytes_FromStringAndSize
+>@_PyCFunction_NewEx
+>@_PyCapsule_GetName
+>@_PyCapsule_GetPointer
+>@_PyCapsule_IsValid
+>@_PyCapsule_New
+>@_PyCode_New
+>@_PyCode_NewEmpty
+>@_PyComplex_AsCComplex
+>@_PyComplex_FromDoubles
+>@_PyDict_Contains
+>@_PyDict_DelItem
+>@_PyDict_GetItemString
+>@_PyDict_GetItemWithError
+>@_PyDict_New
+>@_PyDict_Next
+>@_PyDict_SetItem
+>@_PyDict_SetItemString
+>@_PyDict_Size
+>@_PyErr_Clear
+>@_PyErr_ExceptionMatches
+>@_PyErr_Fetch
+>@_PyErr_Format
+>@_PyErr_GivenExceptionMatches
+>@_PyErr_NoMemory
+>@_PyErr_NormalizeException
+>@_PyErr_Occurred
+>@_PyErr_PrintEx
+>@_PyErr_Restore
+>@_PyErr_SetNone
+>@_PyErr_SetObject
+>@_PyErr_SetString
+>@_PyErr_WarnEx
+>@_PyErr_WarnFormat
+>@_PyErr_WriteUnraisable
+>@_PyEval_EvalCodeEx
+>@_PyEval_EvalFrameEx
+>@_PyEval_RestoreThread
+>@_PyEval_SaveThread
+>@_PyException_SetTraceback
+>@_PyFloat_AsDouble
+>@_PyFloat_FromDouble
+>@_PyFrame_New
+>@_PyGILState_Ensure
+>@_PyGILState_Release
+>@_PyImport_AddModule
+>@_PyImport_GetModuleDict
+>@_PyImport_ImportModule
+>@_PyImport_ImportModuleLevelObject
+>@_PyInterpreterState_GetID
+>@_PyIter_Next
+>@_PyList_Append
+>@_PyList_AsTuple
+>@_PyList_New
+>@_PyLong_AsLong
+>@_PyLong_AsSsize_t
+>@_PyLong_AsUnsignedLong
+>@_PyLong_FromLong
+>@_PyLong_FromSize_t
+>@_PyLong_FromSsize_t
+>@_PyLong_FromUnsignedLong
+>@_PyMem_Free
+>@_PyMem_Malloc
+>@_PyMem_Realloc
+>@_PyMethod_New
+>@_PyModuleDef_Init
+>@_PyModule_GetDict
+>@_PyModule_GetName
+>@_PyModule_NewObject
+>@_PyNumber_Add
+>@_PyNumber_InPlaceAdd
+>@_PyNumber_InPlaceMultiply
+>@_PyNumber_Index
+>@_PyNumber_Multiply
+>@_PyNumber_Remainder
+>@_PyOS_snprintf
+>@_PyObject_Call
+>@_PyObject_CallFinalizerFromDealloc
+>@_PyObject_ClearWeakRefs
+>@_PyObject_Free
+>@_PyObject_GC_Del
+>@_PyObject_GC_Track
+>@_PyObject_GC_UnTrack
+>@_PyObject_GenericGetAttr
+>@_PyObject_GetAttr
+>@_PyObject_GetAttrString
+>@_PyObject_GetBuffer
+>@_PyObject_GetItem
+>@_PyObject_GetIter
+>@_PyObject_Hash
+>@_PyObject_IsInstance
+>@_PyObject_IsTrue
+>@_PyObject_Malloc
+>@_PyObject_Not
+>@_PyObject_Repr
+>@_PyObject_RichCompare
+>@_PyObject_RichCompareBool
+>@_PyObject_SetAttr
+	>@_PyObject_SetAttrString
+	>@_PyObject_SetItem
+	>@_PyObject_Size
+	>@_PyObject_Str
+	>@_PySequence_Contains
+	>@_PySequence_Tuple
+	>@_PySlice_New
+	>@_PyThreadState_Get
+	>@_PyThread_allocate_lock
+	>@_PyThread_free_lock
+	>@_PyTraceBack_Here
+	>@_PyTraceMalloc_Track
+	>@_PyTraceMalloc_Untrack
+	>@_PyTuple_GetItem
+	>@_PyTuple_GetSlice
+	>@_PyTuple_New
+>@_PyTuple_Pack
+>@_PyType_IsSubtype
+>@_PyType_Modified
+>@_PyType_Ready
+>@_PyUnicode_AsUTF8
+>@_PyUnicode_AsUTF8AndSize
+>@_PyUnicode_Compare
+>@_PyUnicode_Decode
+>@_PyUnicode_DecodeASCII
+>@_PyUnicode_Format
+>@_PyUnicode_FromFormat
+>@_PyUnicode_FromString
+>@_PyUnicode_FromStringAndSize
+>@_PyUnicode_InternFromString
+>@_PyUnicode_Join
+>@_Py_FatalError
+>@_Py_GetVersion
+>@__PyDict_GetItem_KnownHash
+>@__PyDict_NewPresized
+>@__PyList_Extend
+>@__PyObject_GC_New
+>@__PyObject_GenericGetAttrWithDict
+>@__PyObject_GetDictPtr
+>@__PyThreadState_UncheckedGet
+>@__PyType_Lookup
+>@__PyUnicode_Ready
+>@__Py_CheckRecursiveCall
+>@__Py_Dealloc
+>@__Py_HashDouble
+@___stack_chk_fail
+@_bzero
+@_calloc
+@_free
+@_malloc
+@_memcmp
+@_memcpy
+@_memmove
+@_memset
+@_memset_pattern16
+@_realloc
+@_strcmp
+@_strlen
+@_vsnprintf
+calloc
+!malloc
+'realloc
+PyInit_hashtable
+	__pyx_module_is_main_pandas___libs__hashtable
+char_to_string
+traced_
+_PyInit_hashtable
+___pyx_module_is_main_pandas___libs__hashtable
+_char_to_string
+_traced_calloc
+_traced_free
+_traced_malloc
+_traced_realloc
+_PyBaseObject_Type
+_PyBuffer_Release
+_PyByteArray_Type
+_PyBytes_AsStringAndSize
+_PyBytes_FromString
+_PyBytes_FromStringAndSize
+_PyBytes_Type
+_PyCFunction_NewEx
+_PyCFunction_Type
+_PyCapsule_GetName
+_PyCapsule_GetPointer
+_PyCapsule_IsValid
+_PyCapsule_New
+_PyCapsule_Type
+_PyCode_New
+_PyCode_NewEmpty
+_PyComplex_AsCComplex
+_PyComplex_FromDoubles
+_PyComplex_Type
+_PyDict_Contains
+_PyDict_DelItem
+_PyDict_GetItemString
+_PyDict_GetItemWithError
+_PyDict_New
+_PyDict_Next
+_PyDict_SetItem
+_PyDict_SetItemString
+_PyDict_Size
+_PyErr_Clear
+_PyErr_ExceptionMatches
+_PyErr_Fetch
+_PyErr_Format
+_PyErr_GivenExceptionMatches
+_PyErr_NoMemory
+_PyErr_NormalizeException
+_PyErr_Occurred
+_PyErr_PrintEx
+_PyErr_Restore
+_PyErr_SetNone
+_PyErr_SetObject
+_PyErr_SetString
+_PyErr_WarnEx
+_PyErr_WarnFormat
+_PyErr_WriteUnraisable
+_PyEval_EvalCodeEx
+_PyEval_EvalFrameEx
+_PyEval_RestoreThread
+_PyEval_SaveThread
+_PyExc_AssertionError
+_PyExc_AttributeError
+_PyExc_BufferError
+_PyExc_DeprecationWarning
+_PyExc_Exception
+_PyExc_ImportError
+_PyExc_IndexError
+_PyExc_KeyError
+_PyExc_NameError
+_PyExc_NotImplementedError
+_PyExc_OverflowError
+_PyExc_RuntimeError
+_PyExc_StopIteration
+_PyExc_SystemError
+_PyExc_TypeError
+_PyExc_UnboundLocalError
+_PyExc_ValueError
+_PyExc_ZeroDivisionError
+_PyException_SetTraceback
+_PyFloat_AsDouble
+_PyFloat_FromDouble
+_PyFloat_Type
+_PyFrame_New
+_PyFrame_Type
+_PyFunction_Type
+_PyGILState_Ensure
+_PyGILState_Release
+_PyImport_AddModule
+_PyImport_GetModuleDict
+_PyImport_ImportModule
+_PyImport_ImportModuleLevelObject
+_PyInterpreterState_GetID
+_PyIter_Next
+_PyList_Append
+_PyList_AsTuple
+_PyList_New
+_PyList_Type
+_PyLong_AsLong
+_PyLong_AsSsize_t
+_PyLong_AsUnsignedLong
+_PyLong_FromLong
+_PyLong_FromSize_t
+_PyLong_FromSsize_t
+_PyLong_FromUnsignedLong
+_PyLong_Type
+_PyMem_Free
+_PyMem_Malloc
+_PyMem_Realloc
+_PyMethod_New
+_PyMethod_Type
+_PyModuleDef_Init
+_PyModule_GetDict
+_PyModule_GetName
+_PyModule_NewObject
+_PyNumber_Add
+_PyNumber_InPlaceAdd
+_PyNumber_InPlaceMultiply
+_PyNumber_Index
+_PyNumber_Multiply
+_PyNumber_Remainder
+_PyOS_snprintf
+_PyObject_Call
+_PyObject_CallFinalizerFromDealloc
+_PyObject_ClearWeakRefs
+_PyObject_Free
+_PyObject_GC_Del
+_PyObject_GC_Track
+_PyObject_GC_UnTrack
+_PyObject_GenericGetAttr
+_PyObject_GetAttr
+_PyObject_GetAttrString
+_PyObject_GetBuffer
+_PyObject_GetItem
+_PyObject_GetIter
+_PyObject_Hash
+_PyObject_IsInstance
+_PyObject_IsTrue
+_PyObject_Malloc
+_PyObject_Not
+_PyObject_Repr
+_PyObject_RichCompare
+_PyObject_RichCompareBool
+_PyObject_SetAttr
+_PyObject_SetAttrString
+_PyObject_SetItem
+_PyObject_Size
+_PyObject_Str
+_PySequence_Contains
+_PySequence_Tuple
+_PySlice_New
+_PySlice_Type
+_PyThreadState_Get
+_PyThread_allocate_lock
+_PyThread_free_lock
+_PyTraceBack_Here
+_PyTraceMalloc_Track
+_PyTraceMalloc_Untrack
+_PyTuple_GetItem
+_PyTuple_GetSlice
+_PyTuple_New
+_PyTuple_Pack
+_PyTuple_Type
+_PyType_IsSubtype
+_PyType_Modified
+_PyType_Ready
+_PyType_Type
+_PyUnicode_AsUTF8
+_PyUnicode_AsUTF8AndSize
+_PyUnicode_Compare
+_PyUnicode_Decode
+_PyUnicode_DecodeASCII
+_PyUnicode_Format
+_PyUnicode_FromFormat
+_PyUnicode_FromString
+_PyUnicode_FromStringAndSize
+_PyUnicode_InternFromString
+_PyUnicode_Join
+_PyUnicode_Type
+_Py_FatalError
+_Py_GetVersion
+_Py_OptimizeFlag
+__PyByteArray_empty_string
+__PyDict_GetItem_KnownHash
+__PyDict_NewPresized
+__PyList_Extend
+__PyObject_GC_New
+__PyObject_GenericGetAttrWithDict
+__PyObject_GetDictPtr
+__PyThreadState_UncheckedGet
+__PyType_Lookup
+__PyUnicode_Ready
+__Py_CheckRecursionLimit
+__Py_CheckRecursiveCall
+__Py_Dealloc
+__Py_FalseStruct
+__Py_HashDouble
+__Py_NoneStruct
+__Py_TrueStruct
+___stack_chk_fail
+___stack_chk_guard
+_bzero
+_calloc
+_malloc
+_memcmp
+_memcpy
+_memmove
+_memset
+_memset_pattern16
+_realloc
+_strcmp
+_strlen
+_vsnprintf
+dyld_stub_binder
+___pyx_pymod_create
+___pyx_pymod_exec_hashtable
+___Pyx_InitCachedBuiltins
+___Pyx_InitCachedConstants
+___Pyx_modinit_type_init_code
+___Pyx_modinit_type_import_code
+___Pyx_modinit_variable_import_code
+___Pyx_modinit_function_import_code
+___Pyx_Import
+___pyx_f_5numpy_import_array
+___pyx_FusedFunction_New
+___Pyx_CyFunction_InitDefaults
+___pyx_pf_6pandas_5_libs_9hashtable_158__defaults__
+___pyx_pf_6pandas_5_libs_9hashtable_160__defaults__
+___pyx_pf_6pandas_5_libs_9hashtable_162__defaults__
+___pyx_pf_6pandas_5_libs_9hashtable_164__defaults__
+___pyx_pf_6pandas_5_libs_9hashtable_166__defaults__
+___pyx_pf_6pandas_5_libs_9hashtable_168__defaults__
+___pyx_pf_6pandas_5_libs_9hashtable_170__defaults__
+___pyx_pf_6pandas_5_libs_9hashtable_172__defaults__
+___pyx_pf_6pandas_5_libs_9hashtable_174__defaults__
+___pyx_pf_6pandas_5_libs_9hashtable_176__defaults__
+___pyx_pf_6pandas_5_libs_9hashtable_178__defaults__
+___pyx_pf_6pandas_5_libs_9hashtable_180__defaults__
+___pyx_pf_6pandas_5_libs_9hashtable_182__defaults__
+___Pyx_GetBuiltinName
+___Pyx__GetModuleGlobalName
+___Pyx_PyObject_CallOneArg
+___Pyx_Raise
+___pyx_array_getbuffer
+___Pyx_PyObject_Call
+___pyx_memoryview_getbuffer
+___Pyx_XDEC_MEMVIEW
+___Pyx_AddTraceback
+___Pyx_FetchCommonType
+___Pyx_CyFunction_dealloc
+___Pyx_CyFunction_repr
+___Pyx_CyFunction_CallAsMethod
+___Pyx_CyFunction_traverse
+___Pyx_CyFunction_clear
+___Pyx_CyFunction_descr_get
+___Pyx_CyFunction_CallMethod
+___Pyx_CyFunction_reduce
+___Pyx_CyFunction_get_doc
+___Pyx_CyFunction_set_doc
+___Pyx_CyFunction_get_name
+___Pyx_CyFunction_set_name
+___Pyx_CyFunction_get_qualname
+___Pyx_CyFunction_set_qualname
+___Pyx_CyFunction_get_self
+___Pyx_CyFunction_get_dict
+___Pyx_CyFunction_set_dict
+___Pyx_CyFunction_get_globals
+___Pyx_CyFunction_get_closure
+___Pyx_CyFunction_get_code
+___Pyx_CyFunction_get_defaults
+___Pyx_CyFunction_set_defaults
+___Pyx_CyFunction_get_kwdefaults
+___Pyx_CyFunction_set_kwdefaults
+___Pyx_CyFunction_get_annotations
+___Pyx_CyFunction_set_annotations
+___Pyx_CyFunction_init_defaults
+___pyx_FusedFunction_dealloc
+___pyx_FusedFunction_call
+___pyx_FusedFunction_traverse
+___pyx_FusedFunction_clear
+___pyx_FusedFunction_descr_get
+___pyx_FusedFunction_getitem
+___Pyx_setup_reduce
+___pyx_f_6pandas_5_libs_9hashtable_15UInt64HashTable_get_item
+___pyx_f_6pandas_5_libs_9hashtable_15UInt64HashTable_set_item
+___Pyx_SetVtable
+___pyx_f_6pandas_5_libs_9hashtable_14Int64HashTable_get_item
+___pyx_f_6pandas_5_libs_9hashtable_14Int64HashTable_set_item
+___pyx_f_6pandas_5_libs_9hashtable_15UInt32HashTable_get_item
+___pyx_f_6pandas_5_libs_9hashtable_15UInt32HashTable_set_item
+___pyx_f_6pandas_5_libs_9hashtable_14Int32HashTable_get_item
+___pyx_f_6pandas_5_libs_9hashtable_14Int32HashTable_set_item
+___pyx_f_6pandas_5_libs_9hashtable_15UInt16HashTable_get_item
+___pyx_f_6pandas_5_libs_9hashtable_15UInt16HashTable_set_item
+___pyx_f_6pandas_5_libs_9hashtable_14Int16HashTable_get_item
+___pyx_f_6pandas_5_libs_9hashtable_14Int16HashTable_set_item
+___pyx_f_6pandas_5_libs_9hashtable_14UInt8HashTable_get_item
+___pyx_f_6pandas_5_libs_9hashtable_14UInt8HashTable_set_item
+___pyx_f_6pandas_5_libs_9hashtable_13Int8HashTable_get_item
+___pyx_f_6pandas_5_libs_9hashtable_13Int8HashTable_set_item
+___pyx_f_6pandas_5_libs_9hashtable_16Float64HashTable_get_item
+___pyx_f_6pandas_5_libs_9hashtable_16Float64HashTable_set_item
+___pyx_f_6pandas_5_libs_9hashtable_16Float32HashTable_get_item
+___pyx_f_6pandas_5_libs_9hashtable_16Float32HashTable_set_item
+___pyx_f_6pandas_5_libs_9hashtable_18Complex64HashTable_get_item
+___pyx_f_6pandas_5_libs_9hashtable_18Complex64HashTable_set_item
+___pyx_f_6pandas_5_libs_9hashtable_19Complex128HashTable_get_item
+___pyx_f_6pandas_5_libs_9hashtable_19Complex128HashTable_set_item
+___pyx_f_6pandas_5_libs_9hashtable_17PyObjectHashTable_get_item
+___pyx_f_6pandas_5_libs_9hashtable_17PyObjectHashTable_set_item
+___pyx_f_6pandas_5_libs_9hashtable_15StringHashTable_get_item
+___pyx_f_6pandas_5_libs_9hashtable_15StringHashTable_set_item
+___pyx_f_6pandas_5_libs_9hashtable_11Int64Vector_resize
+___pyx_f_6pandas_5_libs_9hashtable_11Int64Vector_to_array
+___pyx_f_6pandas_5_libs_9hashtable_11Int64Vector_append
+___pyx_f_6pandas_5_libs_9hashtable_11Int64Vector_extend
+___pyx_f_6pandas_5_libs_9hashtable_16Complex128Vector_resize
+___pyx_f_6pandas_5_libs_9hashtable_16Complex128Vector_to_array
+___pyx_f_6pandas_5_libs_9hashtable_16Complex128Vector_append
+___pyx_f_6pandas_5_libs_9hashtable_16Complex128Vector_extend
+___pyx_f_6pandas_5_libs_9hashtable_15Complex64Vector_resize
+___pyx_f_6pandas_5_libs_9hashtable_15Complex64Vector_to_array
+___pyx_f_6pandas_5_libs_9hashtable_15Complex64Vector_append
+___pyx_f_6pandas_5_libs_9hashtable_15Complex64Vector_extend
+___pyx_f_6pandas_5_libs_9hashtable_13Float64Vector_resize
+___pyx_f_6pandas_5_libs_9hashtable_13Float64Vector_to_array
+___pyx_f_6pandas_5_libs_9hashtable_13Float64Vector_append
+___pyx_f_6pandas_5_libs_9hashtable_13Float64Vector_extend
+___pyx_f_6pandas_5_libs_9hashtable_12UInt64Vector_resize
+___pyx_f_6pandas_5_libs_9hashtable_12UInt64Vector_to_array
+___pyx_f_6pandas_5_libs_9hashtable_12UInt64Vector_append
+___pyx_f_6pandas_5_libs_9hashtable_12UInt64Vector_extend
+___pyx_f_6pandas_5_libs_9hashtable_13Float32Vector_resize
+___pyx_f_6pandas_5_libs_9hashtable_13Float32Vector_to_array
+___pyx_f_6pandas_5_libs_9hashtable_13Float32Vector_append
+___pyx_f_6pandas_5_libs_9hashtable_13Float32Vector_extend
+___pyx_f_6pandas_5_libs_9hashtable_12UInt32Vector_resize
+___pyx_f_6pandas_5_libs_9hashtable_12UInt32Vector_to_array
+___pyx_f_6pandas_5_libs_9hashtable_12UInt32Vector_append
+___pyx_f_6pandas_5_libs_9hashtable_12UInt32Vector_extend
+___pyx_f_6pandas_5_libs_9hashtable_11Int32Vector_resize
+___pyx_f_6pandas_5_libs_9hashtable_11Int32Vector_to_array
+___pyx_f_6pandas_5_libs_9hashtable_11Int32Vector_append
+___pyx_f_6pandas_5_libs_9hashtable_11Int32Vector_extend
+___pyx_f_6pandas_5_libs_9hashtable_12UInt16Vector_resize
+___pyx_f_6pandas_5_libs_9hashtable_12UInt16Vector_to_array
+___pyx_f_6pandas_5_libs_9hashtable_12UInt16Vector_append
+___pyx_f_6pandas_5_libs_9hashtable_12UInt16Vector_extend
+___pyx_f_6pandas_5_libs_9hashtable_11Int16Vector_resize
+___pyx_f_6pandas_5_libs_9hashtable_11Int16Vector_to_array
+___pyx_f_6pandas_5_libs_9hashtable_11Int16Vector_append
+___pyx_f_6pandas_5_libs_9hashtable_11Int16Vector_extend
+___pyx_f_6pandas_5_libs_9hashtable_11UInt8Vector_resize
+___pyx_f_6pandas_5_libs_9hashtable_11UInt8Vector_to_array
+___pyx_f_6pandas_5_libs_9hashtable_11UInt8Vector_append
+___pyx_f_6pandas_5_libs_9hashtable_11UInt8Vector_extend
+___pyx_f_6pandas_5_libs_9hashtable_10Int8Vector_resize
+___pyx_f_6pandas_5_libs_9hashtable_10Int8Vector_to_array
+___pyx_f_6pandas_5_libs_9hashtable_10Int8Vector_append
+___pyx_f_6pandas_5_libs_9hashtable_10Int8Vector_extend
+___pyx_f_6pandas_5_libs_9hashtable_12StringVector_resize
+___pyx_f_6pandas_5_libs_9hashtable_12StringVector_to_array
+___pyx_f_6pandas_5_libs_9hashtable_12StringVector_append
+___pyx_f_6pandas_5_libs_9hashtable_12StringVector_extend
+___pyx_f_6pandas_5_libs_9hashtable_12ObjectVector_append
+___pyx_f_6pandas_5_libs_9hashtable_12ObjectVector_to_array
+___pyx_f_6pandas_5_libs_9hashtable_12ObjectVector_extend
+___pyx_array_get_memview
+___pyx_memoryview_get_item_pointer
+___pyx_memoryview_is_slice
+___pyx_memoryview_setitem_slice_assignment
+___pyx_memoryview_setitem_slice_assign_scalar
+___pyx_memoryview_setitem_indexed
+___pyx_memoryview_convert_item_to_object
+___pyx_memoryview_assign_item_from_object
+___pyx_memoryviewslice_convert_item_to_object
+___pyx_memoryviewslice_assign_item_from_object
+___pyx_tp_dealloc_6pandas_5_libs_9hashtable_HashTable
+___pyx_tp_new_6pandas_5_libs_9hashtable_HashTable
+___pyx_pw_6pandas_5_libs_9hashtable_9HashTable_1__reduce_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_9HashTable_3__setstate_cython__
+___Pyx_GetAttr3Default
+___Pyx_PyErr_ExceptionMatchesInState
+___Pyx_ErrRestoreInState
+___Pyx_PyErr_ExceptionMatchesTuple
+___Pyx_PyErr_GivenExceptionMatches
+___Pyx_inner_PyErr_GivenExceptionMatches2
+___Pyx_PyErr_GivenExceptionMatchesTuple
+___pyx_f_6pandas_5_libs_9hashtable___pyx_unpickle_HashTable__set_state
+___Pyx_PyObject_Call2Args
+___Pyx_GetItemInt_Generic
+___Pyx_PyFunction_FastCallDict
+___Pyx_PyCFunction_FastCall
+___Pyx_PyObject_GetAttrStr_ClearAttributeError
+___Pyx_object_dict_version_matches
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt64HashTable_13get_item
+___Pyx_get_object_dict_version
+___Pyx_PyInt_As_npy_uint64
+___Pyx_PyNumber_IntOrLong
+___Pyx_PyNumber_IntOrLongWrongResultType
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt64HashTable_15set_item
+_kh_put_uint64
+___Pyx_ParseOptionalKeywords
+___Pyx_PyIndex_AsSsize_t
+_kh_resize_uint64
+___pyx_tp_dealloc_6pandas_5_libs_9hashtable_UInt64HashTable
+___pyx_tp_new_6pandas_5_libs_9hashtable_UInt64HashTable
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt64HashTable_3__len__
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt64HashTable_7__contains__
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt64HashTable_9sizeof
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt64HashTable_11get_state
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt64HashTable_17map_locations
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt64HashTable_19lookup
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt64HashTable_21_unique
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt64HashTable_23unique
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt64HashTable_25factorize
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt64HashTable_27get_labels
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt64HashTable_29__reduce_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt64HashTable_31__setstate_cython__
+___Pyx_ValidateAndInit_memviewslice
+___pyx_typeinfo_cmp
+___pyx_memoryview_new
+___Pyx_BufFmt_CheckString
+___Pyx_init_memviewslice
+___Pyx_BufFmt_RaiseExpected
+___Pyx_BufFmt_ProcessTypeChunk
+___Pyx_BufFmt_DescribeTypeChar
+___pyx_memoryview_fromslice
+___pyx_memview_get_nn___pyx_t_5numpy_intp_t
+___pyx_memview_set_nn___pyx_t_5numpy_intp_t
+___Pyx_TypeTest
+___pyx_fatalerror
+___Pyx_PyInt_As_Py_intptr_t
+___Pyx__ArgTypeTest
+___Pyx_PyObject_CallNoArg
+___Pyx_RaiseUnboundMemoryviewSliceNogil
+___Pyx_PyObject_CallMethO
+___pyx_memview_get_nn___pyx_t_5numpy_uint64_t__const__
+___Pyx_IternextUnpackEndCheck
+___Pyx_IterFinish
+___Pyx_PyInt_As_npy_int64
+___pyx_pw_6pandas_5_libs_9hashtable_14Int64HashTable_13get_item
+___pyx_pw_6pandas_5_libs_9hashtable_14Int64HashTable_15set_item
+_kh_put_int64
+_kh_resize_int64
+___pyx_tp_dealloc_6pandas_5_libs_9hashtable_Int64HashTable
+___pyx_tp_new_6pandas_5_libs_9hashtable_Int64HashTable
+___pyx_pw_6pandas_5_libs_9hashtable_14Int64HashTable_3__len__
+___pyx_pw_6pandas_5_libs_9hashtable_14Int64HashTable_7__contains__
+___pyx_pw_6pandas_5_libs_9hashtable_14Int64HashTable_9sizeof
+___pyx_pw_6pandas_5_libs_9hashtable_14Int64HashTable_11get_state
+___pyx_pw_6pandas_5_libs_9hashtable_14Int64HashTable_17map_keys_to_values
+___pyx_pw_6pandas_5_libs_9hashtable_14Int64HashTable_19map_locations
+___pyx_pw_6pandas_5_libs_9hashtable_14Int64HashTable_21lookup
+___pyx_pw_6pandas_5_libs_9hashtable_14Int64HashTable_23_unique
+___pyx_pw_6pandas_5_libs_9hashtable_14Int64HashTable_25unique
+___pyx_pw_6pandas_5_libs_9hashtable_14Int64HashTable_27factorize
+___pyx_pw_6pandas_5_libs_9hashtable_14Int64HashTable_29get_labels
+___pyx_pw_6pandas_5_libs_9hashtable_14Int64HashTable_31get_labels_groupby
+___pyx_pw_6pandas_5_libs_9hashtable_14Int64HashTable_33__reduce_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_14Int64HashTable_35__setstate_cython__
+___pyx_memview_get_nn___pyx_t_5numpy_int64_t__const__
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt32HashTable_13get_item
+___Pyx_PyInt_As_npy_uint32
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt32HashTable_15set_item
+_kh_resize_uint32
+___pyx_tp_dealloc_6pandas_5_libs_9hashtable_UInt32HashTable
+___pyx_tp_new_6pandas_5_libs_9hashtable_UInt32HashTable
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt32HashTable_3__len__
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt32HashTable_7__contains__
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt32HashTable_9sizeof
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt32HashTable_11get_state
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt32HashTable_17map_locations
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt32HashTable_19lookup
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt32HashTable_21_unique
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt32HashTable_23unique
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt32HashTable_25factorize
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt32HashTable_27get_labels
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt32HashTable_29__reduce_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt32HashTable_31__setstate_cython__
+___pyx_memview_get_nn___pyx_t_5numpy_uint32_t__const__
+___pyx_pw_6pandas_5_libs_9hashtable_14Int32HashTable_13get_item
+___Pyx_PyInt_As_npy_int32
+___pyx_pw_6pandas_5_libs_9hashtable_14Int32HashTable_15set_item
+_kh_resize_int32
+___pyx_tp_dealloc_6pandas_5_libs_9hashtable_Int32HashTable
+___pyx_tp_new_6pandas_5_libs_9hashtable_Int32HashTable
+___pyx_pw_6pandas_5_libs_9hashtable_14Int32HashTable_3__len__
+___pyx_pw_6pandas_5_libs_9hashtable_14Int32HashTable_7__contains__
+___pyx_pw_6pandas_5_libs_9hashtable_14Int32HashTable_9sizeof
+___pyx_pw_6pandas_5_libs_9hashtable_14Int32HashTable_11get_state
+___pyx_pw_6pandas_5_libs_9hashtable_14Int32HashTable_17map_locations
+___pyx_pw_6pandas_5_libs_9hashtable_14Int32HashTable_19lookup
+___pyx_pw_6pandas_5_libs_9hashtable_14Int32HashTable_21_unique
+___pyx_pw_6pandas_5_libs_9hashtable_14Int32HashTable_23unique
+___pyx_pw_6pandas_5_libs_9hashtable_14Int32HashTable_25factorize
+___pyx_pw_6pandas_5_libs_9hashtable_14Int32HashTable_27get_labels
+___pyx_pw_6pandas_5_libs_9hashtable_14Int32HashTable_29__reduce_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_14Int32HashTable_31__setstate_cython__
+___pyx_memview_get_nn___pyx_t_5numpy_int32_t__const__
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt16HashTable_13get_item
+___Pyx_PyInt_As_npy_uint16
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt16HashTable_15set_item
+_kh_resize_uint16
+___pyx_tp_dealloc_6pandas_5_libs_9hashtable_UInt16HashTable
+___pyx_tp_new_6pandas_5_libs_9hashtable_UInt16HashTable
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt16HashTable_3__len__
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt16HashTable_7__contains__
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt16HashTable_9sizeof
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt16HashTable_11get_state
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt16HashTable_17map_locations
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt16HashTable_19lookup
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt16HashTable_21_unique
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt16HashTable_23unique
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt16HashTable_25factorize
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt16HashTable_27get_labels
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt16HashTable_29__reduce_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt16HashTable_31__setstate_cython__
+___pyx_memview_get_nn___pyx_t_5numpy_uint16_t__const__
+___pyx_pw_6pandas_5_libs_9hashtable_14Int16HashTable_13get_item
+___Pyx_PyInt_As_npy_int16
+___pyx_pw_6pandas_5_libs_9hashtable_14Int16HashTable_15set_item
+_kh_resize_int16
+___pyx_tp_dealloc_6pandas_5_libs_9hashtable_Int16HashTable
+___pyx_tp_new_6pandas_5_libs_9hashtable_Int16HashTable
+___pyx_pw_6pandas_5_libs_9hashtable_14Int16HashTable_3__len__
+___pyx_pw_6pandas_5_libs_9hashtable_14Int16HashTable_7__contains__
+___pyx_pw_6pandas_5_libs_9hashtable_14Int16HashTable_9sizeof
+___pyx_pw_6pandas_5_libs_9hashtable_14Int16HashTable_11get_state
+___pyx_pw_6pandas_5_libs_9hashtable_14Int16HashTable_17map_locations
+___pyx_pw_6pandas_5_libs_9hashtable_14Int16HashTable_19lookup
+___pyx_pw_6pandas_5_libs_9hashtable_14Int16HashTable_21_unique
+___pyx_pw_6pandas_5_libs_9hashtable_14Int16HashTable_23unique
+___pyx_pw_6pandas_5_libs_9hashtable_14Int16HashTable_25factorize
+___pyx_pw_6pandas_5_libs_9hashtable_14Int16HashTable_27get_labels
+___pyx_pw_6pandas_5_libs_9hashtable_14Int16HashTable_29__reduce_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_14Int16HashTable_31__setstate_cython__
+___pyx_memview_get_nn___pyx_t_5numpy_int16_t__const__
+___pyx_pw_6pandas_5_libs_9hashtable_14UInt8HashTable_13get_item
+___Pyx_PyInt_As_npy_uint8
+___pyx_pw_6pandas_5_libs_9hashtable_14UInt8HashTable_15set_item
+_kh_put_uint8
+_kh_resize_uint8
+___pyx_tp_dealloc_6pandas_5_libs_9hashtable_UInt8HashTable
+___pyx_tp_new_6pandas_5_libs_9hashtable_UInt8HashTable
+___pyx_pw_6pandas_5_libs_9hashtable_14UInt8HashTable_3__len__
+___pyx_pw_6pandas_5_libs_9hashtable_14UInt8HashTable_7__contains__
+___pyx_pw_6pandas_5_libs_9hashtable_14UInt8HashTable_9sizeof
+___pyx_pw_6pandas_5_libs_9hashtable_14UInt8HashTable_11get_state
+___pyx_pw_6pandas_5_libs_9hashtable_14UInt8HashTable_17map_locations
+___pyx_pw_6pandas_5_libs_9hashtable_14UInt8HashTable_19lookup
+___pyx_pw_6pandas_5_libs_9hashtable_14UInt8HashTable_21_unique
+___pyx_pw_6pandas_5_libs_9hashtable_14UInt8HashTable_23unique
+___pyx_pw_6pandas_5_libs_9hashtable_14UInt8HashTable_25factorize
+___pyx_pw_6pandas_5_libs_9hashtable_14UInt8HashTable_27get_labels
+___pyx_pw_6pandas_5_libs_9hashtable_14UInt8HashTable_29__reduce_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_14UInt8HashTable_31__setstate_cython__
+___pyx_memview_get_nn___pyx_t_5numpy_uint8_t__const__
+___pyx_pw_6pandas_5_libs_9hashtable_13Int8HashTable_13get_item
+___Pyx_PyInt_As_npy_int8
+___pyx_pw_6pandas_5_libs_9hashtable_13Int8HashTable_15set_item
+_kh_put_int8
+_kh_resize_int8
+___pyx_tp_dealloc_6pandas_5_libs_9hashtable_Int8HashTable
+___pyx_tp_new_6pandas_5_libs_9hashtable_Int8HashTable
+___pyx_pw_6pandas_5_libs_9hashtable_13Int8HashTable_3__len__
+___pyx_pw_6pandas_5_libs_9hashtable_13Int8HashTable_7__contains__
+___pyx_pw_6pandas_5_libs_9hashtable_13Int8HashTable_9sizeof
+___pyx_pw_6pandas_5_libs_9hashtable_13Int8HashTable_11get_state
+___pyx_pw_6pandas_5_libs_9hashtable_13Int8HashTable_17map_locations
+___pyx_pw_6pandas_5_libs_9hashtable_13Int8HashTable_19lookup
+___pyx_pw_6pandas_5_libs_9hashtable_13Int8HashTable_21_unique
+___pyx_pw_6pandas_5_libs_9hashtable_13Int8HashTable_23unique
+___pyx_pw_6pandas_5_libs_9hashtable_13Int8HashTable_25factorize
+___pyx_pw_6pandas_5_libs_9hashtable_13Int8HashTable_27get_labels
+___pyx_pw_6pandas_5_libs_9hashtable_13Int8HashTable_29__reduce_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_13Int8HashTable_31__setstate_cython__
+___pyx_memview_get_nn___pyx_t_5numpy_int8_t__const__
+___pyx_pw_6pandas_5_libs_9hashtable_16Float64HashTable_13get_item
+___pyx_pw_6pandas_5_libs_9hashtable_16Float64HashTable_15set_item
+_kh_put_float64
+_kh_resize_float64
+___pyx_tp_dealloc_6pandas_5_libs_9hashtable_Float64HashTable
+___pyx_tp_new_6pandas_5_libs_9hashtable_Float64HashTable
+___pyx_pw_6pandas_5_libs_9hashtable_16Float64HashTable_3__len__
+___pyx_pw_6pandas_5_libs_9hashtable_16Float64HashTable_7__contains__
+___pyx_pw_6pandas_5_libs_9hashtable_16Float64HashTable_9sizeof
+___pyx_pw_6pandas_5_libs_9hashtable_16Float64HashTable_11get_state
+___pyx_pw_6pandas_5_libs_9hashtable_16Float64HashTable_17map_locations
+___pyx_pw_6pandas_5_libs_9hashtable_16Float64HashTable_19lookup
+___pyx_pw_6pandas_5_libs_9hashtable_16Float64HashTable_21_unique
+___pyx_pw_6pandas_5_libs_9hashtable_16Float64HashTable_23unique
+___pyx_pw_6pandas_5_libs_9hashtable_16Float64HashTable_25factorize
+___pyx_pw_6pandas_5_libs_9hashtable_16Float64HashTable_27get_labels
+___pyx_pw_6pandas_5_libs_9hashtable_16Float64HashTable_29__reduce_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_16Float64HashTable_31__setstate_cython__
+___pyx_memview_get_nn___pyx_t_5numpy_float64_t__const__
+___pyx_pw_6pandas_5_libs_9hashtable_16Float32HashTable_13get_item
+___pyx_pw_6pandas_5_libs_9hashtable_16Float32HashTable_15set_item
+_kh_put_float32
+_kh_resize_float32
+___pyx_tp_dealloc_6pandas_5_libs_9hashtable_Float32HashTable
+___pyx_tp_new_6pandas_5_libs_9hashtable_Float32HashTable
+___pyx_pw_6pandas_5_libs_9hashtable_16Float32HashTable_3__len__
+___pyx_pw_6pandas_5_libs_9hashtable_16Float32HashTable_7__contains__
+___pyx_pw_6pandas_5_libs_9hashtable_16Float32HashTable_9sizeof
+___pyx_pw_6pandas_5_libs_9hashtable_16Float32HashTable_11get_state
+___pyx_pw_6pandas_5_libs_9hashtable_16Float32HashTable_17map_locations
+___pyx_pw_6pandas_5_libs_9hashtable_16Float32HashTable_19lookup
+___pyx_pw_6pandas_5_libs_9hashtable_16Float32HashTable_21_unique
+___pyx_pw_6pandas_5_libs_9hashtable_16Float32HashTable_23unique
+___pyx_pw_6pandas_5_libs_9hashtable_16Float32HashTable_25factorize
+___pyx_pw_6pandas_5_libs_9hashtable_16Float32HashTable_27get_labels
+___pyx_pw_6pandas_5_libs_9hashtable_16Float32HashTable_29__reduce_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_16Float32HashTable_31__setstate_cython__
+___pyx_memview_get_nn___pyx_t_5numpy_float32_t__const__
+___pyx_pw_6pandas_5_libs_9hashtable_18Complex64HashTable_13get_item
+_kh_get_complex64
+___pyx_pw_6pandas_5_libs_9hashtable_18Complex64HashTable_15set_item
+_kh_put_complex64
+_kh_resize_complex64
+___pyx_tp_dealloc_6pandas_5_libs_9hashtable_Complex64HashTable
+___pyx_tp_new_6pandas_5_libs_9hashtable_Complex64HashTable
+___pyx_pw_6pandas_5_libs_9hashtable_18Complex64HashTable_3__len__
+___pyx_pw_6pandas_5_libs_9hashtable_18Complex64HashTable_7__contains__
+___pyx_pw_6pandas_5_libs_9hashtable_18Complex64HashTable_9sizeof
+___pyx_pw_6pandas_5_libs_9hashtable_18Complex64HashTable_11get_state
+___pyx_pw_6pandas_5_libs_9hashtable_18Complex64HashTable_17map_locations
+___pyx_pw_6pandas_5_libs_9hashtable_18Complex64HashTable_19lookup
+___pyx_pw_6pandas_5_libs_9hashtable_18Complex64HashTable_21_unique
+___pyx_pw_6pandas_5_libs_9hashtable_18Complex64HashTable_23unique
+___pyx_pw_6pandas_5_libs_9hashtable_18Complex64HashTable_25factorize
+___pyx_pw_6pandas_5_libs_9hashtable_18Complex64HashTable_27get_labels
+___pyx_pw_6pandas_5_libs_9hashtable_18Complex64HashTable_29__reduce_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_18Complex64HashTable_31__setstate_cython__
+___pyx_memview_get___pyx_t_float_complex__const__
+___pyx_pw_6pandas_5_libs_9hashtable_19Complex128HashTable_13get_item
+_kh_get_complex128
+___pyx_pw_6pandas_5_libs_9hashtable_19Complex128HashTable_15set_item
+_kh_put_complex128
+_kh_resize_complex128
+___pyx_tp_dealloc_6pandas_5_libs_9hashtable_Complex128HashTable
+___pyx_tp_new_6pandas_5_libs_9hashtable_Complex128HashTable
+___pyx_pw_6pandas_5_libs_9hashtable_19Complex128HashTable_3__len__
+___pyx_pw_6pandas_5_libs_9hashtable_19Complex128HashTable_7__contains__
+___pyx_pw_6pandas_5_libs_9hashtable_19Complex128HashTable_9sizeof
+___pyx_pw_6pandas_5_libs_9hashtable_19Complex128HashTable_11get_state
+___pyx_pw_6pandas_5_libs_9hashtable_19Complex128HashTable_17map_locations
+___pyx_pw_6pandas_5_libs_9hashtable_19Complex128HashTable_19lookup
+___pyx_pw_6pandas_5_libs_9hashtable_19Complex128HashTable_21_unique
+___pyx_pw_6pandas_5_libs_9hashtable_19Complex128HashTable_23unique
+___pyx_pw_6pandas_5_libs_9hashtable_19Complex128HashTable_25factorize
+___pyx_pw_6pandas_5_libs_9hashtable_19Complex128HashTable_27get_labels
+___pyx_pw_6pandas_5_libs_9hashtable_19Complex128HashTable_29__reduce_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_19Complex128HashTable_31__setstate_cython__
+___pyx_memview_get___pyx_t_double_complex__const__
+___pyx_pw_6pandas_5_libs_9hashtable_17PyObjectHashTable_13get_item
+_kh_python_hash_func
+_pyobject_cmp
+___pyx_pw_6pandas_5_libs_9hashtable_17PyObjectHashTable_15set_item
+_kh_put_pymap
+_kh_resize_pymap
+___pyx_tp_dealloc_6pandas_5_libs_9hashtable_PyObjectHashTable
+___pyx_pw_6pandas_5_libs_9hashtable_17PyObjectHashTable_1__init__
+___pyx_tp_new_6pandas_5_libs_9hashtable_PyObjectHashTable
+___pyx_pw_6pandas_5_libs_9hashtable_17PyObjectHashTable_5__len__
+___pyx_pw_6pandas_5_libs_9hashtable_17PyObjectHashTable_7__contains__
+___pyx_pw_6pandas_5_libs_9hashtable_17PyObjectHashTable_9sizeof
+___pyx_pw_6pandas_5_libs_9hashtable_17PyObjectHashTable_11get_state
+___pyx_pw_6pandas_5_libs_9hashtable_17PyObjectHashTable_17map_locations
+___pyx_pw_6pandas_5_libs_9hashtable_17PyObjectHashTable_19lookup
+___pyx_pw_6pandas_5_libs_9hashtable_17PyObjectHashTable_21_unique
+___pyx_pw_6pandas_5_libs_9hashtable_17PyObjectHashTable_23unique
+___pyx_pw_6pandas_5_libs_9hashtable_17PyObjectHashTable_25factorize
+___pyx_pw_6pandas_5_libs_9hashtable_17PyObjectHashTable_27get_labels
+___pyx_pw_6pandas_5_libs_9hashtable_17PyObjectHashTable_29__reduce_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_17PyObjectHashTable_31__setstate_cython__
+___Pyx__GetBufferAndValidate
+___pyx_pw_6pandas_5_libs_9hashtable_15StringHashTable_9get_item
+___pyx_f_6pandas_5_libs_6tslibs_4util_get_c_string
+___pyx_pw_6pandas_5_libs_9hashtable_15StringHashTable_11set_item
+_kh_put_str
+_kh_resize_str
+___pyx_tp_dealloc_6pandas_5_libs_9hashtable_StringHashTable
+___pyx_pw_6pandas_5_libs_9hashtable_15StringHashTable_1__init__
+___pyx_tp_new_6pandas_5_libs_9hashtable_StringHashTable
+___pyx_pw_6pandas_5_libs_9hashtable_15StringHashTable_5sizeof
+___pyx_pw_6pandas_5_libs_9hashtable_15StringHashTable_7get_state
+___pyx_pw_6pandas_5_libs_9hashtable_15StringHashTable_13get_indexer
+___pyx_pw_6pandas_5_libs_9hashtable_15StringHashTable_15lookup
+___pyx_pw_6pandas_5_libs_9hashtable_15StringHashTable_17map_locations
+___pyx_pw_6pandas_5_libs_9hashtable_15StringHashTable_19_unique
+___pyx_pw_6pandas_5_libs_9hashtable_15StringHashTable_21unique
+___pyx_pw_6pandas_5_libs_9hashtable_15StringHashTable_23factorize
+___pyx_pw_6pandas_5_libs_9hashtable_15StringHashTable_25get_labels
+___pyx_pw_6pandas_5_libs_9hashtable_15StringHashTable_27__reduce_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_15StringHashTable_29__setstate_cython__
+___Pyx__GetException
+___Pyx__ExceptionReset
+___pyx_tp_dealloc_6pandas_5_libs_9hashtable_Vector
+___pyx_tp_new_6pandas_5_libs_9hashtable_Vector
+___pyx_pw_6pandas_5_libs_9hashtable_6Vector_3__reduce_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_6Vector_5__setstate_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_11Int64Vector_7to_array
+___Pyx_WriteUnraisable
+___pyx_tp_dealloc_6pandas_5_libs_9hashtable_Int64Vector
+___pyx_tp_traverse_6pandas_5_libs_9hashtable_Int64Vector
+___pyx_tp_clear_6pandas_5_libs_9hashtable_Int64Vector
+___pyx_tp_new_6pandas_5_libs_9hashtable_Int64Vector
+___pyx_pw_6pandas_5_libs_9hashtable_11Int64Vector_5__len__
+___Pyx_call_next_tp_traverse
+___Pyx_call_next_tp_clear
+___pyx_pw_6pandas_5_libs_9hashtable_11Int64Vector_9__reduce_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_11Int64Vector_11__setstate_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_16Complex128Vector_7to_array
+___pyx_tp_dealloc_6pandas_5_libs_9hashtable_Complex128Vector
+___pyx_tp_traverse_6pandas_5_libs_9hashtable_Complex128Vector
+___pyx_tp_clear_6pandas_5_libs_9hashtable_Complex128Vector
+___pyx_tp_new_6pandas_5_libs_9hashtable_Complex128Vector
+___pyx_pw_6pandas_5_libs_9hashtable_16Complex128Vector_5__len__
+___pyx_pw_6pandas_5_libs_9hashtable_16Complex128Vector_9__reduce_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_16Complex128Vector_11__setstate_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_15Complex64Vector_7to_array
+___pyx_tp_dealloc_6pandas_5_libs_9hashtable_Complex64Vector
+___pyx_tp_traverse_6pandas_5_libs_9hashtable_Complex64Vector
+___pyx_tp_clear_6pandas_5_libs_9hashtable_Complex64Vector
+___pyx_tp_new_6pandas_5_libs_9hashtable_Complex64Vector
+___pyx_pw_6pandas_5_libs_9hashtable_15Complex64Vector_5__len__
+___pyx_pw_6pandas_5_libs_9hashtable_15Complex64Vector_9__reduce_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_15Complex64Vector_11__setstate_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_13Float64Vector_7to_array
+___pyx_tp_dealloc_6pandas_5_libs_9hashtable_Float64Vector
+___pyx_tp_traverse_6pandas_5_libs_9hashtable_Float64Vector
+___pyx_tp_clear_6pandas_5_libs_9hashtable_Float64Vector
+___pyx_tp_new_6pandas_5_libs_9hashtable_Float64Vector
+___pyx_pw_6pandas_5_libs_9hashtable_13Float64Vector_5__len__
+___pyx_pw_6pandas_5_libs_9hashtable_13Float64Vector_9__reduce_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_13Float64Vector_11__setstate_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_12UInt64Vector_7to_array
+___pyx_tp_dealloc_6pandas_5_libs_9hashtable_UInt64Vector
+___pyx_tp_traverse_6pandas_5_libs_9hashtable_UInt64Vector
+___pyx_tp_clear_6pandas_5_libs_9hashtable_UInt64Vector
+___pyx_tp_new_6pandas_5_libs_9hashtable_UInt64Vector
+___pyx_pw_6pandas_5_libs_9hashtable_12UInt64Vector_5__len__
+___pyx_pw_6pandas_5_libs_9hashtable_12UInt64Vector_9__reduce_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_12UInt64Vector_11__setstate_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_13Float32Vector_7to_array
+___pyx_tp_dealloc_6pandas_5_libs_9hashtable_Float32Vector
+___pyx_tp_traverse_6pandas_5_libs_9hashtable_Float32Vector
+___pyx_tp_clear_6pandas_5_libs_9hashtable_Float32Vector
+___pyx_tp_new_6pandas_5_libs_9hashtable_Float32Vector
+___pyx_pw_6pandas_5_libs_9hashtable_13Float32Vector_5__len__
+___pyx_pw_6pandas_5_libs_9hashtable_13Float32Vector_9__reduce_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_13Float32Vector_11__setstate_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_12UInt32Vector_7to_array
+___pyx_tp_dealloc_6pandas_5_libs_9hashtable_UInt32Vector
+___pyx_tp_traverse_6pandas_5_libs_9hashtable_UInt32Vector
+___pyx_tp_clear_6pandas_5_libs_9hashtable_UInt32Vector
+___pyx_tp_new_6pandas_5_libs_9hashtable_UInt32Vector
+___pyx_pw_6pandas_5_libs_9hashtable_12UInt32Vector_5__len__
+___pyx_pw_6pandas_5_libs_9hashtable_12UInt32Vector_9__reduce_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_12UInt32Vector_11__setstate_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_11Int32Vector_7to_array
+___pyx_tp_dealloc_6pandas_5_libs_9hashtable_Int32Vector
+___pyx_tp_traverse_6pandas_5_libs_9hashtable_Int32Vector
+___pyx_tp_clear_6pandas_5_libs_9hashtable_Int32Vector
+___pyx_tp_new_6pandas_5_libs_9hashtable_Int32Vector
+___pyx_pw_6pandas_5_libs_9hashtable_11Int32Vector_5__len__
+___pyx_pw_6pandas_5_libs_9hashtable_11Int32Vector_9__reduce_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_11Int32Vector_11__setstate_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_12UInt16Vector_7to_array
+___pyx_tp_dealloc_6pandas_5_libs_9hashtable_UInt16Vector
+___pyx_tp_traverse_6pandas_5_libs_9hashtable_UInt16Vector
+___pyx_tp_clear_6pandas_5_libs_9hashtable_UInt16Vector
+___pyx_tp_new_6pandas_5_libs_9hashtable_UInt16Vector
+___pyx_pw_6pandas_5_libs_9hashtable_12UInt16Vector_5__len__
+___pyx_pw_6pandas_5_libs_9hashtable_12UInt16Vector_9__reduce_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_12UInt16Vector_11__setstate_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_11Int16Vector_7to_array
+___pyx_tp_dealloc_6pandas_5_libs_9hashtable_Int16Vector
+___pyx_tp_traverse_6pandas_5_libs_9hashtable_Int16Vector
+___pyx_tp_clear_6pandas_5_libs_9hashtable_Int16Vector
+___pyx_tp_new_6pandas_5_libs_9hashtable_Int16Vector
+___pyx_pw_6pandas_5_libs_9hashtable_11Int16Vector_5__len__
+___pyx_pw_6pandas_5_libs_9hashtable_11Int16Vector_9__reduce_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_11Int16Vector_11__setstate_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_11UInt8Vector_7to_array
+___pyx_tp_dealloc_6pandas_5_libs_9hashtable_UInt8Vector
+___pyx_tp_traverse_6pandas_5_libs_9hashtable_UInt8Vector
+___pyx_tp_clear_6pandas_5_libs_9hashtable_UInt8Vector
+___pyx_tp_new_6pandas_5_libs_9hashtable_UInt8Vector
+___pyx_pw_6pandas_5_libs_9hashtable_11UInt8Vector_5__len__
+___pyx_pw_6pandas_5_libs_9hashtable_11UInt8Vector_9__reduce_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_11UInt8Vector_11__setstate_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_10Int8Vector_7to_array
+___pyx_tp_dealloc_6pandas_5_libs_9hashtable_Int8Vector
+___pyx_tp_traverse_6pandas_5_libs_9hashtable_Int8Vector
+___pyx_tp_clear_6pandas_5_libs_9hashtable_Int8Vector
+___pyx_tp_new_6pandas_5_libs_9hashtable_Int8Vector
+___pyx_pw_6pandas_5_libs_9hashtable_10Int8Vector_5__len__
+___pyx_pw_6pandas_5_libs_9hashtable_10Int8Vector_9__reduce_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_10Int8Vector_11__setstate_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_12StringVector_7to_array
+___Pyx_SetItemInt_Fast
+___pyx_tp_dealloc_6pandas_5_libs_9hashtable_StringVector
+___pyx_tp_new_6pandas_5_libs_9hashtable_StringVector
+___pyx_pw_6pandas_5_libs_9hashtable_12StringVector_5__len__
+___pyx_pw_6pandas_5_libs_9hashtable_12StringVector_9__reduce_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_12StringVector_11__setstate_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_12ObjectVector_5to_array
+___pyx_tp_dealloc_6pandas_5_libs_9hashtable_ObjectVector
+___pyx_tp_traverse_6pandas_5_libs_9hashtable_ObjectVector
+___pyx_tp_clear_6pandas_5_libs_9hashtable_ObjectVector
+___pyx_tp_new_6pandas_5_libs_9hashtable_ObjectVector
+___pyx_pw_6pandas_5_libs_9hashtable_12ObjectVector_3__len__
+___pyx_pw_6pandas_5_libs_9hashtable_12ObjectVector_7__reduce_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_12ObjectVector_9__setstate_cython__
+___pyx_tp_dealloc_6pandas_5_libs_9hashtable_Factorizer
+___pyx_tp_new_6pandas_5_libs_9hashtable_Factorizer
+___pyx_pw_6pandas_5_libs_9hashtable_10Factorizer_3get_count
+___pyx_pw_6pandas_5_libs_9hashtable_10Factorizer_5__reduce_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_10Factorizer_7__setstate_cython__
+___pyx_getprop_6pandas_5_libs_9hashtable_10Factorizer_count
+___pyx_tp_dealloc_6pandas_5_libs_9hashtable_ObjectFactorizer
+___pyx_tp_traverse_6pandas_5_libs_9hashtable_ObjectFactorizer
+___pyx_tp_clear_6pandas_5_libs_9hashtable_ObjectFactorizer
+___pyx_tp_new_6pandas_5_libs_9hashtable_ObjectFactorizer
+___pyx_pw_6pandas_5_libs_9hashtable_16ObjectFactorizer_3factorize
+___pyx_pw_6pandas_5_libs_9hashtable_16ObjectFactorizer_5__reduce_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_16ObjectFactorizer_7__setstate_cython__
+___pyx_getprop_6pandas_5_libs_9hashtable_16ObjectFactorizer_table
+___pyx_setprop_6pandas_5_libs_9hashtable_16ObjectFactorizer_table
+___pyx_getprop_6pandas_5_libs_9hashtable_16ObjectFactorizer_uniques
+___pyx_setprop_6pandas_5_libs_9hashtable_16ObjectFactorizer_uniques
+___pyx_tp_dealloc_6pandas_5_libs_9hashtable_Int64Factorizer
+___pyx_tp_traverse_6pandas_5_libs_9hashtable_Int64Factorizer
+___pyx_tp_clear_6pandas_5_libs_9hashtable_Int64Factorizer
+___pyx_tp_new_6pandas_5_libs_9hashtable_Int64Factorizer
+___pyx_pw_6pandas_5_libs_9hashtable_15Int64Factorizer_3factorize
+___pyx_pw_6pandas_5_libs_9hashtable_15Int64Factorizer_5__reduce_cython__
+___pyx_pw_6pandas_5_libs_9hashtable_15Int64Factorizer_7__setstate_cython__
+___pyx_getprop_6pandas_5_libs_9hashtable_15Int64Factorizer_table
+___pyx_setprop_6pandas_5_libs_9hashtable_15Int64Factorizer_table
+___pyx_getprop_6pandas_5_libs_9hashtable_15Int64Factorizer_uniques
+___pyx_setprop_6pandas_5_libs_9hashtable_15Int64Factorizer_uniques
+___pyx_tp_dealloc_array
+___pyx_tp_getattro_array
+___pyx_tp_new_array
+___pyx_memoryview_refcount_objects_in_slice
+___pyx_array___len__
+___pyx_sq_item_array
+___pyx_array___getitem__
+___pyx_mp_ass_subscript_array
+___Pyx_PyObject_GetIndex
+___Pyx_GetItemInt_Fast
+___pyx_array___getattr__
+___pyx_pw___pyx_array_1__reduce_cython__
+___pyx_pw___pyx_array_3__setstate_cython__
+___pyx_getprop___pyx_array_memview
+___Pyx_PyUnicode_Equals
+___pyx_tp_dealloc_Enum
+___pyx_MemviewEnum___repr__
+___pyx_tp_traverse_Enum
+___pyx_tp_clear_Enum
+___pyx_MemviewEnum___init__
+___pyx_tp_new_Enum
+___pyx_pw___pyx_MemviewEnum_1__reduce_cython__
+___pyx_pw___pyx_MemviewEnum_3__setstate_cython__
+___pyx_unpickle_Enum__set_state
+___pyx_memoryview_get_slice_from_memoryview
+___Pyx_PyInt_As_int
+___pyx_memoryview_copy_contents
+___pyx_memoryview_err_dim
+___pyx_memslice_transpose
+___Pyx_decode_c_string
+___pyx_memoryview_err
+__copy_strided_to_strided
+___pyx_memoryview__slice_assign_scalar
+___pyx_tp_dealloc_memoryview
+___pyx_memoryview___repr__
+___pyx_memoryview___str__
+___pyx_tp_traverse_memoryview
+___pyx_tp_clear_memoryview
+___pyx_tp_new_memoryview
+___pyx_memoryview___len__
+___pyx_sq_item_memoryview
+___pyx_memoryview___getitem__
+___pyx_mp_ass_subscript_memoryview
+__unellipsify
+___pyx_memoryview_is_c_contig
+___pyx_memoryview_is_f_contig
+___pyx_memoryview_copy
+___pyx_memoryview_copy_fortran
+___pyx_pw___pyx_memoryview_1__reduce_cython__
+___pyx_pw___pyx_memoryview_3__setstate_cython__
+___pyx_memoryview_copy_new_contig
+___pyx_getprop___pyx_memoryview_T
+___pyx_getprop___pyx_memoryview_base
+___pyx_getprop___pyx_memoryview_shape
+___pyx_getprop___pyx_memoryview_strides
+___pyx_getprop___pyx_memoryview_suboffsets
+___pyx_getprop___pyx_memoryview_ndim
+___pyx_getprop___pyx_memoryview_itemsize
+___pyx_getprop___pyx_memoryview_nbytes
+___pyx_getprop___pyx_memoryview_size
+___pyx_tp_dealloc__memoryviewslice
+___pyx_tp_traverse__memoryviewslice
+___pyx_tp_clear__memoryviewslice
+___pyx_tp_new__memoryviewslice
+___pyx_pw___pyx_memoryviewslice_1__reduce_cython__
+___pyx_pw___pyx_memoryviewslice_3__setstate_cython__
+___pyx_getprop___pyx_memoryviewslice_base
+___Pyx_ImportType_0_29_36
+___pyx_pw_6pandas_5_libs_9hashtable_1get_hashtable_trace_domain
+___pyx_pw_6pandas_5_libs_9hashtable_3object_hash
+___pyx_pw_6pandas_5_libs_9hashtable_5objects_are_equal
+___pyx_pw_6pandas_5_libs_9hashtable_21__pyx_fuse_0value_count
+___pyx_fuse_0__pyx_f_6pandas_5_libs_9hashtable_value_count
+___pyx_memview_get_nn___pyx_t_5numpy_int64_t
+___pyx_memview_set_nn___pyx_t_5numpy_int64_t
+___pyx_pw_6pandas_5_libs_9hashtable_23__pyx_fuse_1value_count
+___pyx_fuse_1__pyx_f_6pandas_5_libs_9hashtable_value_count
+___pyx_pw_6pandas_5_libs_9hashtable_25__pyx_fuse_2value_count
+___pyx_fuse_2__pyx_f_6pandas_5_libs_9hashtable_value_count
+___pyx_pw_6pandas_5_libs_9hashtable_27__pyx_fuse_3value_count
+___pyx_fuse_3__pyx_f_6pandas_5_libs_9hashtable_value_count
+___pyx_pw_6pandas_5_libs_9hashtable_29__pyx_fuse_4value_count
+___pyx_fuse_4__pyx_f_6pandas_5_libs_9hashtable_value_count
+___pyx_pw_6pandas_5_libs_9hashtable_31__pyx_fuse_5value_count
+___pyx_fuse_5__pyx_f_6pandas_5_libs_9hashtable_value_count
+___pyx_pw_6pandas_5_libs_9hashtable_33__pyx_fuse_6value_count
+___pyx_fuse_6__pyx_f_6pandas_5_libs_9hashtable_value_count
+___pyx_pw_6pandas_5_libs_9hashtable_35__pyx_fuse_7value_count
+___pyx_fuse_7__pyx_f_6pandas_5_libs_9hashtable_value_count
+___pyx_pw_6pandas_5_libs_9hashtable_37__pyx_fuse_8value_count
+___pyx_fuse_8__pyx_f_6pandas_5_libs_9hashtable_value_count
+___pyx_pw_6pandas_5_libs_9hashtable_39__pyx_fuse_9value_count
+___pyx_fuse_9__pyx_f_6pandas_5_libs_9hashtable_value_count
+___pyx_pw_6pandas_5_libs_9hashtable_41__pyx_fuse_10value_count
+___pyx_fuse_10__pyx_f_6pandas_5_libs_9hashtable_value_count
+___pyx_pw_6pandas_5_libs_9hashtable_43__pyx_fuse_11value_count
+___pyx_fuse_11__pyx_f_6pandas_5_libs_9hashtable_value_count
+___pyx_pw_6pandas_5_libs_9hashtable_45__pyx_fuse_12value_count
+___pyx_fuse_12__pyx_f_6pandas_5_libs_9hashtable_value_count
+___pyx_pw_6pandas_5_libs_9hashtable_7value_count
+___pyx_pf_6pandas_5_libs_9hashtable_6value_count
+___Pyx_PyDict_GetItem
+___Pyx__PyObject_Ord
+___Pyx_PyObject_to_MemoryviewSlice_ds_nn___pyx_t_5numpy_uint32_t
+___Pyx_PyObject_to_MemoryviewSlice_ds_nn___pyx_t_5numpy_uint64_t
+___Pyx_PyObject_to_MemoryviewSlice_ds_nn___pyx_t_5numpy_float32_t
+___Pyx_PyObject_to_MemoryviewSlice_ds_nn___pyx_t_5numpy_float64_t
+___Pyx_PyObject_to_MemoryviewSlice_ds_object
+___Pyx_PyObject_to_MemoryviewSlice_ds___pyx_t_double_complex
+___Pyx_PyObject_to_MemoryviewSlice_ds___pyx_t_float_complex
+___Pyx_dict_iter_next
+___Pyx_GetItemInt_List_Fast
+___Pyx__ImportNumPyArray
+___pyx_pw_6pandas_5_libs_9hashtable_49__pyx_fuse_0duplicated
+___pyx_pw_6pandas_5_libs_9hashtable_51__pyx_fuse_1duplicated
+___pyx_pw_6pandas_5_libs_9hashtable_53__pyx_fuse_2duplicated
+___pyx_pw_6pandas_5_libs_9hashtable_55__pyx_fuse_3duplicated
+___pyx_pw_6pandas_5_libs_9hashtable_57__pyx_fuse_4duplicated
+___pyx_pw_6pandas_5_libs_9hashtable_59__pyx_fuse_5duplicated
+___pyx_pw_6pandas_5_libs_9hashtable_61__pyx_fuse_6duplicated
+___pyx_pw_6pandas_5_libs_9hashtable_63__pyx_fuse_7duplicated
+___pyx_pw_6pandas_5_libs_9hashtable_65__pyx_fuse_8duplicated
+___pyx_pw_6pandas_5_libs_9hashtable_67__pyx_fuse_9duplicated
+___pyx_pw_6pandas_5_libs_9hashtable_69__pyx_fuse_10duplicated
+___pyx_pw_6pandas_5_libs_9hashtable_71__pyx_fuse_11duplicated
+___pyx_pw_6pandas_5_libs_9hashtable_73__pyx_fuse_12duplicated
+___pyx_pw_6pandas_5_libs_9hashtable_9duplicated
+___pyx_pf_6pandas_5_libs_9hashtable_8duplicated
+___pyx_pw_6pandas_5_libs_9hashtable_77__pyx_fuse_0ismember
+___pyx_pw_6pandas_5_libs_9hashtable_79__pyx_fuse_1ismember
+___pyx_pw_6pandas_5_libs_9hashtable_81__pyx_fuse_2ismember
+___pyx_pw_6pandas_5_libs_9hashtable_83__pyx_fuse_3ismember
+___pyx_pw_6pandas_5_libs_9hashtable_85__pyx_fuse_4ismember
+___pyx_pw_6pandas_5_libs_9hashtable_87__pyx_fuse_5ismember
+___pyx_pw_6pandas_5_libs_9hashtable_89__pyx_fuse_6ismember
+___pyx_pw_6pandas_5_libs_9hashtable_91__pyx_fuse_7ismember
+___pyx_pw_6pandas_5_libs_9hashtable_93__pyx_fuse_8ismember
+___pyx_pw_6pandas_5_libs_9hashtable_95__pyx_fuse_9ismember
+___pyx_pw_6pandas_5_libs_9hashtable_97__pyx_fuse_10ismember
+___pyx_pw_6pandas_5_libs_9hashtable_99__pyx_fuse_11ismember
+___pyx_pw_6pandas_5_libs_9hashtable_101__pyx_fuse_12ismember
+___pyx_pw_6pandas_5_libs_9hashtable_11ismember
+___pyx_pf_6pandas_5_libs_9hashtable_10ismember
+___pyx_fuse_0__pyx_pw_6pandas_5_libs_9hashtable_105mode
+___pyx_fuse_1__pyx_pw_6pandas_5_libs_9hashtable_107mode
+___pyx_fuse_2__pyx_pw_6pandas_5_libs_9hashtable_109mode
+___pyx_fuse_3__pyx_pw_6pandas_5_libs_9hashtable_111mode
+___pyx_fuse_4__pyx_pw_6pandas_5_libs_9hashtable_113mode
+___pyx_fuse_5__pyx_pw_6pandas_5_libs_9hashtable_115mode
+___pyx_fuse_6__pyx_pw_6pandas_5_libs_9hashtable_117mode
+___pyx_fuse_7__pyx_pw_6pandas_5_libs_9hashtable_119mode
+___pyx_fuse_8__pyx_pw_6pandas_5_libs_9hashtable_121mode
+___pyx_fuse_9__pyx_pw_6pandas_5_libs_9hashtable_123mode
+___pyx_fuse_10__pyx_pw_6pandas_5_libs_9hashtable_125mode
+___pyx_fuse_11__pyx_pw_6pandas_5_libs_9hashtable_127mode
+___pyx_fuse_12__pyx_pw_6pandas_5_libs_9hashtable_129mode
+___pyx_pw_6pandas_5_libs_9hashtable_13mode
+___pyx_pf_6pandas_5_libs_9hashtable_12mode
+___pyx_pw_6pandas_5_libs_9hashtable_15_unique_label_indices_int64
+___pyx_pw_6pandas_5_libs_9hashtable_17_unique_label_indices_int32
+___Pyx__PyObject_CallOneArg
+___pyx_pw_6pandas_5_libs_9hashtable_19__pyx_unpickle_HashTable
+___Pyx_PyInt_As_long
+___pyx_pw_15View_dot_MemoryView_1__pyx_unpickle_Enum
+___pyx_k_ASCII
+___pyx_k_Buffer_view_does_not_expose_stri
+___pyx_k_Can_only_create_a_buffer_that_is
+___pyx_k_Cannot_assign_to_read_only_memor
+___pyx_k_Cannot_create_writable_memory_vi
+___pyx_k_Cannot_index_with_type_s
+___pyx_k_Complex128HashTable
+___pyx_k_Complex128Vector
+___pyx_k_Complex64HashTable
+___pyx_k_Complex64Vector
+___pyx_k_Ellipsis
+___pyx_k_Empty_shape_tuple_for_cython_arr
+___pyx_k_Expected_at_least_d_argument_s_g
+___pyx_k_Factorizer
+___pyx_k_Float32HashTable
+___pyx_k_Float32Vector
+___pyx_k_Float64HashTable
+___pyx_k_Float64Vector
+___pyx_k_Format_string_allocated_too_shor
+___pyx_k_Format_string_allocated_too_shor_2
+___pyx_k_Function_call_with_ambiguous_arg
+___pyx_k_HashTable
+___pyx_k_ImportError
+___pyx_k_Incompatible_checksums_0x_x_vs_0
+___pyx_k_Incompatible_checksums_0x_x_vs_0_2
+___pyx_k_IndexError
+___pyx_k_Indirect_dimensions_not_supporte
+___pyx_k_Int16HashTable
+___pyx_k_Int16Vector
+___pyx_k_Int32HashTable
+___pyx_k_Int32Vector
+___pyx_k_Int64Factorizer
+___pyx_k_Int64Factorizer_factorize_line_1
+___pyx_k_Int64HashTable
+___pyx_k_Int64Vector
+___pyx_k_Int8HashTable
+___pyx_k_Int8Vector
+___pyx_k_IntpHashTable
+___pyx_k_Invalid_mode_expected_c_or_fortr
+___pyx_k_Invalid_shape_in_axis_d_d
+___pyx_k_KeyError
+___pyx_k_MemoryError
+___pyx_k_MemoryView_of_r_at_0x_x
+___pyx_k_MemoryView_of_r_object
+___pyx_k_No_matching_signature_found
+___pyx_k_Non_native_byte_order_not_suppor
+___pyx_k_NotImplementedError
+___pyx_k_O
+___pyx_k_ObjectFactorizer
+___pyx_k_ObjectFactorizer_factorize_line
+___pyx_k_ObjectVector
+___pyx_k_PickleError
+___pyx_k_PyObjectHashTable
+___pyx_k_Returns_ndarray_intp_t_Examples
+___pyx_k_Returns_np_ndarray_np_intp_Exam
+___pyx_k_RuntimeError
+___pyx_k_SIZE_HINT_LIMIT
+___pyx_k_StringHashTable
+___pyx_k_StringVector
+___pyx_k_TypeError
+___pyx_k_UInt16HashTable
+___pyx_k_UInt16Vector
+___pyx_k_UInt32HashTable
+___pyx_k_UInt32Vector
+___pyx_k_UInt64HashTable
+___pyx_k_UInt64Vector
+___pyx_k_UInt8HashTable
+___pyx_k_UInt8Vector
+___pyx_k_Unable_to_convert_item_to_object
+___pyx_k_UnicodeEncodeError
+___pyx_k_ValueError
+___pyx_k_Vector
+___pyx_k_View_MemoryView
+___pyx_k__80
+___pyx_k_a
+___pyx_k_allocate_buffer
+___pyx_k_arange
+___pyx_k_args
+___pyx_k_argsort
+___pyx_k_asarray
+___pyx_k_b
+___pyx_k_bool
+___pyx_k_bool_2
+___pyx_k_class
+___pyx_k_cline_in_traceback
+___pyx_k_clip
+___pyx_k_complex128
+___pyx_k_complex64
+___pyx_k_contiguous_and_direct
+___pyx_k_contiguous_and_indirect
+___pyx_k_count_prior
+___pyx_k_counts
+___pyx_k_deep
+___pyx_k_defaults
+___pyx_k_dropna
+___pyx_k_dtype_is_object
+___pyx_k_empty
+___pyx_k_encode
+___pyx_k_enumerate
+___pyx_k_error
+___pyx_k_external_reference_but_Vector_re
+___pyx_k_external_reference_to_result_mas
+___pyx_k_external_reference_to_uniques_he
+___pyx_k_first
+___pyx_k_flags
+___pyx_k_float32
+___pyx_k_float64
+___pyx_k_getstate
+___pyx_k_got_differing_extents_in_dimensi
+___pyx_k_i
+___pyx_k_id
+___pyx_k_idx
+___pyx_k_ignore_na
+___pyx_k_imag
+___pyx_k_import
+___pyx_k_int16
+___pyx_k_int32
+___pyx_k_int64
+___pyx_k_int8
+___pyx_k_intp
+___pyx_k_itemsize_0_for_cython_array
+___pyx_k_j
+___pyx_k_k
+___pyx_k_keep
+___pyx_k_keep_must_be_either_first_last_o
+___pyx_k_keys
+___pyx_k_kind
+___pyx_k_kwargs
+___pyx_k_last
+___pyx_k_main
+___pyx_k_max_count
+___pyx_k_modes
+___pyx_k_n
+___pyx_k_n_buckets
+___pyx_k_n_occupied
+___pyx_k_na_sentinel
+___pyx_k_na_string_sentinel
+___pyx_k_na_value
+___pyx_k_nan
+___pyx_k_ndarray_is_not_C_contiguous
+___pyx_k_ndarray_is_not_Fortran_contiguou
+___pyx_k_new
+___pyx_k_nkeys
+___pyx_k_no_default___reduce___due_to_non
+___pyx_k_np
+___pyx_k_numpy_core_multiarray_failed_to
+___pyx_k_numpy_core_umath_failed_to_impor
+___pyx_k_obj
+___pyx_k_object
+___pyx_k_pack
+___pyx_k_pickle
+___pyx_k_put
+___pyx_k_pyx_PickleError
+___pyx_k_pyx_checksum
+___pyx_k_pyx_getbuffer
+___pyx_k_pyx_result
+___pyx_k_pyx_state
+___pyx_k_pyx_type
+___pyx_k_pyx_vtable
+___pyx_k_range
+___pyx_k_real
+___pyx_k_reduce_ex
+___pyx_k_refcheck
+___pyx_k_resize
+___pyx_k_ret
+___pyx_k_return_inverse
+___pyx_k_self_table_cannot_be_converted_t
+___pyx_k_setstate
+___pyx_k_should_have_raised_on_append
+___pyx_k_signatures
+___pyx_k_size_hint
+___pyx_k_sort
+___pyx_k_split
+___pyx_k_start
+___pyx_k_step
+___pyx_k_stop
+___pyx_k_strided_and_direct
+___pyx_k_strided_and_direct_or_indirect
+___pyx_k_strided_and_indirect
+___pyx_k_strip
+___pyx_k_struct
+___pyx_k_take
+___pyx_k_test
+___pyx_k_ud
+___pyx_k_uint16
+___pyx_k_uint32
+___pyx_k_uint64
+___pyx_k_uint8
+___pyx_k_unable_to_allocate_array_data
+___pyx_k_unable_to_allocate_shape_and_str
+___pyx_k_unique_label_indices
+___pyx_k_unknown_dtype_code_in_numpy_pxd
+___pyx_k_unpack
+___pyx_k_update
+___pyx_k_upper_bound
+___pyx_k_use_result_mask
+___pyx_k_uses_mask_not_implemented_with_d
+___pyx_k_uses_mask_not_implemented_with_o
+___pyx_k_view
+___pyx_k_zeros
+___pyx_string_tab
+__dyld_private
+___pyx_moduledef
+___pyx_moduledef_slots
+___Pyx_check_single_interpreter.main_interpreter_id
+___pyx_CyFunction_methods
+___pyx_CyFunction_members
+___pyx_CyFunction_getsets
+___pyx_FusedFunction_mapping_methods
+___pyx_FusedFunction_members
+___pyx_methods_6pandas_5_libs_9hashtable_HashTable
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt64HashTable_15set_item.__pyx_pyargnames
+___pyx_tp_as_sequence_UInt64HashTable
+___pyx_tp_as_mapping_UInt64HashTable
+___pyx_methods_6pandas_5_libs_9hashtable_UInt64HashTable
+___pyx_doc_6pandas_5_libs_9hashtable_15UInt64HashTable_8sizeof
+___pyx_doc_6pandas_5_libs_9hashtable_15UInt64HashTable_10get_state
+___pyx_doc_6pandas_5_libs_9hashtable_15UInt64HashTable_20_unique
+___pyx_doc_6pandas_5_libs_9hashtable_15UInt64HashTable_22unique
+___pyx_doc_6pandas_5_libs_9hashtable_15UInt64HashTable_24factorize
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt64HashTable_9sizeof.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt64HashTable_1__cinit__.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_9hashtable_14Int64HashTable_15set_item.__pyx_pyargnames
+___pyx_tp_as_sequence_Int64HashTable
+___pyx_tp_as_mapping_Int64HashTable
+___pyx_methods_6pandas_5_libs_9hashtable_Int64HashTable
+___pyx_doc_6pandas_5_libs_9hashtable_14Int64HashTable_8sizeof
+___pyx_doc_6pandas_5_libs_9hashtable_14Int64HashTable_10get_state
+___pyx_doc_6pandas_5_libs_9hashtable_14Int64HashTable_22_unique
+___pyx_doc_6pandas_5_libs_9hashtable_14Int64HashTable_24unique
+___pyx_doc_6pandas_5_libs_9hashtable_14Int64HashTable_26factorize
+___pyx_pw_6pandas_5_libs_9hashtable_14Int64HashTable_9sizeof.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_9hashtable_14Int64HashTable_1__cinit__.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt32HashTable_15set_item.__pyx_pyargnames
+___pyx_tp_as_sequence_UInt32HashTable
+___pyx_tp_as_mapping_UInt32HashTable
+___pyx_methods_6pandas_5_libs_9hashtable_UInt32HashTable
+___pyx_doc_6pandas_5_libs_9hashtable_15UInt32HashTable_8sizeof
+___pyx_doc_6pandas_5_libs_9hashtable_15UInt32HashTable_10get_state
+___pyx_doc_6pandas_5_libs_9hashtable_15UInt32HashTable_20_unique
+___pyx_doc_6pandas_5_libs_9hashtable_15UInt32HashTable_22unique
+___pyx_doc_6pandas_5_libs_9hashtable_15UInt32HashTable_24factorize
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt32HashTable_9sizeof.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt32HashTable_1__cinit__.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_9hashtable_14Int32HashTable_15set_item.__pyx_pyargnames
+___pyx_tp_as_sequence_Int32HashTable
+___pyx_tp_as_mapping_Int32HashTable
+___pyx_methods_6pandas_5_libs_9hashtable_Int32HashTable
+___pyx_doc_6pandas_5_libs_9hashtable_14Int32HashTable_8sizeof
+___pyx_doc_6pandas_5_libs_9hashtable_14Int32HashTable_10get_state
+___pyx_doc_6pandas_5_libs_9hashtable_14Int32HashTable_20_unique
+___pyx_doc_6pandas_5_libs_9hashtable_14Int32HashTable_22unique
+___pyx_doc_6pandas_5_libs_9hashtable_14Int32HashTable_24factorize
+___pyx_pw_6pandas_5_libs_9hashtable_14Int32HashTable_9sizeof.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_9hashtable_14Int32HashTable_1__cinit__.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt16HashTable_15set_item.__pyx_pyargnames
+___pyx_tp_as_sequence_UInt16HashTable
+___pyx_tp_as_mapping_UInt16HashTable
+___pyx_methods_6pandas_5_libs_9hashtable_UInt16HashTable
+___pyx_doc_6pandas_5_libs_9hashtable_15UInt16HashTable_8sizeof
+___pyx_doc_6pandas_5_libs_9hashtable_15UInt16HashTable_10get_state
+___pyx_doc_6pandas_5_libs_9hashtable_15UInt16HashTable_20_unique
+___pyx_doc_6pandas_5_libs_9hashtable_15UInt16HashTable_22unique
+___pyx_doc_6pandas_5_libs_9hashtable_15UInt16HashTable_24factorize
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt16HashTable_9sizeof.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_9hashtable_15UInt16HashTable_1__cinit__.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_9hashtable_14Int16HashTable_15set_item.__pyx_pyargnames
+___pyx_tp_as_sequence_Int16HashTable
+___pyx_tp_as_mapping_Int16HashTable
+___pyx_methods_6pandas_5_libs_9hashtable_Int16HashTable
+___pyx_doc_6pandas_5_libs_9hashtable_14Int16HashTable_8sizeof
+___pyx_doc_6pandas_5_libs_9hashtable_14Int16HashTable_10get_state
+___pyx_doc_6pandas_5_libs_9hashtable_14Int16HashTable_20_unique
+___pyx_doc_6pandas_5_libs_9hashtable_14Int16HashTable_22unique
+___pyx_doc_6pandas_5_libs_9hashtable_14Int16HashTable_24factorize
+___pyx_pw_6pandas_5_libs_9hashtable_14Int16HashTable_9sizeof.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_9hashtable_14Int16HashTable_1__cinit__.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_9hashtable_14UInt8HashTable_15set_item.__pyx_pyargnames
+___pyx_tp_as_sequence_UInt8HashTable
+___pyx_tp_as_mapping_UInt8HashTable
+___pyx_methods_6pandas_5_libs_9hashtable_UInt8HashTable
+___pyx_doc_6pandas_5_libs_9hashtable_14UInt8HashTable_8sizeof
+___pyx_doc_6pandas_5_libs_9hashtable_14UInt8HashTable_10get_state
+___pyx_doc_6pandas_5_libs_9hashtable_14UInt8HashTable_20_unique
+___pyx_doc_6pandas_5_libs_9hashtable_14UInt8HashTable_22unique
+___pyx_doc_6pandas_5_libs_9hashtable_14UInt8HashTable_24factorize
+___pyx_pw_6pandas_5_libs_9hashtable_14UInt8HashTable_9sizeof.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_9hashtable_14UInt8HashTable_1__cinit__.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_9hashtable_13Int8HashTable_15set_item.__pyx_pyargnames
+___pyx_tp_as_sequence_Int8HashTable
+___pyx_tp_as_mapping_Int8HashTable
+___pyx_methods_6pandas_5_libs_9hashtable_Int8HashTable
+___pyx_doc_6pandas_5_libs_9hashtable_13Int8HashTable_8sizeof
+___pyx_doc_6pandas_5_libs_9hashtable_13Int8HashTable_10get_state
+___pyx_doc_6pandas_5_libs_9hashtable_13Int8HashTable_20_unique
+___pyx_doc_6pandas_5_libs_9hashtable_13Int8HashTable_22unique
+___pyx_doc_6pandas_5_libs_9hashtable_13Int8HashTable_24factorize
+___pyx_pw_6pandas_5_libs_9hashtable_13Int8HashTable_9sizeof.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_9hashtable_13Int8HashTable_1__cinit__.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_9hashtable_16Float64HashTable_15set_item.__pyx_pyargnames
+___pyx_tp_as_sequence_Float64HashTable
+___pyx_tp_as_mapping_Float64HashTable
+___pyx_methods_6pandas_5_libs_9hashtable_Float64HashTable
+___pyx_doc_6pandas_5_libs_9hashtable_16Float64HashTable_8sizeof
+___pyx_doc_6pandas_5_libs_9hashtable_16Float64HashTable_10get_state
+___pyx_doc_6pandas_5_libs_9hashtable_16Float64HashTable_20_unique
+___pyx_doc_6pandas_5_libs_9hashtable_16Float64HashTable_22unique
+___pyx_doc_6pandas_5_libs_9hashtable_16Float64HashTable_24factorize
+___pyx_pw_6pandas_5_libs_9hashtable_16Float64HashTable_9sizeof.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_9hashtable_16Float64HashTable_1__cinit__.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_9hashtable_16Float32HashTable_15set_item.__pyx_pyargnames
+___pyx_tp_as_sequence_Float32HashTable
+___pyx_tp_as_mapping_Float32HashTable
+___pyx_methods_6pandas_5_libs_9hashtable_Float32HashTable
+___pyx_doc_6pandas_5_libs_9hashtable_16Float32HashTable_8sizeof
+___pyx_doc_6pandas_5_libs_9hashtable_16Float32HashTable_10get_state
+___pyx_doc_6pandas_5_libs_9hashtable_16Float32HashTable_20_unique
+___pyx_doc_6pandas_5_libs_9hashtable_16Float32HashTable_22unique
+___pyx_doc_6pandas_5_libs_9hashtable_16Float32HashTable_24factorize
+___pyx_pw_6pandas_5_libs_9hashtable_16Float32HashTable_9sizeof.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_9hashtable_16Float32HashTable_1__cinit__.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_9hashtable_18Complex64HashTable_15set_item.__pyx_pyargnames
+___pyx_tp_as_sequence_Complex64HashTable
+___pyx_tp_as_mapping_Complex64HashTable
+___pyx_methods_6pandas_5_libs_9hashtable_Complex64HashTable
+___pyx_doc_6pandas_5_libs_9hashtable_18Complex64HashTable_8sizeof
+___pyx_doc_6pandas_5_libs_9hashtable_18Complex64HashTable_10get_state
+___pyx_doc_6pandas_5_libs_9hashtable_18Complex64HashTable_20_unique
+___pyx_doc_6pandas_5_libs_9hashtable_18Complex64HashTable_22unique
+___pyx_doc_6pandas_5_libs_9hashtable_18Complex64HashTable_24factorize
+___pyx_pw_6pandas_5_libs_9hashtable_18Complex64HashTable_9sizeof.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_9hashtable_18Complex64HashTable_1__cinit__.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_9hashtable_19Complex128HashTable_15set_item.__pyx_pyargnames
+___pyx_tp_as_sequence_Complex128HashTable
+___pyx_tp_as_mapping_Complex128HashTable
+___pyx_methods_6pandas_5_libs_9hashtable_Complex128HashTable
+___pyx_doc_6pandas_5_libs_9hashtable_19Complex128HashTable_8sizeof
+___pyx_doc_6pandas_5_libs_9hashtable_19Complex128HashTable_10get_state
+___pyx_doc_6pandas_5_libs_9hashtable_19Complex128HashTable_20_unique
+___pyx_doc_6pandas_5_libs_9hashtable_19Complex128HashTable_22unique
+___pyx_doc_6pandas_5_libs_9hashtable_19Complex128HashTable_24factorize
+___pyx_pw_6pandas_5_libs_9hashtable_19Complex128HashTable_9sizeof.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_9hashtable_19Complex128HashTable_1__cinit__.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_9hashtable_17PyObjectHashTable_15set_item.__pyx_pyargnames
+___pyx_tp_as_sequence_PyObjectHashTable
+___pyx_tp_as_mapping_PyObjectHashTable
+___pyx_methods_6pandas_5_libs_9hashtable_PyObjectHashTable
+___pyx_doc_6pandas_5_libs_9hashtable_17PyObjectHashTable_8sizeof
+___pyx_doc_6pandas_5_libs_9hashtable_17PyObjectHashTable_10get_state
+___pyx_doc_6pandas_5_libs_9hashtable_17PyObjectHashTable_20_unique
+___pyx_doc_6pandas_5_libs_9hashtable_17PyObjectHashTable_22unique
+___pyx_doc_6pandas_5_libs_9hashtable_17PyObjectHashTable_24factorize
+___pyx_pw_6pandas_5_libs_9hashtable_17PyObjectHashTable_9sizeof.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_9hashtable_17PyObjectHashTable_1__init__.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_9hashtable_15StringHashTable_11set_item.__pyx_pyargnames
+___pyx_methods_6pandas_5_libs_9hashtable_StringHashTable
+___pyx_doc_6pandas_5_libs_9hashtable_15StringHashTable_6get_state
+___pyx_doc_6pandas_5_libs_9hashtable_15StringHashTable_18_unique
+___pyx_doc_6pandas_5_libs_9hashtable_15StringHashTable_20unique
+___pyx_doc_6pandas_5_libs_9hashtable_15StringHashTable_22factorize
+___pyx_pw_6pandas_5_libs_9hashtable_15StringHashTable_5sizeof.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_9hashtable_15StringHashTable_1__init__.__pyx_pyargnames
+___pyx_methods_6pandas_5_libs_9hashtable_Vector
+___pyx_tp_as_sequence_Int64Vector
+___pyx_tp_as_mapping_Int64Vector
+___pyx_methods_6pandas_5_libs_9hashtable_Int64Vector
+___pyx_tp_as_sequence_Complex128Vector
+___pyx_tp_as_mapping_Complex128Vector
+___pyx_methods_6pandas_5_libs_9hashtable_Complex128Vector
+___pyx_tp_as_sequence_Complex64Vector
+___pyx_tp_as_mapping_Complex64Vector
+___pyx_methods_6pandas_5_libs_9hashtable_Complex64Vector
+___pyx_tp_as_sequence_Float64Vector
+___pyx_tp_as_mapping_Float64Vector
+___pyx_methods_6pandas_5_libs_9hashtable_Float64Vector
+___pyx_tp_as_sequence_UInt64Vector
+___pyx_tp_as_mapping_UInt64Vector
+___pyx_methods_6pandas_5_libs_9hashtable_UInt64Vector
+___pyx_tp_as_sequence_Float32Vector
+___pyx_tp_as_mapping_Float32Vector
+___pyx_methods_6pandas_5_libs_9hashtable_Float32Vector
+___pyx_tp_as_sequence_UInt32Vector
+___pyx_tp_as_mapping_UInt32Vector
+___pyx_methods_6pandas_5_libs_9hashtable_UInt32Vector
+___pyx_tp_as_sequence_Int32Vector
+___pyx_tp_as_mapping_Int32Vector
+___pyx_methods_6pandas_5_libs_9hashtable_Int32Vector
+___pyx_tp_as_sequence_UInt16Vector
+___pyx_tp_as_mapping_UInt16Vector
+___pyx_methods_6pandas_5_libs_9hashtable_UInt16Vector
+___pyx_tp_as_sequence_Int16Vector
+___pyx_tp_as_mapping_Int16Vector
+___pyx_methods_6pandas_5_libs_9hashtable_Int16Vector
+___pyx_tp_as_sequence_UInt8Vector
+___pyx_tp_as_mapping_UInt8Vector
+___pyx_methods_6pandas_5_libs_9hashtable_UInt8Vector
+___pyx_tp_as_sequence_Int8Vector
+___pyx_tp_as_mapping_Int8Vector
+___pyx_methods_6pandas_5_libs_9hashtable_Int8Vector
+___pyx_tp_as_sequence_StringVector
+___pyx_tp_as_mapping_StringVector
+___pyx_methods_6pandas_5_libs_9hashtable_StringVector
+___pyx_tp_as_sequence_ObjectVector
+___pyx_tp_as_mapping_ObjectVector
+___pyx_methods_6pandas_5_libs_9hashtable_ObjectVector
+___pyx_methods_6pandas_5_libs_9hashtable_Factorizer
+___pyx_getsets_6pandas_5_libs_9hashtable_Factorizer
+___pyx_pw_6pandas_5_libs_9hashtable_10Factorizer_1__cinit__.__pyx_pyargnames
+___pyx_methods_6pandas_5_libs_9hashtable_ObjectFactorizer
+___pyx_getsets_6pandas_5_libs_9hashtable_ObjectFactorizer
+___pyx_doc_6pandas_5_libs_9hashtable_16ObjectFactorizer_2factorize
+___pyx_methods_6pandas_5_libs_9hashtable_Int64Factorizer
+___pyx_getsets_6pandas_5_libs_9hashtable_Int64Factorizer
+___pyx_doc_6pandas_5_libs_9hashtable_15Int64Factorizer_2factorize
+___pyx_tp_as_sequence_array
+___pyx_tp_as_mapping_array
+___pyx_tp_as_buffer_array
+___pyx_methods_array
+___pyx_getsets_array
+___pyx_array___cinit__.__pyx_pyargnames
+___pyx_methods_Enum
+___pyx_MemviewEnum___init__.__pyx_pyargnames
+___pyx_tp_as_sequence_memoryview
+___pyx_tp_as_mapping_memoryview
+___pyx_tp_as_buffer_memoryview
+___pyx_methods_memoryview
+___pyx_getsets_memoryview
+___pyx_memoryview___cinit__.__pyx_pyargnames
+___pyx_methods__memoryviewslice
+___pyx_getsets__memoryviewslice
+___pyx_pw_6pandas_5_libs_9hashtable_5objects_are_equal.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_9hashtable_7value_count.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_9hashtable_9duplicated.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_9hashtable_11ismember.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_9hashtable_13mode.__pyx_pyargnames
+___pyx_doc_6pandas_5_libs_9hashtable_14_unique_label_indices_int64
+___pyx_doc_6pandas_5_libs_9hashtable_16_unique_label_indices_int32
+__MergedGlobals
+__MergedGlobals.1433
+__MergedGlobals.1434
+__MergedGlobals.1435
+__MergedGlobals.1436
+__MergedGlobals.1437
+__MergedGlobals.1438
+___pyx_methods
+___pyx_n_s_deep
+___pyx_n_s_imag
+___pyx_n_s_import
+___pyx_n_s_memview
+___pyx_n_s_name
+___pyx_n_s_real
+___pyx_kp_u_unknown_dtype_code_in_numpy_pxd
+___pyx_vp_6pandas_5_libs_7missing_C_NA
+__MergedGlobals.1439
+__MergedGlobals.1440
+__MergedGlobals.1441
+__MergedGlobals.1442
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/pandas/_libs/
+hashtable.c
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/build/temp.ios-12.0-iphoneos-arm64-3.8/pandas/_libs/hashtable.o
+___pyx_pymod_create
+com.aojoy.ascript.ios.pandas.-libs.hashtable
+WJ34MKGGVD
+TU3g`):
+h`-R%n1
+t_/f^R
+-qh{&%
+;O/8(~	
+} '"B5y~
+?[NYi,
+9P$3qU
+dh!;jY
+nMf?Xz
+(3K2V\~
+S=v wSB
+,com.aojoy.ascript.ios.pandas.-libs.hashtable
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.pandas.-libs.hashtable
+WJ34MKGGVD
+bY_TP	?
+`%-_$@
+w{?:quj:F
+aQm4 g
+<3&ZNp
+{`'R9@
+7dwzed
+k.*AhQ
+/m-asN]19
+\{T^=W_
+Ib:XpK
+};.USiP+
+lo#Sc%
+(Gn Js
+P[-e:_
+A{[&2!7V
+4e_[1a*
+bGB~s(
+T[GLT890
+"`mK6,
+:EKyp&!
+Y:3-As
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		Maxnn+lv01T7SCWTlPHhwTMKgAk=
+		</data>
+		<data>
+		xm02lmj6vOsT/6wK3V06PAzdjOA=
+		</data>
+	</array>
+</dict>
+</plist>

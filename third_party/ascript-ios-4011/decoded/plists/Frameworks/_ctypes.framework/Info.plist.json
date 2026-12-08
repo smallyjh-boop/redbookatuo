@@ -1,0 +1,13 @@
+{
+ "CFBundleShortVersionString": "1.0",
+ "CFBundleIdentifier": "com.aojoy.ascript.ios.-ctypes",
+ "CFBundleVersion": "1",
+ "CFBundleInfoDictionaryVersion": "6.0",
+ "CFBundleDevelopmentRegion": "en",
+ "CFBundleExecutable": "_ctypes.cpython-311-iphoneos.dylib",
+ "CFBundlePackageType": "APPL",
+ "MinimumOSVersion": "12.0",
+ "CFBundleSupportedPlatforms": [
+  "iPhoneOS"
+ ]
+}

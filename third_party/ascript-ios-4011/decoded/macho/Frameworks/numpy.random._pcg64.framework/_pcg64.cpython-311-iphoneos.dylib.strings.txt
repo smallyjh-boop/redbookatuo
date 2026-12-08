@@ -1,0 +1,816 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__cstring
+__TEXT
+__const
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__data
+__DATA
+__common
+__DATA
+__DATA
+__LINKEDIT
+numpy/random/_pcg64.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+T	 C)(y
+	 C) y
+_pcg64
+loader
+__loader__
+origin
+__file__
+parent
+__package__
+submodule_search_locations
+__path__
+Interpreter change detected - this module can only be loaded into one interpreter per process.
+Module '_pcg64' has already been imported. Re-initialisation is not supported.
+builtins
+cython_runtime
+__builtins__
+numpy.random._pcg64
+init numpy.random._pcg64
+_pcg64.pyx
+<stringsource>
+compile time Python version %d.%d of module '%.100s' %s runtime version %d.%d
+does not match
+0x10000000000000000
+0x9e3779b97f4a7c15f39cc0605cedc835
+numpy.core.multiarray failed to import (auto-generated because you didn't call 'numpy.import_array()' after cimporting numpy; use '<void>numpy._import_array' to disable if you are certain you don't need it).
+numpy.core._multiarray_umath
+_ARRAY_API
+_ARRAY_API not found
+_ARRAY_API is not PyCapsule object
+_ARRAY_API is NULL pointer
+module compiled against ABI version 0x%x but this version of numpy is 0x%x
+module compiled against API version 0x%x but this version of numpy is 0x%x . Check the section C-API incompatibility at the Troubleshooting ImportError section at https://numpy.org/devdocs/user/troubleshooting-importerror.html#c-api-incompatibility for indications on how to solve this problem .
+FATAL: module compiled as unknown endian
+FATAL: module compiled as little endian, but detected different endianness at runtime
+name '%U' is not defined
+numpy.random.bit_generator
+BitGenerator
+%.200s.%.200s is not a type object
+%.200s.%.200s size changed, may indicate binary incompatibility. Expected %zd from C header, got %zd from PyObject
+%s.%s size changed, may indicate binary incompatibility. Expected %zd from C header, got %zd from PyObject
+numpy.random._pcg64.PCG64.jump_inplace
+ while calling a Python object
+NULL result without error in PyObject_Call
+numpy.random._pcg64.PCG64
+    PCG64(seed=None)
+    BitGenerator for the PCG-64 pseudo-random number generator.
+    Parameters
+    ----------
+    seed : {None, int, array_like[ints], SeedSequence}, optional
+        A seed to initialize the `BitGenerator`. If None, then fresh,
+        unpredictable entropy will be pulled from the OS. If an ``int`` or
+        ``array_like[ints]`` is passed, then it will be passed to
+        `SeedSequence` to derive the initial `BitGenerator` state. One may also
+        pass in a `SeedSequence` instance.
+    Notes
+    -----
+    PCG-64 is a 128-bit implementation of O'Neill's permutation congruential
+    generator ([1]_, [2]_). PCG-64 has a period of :math:`2^{128}` and supports
+    advancing an arbitrary number of steps as well as :math:`2^{127}` streams.
+    The specific member of the PCG family that we use is PCG XSL RR 128/64
+    as described in the paper ([2]_).
+    ``PCG64`` provides a capsule containing function pointers that produce
+    doubles, and unsigned 32 and 64- bit integers. These are not
+    directly consumable in Python and must be consumed by a ``Generator``
+    or similar object that supports low-level access.
+    Supports the method :meth:`advance` to advance the RNG an arbitrary number of
+    steps. The state of the PCG-64 RNG is represented by 2 128-bit unsigned
+    integers.
+    **State and Seeding**
+    The ``PCG64`` state vector consists of 2 unsigned 128-bit values,
+    which are represented externally as Python ints. One is the state of the
+    PRNG, which is advanced by a linear congruential generator (LCG). The
+    second is a fixed odd increment used in the LCG.
+    The input seed is processed by `SeedSequence` to generate both values. The
+    increment is not independently settable.
+    **Parallel Features**
+    The preferred way to use a BitGenerator in parallel applications is to use
+    the `SeedSequence.spawn` method to obtain entropy values, and to use these
+    to generate new BitGenerators:
+    >>> from numpy.random import Generator, PCG64, SeedSequence
+    >>> sg = SeedSequence(1234)
+    >>> rg = [Generator(PCG64(s)) for s in sg.spawn(10)]
+    **Compatibility Guarantee**
+    ``PCG64`` makes a guarantee that a fixed seed will always produce
+    the same random integer stream.
+    References
+    ----------
+    .. [1] `"PCG, A Family of Better Random Number Generators"
+           <http://www.pcg-random.org/>`_
+    .. [2] O'Neill, Melissa E. `"PCG: A Family of Simple Fast Space-Efficient
+           Statistically Good Algorithms for Random Number Generation"
+           <https://www.cs.hmc.edu/tr/hmc-cs-2014-0905.pdf>`_
+jumped
+numpy.random._pcg64.PCG64.jumped
+%.200s() keywords must be strings
+%s() got an unexpected keyword argument '%U'
+%s() got multiple values for keyword argument '%U'
+at least
+at most
+exactly
+%.200s() takes %.8s %zd positional argument%.1s (%zd given)
+Missing type object
+Cannot convert %.200s to %.200s
+numpy.random._pcg64.PCG64.advance
+numpy.random._pcg64.PCG64.__reduce_cython__
+instance exception may not have a separate value
+calling %R should have returned an instance of BaseException, not %R
+raise: exception class must be a subclass of BaseException
+numpy.random._pcg64.PCG64.__setstate_cython__
+        Get or set the PRNG state
+        Returns
+        -------
+        state : dict
+            Dictionary containing the information required to describe the
+            state of the PRNG
+        
+numpy.random._pcg64.PCG64.state.__get__
+__del__
+numpy.random._pcg64.PCG64.state.__set__
+value too large to convert to int
+an integer is required
+__int__ returned non-int (type %.200s).  The ability to return an instance of a strict subclass of int is deprecated, and may be removed in a future version of Python.
+__%.4s__ returned non-%.4s (type %.200s)
+value too large to convert to uint32_t
+can't convert negative value to uint32_t
+numpy.random._pcg64.PCG64.__init__
+base class '%.200s' is not a heap type
+extension type '%.200s' has no __dict__ slot, but base type '%.200s' has: either add 'cdef dict __dict__' to the extension type or add '__slots__ = [...]' to the base type
+multiple bases have vtable conflict: '%.200s' and '%.200s'
+invalid vtable found for imported type
+Unable to initialize pickling for %.200s
+numpy.random._pcg64.PCG64DXSM.jump_inplace
+numpy.random._pcg64.PCG64DXSM
+    PCG64DXSM(seed=None)
+    BitGenerator for the PCG-64 DXSM pseudo-random number generator.
+    Parameters
+    ----------
+    seed : {None, int, array_like[ints], SeedSequence}, optional
+        A seed to initialize the `BitGenerator`. If None, then fresh,
+        unpredictable entropy will be pulled from the OS. If an ``int`` or
+        ``array_like[ints]`` is passed, then it will be passed to
+        `SeedSequence` to derive the initial `BitGenerator` state. One may also
+        pass in a `SeedSequence` instance.
+    Notes
+    -----
+    PCG-64 DXSM is a 128-bit implementation of O'Neill's permutation congruential
+    generator ([1]_, [2]_). PCG-64 DXSM has a period of :math:`2^{128}` and supports
+    advancing an arbitrary number of steps as well as :math:`2^{127}` streams.
+    The specific member of the PCG family that we use is PCG CM DXSM 128/64. It
+    differs from ``PCG64`` in that it uses the stronger DXSM output function,
+    a 64-bit "cheap multiplier" in the LCG, and outputs from the state before
+    advancing it rather than advance-then-output.
+    ``PCG64DXSM`` provides a capsule containing function pointers that produce
+    doubles, and unsigned 32 and 64- bit integers. These are not
+    directly consumable in Python and must be consumed by a ``Generator``
+    or similar object that supports low-level access.
+    Supports the method :meth:`advance` to advance the RNG an arbitrary number of
+    steps. The state of the PCG-64 DXSM RNG is represented by 2 128-bit unsigned
+    integers.
+    **State and Seeding**
+    The ``PCG64DXSM`` state vector consists of 2 unsigned 128-bit values,
+    which are represented externally as Python ints. One is the state of the
+    PRNG, which is advanced by a linear congruential generator (LCG). The
+    second is a fixed odd increment used in the LCG.
+    The input seed is processed by `SeedSequence` to generate both values. The
+    increment is not independently settable.
+    **Parallel Features**
+    The preferred way to use a BitGenerator in parallel applications is to use
+    the `SeedSequence.spawn` method to obtain entropy values, and to use these
+    to generate new BitGenerators:
+    >>> from numpy.random import Generator, PCG64DXSM, SeedSequence
+    >>> sg = SeedSequence(1234)
+    >>> rg = [Generator(PCG64DXSM(s)) for s in sg.spawn(10)]
+    **Compatibility Guarantee**
+    ``PCG64DXSM`` makes a guarantee that a fixed seed will always produce
+    the same random integer stream.
+    References
+    ----------
+    .. [1] `"PCG, A Family of Better Random Number Generators"
+           <http://www.pcg-random.org/>`_
+    .. [2] O'Neill, Melissa E. `"PCG: A Family of Simple Fast Space-Efficient
+           Statistically Good Algorithms for Random Number Generation"
+           <https://www.cs.hmc.edu/tr/hmc-cs-2014-0905.pdf>`_
+numpy.random._pcg64.PCG64DXSM.jumped
+numpy.random._pcg64.PCG64DXSM.advance
+numpy.random._pcg64.PCG64DXSM.__reduce_cython__
+numpy.random._pcg64.PCG64DXSM.__setstate_cython__
+numpy.random._pcg64.PCG64DXSM.state.__get__
+numpy.random._pcg64.PCG64DXSM.state.__set__
+numpy.random._pcg64.PCG64DXSM.__init__
+flatiter
+broadcast
+ndarray
+generic
+number
+integer
+signedinteger
+unsignedinteger
+inexact
+floating
+complexfloating
+flexible
+character
+SeedSequence
+SeedlessSequence
+numpy.random._common
+POISSON_LAM_MAX
+double
+LEGACY_POISSON_LAM_MAX
+MAXSIZE
+uint64_t
+__pyx_capi__
+%.200s does not export expected C variable %.200s
+C variable %.200s.%.200s has wrong signature (expected %.500s, got %.500s)
+wrap_int
+PyObject *(PyObject *, PyObject *)
+%.200s does not export expected C function %.200s
+C function %.200s.%.200s has wrong signature (expected %.500s, got %.500s)
+%s (%s:%d)
+numpy/random/_pcg64.cpython-311-iphoneos.dylib.p/numpy/random/_pcg64.pyx.c
+ImportError
+PCG64DXSM
+TypeError
+ValueError
+__all__
+bit_generator
+__class__
+cline_in_traceback
+disable
+enable
+format
+generate_state
+__getstate__
+has_uint32
+__import__
+_initializing
+isenabled
+__main__
+__name__
+numpy.core.multiarray failed to import
+numpy.core.umath failed to import
+__pyx_state
+__pyx_vtable__
+__reduce__
+__reduce_ex__
+self._bitgen,self.rng_state cannot be converted to a Python object for pickling
+__setstate__
+__spec__
+state must be a dict
+state must be for a {0} RNG
+__test__
+uint64
+uinteger
+        jumped(jumps=1)
+        Returns a new bit generator with the state jumped.
+        Jumps the state as-if jumps * 210306068529402873165736369884012333109
+        random numbers have been generated.
+        Parameters
+        ----------
+        jumps : integer, positive
+            Number of times to jump the state of the bit generator returned
+        Returns
+        -------
+        bit_generator : PCG64
+            New instance of generator jumped iter times
+        Notes
+        -----
+        The step size is phi-1 when multiplied by 2**128 where phi is the
+        golden ratio.
+        
+advance
+        advance(delta)
+        Advance the underlying RNG as-if delta draws have occurred.
+        Parameters
+        ----------
+        delta : integer, positive
+            Number of draws to advance the RNG. Must be less than the
+            size state variable in the underlying RNG.
+        Returns
+        -------
+        self : PCG64
+            RNG advanced delta steps
+        Notes
+        -----
+        Advancing a RNG updates the underlying RNG state as-if a given
+        number of calls to the underlying RNG have been made. In general
+        there is not a one-to-one relationship between the number output
+        random values from a particular distribution and the number of
+        draws from the core RNG.  This occurs for two reasons:
+        * The random values are simulated using a rejection-based method
+          and so, on average, more than one value from the underlying
+          RNG is required to generate an single draw.
+        * The number of bits required to generate a simulated value
+          differs from the number of bits generated by the underlying
+          RNG.  For example, two 16-bit integer values can be simulated
+          from a single draw of a 32-bit RNG.
+        Advancing the RNG state resets any pre-computed random numbers.
+        This is required to ensure exact reproducibility.
+        
+__reduce_cython__
+__setstate_cython__
+__init__
+        jumped(jumps=1)
+        Returns a new bit generator with the state jumped.
+        Jumps the state as-if jumps * 210306068529402873165736369884012333109
+        random numbers have been generated.
+        Parameters
+        ----------
+        jumps : integer, positive
+            Number of times to jump the state of the bit generator returned
+        Returns
+        -------
+        bit_generator : PCG64DXSM
+            New instance of generator jumped iter times
+        Notes
+        -----
+        The step size is phi-1 when multiplied by 2**128 where phi is the
+        golden ratio.
+        
+        advance(delta)
+        Advance the underlying RNG as-if delta draws have occurred.
+        Parameters
+        ----------
+        delta : integer, positive
+            Number of draws to advance the RNG. Must be less than the
+            size state variable in the underlying RNG.
+        Returns
+        -------
+        self : PCG64
+            RNG advanced delta steps
+        Notes
+        -----
+        Advancing a RNG updates the underlying RNG state as-if a given
+        number of calls to the underlying RNG have been made. In general
+        there is not a one-to-one relationship between the number output
+        random values from a particular distribution and the number of
+        draws from the core RNG.  This occurs for two reasons:
+        * The random values are simulated using a rejection-based method
+          and so, on average, more than one value from the underlying
+          RNG is required to generate an single draw.
+        * The number of bits required to generate a simulated value
+          differs from the number of bits generated by the underlying
+          RNG.  For example, two 16-bit integer values can be simulated
+          from a single draw of a 32-bit RNG.
+        Advancing the RNG state resets any pre-computed random numbers.
+        This is required to ensure exact reproducibility.
+        
+RASASBRFTFRASASBRFTIp
+>@_PyBaseObject_Type
+@_PyCFunction_Type
+@_PyCapsule_Type
+@_PyDict_Type
+@_PyExc_AttributeError
+@_PyExc_DeprecationWarning
+@_PyExc_ImportError
+@_PyExc_KeyError
+@_PyExc_NameError
+@_PyExc_NotImplementedError
+@_PyExc_OverflowError
+@_PyExc_RuntimeError
+@_PyExc_SystemError
+@_PyExc_TypeError
+@_PyExc_ValueError
+@_PyList_Type
+@_PyLong_Type
+@_PyMethod_Type
+@_PyObject_GenericGetAttr
+@_PyTuple_Type
+@_PyUnicode_Type
+@_Py_Version
+@__Py_FalseStruct
+@__Py_NoneStruct
+@__Py_TrueStruct
+@___stack_chk_guard
+@dyld_stub_binder
+>@_PyBytes_FromStringAndSize
+>@_PyCapsule_GetName
+>@_PyCapsule_GetPointer
+>@_PyCapsule_IsValid
+>@_PyCapsule_New
+>@_PyCode_NewEmpty
+>@_PyDict_DelItem
+>@_PyDict_GetItemString
+>@_PyDict_GetItemWithError
+>@_PyDict_New
+>@_PyDict_Next
+>@_PyDict_SetItem
+>@_PyDict_SetItemString
+>@_PyDict_Size
+>@_PyErr_Clear
+>@_PyErr_ExceptionMatches
+>@_PyErr_Format
+>@_PyErr_GivenExceptionMatches
+>@_PyErr_Occurred
+>@_PyErr_SetObject
+>@_PyErr_SetString
+>@_PyErr_WarnEx
+>@_PyErr_WarnFormat
+>@_PyFrame_New
+>@_PyGC_Disable
+>@_PyGC_Enable
+>@_PyImport_AddModule
+>@_PyImport_GetModule
+>@_PyImport_GetModuleDict
+>@_PyImport_ImportModule
+>@_PyImport_ImportModuleLevelObject
+>@_PyInterpreterState_GetID
+>@_PyList_New
+>@_PyLong_AsLong
+>@_PyLong_AsUnsignedLong
+>@_PyLong_FromLong
+>@_PyLong_FromSsize_t
+>@_PyLong_FromString
+>@_PyMem_Malloc
+>@_PyMem_Realloc
+>@_PyModuleDef_Init
+>@_PyModule_GetDict
+>@_PyModule_GetName
+>@_PyModule_NewObject
+>@_PyNumber_Add
+>@_PyNumber_FloorDivide
+>@_PyNumber_Long
+>@_PyNumber_Multiply
+>@_PyNumber_Remainder
+>@_PyOS_snprintf
+>@_PyObject_Call
+>@_PyObject_GetAttr
+>@_PyObject_GetAttrString
+>@_PyObject_GetItem
+>@_PyObject_Hash
+>@_PyObject_IsSubclass
+>@_PyObject_IsTrue
+>@_PyObject_Not
+>@_PyObject_RichCompare
+>@_PyObject_RichCompareBool
+>@_PyObject_SetAttr
+>@_PyObject_SetAttrString
+>@_PyObject_SetItem
+>@_PyObject_VectorcallDict
+>@_PyThreadState_Get
+>@_PyTraceBack_Here
+>@_PyTuple_New
+>@_PyTuple_Pack
+>@_PyType_IsSubtype
+>@_PyType_Modified
+>@_PyType_Ready
+>@_PyUnicode_AsUTF8
+>@_PyUnicode_Compare
+>@_PyUnicode_Decode
+>@_PyUnicode_FromFormat
+>@_PyUnicode_FromStringAndSize
+>@_PyUnicode_InternFromString
+>@_PyVectorcall_Function
+>@_Py_EnterRecursiveCall
+>@_Py_LeaveRecursiveCall
+>@__PyDict_GetItem_KnownHash
+>@__PyObject_GenericGetAttrWithDict
+>@__PyObject_GetDictPtr
+>@__PyThreadState_UncheckedGet
+>@__PyType_Lookup
+>@__PyUnicode_Ready
+>@__Py_Dealloc
+@___stack_chk_fail
+@_free
+@_malloc
+@_memcmp
+_PyInit__pcg64
+_PyInit__pcg64
+_PyBaseObject_Type
+_PyBytes_FromStringAndSize
+_PyCFunction_Type
+_PyCapsule_GetName
+_PyCapsule_GetPointer
+_PyCapsule_IsValid
+_PyCapsule_New
+_PyCapsule_Type
+_PyCode_NewEmpty
+_PyDict_DelItem
+_PyDict_GetItemString
+_PyDict_GetItemWithError
+_PyDict_New
+_PyDict_Next
+_PyDict_SetItem
+_PyDict_SetItemString
+_PyDict_Size
+_PyDict_Type
+_PyErr_Clear
+_PyErr_ExceptionMatches
+_PyErr_Format
+_PyErr_GivenExceptionMatches
+_PyErr_Occurred
+_PyErr_SetObject
+_PyErr_SetString
+_PyErr_WarnEx
+_PyErr_WarnFormat
+_PyExc_AttributeError
+_PyExc_DeprecationWarning
+_PyExc_ImportError
+_PyExc_KeyError
+_PyExc_NameError
+_PyExc_NotImplementedError
+_PyExc_OverflowError
+_PyExc_RuntimeError
+_PyExc_SystemError
+_PyExc_TypeError
+_PyExc_ValueError
+_PyFrame_New
+_PyGC_Disable
+_PyGC_Enable
+_PyImport_AddModule
+_PyImport_GetModule
+_PyImport_GetModuleDict
+_PyImport_ImportModule
+_PyImport_ImportModuleLevelObject
+_PyInterpreterState_GetID
+_PyList_New
+_PyList_Type
+_PyLong_AsLong
+_PyLong_AsUnsignedLong
+_PyLong_FromLong
+_PyLong_FromSsize_t
+_PyLong_FromString
+_PyLong_Type
+_PyMem_Malloc
+_PyMem_Realloc
+_PyMethod_Type
+_PyModuleDef_Init
+_PyModule_GetDict
+_PyModule_GetName
+_PyModule_NewObject
+_PyNumber_Add
+_PyNumber_FloorDivide
+_PyNumber_Long
+_PyNumber_Multiply
+_PyNumber_Remainder
+_PyOS_snprintf
+_PyObject_Call
+_PyObject_GenericGetAttr
+_PyObject_GetAttr
+_PyObject_GetAttrString
+_PyObject_GetItem
+_PyObject_Hash
+_PyObject_IsSubclass
+_PyObject_IsTrue
+_PyObject_Not
+_PyObject_RichCompare
+_PyObject_RichCompareBool
+_PyObject_SetAttr
+_PyObject_SetAttrString
+_PyObject_SetItem
+_PyObject_VectorcallDict
+_PyThreadState_Get
+_PyTraceBack_Here
+_PyTuple_New
+_PyTuple_Pack
+_PyTuple_Type
+_PyType_IsSubtype
+_PyType_Modified
+_PyType_Ready
+_PyUnicode_AsUTF8
+_PyUnicode_Compare
+_PyUnicode_Decode
+_PyUnicode_FromFormat
+_PyUnicode_FromStringAndSize
+_PyUnicode_InternFromString
+_PyUnicode_Type
+_PyVectorcall_Function
+_Py_EnterRecursiveCall
+_Py_LeaveRecursiveCall
+_Py_Version
+__PyDict_GetItem_KnownHash
+__PyObject_GenericGetAttrWithDict
+__PyObject_GetDictPtr
+__PyThreadState_UncheckedGet
+__PyType_Lookup
+__PyUnicode_Ready
+__Py_Dealloc
+__Py_FalseStruct
+__Py_NoneStruct
+__Py_TrueStruct
+___stack_chk_fail
+___stack_chk_guard
+_malloc
+_memcmp
+dyld_stub_binder
+___pyx_pymod_create
+___pyx_pymod_exec__pcg64
+___Pyx_InitCachedConstants
+___Pyx_modinit_type_init_code
+___Pyx_modinit_type_import_code
+___Pyx_modinit_variable_import_code
+___Pyx_modinit_function_import_code
+___Pyx_ImportDottedModule
+___Pyx_AddTraceback
+___Pyx_GetBuiltinName
+___Pyx_PyObject_GetAttrStrNoError
+___Pyx_PyObject_GetAttrStr_ClearAttributeError
+___Pyx_ImportType_3_0_4
+___pyx_f_5numpy_6random_6_pcg64_5PCG64__reset_state_variables
+___pyx_f_5numpy_6random_6_pcg64_5PCG64_jump_inplace
+___Pyx_PyType_Ready
+___Pyx_MergeVtables
+___Pyx_setup_reduce
+___pyx_f_5numpy_6random_6_pcg64_9PCG64DXSM__reset_state_variables
+___pyx_f_5numpy_6random_6_pcg64_9PCG64DXSM_jump_inplace
+___Pyx_PyObject_FastCallDict
+___pyx_tp_traverse_5numpy_6random_6_pcg64_PCG64
+___pyx_tp_clear_5numpy_6random_6_pcg64_PCG64
+___pyx_pw_5numpy_6random_6_pcg64_5PCG64_1__init__
+___pyx_tp_new_5numpy_6random_6_pcg64_PCG64
+___Pyx_call_next_tp_traverse
+___Pyx_call_next_tp_clear
+___pyx_pw_5numpy_6random_6_pcg64_5PCG64_3jumped
+___pyx_pw_5numpy_6random_6_pcg64_5PCG64_5advance
+___pyx_pw_5numpy_6random_6_pcg64_5PCG64_7__reduce_cython__
+___pyx_pw_5numpy_6random_6_pcg64_5PCG64_9__setstate_cython__
+___Pyx_GetKwValue_FASTCALL
+___Pyx_ParseOptionalKeywords
+___Pyx__GetModuleGlobalName
+___Pyx_SetItemInt_Fast
+___Pyx_CheckKeywordStrings
+___Pyx_Raise
+___pyx_getprop_5numpy_6random_6_pcg64_5PCG64_state
+___pyx_setprop_5numpy_6random_6_pcg64_5PCG64_state
+___Pyx_GetItemInt_Fast
+___Pyx_PyDict_GetItem
+___Pyx_PyInt_As_int
+___Pyx_PyInt_As_uint32_t
+___Pyx_PyNumber_IntOrLong
+___Pyx_PyNumber_IntOrLongWrongResultType
+___pyx_f_5numpy_6random_6_pcg64_pcg64_uint64
+___pyx_f_5numpy_6random_6_pcg64_pcg64_uint32
+___pyx_f_5numpy_6random_6_pcg64_pcg64_double
+___Pyx_PyDict_GetItemStr
+___Pyx_GetVtable
+___Pyx_setup_reduce_is_named
+___pyx_tp_traverse_5numpy_6random_6_pcg64_PCG64DXSM
+___pyx_tp_clear_5numpy_6random_6_pcg64_PCG64DXSM
+___pyx_pw_5numpy_6random_6_pcg64_9PCG64DXSM_1__init__
+___pyx_tp_new_5numpy_6random_6_pcg64_PCG64DXSM
+___pyx_pw_5numpy_6random_6_pcg64_9PCG64DXSM_3jumped
+___pyx_pw_5numpy_6random_6_pcg64_9PCG64DXSM_5advance
+___pyx_pw_5numpy_6random_6_pcg64_9PCG64DXSM_7__reduce_cython__
+___pyx_pw_5numpy_6random_6_pcg64_9PCG64DXSM_9__setstate_cython__
+___pyx_getprop_5numpy_6random_6_pcg64_9PCG64DXSM_state
+___pyx_setprop_5numpy_6random_6_pcg64_9PCG64DXSM_state
+___pyx_f_5numpy_6random_6_pcg64_pcg64_cm_uint64
+___pyx_f_5numpy_6random_6_pcg64_pcg64_cm_uint32
+___pyx_f_5numpy_6random_6_pcg64_pcg64_cm_double
+___Pyx_ImportVoidPtr_3_0_4
+_pcg_advance_lcg_128
+_pcg64_advance
+_pcg64_cm_advance
+_pcg64_set_seed
+_pcg64_get_state
+_pcg64_set_state
+___pyx_k_ImportError
+___pyx_k_PCG64
+___pyx_k_PCG64DXSM
+___pyx_k_TypeError
+___pyx_k_ValueError
+___pyx_k__8
+___pyx_k__9
+___pyx_k_all
+___pyx_k_bit_generator
+___pyx_k_class
+___pyx_k_cline_in_traceback
+___pyx_k_delta
+___pyx_k_disable
+___pyx_k_empty
+___pyx_k_enable
+___pyx_k_format
+___pyx_k_gc
+___pyx_k_generate_state
+___pyx_k_get
+___pyx_k_getstate
+___pyx_k_has_uint32
+___pyx_k_import
+___pyx_k_inc
+___pyx_k_initializing
+___pyx_k_isenabled
+___pyx_k_jumps
+___pyx_k_main
+___pyx_k_name
+___pyx_k_np
+___pyx_k_numpy_core_multiarray_failed_to
+___pyx_k_numpy_core_umath_failed_to_impor
+___pyx_k_pyx_state
+___pyx_k_pyx_vtable
+___pyx_k_reduce
+___pyx_k_reduce_ex
+___pyx_k_seed
+___pyx_k_self__bitgen_self_rng_state_cann
+___pyx_k_setstate
+___pyx_k_spec
+___pyx_k_state_must_be_a_dict
+___pyx_k_state_must_be_for_a_0_RNG
+___pyx_k_test
+___pyx_k_uint64
+___pyx_k_uinteger
+___pyx_doc_5numpy_6random_6_pcg64_5PCG64_2jumped
+___pyx_doc_5numpy_6random_6_pcg64_5PCG64_4advance
+___pyx_doc_5numpy_6random_6_pcg64_9PCG64DXSM_2jumped
+___pyx_doc_5numpy_6random_6_pcg64_9PCG64DXSM_4advance
+__dyld_private
+___pyx_moduledef
+___pyx_moduledef_slots
+___Pyx_check_single_interpreter.main_interpreter_id
+___pyx_methods_5numpy_6random_6_pcg64_PCG64
+___pyx_getsets_5numpy_6random_6_pcg64_PCG64
+___pyx_methods_5numpy_6random_6_pcg64_PCG64DXSM
+___pyx_getsets_5numpy_6random_6_pcg64_PCG64DXSM
+__MergedGlobals
+___pyx_module_is_main_numpy__random___pcg64
+___pyx_methods
+__MergedGlobals.184
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/random/_pcg64.cpython-311-iphoneos.dylib.p/numpy/random/
+_pcg64.pyx.c
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/random/_pcg64.cpython-311-iphoneos.dylib.p/meson-generated_numpy_random__pcg64.pyx.c.o
+___pyx_pymod_create
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/../../numpy/random/src/pcg64/
+pcg64.c
+/Users/rkm/beeware/mobile-forge/build/cp311/numpy/1.26.0/.mesonpy-8yi4n4y2/build/numpy/random/_pcg64.cpython-311-iphoneos.dylib.p/src_pcg64_pcg64.c.o
+com.aojoy.ascript.ios.numpy.random.-pcg64
+WJ34MKGGVD
+)com.aojoy.ascript.ios.numpy.random.-pcg64
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.numpy.random.-pcg64
+WJ34MKGGVD
+u("=K/
+<6MFQ	
+oq("zr
+IRz5fs
+g8f !W
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		15rTvImX5QGVoA1o9iqHpEicjhY=
+		</data>
+		<data>
+		Z7PRxvOndWTxw+GJXDFFJK2QmGs=
+		</data>
+	</array>
+</dict>
+</plist>

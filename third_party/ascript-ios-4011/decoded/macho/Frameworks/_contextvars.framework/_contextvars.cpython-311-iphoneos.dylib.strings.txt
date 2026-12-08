@@ -1,0 +1,125 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__cstring
+__TEXT
+__const
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__data
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.11/_contextvars.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+_contextvars
+copy_context
+Context Variables
+copy_context($module, /)
+! SFRARCRAp(Q
+>@_PyContextToken_Type
+@_PyContextVar_Type
+@_PyContext_Type
+@dyld_stub_binder
+q >@_PyContext_CopyCurrent
+q(>@_PyModuleDef_Init
+q0>@_PyModule_AddType
+_PyInit__contextvars
+_PyInit__contextvars
+_PyContextToken_Type
+_PyContextVar_Type
+_PyContext_CopyCurrent
+_PyContext_Type
+_PyModuleDef_Init
+_PyModule_AddType
+dyld_stub_binder
+__contextvars_copy_context
+__contextvars_exec
+_module_doc
+__contextvars_copy_context__doc__
+__dyld_private
+__contextvarsmodule
+__contextvars_methods
+__contextvars_slots
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/
+_contextvarsmodule.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_contextvarsmodule.o
+_PyInit__contextvars
+__contextvars_copy_context
+__contextvars_exec
+_module_doc
+__contextvars_copy_context__doc__
+__contextvarsmodule
+__contextvars_methods
+__contextvars_slots
+com.aojoy.ascript.ios.-contextvars
+WJ34MKGGVD
+"com.aojoy.ascript.ios.-contextvars
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.-contextvars
+WJ34MKGGVD
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		RJhgKPi58nE8y+H19bMrsW8X0m4=
+		</data>
+		<data>
+		ajRHkYpvyScDtEFRlG4Y7ZPzUt8=
+		</data>
+	</array>
+</dict>
+</plist>

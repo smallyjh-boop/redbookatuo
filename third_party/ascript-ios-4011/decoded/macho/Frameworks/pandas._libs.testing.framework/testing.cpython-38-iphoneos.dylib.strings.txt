@@ -1,0 +1,623 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__const
+__TEXT
+__cstring
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__const
+__DATA
+__data
+__DATA
+__common
+__DATA
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.8/pandas/_libs/testing.cpython-38-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+Lii8k	
++ih8J	
+Ti#C):y
+Ti#C)4y
+i#C)(y
+i#C)(y
+AssertionError
+Can't compare objects without length, one or both is invalid: (
+Cannot compare dict objects, one or both is not dict-like
+Format string allocated too short, see comment in numpy.pxd
+Format string allocated too short.
+ImportError
+Iterable
+Non-native byte order not supported
+RuntimeError
+ValueError
+abs_tol
+array_equivalent
+assert_attr_equal
+assert_class_equal
+, atol=
+ but got 
+check_dtype
+cline_in_traceback
+compare_keys
+expected 
+__getitem__
+__import__
+index_values
+is_dtype_equal
+isclose
+__iter__
+__len__
+ length are different
+__main__
+__name__
+ndarray is not C contiguous
+ndarray is not Fortran contiguous
+numpy array
+numpy.core.multiarray failed to import
+numpy.core.umath failed to import
+pandas._testing
+pandas.core.dtypes.common
+pandas.core.dtypes.missing
+raise_assert_detail
+rel_tol
+ shapes are different
+strict_nan
+__test__
+unknown dtype code in numpy.pxd (%d)
+ values are different (
+, with rtol=
+yE>testing
+assert_dict_equal
+assert_almost_equal
+pandas._libs.testing.assert_dict_equal
+at least
+at most
+%.200s() takes %.8s %zd positional argument%.1s (%zd given)
+pandas/_libs/testing.pyx
+venv3.8-ios_12_0_iphoneos_arm64/build/lib/python3.8/site-packages/Cython/Includes/numpy/__init__.pxd
+%.200s() keywords must be strings
+%s() got an unexpected keyword argument '%U'
+%s() got multiple values for keyword argument '%U'
+pandas/_libs/testing.c
+%s (%s:%d)
+pandas._libs.testing.is_dictlike
+hasattr(): attribute name must be string
+ while calling a Python object
+NULL result without error in PyObject_Call
+set changed size during iteration
+'%.200s' object is not subscriptable
+cannot fit '%.200s' into an index-sized integer
+pandas._libs.testing.assert_almost_equal
+float division
+join() result is too long for a Python string
+pandas._libs.testing.isiterable
+cannot import name %S
+pandas._libs.testing.has_length
+name '%U' is not defined
+calling %R should have returned an instance of BaseException, not %R
+raise: exception class must be a subclass of BaseException
+loader
+__loader__
+origin
+__file__
+parent
+__package__
+submodule_search_locations
+__path__
+Interpreter change detected - this module can only be loaded into one interpreter per process.
+Module 'testing' has already been imported. Re-initialisation is not supported.
+builtins
+cython_runtime
+__builtins__
+pandas._libs.testing
+init pandas._libs.testing
+compiletime version %s of module '%.100s' does not match runtime version %s
+flatiter
+broadcast
+ndarray
+%.200s.%.200s is not a type object
+%.200s.%.200s size changed, may indicate binary incompatibility. Expected %zd from C header, got %zd from PyObject
+%s.%s size changed, may indicate binary incompatibility. Expected %zd from C header, got %zd from PyObject
+numpy.import_array
+numpy.core._multiarray_umath
+_ARRAY_API
+_ARRAY_API not found
+_ARRAY_API is not PyCapsule object
+_ARRAY_API is NULL pointer
+module compiled against ABI version 0x%x but this version of numpy is 0x%x
+module compiled against API version 0x%x but this version of numpy is 0x%x
+FATAL: module compiled as unknown endian
+FATAL: module compiled as little endian, but detected different endianness at runtime
+    Check that left and right objects are almost equal.
+    Parameters
+    ----------
+    a : object
+    b : object
+    rtol : float, default 1e-5
+        Relative tolerance.
+        .. versionadded:: 1.1.0
+    atol : float, default 1e-8
+        Absolute tolerance.
+        .. versionadded:: 1.1.0
+    check_dtype: bool, default True
+        check dtype if both a and b are np.ndarray.
+    obj : str, default None
+        Specify object name being compared, internally used to show
+        appropriate assertion message.
+    lobj : str, default None
+        Specify left object name being compared, internally used to show
+        appropriate assertion message.
+    robj : str, default None
+        Specify right object name being compared, internally used to show
+        appropriate assertion message.
+    index_values : ndarray, default None
+        Specify shared index values of objects being compared, internally used
+        to show appropriate assertion message.
+        .. versionadded:: 1.1.0
+``CRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRCRNp
+RCRBRAp(p
+>@_PyBaseObject_Type
+@_PyBool_Type
+@_PyCFunction_Type
+@_PyCapsule_Type
+@_PyComplex_Type
+@_PyExc_AssertionError
+@_PyExc_AttributeError
+@_PyExc_Exception
+@_PyExc_ImportError
+@_PyExc_IndexError
+@_PyExc_NameError
+@_PyExc_OverflowError
+@_PyExc_RuntimeError
+@_PyExc_StopIteration
+@_PyExc_SystemError
+@_PyExc_TypeError
+@_PyExc_ValueError
+@_PyExc_ZeroDivisionError
+@_PyFloat_Type
+@_PyFrame_Type
+@_PyFrozenSet_Type
+@_PyFunction_Type
+@_PyList_Type
+@_PyLong_Type
+@_PyMethod_Type
+@_PySet_Type
+@_PyTuple_Type
+@_PyUnicode_Type
+@_Py_OptimizeFlag
+@__Py_CheckRecursionLimit
+@__Py_FalseStruct
+@__Py_NoneStruct
+@__Py_TrueStruct
+@___stack_chk_guard
+@dyld_stub_binder
+>@_PyBytes_FromStringAndSize
+>@_PyCapsule_GetPointer
+>@_PyCode_NewEmpty
+>@_PyDict_GetItemString
+>@_PyDict_New
+>@_PyDict_Next
+>@_PyDict_SetItem
+>@_PyDict_SetItemString
+>@_PyDict_Size
+>@_PyErr_Clear
+>@_PyErr_ExceptionMatches
+>@_PyErr_Format
+>@_PyErr_GivenExceptionMatches
+>@_PyErr_NormalizeException
+>@_PyErr_Occurred
+>@_PyErr_PrintEx
+>@_PyErr_SetNone
+>@_PyErr_SetObject
+>@_PyErr_SetString
+>@_PyErr_WarnEx
+>@_PyErr_WriteUnraisable
+>@_PyEval_EvalCodeEx
+>@_PyEval_EvalFrameEx
+>@_PyException_SetTraceback
+>@_PyFloat_AsDouble
+>@_PyFloat_FromDouble
+>@_PyFrame_New
+>@_PyFrozenSet_New
+>@_PyImport_AddModule
+>@_PyImport_GetModuleDict
+>@_PyImport_ImportModule
+>@_PyImport_ImportModuleLevelObject
+>@_PyInterpreterState_GetID
+>@_PyIter_Next
+>@_PyList_New
+>@_PyLong_AsSsize_t
+>@_PyLong_FromLong
+>@_PyLong_FromSsize_t
+>@_PyMem_Malloc
+>@_PyMem_Realloc
+>@_PyModuleDef_Init
+>@_PyModule_GetDict
+>@_PyModule_NewObject
+>@_PyNumber_Absolute
+>@_PyNumber_Index
+>@_PyNumber_Xor
+>@_PyOS_snprintf
+>@_PyObject_Call
+>@_PyObject_Format
+>@_PyObject_GetAttr
+>@_PyObject_GetAttrString
+>@_PyObject_GetItem
+>@_PyObject_GetIter
+>@_PyObject_Hash
+>@_PyObject_IsTrue
+>@_PyObject_Not
+>@_PyObject_RichCompare
+>@_PyObject_SetAttr
+>@_PyObject_SetAttrString
+>@_PyObject_Size
+>@_PySequence_List
+>@_PySet_New
+>@_PySet_Size
+>@_PyThreadState_Get
+>@_PyTraceBack_Here
+>@_PyTuple_New
+>@_PyTuple_Pack
+>@_PyType_IsSubtype
+>@_PyUnicode_AsUTF8
+>@_PyUnicode_Compare
+>@_PyUnicode_Concat
+>@_PyUnicode_Decode
+>@_PyUnicode_FromFormat
+>@_PyUnicode_FromString
+>@_PyUnicode_FromStringAndSize
+>@_PyUnicode_InternFromString
+>@_PyUnicode_New
+>@_Py_GetVersion
+>@__PyDict_GetItem_KnownHash
+>@__PyFloat_FormatAdvancedWriter
+>@__PyLong_Copy
+>@__PyLong_FormatAdvancedWriter
+>@__PyObject_GetDictPtr
+>@__PySet_NextEntry
+>@__PyThreadState_UncheckedGet
+>@__PyUnicodeWriter_Dealloc
+>@__PyUnicodeWriter_Finish
+>@__PyUnicodeWriter_Init
+>@__PyUnicode_FastCopyCharacters
+>@__PyUnicode_Ready
+>@__Py_CheckRecursiveCall
+>@__Py_Dealloc
+@___stack_chk_fail
+@_memcpy
+PyInit_testing
+	__pyx_module_is_main_pandas___libs__testing
+char_to_string
+_PyInit_testing
+___pyx_module_is_main_pandas___libs__testing
+_char_to_string
+_PyBaseObject_Type
+_PyBool_Type
+_PyBytes_FromStringAndSize
+_PyCFunction_Type
+_PyCapsule_GetPointer
+_PyCapsule_Type
+_PyCode_NewEmpty
+_PyComplex_Type
+_PyDict_GetItemString
+_PyDict_New
+_PyDict_Next
+_PyDict_SetItem
+_PyDict_SetItemString
+_PyDict_Size
+_PyErr_Clear
+_PyErr_ExceptionMatches
+_PyErr_Format
+_PyErr_GivenExceptionMatches
+_PyErr_NormalizeException
+_PyErr_Occurred
+_PyErr_PrintEx
+_PyErr_SetNone
+_PyErr_SetObject
+_PyErr_SetString
+_PyErr_WarnEx
+_PyErr_WriteUnraisable
+_PyEval_EvalCodeEx
+_PyEval_EvalFrameEx
+_PyExc_AssertionError
+_PyExc_AttributeError
+_PyExc_Exception
+_PyExc_ImportError
+_PyExc_IndexError
+_PyExc_NameError
+_PyExc_OverflowError
+_PyExc_RuntimeError
+_PyExc_StopIteration
+_PyExc_SystemError
+_PyExc_TypeError
+_PyExc_ValueError
+_PyExc_ZeroDivisionError
+_PyException_SetTraceback
+_PyFloat_AsDouble
+_PyFloat_FromDouble
+_PyFloat_Type
+_PyFrame_New
+_PyFrame_Type
+_PyFrozenSet_New
+_PyFrozenSet_Type
+_PyFunction_Type
+_PyImport_AddModule
+_PyImport_GetModuleDict
+_PyImport_ImportModule
+_PyImport_ImportModuleLevelObject
+_PyInterpreterState_GetID
+_PyIter_Next
+_PyList_New
+_PyList_Type
+_PyLong_AsSsize_t
+_PyLong_FromLong
+_PyLong_FromSsize_t
+_PyLong_Type
+_PyMem_Malloc
+_PyMem_Realloc
+_PyMethod_Type
+_PyModuleDef_Init
+_PyModule_GetDict
+_PyModule_NewObject
+_PyNumber_Absolute
+_PyNumber_Index
+_PyNumber_Xor
+_PyOS_snprintf
+_PyObject_Call
+_PyObject_Format
+_PyObject_GetAttr
+_PyObject_GetAttrString
+_PyObject_GetItem
+_PyObject_GetIter
+_PyObject_Hash
+_PyObject_IsTrue
+_PyObject_Not
+_PyObject_RichCompare
+_PyObject_SetAttr
+_PyObject_SetAttrString
+_PyObject_Size
+_PySequence_List
+_PySet_New
+_PySet_Size
+_PySet_Type
+_PyThreadState_Get
+_PyTraceBack_Here
+_PyTuple_New
+_PyTuple_Pack
+_PyTuple_Type
+_PyType_IsSubtype
+_PyUnicode_AsUTF8
+_PyUnicode_Compare
+_PyUnicode_Concat
+_PyUnicode_Decode
+_PyUnicode_FromFormat
+_PyUnicode_FromString
+_PyUnicode_FromStringAndSize
+_PyUnicode_InternFromString
+_PyUnicode_New
+_PyUnicode_Type
+_Py_GetVersion
+_Py_OptimizeFlag
+__PyDict_GetItem_KnownHash
+__PyFloat_FormatAdvancedWriter
+__PyLong_Copy
+__PyLong_FormatAdvancedWriter
+__PyObject_GetDictPtr
+__PySet_NextEntry
+__PyThreadState_UncheckedGet
+__PyUnicodeWriter_Dealloc
+__PyUnicodeWriter_Finish
+__PyUnicodeWriter_Init
+__PyUnicode_FastCopyCharacters
+__PyUnicode_Ready
+__Py_CheckRecursionLimit
+__Py_CheckRecursiveCall
+__Py_Dealloc
+__Py_FalseStruct
+__Py_NoneStruct
+__Py_TrueStruct
+___stack_chk_fail
+___stack_chk_guard
+_memcpy
+dyld_stub_binder
+___pyx_pw_6pandas_5_libs_7testing_1assert_dict_equal
+___pyx_pw_6pandas_5_libs_7testing_3assert_almost_equal
+___Pyx_ParseOptionalKeywords
+___Pyx_AddTraceback
+___pyx_f_6pandas_5_libs_7testing_assert_dict_equal
+___pyx_f_6pandas_5_libs_7testing_is_dictlike
+___Pyx_PyObject_CallOneArg
+___pyx_f_6pandas_5_libs_7testing_assert_almost_equal
+___Pyx_WriteUnraisable
+___Pyx_PyFunction_FastCallDict
+___Pyx_PyObject_CallMethO
+___Pyx_PyCFunction_FastCall
+___Pyx__PyObject_CallOneArg
+___Pyx_PyObject_Call
+___Pyx_IterFinish
+___Pyx_PyErr_GivenExceptionMatches
+___Pyx_inner_PyErr_GivenExceptionMatches2
+___Pyx_PyErr_GivenExceptionMatchesTuple
+___Pyx_PyObject_GetIndex
+___Pyx_GetItemInt_Fast
+___Pyx_PyUnicode_Join
+___pyx_f_6pandas_5_libs_7testing_isiterable
+___Pyx_Import
+___Pyx_ImportFrom
+___pyx_f_6pandas_5_libs_7testing_has_length
+___Pyx_GetBuiltinName
+___Pyx__GetModuleGlobalName
+___Pyx_PyLong_AbsNeg
+___Pyx_PyErr_ExceptionMatchesInState
+___Pyx__GetException
+___Pyx__ExceptionReset
+___Pyx_PyObject_Call2Args
+___Pyx_Raise
+___pyx_f_6pandas_5_libs_6tslibs_4util_is_real_number_object
+___Pyx_PyObject_Format
+___pyx_f_6pandas_5_libs_6tslibs_4util_is_complex_object
+___Pyx_PyErr_ExceptionMatchesTuple
+___pyx_pymod_create
+___pyx_pymod_exec_testing
+___Pyx_modinit_type_import_code
+___pyx_f_5numpy_import_array
+___Pyx_ImportType_0_29_36
+___pyx_k_
+___pyx_k_5f
+___pyx_k_AssertionError
+___pyx_k_Can_t_compare_objects_without_le
+___pyx_k_Cannot_compare_dict_objects_one
+___pyx_k_Format_string_allocated_too_shor
+___pyx_k_Format_string_allocated_too_shor_2
+___pyx_k_ImportError
+___pyx_k_Iterable
+___pyx_k_Non_native_byte_order_not_suppor
+___pyx_k_RuntimeError
+___pyx_k_ValueError
+___pyx_k__2
+___pyx_k__3
+___pyx_k__4
+___pyx_k_a
+___pyx_k_abs_tol
+___pyx_k_array_equivalent
+___pyx_k_assert_attr_equal
+___pyx_k_assert_class_equal
+___pyx_k_atol
+___pyx_k_atol_2
+___pyx_k_b
+___pyx_k_but_got
+___pyx_k_check_dtype
+___pyx_k_cline_in_traceback
+___pyx_k_cmath
+___pyx_k_compare_keys
+___pyx_k_expected
+___pyx_k_getitem
+___pyx_k_import
+___pyx_k_index_values
+___pyx_k_is_dtype_equal
+___pyx_k_isclose
+___pyx_k_isna
+___pyx_k_iter
+___pyx_k_keys
+___pyx_k_len
+___pyx_k_length_are_different
+___pyx_k_lobj
+___pyx_k_main
+___pyx_k_math
+___pyx_k_name
+___pyx_k_ndarray_is_not_C_contiguous
+___pyx_k_ndarray_is_not_Fortran_contiguou
+___pyx_k_np
+___pyx_k_numpy_array
+___pyx_k_numpy_core_multiarray_failed_to
+___pyx_k_numpy_core_umath_failed_to_impor
+___pyx_k_obj
+___pyx_k_pandas__testing
+___pyx_k_pandas_core_dtypes_common
+___pyx_k_pandas_core_dtypes_missing
+___pyx_k_raise_assert_detail
+___pyx_k_range
+___pyx_k_rel_tol
+___pyx_k_robj
+___pyx_k_round
+___pyx_k_rtol
+___pyx_k_shape
+___pyx_k_shapes_are_different
+___pyx_k_size
+___pyx_k_strict_nan
+___pyx_k_test
+___pyx_k_unknown_dtype_code_in_numpy_pxd
+___pyx_k_values_are_different
+___pyx_k_with_rtol
+___pyx_string_tab
+__dyld_private
+___pyx_moduledef
+___pyx_methods
+___pyx_moduledef_slots
+___pyx_doc_6pandas_5_libs_7testing_2assert_almost_equal
+___pyx_pw_6pandas_5_libs_7testing_1assert_dict_equal.__pyx_pyargnames
+___pyx_pw_6pandas_5_libs_7testing_3assert_almost_equal.__pyx_pyargnames
+___Pyx_check_single_interpreter.main_interpreter_id
+___pyx_n_u_iter
+___pyx_n_u_len
+___pyx_n_s_import
+___pyx_kp_u_unknown_dtype_code_in_numpy_pxd
+__MergedGlobals
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/pandas/_libs/
+testing.c
+/Users/rkm/beeware/mobile-forge/build/cp38/pandas/1.5.3/build/temp.ios-12.0-iphoneos-arm64-3.8/pandas/_libs/testing.o
+___pyx_pw_6pandas_5_libs_7testing_1assert_dict_equal
+com.aojoy.ascript.ios.pandas.-libs.testing
+WJ34MKGGVD
+*com.aojoy.ascript.ios.pandas.-libs.testing
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.pandas.-libs.testing
+WJ34MKGGVD
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		VjQ1r9MKi8RRgKTjaw94porZ33U=
+		</data>
+		<data>
+		FKH1XeZLiOkjj8OT6AzFIZmBJ+s=
+		</data>
+	</array>
+</dict>
+</plist>

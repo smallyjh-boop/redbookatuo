@@ -1,0 +1,13 @@
+{
+ "CFBundleShortVersionString": "1.0",
+ "CFBundleIdentifier": "com.aojoy.ascript.ios.pandas.-libs.window.aggregations",
+ "CFBundleVersion": "1",
+ "CFBundleInfoDictionaryVersion": "6.0",
+ "CFBundleDevelopmentRegion": "en",
+ "CFBundleExecutable": "aggregations.cpython-38-iphoneos.dylib",
+ "CFBundlePackageType": "APPL",
+ "MinimumOSVersion": "12.0",
+ "CFBundleSupportedPlatforms": [
+  "iPhoneOS"
+ ]
+}

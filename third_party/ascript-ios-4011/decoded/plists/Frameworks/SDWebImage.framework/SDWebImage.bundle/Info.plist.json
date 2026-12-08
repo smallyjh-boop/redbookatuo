@@ -1,0 +1,30 @@
+{
+ "BuildMachineOSBuild": "25G83",
+ "CFBundleDevelopmentRegion": "en",
+ "CFBundleIdentifier": "org.cocoapods.SDWebImage",
+ "CFBundleInfoDictionaryVersion": "6.0",
+ "CFBundleName": "SDWebImage",
+ "CFBundlePackageType": "BNDL",
+ "CFBundleShortVersionString": "5.19.4",
+ "CFBundleSignature": "????",
+ "CFBundleSupportedPlatforms": [
+  "iPhoneOS"
+ ],
+ "CFBundleVersion": "1",
+ "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+ "DTPlatformBuild": "23F81a",
+ "DTPlatformName": "iphoneos",
+ "DTPlatformVersion": "26.5",
+ "DTSDKBuild": "23F81a",
+ "DTSDKName": "iphoneos26.5",
+ "DTXcode": "2660",
+ "DTXcodeBuild": "17F113",
+ "MinimumOSVersion": "9.0",
+ "UIDeviceFamily": [
+  1,
+  2
+ ],
+ "UIRequiredDeviceCapabilities": [
+  "arm64"
+ ]
+}

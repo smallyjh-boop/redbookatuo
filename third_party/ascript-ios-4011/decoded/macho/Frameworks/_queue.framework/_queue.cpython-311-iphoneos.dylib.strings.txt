@@ -1,0 +1,294 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__cstring
+__TEXT
+__const
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__const
+__DATA
+__data
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.11/_queue.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+_queue
+_queue.Empty
+Exception raised by Queue.get(block=0)/get_nowait().
+_queue.SimpleQueue
+__weaklistoffset__
+get_nowait
+put_nowait
+__class_getitem__
+See PEP 585
+timeout
+'timeout' must be a non-negative number
+timeout value is too large
+get_nowait() takes no arguments
+SimpleQueue
+can't allocate lock
+C implementation of the Python queue module.
+This module is an implementation detail, please do not use it directly.
+SimpleQueue()
+Simple, unbounded, reentrant FIFO queue.
+empty($self, /)
+Return True if the queue is empty, False otherwise (not reliable!).
+get($self, /, block=True, timeout=None)
+Remove and return an item from the queue.
+If optional args 'block' is true and 'timeout' is None (the default),
+block if necessary until an item is available. If 'timeout' is
+a non-negative number, it blocks at most 'timeout' seconds and raises
+the Empty exception if no item was available within that time.
+Otherwise ('block' is false), return an item if one is immediately
+available, else raise the Empty exception ('timeout' is ignored
+in that case).
+get_nowait($self, /)
+Remove and return an item from the queue without blocking.
+Only get an item if one is immediately available. Otherwise
+raise the Empty exception.
+put($self, /, item, block=True, timeout=None)
+Put the item on the queue.
+The optional 'block' and 'timeout' arguments are ignored, as this method
+never blocks.  They are provided for compatibility with the Queue class.
+put_nowait($self, /, item)
+Put an item into the queue without blocking.
+This is exactly equivalent to `put(item)` and is only provided
+for compatibility with the Queue class.
+qsize($self, /)
+Return the approximate size of the queue (not reliable!).
+!8`$ASAp8RBTAp
+pHRASASASASASARBp(RFRFR
+>@_PyExc_MemoryError
+@_PyExc_OverflowError
+@_PyExc_TypeError
+@_PyExc_ValueError
+@_Py_GenericAlias
+@__Py_NoneStruct
+@___stack_chk_guard
+@dyld_stub_binder
+q8>@_PyBool_FromLong
+q@>@_PyErr_NewExceptionWithDoc
+qH>@_PyErr_Occurred
+qP>@_PyErr_SetNone
+qX>@_PyErr_SetString
+q`>@_PyEval_RestoreThread
+qh>@_PyEval_SaveThread
+qp>@_PyList_Append
+qx>@_PyList_New
+>@_PyList_SetSlice
+>@_PyLong_FromSsize_t
+>@_PyModuleDef_Init
+>@_PyModule_AddObjectRef
+>@_PyModule_AddType
+>@_PyObject_ClearWeakRefs
+>@_PyObject_GC_UnTrack
+>@_PyObject_IsTrue
+>@_PyThread_acquire_lock_timed
+>@_PyThread_allocate_lock
+>@_PyThread_free_lock
+>@_PyThread_release_lock
+>@_PyType_FromModuleAndSpec
+>@_PyType_GetModule
+>@_PyType_GetModuleByDef
+>@_Py_MakePendingCalls
+>@__PyArg_NoKeywords
+>@__PyArg_NoPositional
+>@__PyArg_UnpackKeywords
+>@__PyDeadline_Get
+>@__PyDeadline_Init
+>@__PyTime_AsMicroseconds
+>@__PyTime_FromSecondsObject
+>@__Py_Dealloc
+@___stack_chk_fail
+_PyInit__queue
+_PyInit__queue
+_PyBool_FromLong
+_PyErr_NewExceptionWithDoc
+_PyErr_Occurred
+_PyErr_SetNone
+_PyErr_SetString
+_PyEval_RestoreThread
+_PyEval_SaveThread
+_PyExc_MemoryError
+_PyExc_OverflowError
+_PyExc_TypeError
+_PyExc_ValueError
+_PyList_Append
+_PyList_New
+_PyList_SetSlice
+_PyLong_FromSsize_t
+_PyModuleDef_Init
+_PyModule_AddObjectRef
+_PyModule_AddType
+_PyObject_ClearWeakRefs
+_PyObject_GC_UnTrack
+_PyObject_IsTrue
+_PyThread_acquire_lock_timed
+_PyThread_allocate_lock
+_PyThread_free_lock
+_PyThread_release_lock
+_PyType_FromModuleAndSpec
+_PyType_GetModule
+_PyType_GetModuleByDef
+_Py_GenericAlias
+_Py_MakePendingCalls
+__PyArg_NoKeywords
+__PyArg_NoPositional
+__PyArg_UnpackKeywords
+__PyDeadline_Get
+__PyDeadline_Init
+__PyTime_AsMicroseconds
+__PyTime_FromSecondsObject
+__Py_Dealloc
+__Py_NoneStruct
+___stack_chk_fail
+___stack_chk_guard
+dyld_stub_binder
+_queue_traverse
+_queue_clear
+_queue_free
+_queuemodule_exec
+_simplequeue_dealloc
+_simplequeue_traverse
+_simplequeue_clear
+_simplequeue_new
+__queue_SimpleQueue_empty
+__queue_SimpleQueue_get
+__queue_SimpleQueue_get_nowait
+__queue_SimpleQueue_put
+__queue_SimpleQueue_put_nowait
+__queue_SimpleQueue_qsize
+__queue_SimpleQueue_get_impl
+_queue_module_doc
+_simplequeue_new__doc__
+__queue_SimpleQueue_empty__doc__
+__queue_SimpleQueue_get__doc__
+__queue_SimpleQueue_get_nowait__doc__
+__queue_SimpleQueue_put__doc__
+__queue_SimpleQueue_put_nowait__doc__
+__queue_SimpleQueue_qsize__doc__
+__queue_SimpleQueue_get._keywords
+__queue_SimpleQueue_put._keywords
+__queue_SimpleQueue_put_nowait._keywords
+__dyld_private
+_queuemodule
+_queuemodule_slots
+_simplequeue_spec
+_simplequeue_slots
+_simplequeue_members
+_simplequeue_methods
+__queue_SimpleQueue_get._parser
+__queue_SimpleQueue_put._parser
+__queue_SimpleQueue_put_nowait._parser
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/
+_queuemodule.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/_queuemodule.o
+_PyInit__queue
+_queue_traverse
+_queue_clear
+_queue_free
+_queuemodule_exec
+_simplequeue_dealloc
+_simplequeue_traverse
+_simplequeue_clear
+_simplequeue_new
+__queue_SimpleQueue_empty
+__queue_SimpleQueue_get
+__queue_SimpleQueue_get_nowait
+__queue_SimpleQueue_put
+__queue_SimpleQueue_put_nowait
+__queue_SimpleQueue_qsize
+__queue_SimpleQueue_get_impl
+_queue_module_doc
+_simplequeue_new__doc__
+__queue_SimpleQueue_empty__doc__
+__queue_SimpleQueue_get__doc__
+__queue_SimpleQueue_get_nowait__doc__
+__queue_SimpleQueue_put__doc__
+__queue_SimpleQueue_put_nowait__doc__
+__queue_SimpleQueue_qsize__doc__
+__queue_SimpleQueue_get._keywords
+__queue_SimpleQueue_put._keywords
+__queue_SimpleQueue_put_nowait._keywords
+_queuemodule
+_queuemodule_slots
+_simplequeue_spec
+_simplequeue_slots
+_simplequeue_members
+_simplequeue_methods
+__queue_SimpleQueue_get._parser
+__queue_SimpleQueue_put._parser
+__queue_SimpleQueue_put_nowait._parser
+com.aojoy.ascript.ios.-queue
+WJ34MKGGVD
+com.aojoy.ascript.ios.-queue
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.-queue
+WJ34MKGGVD
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		3bVoEzeOGDbqw9LD8Rzzyx9Snag=
+		</data>
+		<data>
+		pkXKI6+t152g9jxsF46kJo3V0fw=
+		</data>
+	</array>
+</dict>
+</plist>

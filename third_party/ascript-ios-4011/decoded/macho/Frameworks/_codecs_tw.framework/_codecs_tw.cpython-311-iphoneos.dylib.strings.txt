@@ -1,0 +1,529 @@
+__TEXT
+__text
+__TEXT
+__stubs
+__TEXT
+__stub_helper
+__TEXT
+__cstring
+__TEXT
+__const
+__TEXT
+__unwind_info
+__TEXT
+__DATA
+__DATA
+__la_symbol_ptr
+__DATA
+__const
+__DATA
+__data
+__DATA
+__LINKEDIT
+build/lib.ios-12.0-iphoneos-arm64-3.11/_codecs_tw.cpython-311-iphoneos.dylib
+/usr/lib/libSystem.B.dylib
+Tjxjx_
+TjYjx_
+TjYjx_
+Tk%@9?
+_codecs_tw
+getcodec
+encoding name must be a string.
+no such codec is supported.
+multibytecodec.__map_*
+_multibytecodec
+__create_codec
+cp950ext
+f"g"`"
+"R"a"b
+<")"*"
+3+"."5"4"@&B&A&	&
+YQ[Q^Q]QaQcQ
+%<%4%,%$%
+n%p%o%P%^%j%a%
+%q%r%s%
+`!a!b!c!d!e!f!g!h!i!!0"0#0$0%0&0'0(0)0ASDSES!
+1 1!1"1#1$1%1&1'1(1)1
+N?QeQkQ
+QENHN_N^N
+Y'YsYP[Q[S[
+\"\8\q\
+N-N0N9NKN9\
+NCQAQgQmQnQlQ
+S9SHSGSES^S
+X)Y+Y*Y-YT[
+\$\:\o\
+b6bKbNb/e
+g(g kbkyk
+l4lkp*r6r;rGrYr[r
+N;NMNONNN
+NJSISaS`SoSnS
+.Y1YtYvYU[
+bSbTbRbQb
+e.g,g*g+g-gck
+l8lAl@l>l
+u(u)u0u1u2u3u
+NRNSNiN
+OIQGQFQHQhQqQ
+S!S SpSqS	T
+V3W0W(W-W,W/W)W
+bcb[bXb6e
+f	g=g4g1g5g!kdk{k
+l]lWlYl_l`lPlUlal[lMlNlpp_r]r~v
+NMOOOGOWO^O4O[OUO0OPOQO=O:O8OCOTO<OFOcO\O`O/ONO6OYO]OHOZOLQKQMQuQ
+Q%R$R)R*R(R
+R#SsSuS
+T>T&TNT'TFTCT3THTBT
+T)TJT9T;T8T.T5T6T T<T@T1T+T
+VJWQW@WMW
+GWNW>WPWOW;W
+Y][\[Z[[[
+[,\@\A\?\>\
+_d_b_w_y_
+b|b~bybsb
+b9e;e8e
+f_gNgOgPgQg\gVg^gIgFg`gSgWgek
+lrl~ltl
+lvp|p}pxpbrar`r
+s,u+u7u8u
+&NVNsN
+OzOTQRQUQiQwQvQxQ
+Q;R8R7R:R0R.R6RAR
+RRSTSSSQSfSwSxSyS
+WwWjWiWaWfWdW|W
+YIYGYHYDYTY
+Y_[d[c[
+^&_'_)_
+`!`'`)`+`
+b?b>b@b
+g|gjgrg#kfkgk
+p,r-r8rHrgrir
+w>y@yAy
+QNRCRJRMRLRKRGR
+WUYQYOYNYPY
+\N\O\M\K\
+`(`M`p`h`b`F`C`l`k`j`d`Ab
+e%f-f f'f/f
+f(f1f$f
+m2m*mAm%m
+;m=m>m6m
+l9m'm8m)m.m5m
+p0rrrortr
+u-uOuLuNuKu
+xFyIyHyGy
+O+P	P|Q
+QVR\RTR[R]R*S
+YWYXYZY
+Y Z#Z)Z%Z
+Z	Zk[X\
+\Q\U\P\
+c`e`P`U`m`i`o`
+bNc>c/cUcBcFcOcIc:cPc=c*c+c(cMcLcHeIe
+eBfIfOfCfRfLfEfAf
+g!h8hHhFhSh9hBhTh)h
+hLhQh=h
+gPh@h<hCh*hEh
+k#l'l(l&l$l
+mfmxmwmYm
+mnmZmtmim
+sTu]u\uZuYu
+w0x'x8x
+%x-x x
+x2xUyPy`y_yVy^y]yWyZy
+~NzP}P\PGPCPLPZPIPePvPNPUPuPtPwPOP
+PoPmP\Q
+S?S@S>S
+fFUjUfUDU^UaUCUJU1UVUOUUU/UdU8U.U\U,UcU3UAUWU
+W YbY6ZAZIZfZjZ@Z<ZbZZZFZJZp[
+\`\\\]\
+]8^6^3^7^
+^5_7_W_l_i_k_
+c{cichczc]eVeQeYeWe_UOeXeUeTe
+e]fZfdfhfff^f
+u"ueufubupu
+v7w>w<w6w8w:wkxCxNxeyhymy
+|F}C}q}.}9}<}@}0}3}D}/}B}2}1}=
+QrRtRuRiR
+W/X*X4X$X0X1X!X
+\1\L]P]4]G]
+]E^=^@^C^~^
+c^efebece
+enfpftfvfof
+fzf~fwf
+h>k:k=k
+k.l/l,l/n8nTn!n2ngnJn n%n#n
+n[nXn$nVnnn-n&non4nMn:n,nCn
+nNncnDnrnin_n
+q&q0q!q6qnq
+r6s%s4s)s:t*t3t"t%t5t6t4t/t
+t&t(t%u&ukuju
+w]xlxox
+zI{V{F{P{R{T{M{K{O{Q{
+|^}P}h}U}+}n}r}a}f}b}p}s}
+W^XQXXXWXZXTXkXLXmXJXbXRXKXgY
+Zi]o]L^y^
+aNaLaDaMa>a4a'a
+a7a!b"b
+d*d-d=d,d
+Ziwi`iTiui0i
+iJihiki^iSiyi
+i]ici[iGkrk
+nNqYqiqdqIqgq\qlqfqLqeq^qFqhqVq:rRr7sEs?s>sotZtUt_t^tAt?tYt[t\tvuxu
+v[wkwfw^wcwywjwlw\wewhwbw
+{`{n{g{
+X%Y"Y$YjYiY
+][^c^U^W^T^
+_Ga?aKawabaca_aZaXaua*b
+dxd_dzdQdgd4dmd{dre
+iIkLk3l3o
+n)o>o o,o
+o1o8o2o#o
+rDsPsdtctjtptmt
+S.V;V9V2V?V4V)VSVNVWVtV6V/V0V
+]b^_^a^
+_vagana]aUa
+|apaka~a
+a.bidodyd
+duewexe
+oQofoTo
+omo[oxono
+ozopodo
+noo`o_o
+rNsWsit
+v$v&v!v"v
+x?z<z@z=z7z;z
+RYVkVyViVdVxVjVhVeVqVoVlVbVvV
+f=j8j:jYjkjXj9jDjbjajKjGj5j_jHjYkwk
+u4v8v:v
+yMzNzFzLzKz
+X0[*[$[z[7\h\
+q5rFrpsrs
+tFvBvLv
+|.~>~F~7~2~C~+~=~1~E~A~4~9~H~5~?~/~D
+yazbz`z
+z+|'|*|
+|T~U~^~Z~a~R~Y~H
+ykziz>|?|8|=|7|@|k~m~y~i~j~
+X@[C[}[
+j>p0p2p
+tbvev&y*y,y+y
+zL|C|M|
+kakQpXp
+y`|_|~
+b#e+e*e
+zd|c|e|
+X,e^pqvrv
+kcpl|n|;
+0A0B0C0D0E0F0G0H0I0J0K0L0M0N0O0P0Q0R0S0T0U0V0W0X0Y0Z0[0\0]0^0_0`0a0b0c0d0e0f0g0h0i0j0k0l0m0n0o0p0q0r0s0t0u0v0w0x0y0z0{0|0}0~0
+`$a$b$c$d$e$f$g$h$i$t$u$v$w$x$y$z${$|$}$BN\N
+l?r1N<N
+SLS"W#W
+\;\t\s\
+6lCl?l;l
+V.W*W4W<Y
+Y{Y~YwY
+\%\|\z\{\~\
+_\b^bdbabfbbbYb`bZbeb
+e>g9g8g;g:g?g<g3g
+lFlRl\lOlJlTlKlLlqp^r
+VO;ObOIOSOdO>OgORO_OAOXO-O3O?OaO
+R	ScSrS
+S0T7T*TTTET
+=TOTAT(T$TGT
+VAWEWLWIWKWRW
+bqb{bzbpb
+bwb}brbtb7e
+eEgGgYgUgLgHg]gMgZgKg
+lxlglkl
+lqlolil
+lflslel{l
+ltpzpcr
+Q5R2R3RFR1R
+TkTzT~TeTlTtTfT
+ToTaT`T
+TcTgTdT
+VoWrWmWkWqWpWvW
+WuW{WsWtWbWhW}W
+^(_"_#_$_T_
+t?u@u>u
+]!^"^#^ ^$^
+_7`9`T`r`^`E`S`G`I`[`L`@`B`_`$`D`X`f`n`BbCb
+e6f!f2f5f
+f&f"f3f+f:f
+f4f9f.f
+k l!l(m4m-m
+pArIrJrlrprsrnr
+t.uGuHu
+xJyLyKyEyDy
+{z|x|y|
+O3P7P,P
+P P'P5P/P1P
+QaRZRRR^R_RURbR
+^3_0_g_]`Z`g`
+cVc,cDcEc6cCc
+c9cKcJc<c)cAc4cXcTcYc-cGc3cZcQc8cWc@cHcJeFe
+eJf_fGfQf
+hIh2h3h;hKhOh
+h5h+h-h/hNhDh4h
+h&h(h.hMh:h%h h,k/k-k1k4kmk
+k%lzmcmdmvm
+mXmbmmmom
+m^mgm`m
+mpm|m_m
+m{m}mum
+t!u[u_u
+w"w'w#x,x"x5x/x(x.x+x!x)x3x*x1xTy[yOy\ySyRyQy
+NpPjPaP^P`PSPKP]PrPHPMPAP[PJPbP
+PEP_PiPkPcPdPFP@PnPsPWPQP
+QkRmRlRnR
+SuUvU<UMUPU4U*UQUbU6U5U0URUEU
+U2UeUNU9UHU-U;U@UKU
+X\Y`ZXZUZgZ^Z8Z5ZmZPZ_ZeZlZSZdZWZCZ]ZRZDZ[ZHZ
+Z>ZMZ9ZLZpZiZGZQZVZBZ\Zr[n[
+].]>^4^
+eefaf[fYf\fbf
+h|hkhrh
+h}h6k3k7k8k
+q~r{r|r
+v9w/w-w1w2w4w3w=w%w;w5wHxRxIxMxJxLx&xExPxdygyiyjycykyay
+z5{G{4{%{0{"{${3{
+{1{+{-{/{2{8{
+|5}=}8}6}:}E},})}A}G}>}?}J};}(}c
+X'X#X(X
+X3X?X6X.X9X8X-X,X;XaY
+\0\7]C]k]A]K]?]5]Q]N]U]3]:]R]=]1]Y]B]9]I]8]<]2]6]@]E]D^A^X_
+c2egejede\eheee
+|flf{f
+fqfyfjfrf
+h9k;k?k<k
+n<n=nEnbn+n?nAn]nsn
+n3nKn@nQn;n
+n.n^nhn\nan1n(n`nqnkn9n"n0nSnen'nxndnwnUnynRnfn5n6nZn q
+p.q1q#q%q"q2q
+s0s"s1s3s's2s-s&s#s5s
+s.t,t0t+t
+t!t-t1t$t#t
+t)t t2t
+t/uoulu
+vFwGwDwMwEwJwNwKwLw
+w`xdxex\xmxqxjxnxpxixhx^xbxtysyrypy
+zJ{;{D{H{L{N{@{X{E{
+|X}o}c}S}V}g}j}O}m}\}k}R}T}i}Q}_}N}>
+QzRxR{R|R
+WSXhXdXOXMXIXoXUXNX]XYXeX[X=XcXqX
+\3\q]c]J]e]r]l]^]h]g]b]
+]O^N^J^M^K^
+`IaJa+aEa6a2a.aFa/aOa)a@a bh
+#b%b$b
+d	d d$d
+d9d7d"d#d
+d&d0d(dAd5d/d
+d@d%d'd
+fxf gfi_i8iNibiqi?iEiji9iBiWiYiziHiIi5ili3i=iei
+hxi4iii@ioiDiviXiAitiLi;iKi7i\iOiQi2iRi/i{i<iFkEkCkBkHkAk
+nGqTqRqcq`qAq]qbqrqxqjqaqBqXqCqKqpq_qPqSq
+DqMqZqOr
+r<sBs;s:s@sJsIsDtJtKtRtQtWt@tOtPtNtBtFtMtTt
+vUw_w`wRwVwZwiwgwTwYwmw
+zf{d{m{t{i{r{e{s{q{p{a{x{v{c{
+]X^Y^S^
+^D_C_o_
+_,a(aAa^aqasaRaSarala
+ataTaza[aea;ajaaaVa)b'b+b+dMd[d]dtdvdrdsd}dudfd
+d^d\dKdSd`dPd
+d?dldkdYdedwdse
+iJkMkKk
+n.o	oNo
+n-o@o0o<o5o
+rCsMsQsLsbtstqtutrtgtnt
+y+zJz0z/z(z&z
+RHVBVLV5VAVJVIVFVXVZV@V3V=V,V>V8V*V:V
+]i^]^`^\^
+a-bndpd
+dvezeye{e
+lAo&o~o
+oUoroRoPoWo
+oaoko}ogo
+ocowojo{o
+rXsRs^s_s`s]s[sasZsYs
+SpV`VnVsVfVcVmVrV^VwV
+]g^h^f^o^
+f#g4jfjIjgj2jhj>j]jmjvj[jQj(jZj;j?jAjjjdjPjOjTjojij`j<j^jVjUjMjNjFjUkTkVk
+risfsgslsesksjs
+u/v-v1v=v3v<v5v2v0v
+yDzHzGz
+~%~$~C
+&Q%Q"Q$Q Q)Q
+X-[%[2[#[,['[&[/[.[{[
+qssnsos
+uCvHvIvGv
+y\z[zVzXzTzZz
+|-~<~B~3~H
+8~*~I~@~G~)~L~0~;~6~D~:~E
+1Q-Q.Q
+VpY<[i\j\
+u\vdvYvPvSvWvZv
+|&|(|"|%|0|\~P~V~c~X~b~_~Q~`~W~S~
+Y=[>[?[
+p+p!p"p#p)p
+ygzhz3|<|9|,|;|
+|v~u~x~p~w~o~z~r~t~h~K
+j<p5p/p7p4p1pBp8p?p:p9p@p;p3pAp
+w%y#y'y(y$y)y
+ynzlzmz
+zI|H|J|G|E|
+kCpDpJpHpIpEpFp
+w-y1y/yT|S|
+VqYK[L[
+^!e e&e"e
+lUpVpWpRp
+ypzqzW|\|Y|[|Z|
+k[pZp"r
+VN[m\-e
+k_pap]p`p#r
+w9yi|k|
+Wfpo|<
+ZT%f%W%`%l%c%Z%i%]%R%d%U%^%j%a%X%g%[%S%e%V%_%k%b%Y%h%\%Q%P%m%n%p%o%
+RCRAp(Q
+>@_PyExc_LookupError
+@_PyExc_TypeError
+@___stack_chk_guard
+@dyld_stub_binder
+q >@_PyCapsule_New
+q(>@_PyErr_SetString
+q0>@_PyImport_ImportModuleNoBlock
+q8>@_PyModuleDef_Init
+q@>@_PyModule_AddObject
+qH>@_PyObject_CallOneArg
+qP>@_PyObject_GetAttrString
+qX>@_PyUnicode_AsUTF8
+q`>@__PyUnicodeWriter_WriteChar
+qh>@__Py_Dealloc
+@___stack_chk_fail
+@_strcmp
+_PyInit__codecs_tw
+_PyInit__codecs_tw
+_PyCapsule_New
+_PyErr_SetString
+_PyExc_LookupError
+_PyExc_TypeError
+_PyImport_ImportModuleNoBlock
+_PyModuleDef_Init
+_PyModule_AddObject
+_PyObject_CallOneArg
+_PyObject_GetAttrString
+_PyUnicode_AsUTF8
+__PyUnicodeWriter_WriteChar
+__Py_Dealloc
+___stack_chk_fail
+___stack_chk_guard
+_strcmp
+dyld_stub_binder
+_getcodec
+_big5_encode
+_big5_decode
+_cp950_encode
+_cp950_decode
+__cjk_exec
+___big5_encmap
+___big5_decmap
+___cp950ext_encmap
+___cp950ext_decmap
+__codec_list
+_big5_encmap
+_big5_decmap
+_cp950ext_encmap
+_cp950ext_decmap
+__mapping_list
+__dyld_private
+__cjk_module
+__cjk_methods
+__cjk_slots
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/cjkcodecs/
+_codecs_tw.c
+/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/build/temp.ios-12.0-iphoneos-arm64-3.11/Users/runner/work/Python-Apple-support/Python-Apple-support/build/iOS/iphoneos.arm64/python-3.11.6/Modules/cjkcodecs/_codecs_tw.o
+_PyInit__codecs_tw
+_getcodec
+_big5_encode
+_big5_decode
+_cp950_encode
+_cp950_decode
+__cjk_exec
+___big5_encmap
+___big5_decmap
+___cp950ext_encmap
+___cp950ext_decmap
+__codec_list
+_big5_encmap
+_big5_decmap
+_cp950ext_encmap
+_cp950ext_decmap
+__mapping_list
+__cjk_module
+__cjk_methods
+__cjk_slots
+com.aojoy.ascript.ios.-codecs-tw
+WJ34MKGGVD
+ com.aojoy.ascript.ios.-codecs-tw
+subject.CN
+5iPhone Distribution: NongHyup Agribusiness Group Inc.
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict/>
+</plist>
+com.aojoy.ascript.ios.-codecs-tw
+WJ34MKGGVD
+VSc` 8
+N"%ah;
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+200219181347Z
+300220000000Z0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+(http://ocsp.apple.com/ocsp03-applerootca0.
+http://crl.apple.com/root.crl0
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+060425214036Z
+350209214036Z0b1
+Apple Inc.1&0$
+Apple Certification Authority1
+Apple Root CA0
+https://www.apple.com/appleca/0
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+260701021158Z
+290630021157Z0
+WJ34MKGGVD1>0<
+5iPhone Distribution: NongHyup Agribusiness Group Inc.1
+WJ34MKGGVD1)0'
+ NongHyup Agribusiness Group Inc.1
+!http://certs.apple.com/wwdrg3.der01
+%http://ocsp.apple.com/ocsp03-wwdrg3010
+Reliance on this certificate by any party assumes acceptance of the then applicable standard terms and conditions of use, certificate policy and certification practice statements.07
++https://www.apple.com/certificateauthority/0
+0u1D0B
+;Apple Worldwide Developer Relations Certification Authority1
+Apple Inc.1
+261129144239Z0/
+H<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cdhashes</key>
+	<array>
+		<data>
+		0DP8w9cv5l91R+B7WKqMeBgFrBU=
+		</data>
+		<data>
+		rSpy6GtR2VMPQ7SSx6UH7rS4dSs=
+		</data>
+	</array>
+</dict>
+</plist>
